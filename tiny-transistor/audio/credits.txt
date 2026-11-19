@@ -1,0 +1,1 @@
+Original synthesized score and foley produced for The Tiny Transistor. No third-party recorded audio. Foley helper: Lemo-Opuscar core/audio/sfx.py.

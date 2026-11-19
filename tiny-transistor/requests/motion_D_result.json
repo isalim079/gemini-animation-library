@@ -1,0 +1,19 @@
+{
+  "finished": true,
+  "pacing": "pacing: next generation in 39s",
+  "jobs": [
+    {
+      "id": "762ec66c",
+      "status": "done",
+      "project": "/Volumes/Salim_EX/salim/2D_animation_test/tiny-transistor/assets/TinyTransistor_20261118_motion_D_realization",
+      "scene": "scene-01",
+      "prompt": "NO SUBTITLES, NO CAPTIONS, NO TEXT OF ANY KIND ON SCREEN. Protect the delayed acting beat. From 0 to 2.0s T1 stares completely stunned, jaw down, tiny pupils; look left at the crowd, right, then down at his own little body. No smile during this pause. At 2.2s one corner of his mouth barely lifts. From 2.5 to 4.2s that tiny crooked smirk gradually spreads to a broad proud grin; eyes narrow confidently, chest lifts, shoulders straighten, both hands settle on his waist. At 4.8s he anticipates with a little crouch and throws both arms up, silently laughing with closed happy eyes, then makes a buoyant joyful jump. At 5.6s the nearest other transistors answer with jumps; the celebration spreads in successive rows into the distance. By 7s the whole crowd jumps together as T1 keeps both arms raised. Camera holds an intimate slow push for the facial transition, then gently pulls back only after the raised-arm victory pose. End on T1 mid-celebration, surrounded by the happy jumping crowd. Foley: two quiet electronic pulses during the stare; soft glove motion and springy metallic hops during celebration. Maintain T1 exactly as drawn in the first frame, including mounting-tab hole, eye design, yellow gloves and boots, silver limbs and T1 mark. Retain hand-drawn 2D cel lines and teal/copper colors. The acting is entirely silent pantomime. Audio: electronic ambience and material foley only; no voices, dialogue, vocal efforts, narration, lyrics or music. No captions or new labels. Vertical 9:16, 8 seconds. Prioritize readable face and action over background ornament. NO TEXT ON SCREEN: never add subtitles, captions, titles, speech transcripts, words or letters anywhere in the picture, at any moment; any speech is heard only, never written.",
+      "attempts": 1,
+      "credits": 12,
+      "files": [
+        "/Volumes/Salim_EX/salim/2D_animation_test/tiny-transistor/assets/TinyTransistor_20261118_motion_D_realization/scene-01.mp4"
+      ],
+      "note": "renamed in Flow to TinyTransistor_20261118_motion_D_realization-scene-01"
+    }
+  ]
+}

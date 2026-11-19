@@ -1,0 +1,14 @@
+{
+  "output_dir": "/Volumes/Salim_EX/salim/2D_animation_test/tiny-transistor/assets/TinyTransistor_20261118_stills_opening_monitor",
+  "jobs": [
+    {
+      "id": "1d32a669",
+      "status": "queued",
+      "project": "/Volumes/Salim_EX/salim/2D_animation_test/tiny-transistor/assets/TinyTransistor_20261118_stills_opening_monitor",
+      "scene": "scene-01",
+      "prompt": "Create a straight-on view of a large unbranded computer monitor on a dark desk in a quiet almost black room. Its screen is a bright rectangular portal displaying the vast teal motherboard canyon and copper roads from the film, viewed into depth. Centered monitor occupies nearly the full width and about half the portrait frame height; black bezel is clearly visible, desk and a faint keyboard silhouette below. The screen contains no character yet. Cyan light spills softly onto the desk. This frame will be used for a rapid camera push through the screen. Render a single full-bleed vertical 9:16 animation keyframe, with dark clean ink contours, restrained two-tone cel shading, painted depth, teal circuit board #124A49, distant desaturated blue components, copper #C49063 traces and warm yellow #FFC400 accents. The character appearance reference defines T1 only: preserve the charcoal rectangular transistor body, silver mounting tab with a round hole, expressive white eyes, black pupils, silver wire arms and two legs, yellow gloves and boots, small white T1 chest mark. The reference is a design sheet; turn it into a single scene, with no panels, headings or explanatory labels. Keep the face and both hands legible. Tactile 2D drawing, not a 3D render. Character occupies the central safe area. Use clear foreground, midground and background depth.",
+      "attempts": 0,
+      "files": []
+    }
+  ]
+}

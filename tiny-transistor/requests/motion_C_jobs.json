@@ -1,0 +1,14 @@
+{
+  "output_dir": "/Volumes/Salim_EX/salim/2D_animation_test/tiny-transistor/assets/TinyTransistor_20261118_motion_C_processor",
+  "jobs": [
+    {
+      "id": "49e10b7d",
+      "status": "queued",
+      "project": "/Volumes/Salim_EX/salim/2D_animation_test/tiny-transistor/assets/TinyTransistor_20261118_motion_C_processor",
+      "scene": "scene-01",
+      "prompt": "NO SUBTITLES, NO CAPTIONS, NO TEXT OF ANY KIND ON SCREEN. Push the camera forward along the center axis into the open smartphone, passing between the separated casing halves, past capacitors and small chips, and into its central square processor. The processor boundary becomes a luminous gateway into a vastly smaller world of countless tiny T1-like transistors in ordered ranks. At 4.5s pass behind the original T1 standing at the front edge of the ranks, looking out. He becomes still, his arms slowly sink and jaw falls open. Widen the view during the last two seconds so thousands of identical tiny transistor silhouettes repeat toward the horizon; the original hero remains foreground center, readable against the crowd. This is a stylized animated scale transition; preserve the identity and phone-to-chip geography. End on the sea of transistors behind a stunned hero. Foley: low electrical hum, accelerating layered digital pulses, a deep resonant boom at the full-scale reveal. Maintain T1 exactly as drawn in the first frame, including mounting-tab hole, eye design, yellow gloves and boots, silver limbs and T1 mark. Retain hand-drawn 2D cel lines and teal/copper colors. The acting is entirely silent pantomime. Audio: electronic ambience and material foley only; no voices, dialogue, vocal efforts, narration, lyrics or music. No captions or new labels. Vertical 9:16, 8 seconds. Prioritize readable face and action over background ornament. NO TEXT ON SCREEN: never add subtitles, captions, titles, speech transcripts, words or letters anywhere in the picture, at any moment; any speech is heard only, never written.",
+      "attempts": 0,
+      "files": []
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "finished": true,
+  "pacing": "pacing: next generation in 30s",
+  "jobs": [
+    {
+      "id": "d7e46a93",
+      "status": "done",
+      "project": "/Volumes/Salim_EX/salim/2D_animation_test/tiny-transistor/assets/TinyTransistor_20261118_stills_D_realization",
+      "scene": "scene-01",
+      "prompt": "Create an intimate medium close-up of T1 standing inside an immense processor world. His charcoal face fills about a third of image height, eyes enormous with tiny pupils, eyebrows high, jaw hanging open, both yellow-gloved arms drooping helplessly at his sides. He is absolutely stunned, with no smile yet. Behind him on both sides, receding to a high horizon, hundreds of much smaller T1-like transistors stand quietly in precise ranks. Copper connections and soft blue light link the ranks. Hero is sharply drawn, background crowd softer, all cels retain dark contours. A warm tiny reflection in his eyes will support the later recognition. Hands remain in frame so they can later rise. Render a single full-bleed vertical 9:16 animation keyframe, with dark clean ink contours, restrained two-tone cel shading, painted depth, teal circuit board #124A49, distant desaturated blue components, copper #C49063 traces and warm yellow #FFC400 accents. The character appearance reference defines T1 only: preserve the charcoal rectangular transistor body, silver mounting tab with a round hole, expressive white eyes, black pupils, silver wire arms and two legs, yellow gloves and boots, small white T1 chest mark. The reference is a design sheet; turn it into a single scene, with no panels, headings or explanatory labels. Keep the face and both hands legible. Tactile 2D drawing, not a 3D render. Character occupies the central safe area. Use clear foreground, midground and background depth.",
+      "attempts": 1,
+      "credits": 0,
+      "files": [
+        "/Volumes/Salim_EX/salim/2D_animation_test/tiny-transistor/assets/TinyTransistor_20261118_stills_D_realization/scene-01.jpeg"
+      ],
+      "note": "renamed in Flow to TinyTransistor_20261118_stills_D_realization-scene-01"
+    }
+  ]
+}

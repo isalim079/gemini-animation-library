@@ -1,0 +1,10 @@
+runtime/
+assets/
+audio/*.wav
+audio/audio_sync.json
+out/
+qa/
+flow-status.png
+__pycache__/
+Cover*.jpg
+revision/reference/

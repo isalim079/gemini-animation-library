@@ -1,0 +1,17 @@
+{
+  "finished": false,
+  "pacing": null,
+  "jobs": [
+    {
+      "id": "ab6133b5",
+      "status": "running",
+      "project": "/Volumes/Salim_EX/salim/2D_animation_test/tiny-transistor/assets/TinyTransistor_20261118_motion_B_phone",
+      "scene": "scene-01",
+      "prompt": "NO SUBTITLES, NO CAPTIONS, NO TEXT OF ANY KIND ON SCREEN. T1 notices the widening phone shadow and snaps his eyes upward. At 1.2s the phone drops from above and lands flat screen-up immediately in front of him; a short shockwave skids him backward without injury. He freezes with mouth open. At 3.0s he takes two cautious steps toward it. At 4.3s one yellow glove touches its edge. CLICK: its casing splits down the long centerline and both halves slide smoothly left and right, exposing the intact phone circuit board and a square central processor between them. Keep T1 visible beside the lower phone edge. One camera move: a measured dolly backward as the enormous phone lands and opens, retaining both the small hero and complete phone. End with halves fully open and T1 peering inside. Foley: falling whoosh, heavy glass-and-metal slap, board vibration, two tiny footsteps, click, sliding mechanism and low chunk. Maintain T1 exactly as drawn in the first frame, including mounting-tab hole, eye design, yellow gloves and boots, silver limbs and T1 mark. Retain hand-drawn 2D cel lines and teal/copper colors. The acting is entirely silent pantomime. Audio: electronic ambience and material foley only; no voices, dialogue, vocal efforts, narration, lyrics or music. No captions or new labels. Vertical 9:16, 8 seconds. Prioritize readable face and action over background ornament. NO TEXT ON SCREEN: never add subtitles, captions, titles, speech transcripts, words or letters anywhere in the picture, at any moment; any speech is heard only, never written.",
+      "attempts": 1,
+      "credits": 12,
+      "files": [],
+      "note": "renamed in Flow to TinyTransistor_20261118_motion_B_phone-scene-01"
+    }
+  ]
+}

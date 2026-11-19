@@ -13,6 +13,31 @@ voice/
 *.aac
 *.m4a
 *.flac
+*.ogg
+*.aiff
+*.aif
+*.m4v
+*.srt.tmp
+
+# Final deliveries: workspace-root folders such as 19-nov-26
+/[0-3][0-9]-[a-z][a-z][a-z]-[0-9][0-9]/
+
+# Local authentication and service state (keep example configuration)
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+runtime/
+.cache/
+
+# Downloaded model weights
+models/
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.onnx
 
 # Python virtual environments & bytecode
 .venv/
@@ -25,6 +50,8 @@ __pycache__/
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
+.coverage
+htmlcov/
 
 # Node.js dependencies & logs
 node_modules/
@@ -44,6 +71,7 @@ temp/
 
 # macOS / Windows / IDE files
 .DS_Store
+._*
 .AppleDouble
 .LSOverride
 Thumbs.db

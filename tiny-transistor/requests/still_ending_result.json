@@ -1,0 +1,17 @@
+{
+  "finished": false,
+  "pacing": null,
+  "jobs": [
+    {
+      "id": "4270fae6",
+      "status": "running",
+      "project": "/Volumes/Salim_EX/salim/2D_animation_test/tiny-transistor/assets/TinyTransistor_20261118_stills_ending_nested",
+      "scene": "scene-01",
+      "prompt": "Create a high oblique overhead view of a colossal teal motherboard with capacitors as towers framing the edges and copper circuit roads. In its center sits the same unbranded modern black smartphone, lying screen-up with its shell open into two side halves, exposing its internal board. In that phone board the central processor is a luminous square window, visibly open onto an immense ordered grid of minuscule transistor characters. Leave the central processor window simple and roughly rectangular so the moving celebration footage can be composited inside it later. This is an extreme wide nested scale-reveal composition; the motherboard surrounds the phone, which surrounds the processor. Warm golden pulses travel out from the center. Render a single full-bleed vertical 9:16 animation keyframe, with dark clean ink contours, restrained two-tone cel shading, painted depth, teal circuit board #124A49, distant desaturated blue components, copper #C49063 traces and warm yellow #FFC400 accents. The character appearance reference defines T1 only: preserve the charcoal rectangular transistor body, silver mounting tab with a round hole, expressive white eyes, black pupils, silver wire arms and two legs, yellow gloves and boots, small white T1 chest mark. The reference is a design sheet; turn it into a single scene, with no panels, headings or explanatory labels. Keep the face and both hands legible. Tactile 2D drawing, not a 3D render. Character occupies the central safe area. Use clear foreground, midground and background depth.",
+      "attempts": 1,
+      "credits": 0,
+      "progress": "99%",
+      "files": []
+    }
+  ]
+}

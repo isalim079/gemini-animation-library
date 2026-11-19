@@ -1,0 +1,70 @@
+{
+  "flow": {
+    "url": "https://flow.google.com/project/c8e17119-4567-40b0-a792-6c2eda5558a5",
+    "signedIn": true,
+    "inProject": true
+  },
+  "pacing": null,
+  "output_root": "/Users/salim/flow-mcp-out",
+  "jobs": [
+    {
+      "id": "c10268b5",
+      "status": "failed",
+      "project": "/Users/salim/flow-mcp-out/TinyTransistor_20261118_stills_A_fall",
+      "scene": "scene-01",
+      "prompt": "Create a low-angle view into a vast motherboard canyon: tall blue capacitors with silver tops frame the sides, copper roads converge in a clear empty central landing plaza. T1 is suspended above that plaza near upper center, already tumbling head over heels toward us, mouth open in a silent panic, huge white eyes and splayed yellow gloves and boots. His small shadow is directly below him. Keep generous empty distance between his feet and the plaza, to allow a fall and a bounce. He is the only character. The ground is intact. Render a single full-bleed vertical 9:16 animation keyframe, with dark clean ink contours, restrained two-tone cel shading, painted depth, teal circuit board #124A49, distant desaturated blue components, copper #C49063 traces and warm yellow #FFC400 accents. The character appearance reference defines T1 only: preserve the charcoal rectangular transistor body, silver mounting tab with a round hole, expressive white eyes, black pupils, silver wire arms and two legs, yellow gloves and boots, small white T1 chest mark. The reference is a design sheet; turn it into a single scene, with no panels, headings or explanatory labels. Keep the face and both hands legible. Tactile 2D drawing, not a 3D render. Character occupies the central safe area. Use clear foreground, midground and background depth.",
+      "attempts": 2,
+      "credits": 0,
+      "files": [],
+      "note": "renamed in Flow to TinyTransistor_20261118_stills_A_fall-scene-01",
+      "error": "EPERM: operation not permitted, scandir '/Users/salim/Downloads'"
+    },
+    {
+      "id": "207526de",
+      "status": "running",
+      "project": "/Users/salim/flow-mcp-out/TinyTransistor_20261118_stills_B_phone",
+      "scene": "scene-01",
+      "prompt": "Create a wide ground-level view of the SAME motherboard plaza. T1 stands center-left in the lower middle, a tiny upright figure with one hand still touching his sore backside. He has just noticed a broad rectangular shadow passing over his face and is looking straight upward, eyebrows raised, mouth small and open. A modern unbranded black smartphone is just entering at the very top of the image, falling screen-up in a foreshortened view, ready to land in the clear plaza immediately ahead of him toward screen right. Keep the full future phone landing area visible. Large capacitors frame the distant background. Phone is several times taller than T1, clearly a mobile phone with rounded corners and dark glass. Render a single full-bleed vertical 9:16 animation keyframe, with dark clean ink contours, restrained two-tone cel shading, painted depth, teal circuit board #124A49, distant desaturated blue components, copper #C49063 traces and warm yellow #FFC400 accents. The character appearance reference defines T1 only: preserve the charcoal rectangular transistor body, silver mounting tab with a round hole, expressive white eyes, black pupils, silver wire arms and two legs, yellow gloves and boots, small white T1 chest mark. The reference is a design sheet; turn it into a single scene, with no panels, headings or explanatory labels. Keep the face and both hands legible. Tactile 2D drawing, not a 3D render. Character occupies the central safe area. Use clear foreground, midground and background depth.",
+      "attempts": 2,
+      "credits": 0,
+      "progress": "97%",
+      "files": []
+    },
+    {
+      "id": "55c1f0f7",
+      "status": "cancelled",
+      "project": "/Users/salim/flow-mcp-out/TinyTransistor_20261118_stills_C_processor",
+      "scene": "scene-01",
+      "prompt": "Create an over-the-shoulder motherboard-plaza view behind tiny T1 at bottom center. A gigantic unbranded smartphone in front of him has separated neatly into left and right casing halves, like a split mechanical door, revealing an intact internal green circuit board on the center axis. Layered battery and circuit parts frame a central square processor, a small luminous entrance at the vanishing point inviting the camera to travel inward. T1 reaches one small yellow glove forward, head tilted in curiosity. Casing halves remain visibly attached at the sides. Build a continuous axial path from the protagonist to the square processor; keep the scene readable as phone internals, not a building. Render a single full-bleed vertical 9:16 animation keyframe, with dark clean ink contours, restrained two-tone cel shading, painted depth, teal circuit board #124A49, distant desaturated blue components, copper #C49063 traces and warm yellow #FFC400 accents. The character appearance reference defines T1 only: preserve the charcoal rectangular transistor body, silver mounting tab with a round hole, expressive white eyes, black pupils, silver wire arms and two legs, yellow gloves and boots, small white T1 chest mark. The reference is a design sheet; turn it into a single scene, with no panels, headings or explanatory labels. Keep the face and both hands legible. Tactile 2D drawing, not a 3D render. Character occupies the central safe area. Use clear foreground, midground and background depth.",
+      "attempts": 1,
+      "files": []
+    },
+    {
+      "id": "fb1d423b",
+      "status": "cancelled",
+      "project": "/Users/salim/flow-mcp-out/TinyTransistor_20261118_stills_D_realization",
+      "scene": "scene-01",
+      "prompt": "Create an intimate medium close-up of T1 standing inside an immense processor world. His charcoal face fills about a third of image height, eyes enormous with tiny pupils, eyebrows high, jaw hanging open, both yellow-gloved arms drooping helplessly at his sides. He is absolutely stunned, with no smile yet. Behind him on both sides, receding to a high horizon, hundreds of much smaller T1-like transistors stand quietly in precise ranks. Copper connections and soft blue light link the ranks. Hero is sharply drawn, background crowd softer, all cels retain dark contours. A warm tiny reflection in his eyes will support the later recognition. Hands remain in frame so they can later rise. Render a single full-bleed vertical 9:16 animation keyframe, with dark clean ink contours, restrained two-tone cel shading, painted depth, teal circuit board #124A49, distant desaturated blue components, copper #C49063 traces and warm yellow #FFC400 accents. The character appearance reference defines T1 only: preserve the charcoal rectangular transistor body, silver mounting tab with a round hole, expressive white eyes, black pupils, silver wire arms and two legs, yellow gloves and boots, small white T1 chest mark. The reference is a design sheet; turn it into a single scene, with no panels, headings or explanatory labels. Keep the face and both hands legible. Tactile 2D drawing, not a 3D render. Character occupies the central safe area. Use clear foreground, midground and background depth.",
+      "attempts": 1,
+      "files": []
+    },
+    {
+      "id": "179d3631",
+      "status": "cancelled",
+      "project": "/Users/salim/flow-mcp-out/TinyTransistor_20261118_stills_opening_monitor",
+      "scene": "scene-01",
+      "prompt": "Create a straight-on view of a large unbranded computer monitor on a dark desk in a quiet almost black room. Its screen is a bright rectangular portal displaying the vast teal motherboard canyon and copper roads from the film, viewed into depth. Centered monitor occupies nearly the full width and about half the portrait frame height; black bezel is clearly visible, desk and a faint keyboard silhouette below. The screen contains no character yet. Cyan light spills softly onto the desk. This frame will be used for a rapid camera push through the screen. Render a single full-bleed vertical 9:16 animation keyframe, with dark clean ink contours, restrained two-tone cel shading, painted depth, teal circuit board #124A49, distant desaturated blue components, copper #C49063 traces and warm yellow #FFC400 accents. The character appearance reference defines T1 only: preserve the charcoal rectangular transistor body, silver mounting tab with a round hole, expressive white eyes, black pupils, silver wire arms and two legs, yellow gloves and boots, small white T1 chest mark. The reference is a design sheet; turn it into a single scene, with no panels, headings or explanatory labels. Keep the face and both hands legible. Tactile 2D drawing, not a 3D render. Character occupies the central safe area. Use clear foreground, midground and background depth.",
+      "attempts": 1,
+      "files": []
+    },
+    {
+      "id": "b29bd144",
+      "status": "cancelled",
+      "project": "/Users/salim/flow-mcp-out/TinyTransistor_20261118_stills_ending_nested",
+      "scene": "scene-01",
+      "prompt": "Create a high oblique overhead view of a colossal teal motherboard with capacitors as towers framing the edges and copper circuit roads. In its center sits the same unbranded modern black smartphone, lying screen-up with its shell open into two side halves, exposing its internal board. In that phone board the central processor is a luminous square window, visibly open onto an immense ordered grid of minuscule transistor characters. Leave the central processor window simple and roughly rectangular so the moving celebration footage can be composited inside it later. This is an extreme wide nested scale-reveal composition; the motherboard surrounds the phone, which surrounds the processor. Warm golden pulses travel out from the center. Render a single full-bleed vertical 9:16 animation keyframe, with dark clean ink contours, restrained two-tone cel shading, painted depth, teal circuit board #124A49, distant desaturated blue components, copper #C49063 traces and warm yellow #FFC400 accents. The character appearance reference defines T1 only: preserve the charcoal rectangular transistor body, silver mounting tab with a round hole, expressive white eyes, black pupils, silver wire arms and two legs, yellow gloves and boots, small white T1 chest mark. The reference is a design sheet; turn it into a single scene, with no panels, headings or explanatory labels. Keep the face and both hands legible. Tactile 2D drawing, not a 3D render. Character occupies the central safe area. Use clear foreground, midground and background depth.",
+      "attempts": 1,
+      "files": []
+    }
+  ]
+}

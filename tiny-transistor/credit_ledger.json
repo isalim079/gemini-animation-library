@@ -1,0 +1,43 @@
+{
+  "starting_balance": 50,
+  "ending_balance": 2,
+  "spent": 48,
+  "video_jobs": [
+    {
+      "id": "2881c9a5",
+      "project": "TinyTransistor_20261118_motion_A_fall",
+      "quoted_credits": 12,
+      "status": "done",
+      "files": [
+        "/Volumes/Salim_EX/salim/2D_animation_test/tiny-transistor/assets/TinyTransistor_20261118_motion_A_fall/scene-01.mp4"
+      ]
+    },
+    {
+      "id": "ab6133b5",
+      "project": "TinyTransistor_20261118_motion_B_phone",
+      "quoted_credits": 12,
+      "status": "done",
+      "files": [
+        "/Volumes/Salim_EX/salim/2D_animation_test/tiny-transistor/assets/TinyTransistor_20261118_motion_B_phone/scene-01.mp4"
+      ]
+    },
+    {
+      "id": "762ec66c",
+      "project": "TinyTransistor_20261118_motion_D_realization",
+      "quoted_credits": 12,
+      "status": "done",
+      "files": [
+        "/Volumes/Salim_EX/salim/2D_animation_test/tiny-transistor/assets/TinyTransistor_20261118_motion_D_realization/scene-01.mp4"
+      ]
+    },
+    {
+      "id": "49e10b7d",
+      "project": "TinyTransistor_20261118_motion_C_processor",
+      "quoted_credits": 12,
+      "status": "done",
+      "files": [
+        "/Volumes/Salim_EX/salim/2D_animation_test/tiny-transistor/assets/TinyTransistor_20261118_motion_C_processor/scene-01.mp4"
+      ]
+    }
+  ]
+}

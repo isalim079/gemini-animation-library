@@ -5,15 +5,20 @@
 - **`Qwen3-TTS/`**: Local Qwen3-TTS repository (`qwen-tts` installed in editable mode into `lemo-opuscar/.venv`) for expressive narration, voice design, and voice cloning.
 - **`rea-video/`**: Video reverse-engineering CLI (`rea-video decompose`) used to analyze reference videos shot-by-shot into `VIDEO.md` and `report.html`. Uses `.venv` (Python 3.12 + `opencv-python-headless`, `onnxruntime`, `rapidocr-onnxruntime`).
 - **`librosa/`**: Audio analysis library (`1.1.0dev` on Python 3.13 `.venv`) used to compute vocal RMS energy envelopes and align word-level caption timings.
+- **`tools/openverse.py`**: Openverse API v1 integration for searching and downloading royalty-free CC0/CC-BY audio (SFX, Foley, ambient, music) and visual reference assets directly into the project.
+- **`real-sfx/`**: Real recorded sound design skill (`~/.agents/skills/real-sfx`) for frame-accurate placement of real recorded whooshes, impacts, risers, and UI sounds without synthesis artifacts.
+- **`earshot` & `real-sound`**: Sound analysis, AI listening and soundtrack generation skills (`~/.agents/skills/earshot`, `~/.agents/skills/real-sound` from `Leonxlnx/earshot`) providing audio evaluation (CLAP/AST models, realness verification, loudness QA) and deterministic multi-agent soundtrack creation.
 - **`timber-shorts-skill/SKILL.md`**: Reusable agent skill encoding the complete workflow.
 - **`master_prompt.md`**: Ready-to-use prompt template for generating new shorts from any story.
 
 ## 2. Folder Structure Per Video
 ```text
-videos/
-└── YYYY-MM-DD/
+<workspace>/
+└── dd-mmm-yy/                   # e.g. 19-nov-26
     ├── <video_name>.mp4          # Final mastered 1080x1920, 24fps, -14 LUFS MP4
-    └── <slug>_project/
+
+<workspace>/
+└── <slug>_project/
         ├── voice/                # 01.wav..05.wav (Qwen3-TTS or edge-tts)
         ├── mix.wav               # Assembled 40.0s 48kHz stereo voiceover
         ├── audio_sync.json       # librosa 24fps RMS & beat data

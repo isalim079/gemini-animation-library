@@ -1,0 +1,7 @@
+{
+  "monitor_focus": [0.5, 0.458],
+  "monitor_screen_rect": [0.07, 0.282, 0.934, 0.635],
+  "processor_quad": [[0.482,0.410],[0.718,0.468],[0.558,0.603],[0.299,0.536]],
+  "processor_quad_reviewed": true,
+  "note": "Monitor screen and four corners of the golden processor window measured by visual inspection of the generated artwork."
+}

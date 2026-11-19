@@ -1,0 +1,14 @@
+{
+  "output_dir": "/Users/salim/flow-mcp-out/TinyTransistor_20261118_stills_A_fall",
+  "jobs": [
+    {
+      "id": "c10268b5",
+      "status": "running",
+      "project": "/Users/salim/flow-mcp-out/TinyTransistor_20261118_stills_A_fall",
+      "scene": "scene-01",
+      "prompt": "Create a low-angle view into a vast motherboard canyon: tall blue capacitors with silver tops frame the sides, copper roads converge in a clear empty central landing plaza. T1 is suspended above that plaza near upper center, already tumbling head over heels toward us, mouth open in a silent panic, huge white eyes and splayed yellow gloves and boots. His small shadow is directly below him. Keep generous empty distance between his feet and the plaza, to allow a fall and a bounce. He is the only character. The ground is intact. Render a single full-bleed vertical 9:16 animation keyframe, with dark clean ink contours, restrained two-tone cel shading, painted depth, teal circuit board #124A49, distant desaturated blue components, copper #C49063 traces and warm yellow #FFC400 accents. The character appearance reference defines T1 only: preserve the charcoal rectangular transistor body, silver mounting tab with a round hole, expressive white eyes, black pupils, silver wire arms and two legs, yellow gloves and boots, small white T1 chest mark. The reference is a design sheet; turn it into a single scene, with no panels, headings or explanatory labels. Keep the face and both hands legible. Tactile 2D drawing, not a 3D render. Character occupies the central safe area. Use clear foreground, midground and background depth.",
+      "attempts": 1,
+      "files": []
+    }
+  ]
+}
