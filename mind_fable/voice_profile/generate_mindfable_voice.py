@@ -1,9 +1,15 @@
 #!/usr/bin/env python3
 """Generate MindFable Narrator or Zico voice lines using Qwen3-TTS."""
 import argparse
+import os
 from pathlib import Path
 import soundfile as sf
 import torch
+
+os.environ.setdefault(
+    "HF_HOME",
+    str(Path(__file__).resolve().parents[2] / ".cache/huggingface"),
+)
 from qwen_tts import Qwen3TTSModel
 
 VP_DIR = Path(__file__).resolve().parent
@@ -52,29 +58,34 @@ def main():
     args = parser.parse_args()
 
     prof = PROFILES[args.role]
-    dtype = torch.bfloat16 if torch.cuda.is_available() else torch.float32
+    if torch.cuda.is_available():
+        device, dtype = "auto", torch.bfloat16
+    elif torch.backends.mps.is_available():
+        device, dtype = "mps", torch.float32
+    else:
+        device, dtype = "cpu", torch.float32
 
     if args.mode == "custom":
         model = Qwen3TTSModel.from_pretrained(
             "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
-            device_map="auto",
+            device_map=device,
             dtype=dtype,
         )
         wavs, sr = model.generate_custom_voice(
             text=args.text,
-            language="en",
-            speaker=prof["custom_speaker"],
+            language="english",
+            speaker=prof["custom_speaker"].lower(),
             instruct=args.instruct or prof["custom_instruct"],
         )
     elif args.mode == "design":
         model = Qwen3TTSModel.from_pretrained(
             "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
-            device_map="auto",
+            device_map=device,
             dtype=dtype,
         )
         wavs, sr = model.generate_voice_design(
             text=args.text,
-            language="en",
+            language="english",
             instruct=args.instruct or prof["design_instruct"],
         )
     else:
@@ -82,12 +93,12 @@ def main():
             raise FileNotFoundError(f"Missing reference audio: {prof['ref_audio']}")
         model = Qwen3TTSModel.from_pretrained(
             "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
-            device_map="auto",
+            device_map=device,
             dtype=dtype,
         )
         wavs, sr = model.generate_voice_clone(
             text=args.text,
-            language="en",
+            language="english",
             ref_audio=str(prof["ref_audio"]),
             ref_text=prof["ref_text"],
         )

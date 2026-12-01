@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Cover 9:16 — Your Eyes Lie About These Squares</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1080px; height: 1920px; overflow: hidden; background: #FAF8F3; }
+  canvas { display: block; width: 1080px; height: 1920px; }
+</style>
+</head>
+<body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<script src="./zico_rig.js"></script>
+<script>
+const W = 1080, H = 1920;
+const canvas = document.getElementById('c');
+const ctx = canvas.getContext('2d');
+
+const COL = {
+  bg: '#FAF8F3',
+  ink: '#2B2B2B',
+  hair: '#2E2623',
+  black: '#151820',
+  white: '#FFFFFF',
+  yellow: '#F4B400',
+  navy: '#2A3F6F',
+  red: '#E8343F',
+  cylTop: '#68C483',
+  cylSide: '#3E965A',
+  cylDark: '#235E38',
+  sameGrey: '#787878',
+};
+
+function isoPt(r, c, cx, cy, tileW, tileH) {
+  const dr = r - 2.5, dc = c - 2.5;
+  return { x: cx + (dc - dr) * (tileW * 0.5), y: cy + (dc + dr) * (tileH * 0.5) };
+}
+function drawPoly(c2d, pts, fill, stroke = null, lw = 2) {
+  c2d.beginPath();
+  c2d.moveTo(pts[0].x, pts[0].y);
+  for (let i = 1; i < pts.length; i++) c2d.lineTo(pts[i].x, pts[i].y);
+  c2d.closePath();
+  if (fill) { c2d.fillStyle = fill; c2d.fill(); }
+  if (stroke) { c2d.strokeStyle = stroke; c2d.lineWidth = lw; c2d.stroke(); }
+}
+
+function drawCover() {
+  // Warm MindFable background + comic sunburst rays around center safe zone (y=650-1350)
+  ctx.fillStyle = COL.bg;
+  ctx.fillRect(0, 0, W, H);
+  ctx.save();
+  ctx.translate(540, 960);
+  for (let i = 0; i < 18; i++) {
+    ctx.rotate((Math.PI * 2) / 18);
+    ctx.fillStyle = i % 2 === 0 ? 'rgba(244,180,0,0.08)' : 'rgba(255,255,255,0)';
+    ctx.beginPath();
+    ctx.moveTo(0, 0); ctx.lineTo(-140, -1200); ctx.lineTo(140, -1200); ctx.closePath();
+    ctx.fill();
+  }
+  ctx.restore();
+
+  // Safe center band: y = 480..1460 (Shorts feed cover crops center)
+  // Big crisp Adelson Board in center-upper area (y = 830)
+  const boardBuf = document.createElement('canvas');
+  boardBuf.width = W; boardBuf.height = H;
+  const bctx = boardBuf.getContext('2d');
+  const shadBuf = document.createElement('canvas');
+  shadBuf.width = W; shadBuf.height = H;
+  const sctx = shadBuf.getContext('2d');
+
+  const boardCX = 610, boardCY = 885;
+  const tileW = 158, tileH = 88;
+  const b0 = isoPt(0, 0, boardCX, boardCY, tileW, tileH);
+  const b1 = isoPt(0, 5, boardCX, boardCY, tileW, tileH);
+  const b2 = isoPt(5, 5, boardCX, boardCY, tileW, tileH);
+  const b3 = isoPt(5, 0, boardCX, boardCY, tileW, tileH);
+
+  // Slab edge
+  const depth = 28;
+  drawPoly(ctx, [b3, b2, { x: b2.x, y: b2.y + depth }, { x: b3.x, y: b3.y + depth }], '#DAD5C9', COL.ink, 3.5);
+  drawPoly(ctx, [b2, b1, { x: b1.x, y: b1.y + depth }, { x: b2.x, y: b2.y + depth }], '#BEB8AA', COL.ink, 3.5);
+
+  bctx.save();
+  bctx.beginPath();
+  bctx.moveTo(b0.x, b0.y); bctx.lineTo(b1.x, b1.y); bctx.lineTo(b2.x, b2.y); bctx.lineTo(b3.x, b3.y);
+  bctx.closePath();
+  bctx.clip();
+  for (let r = 0; r < 5; r++) {
+    for (let c = 0; c < 5; c++) {
+      const isLight = (r + c) % 2 === 0;
+      const pts = [
+        isoPt(r, c, boardCX, boardCY, tileW, tileH),
+        isoPt(r, c + 1, boardCX, boardCY, tileW, tileH),
+        isoPt(r + 1, c + 1, boardCX, boardCY, tileW, tileH),
+        isoPt(r + 1, c, boardCX, boardCY, tileW, tileH),
+      ];
+      const fill = isLight ? 'rgb(240,240,240)' : 'rgb(120,120,120)';
+      drawPoly(bctx, pts, fill, fill, 0.8);
+    }
+  }
+  sctx.fillStyle = '#FFFFFF'; sctx.fillRect(0, 0, W, H);
+  const cylBase = isoPt(1.05, 3.85, boardCX, boardCY, tileW, tileH);
+  const shFarL = isoPt(4.2, 0.9, boardCX, boardCY, tileW, tileH);
+  const shFarR = isoPt(1.9, 0.7, boardCX, boardCY, tileW, tileH);
+  const bCenter = isoPt(2.5, 2.5, boardCX, boardCY, tileW, tileH);
+
+  sctx.save();
+  sctx.filter = 'blur(30px)';
+  sctx.fillStyle = 'rgb(128,128,128)';
+  sctx.beginPath();
+  sctx.moveTo(cylBase.x + 14, cylBase.y - 52);
+  sctx.quadraticCurveTo(bCenter.x - 10, bCenter.y - 110, shFarR.x - 32, shFarR.y);
+  sctx.lineTo(shFarL.x - 12, shFarL.y + 46);
+  sctx.quadraticCurveTo(bCenter.x + 44, bCenter.y + 98, cylBase.x + 18, cylBase.y + 44);
+  sctx.closePath();
+  sctx.fill();
+  sctx.restore();
+
+  bctx.globalCompositeOperation = 'multiply';
+  bctx.drawImage(shadBuf, 0, 0);
+  bctx.globalCompositeOperation = 'source-over';
+  bctx.restore();
+  ctx.drawImage(boardBuf, 0, 0);
+
+  ctx.beginPath();
+  ctx.moveTo(b0.x, b0.y); ctx.lineTo(b1.x, b1.y); ctx.lineTo(b2.x, b2.y); ctx.lineTo(b3.x, b3.y);
+  ctx.closePath(); ctx.strokeStyle = COL.ink; ctx.lineWidth = 4.5; ctx.stroke();
+
+  // Exact A and B squares
+  const aPts = [isoPt(0,1,boardCX,boardCY,tileW,tileH), isoPt(0,2,boardCX,boardCY,tileW,tileH), isoPt(1,2,boardCX,boardCY,tileW,tileH), isoPt(1,1,boardCX,boardCY,tileW,tileH)];
+  const bPts = [isoPt(2,2,boardCX,boardCY,tileW,tileH), isoPt(2,3,boardCX,boardCY,tileW,tileH), isoPt(3,3,boardCX,boardCY,tileW,tileH), isoPt(3,2,boardCX,boardCY,tileW,tileH)];
+  drawPoly(ctx, aPts, COL.sameGrey, null);
+  drawPoly(ctx, bPts, COL.sameGrey, null);
+
+  // Cylinder
+  const cylR = 58, cylH = 162;
+  const grad = ctx.createLinearGradient(cylBase.x - cylR, cylBase.y, cylBase.x + cylR, cylBase.y);
+  grad.addColorStop(0, COL.cylDark); grad.addColorStop(0.45, COL.cylSide); grad.addColorStop(0.8, COL.cylTop); grad.addColorStop(1, COL.cylSide);
+  ctx.fillStyle = grad; ctx.strokeStyle = COL.ink; ctx.lineWidth = 4.5;
+  ctx.beginPath(); ctx.moveTo(cylBase.x - cylR, cylBase.y - cylH); ctx.lineTo(cylBase.x - cylR, cylBase.y);
+  ctx.ellipse(cylBase.x, cylBase.y, cylR, cylR * 0.48, 0, Math.PI, 0, true);
+  ctx.lineTo(cylBase.x + cylR, cylBase.y - cylH); ctx.closePath(); ctx.fill(); ctx.stroke();
+  ctx.fillStyle = COL.cylTop;
+  ctx.beginPath(); ctx.ellipse(cylBase.x, cylBase.y - cylH, cylR, cylR * 0.48, 0, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+
+  // Bold "A" and "B" badges with yellow glow ring
+  const aCenter = isoPt(0.5, 1.5, boardCX, boardCY, tileW, tileH);
+  for (const [pt, lbl] of [[aCenter, 'A'], [bCenter, 'B']]) {
+    ctx.save(); ctx.translate(pt.x, pt.y);
+    ctx.strokeStyle = COL.yellow; ctx.lineWidth = 6;
+    ctx.beginPath(); ctx.arc(0, 0, 32, 0, Math.PI * 2); ctx.stroke();
+    ctx.font = '900 46px -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif';
+    ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round';
+    ctx.strokeStyle = COL.ink; ctx.lineWidth = 8; ctx.strokeText(lbl, 0, 2);
+    ctx.fillStyle = COL.white; ctx.fillText(lbl, 0, 2);
+    ctx.restore();
+  }
+
+  // Canonical shocked Zico close-up at bottom-left inside center safe zone
+  window.MindFableZico.drawZico(ctx, {
+    x: 220,
+    y: 1365,
+    scale: 1.56,
+    expr: 'surprised',
+    armL: { dx: -68, dy: -162 },
+    armR: { dx: 68, dy: -162 },
+    badge: '!',
+    lookX: 3,
+    backpack: true,
+  });
+
+  // Giant 3-Word Hook Headline INSIDE Shorts Center Safe Zone (y = 570)
+  ctx.save();
+  ctx.translate(540, 560);
+  ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round';
+  ctx.font = '900 108px -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif';
+  ctx.strokeStyle = COL.black; ctx.lineWidth = 18;
+  ctx.strokeText('SAME GREY?!', 0, 0);
+  ctx.fillStyle = COL.yellow; ctx.fillText('SAME GREY?!', 0, 0);
+
+  // Sub-badge "A OR B?" at y = +95 (right side balanced)
+  ctx.fillStyle = COL.navy; ctx.strokeStyle = COL.ink; ctx.lineWidth = 5;
+  ctx.beginPath(); ctx.roundRect(-160, 76, 320, 58, 22); ctx.fill(); ctx.stroke();
+  ctx.fillStyle = COL.white; ctx.font = '900 32px -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif';
+  ctx.fillText('PICK A OR B', 0, 106);
+  ctx.restore();
+
+  // Subtle top brand watermark (safe inside frame)
+  ctx.save();
+  ctx.translate(540, 340);
+  ctx.font = '800 30px -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif';
+  ctx.textAlign = 'center'; ctx.fillStyle = COL.ink;
+  ctx.fillText('MindFable', 0, 0);
+  ctx.restore();
+}
+
+window.render = function() { drawCover(); };
+window.READY = true;
+drawCover();
+</script>
+</body>
+</html>

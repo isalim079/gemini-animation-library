@@ -36,9 +36,15 @@ A warm, grounded male psychology narrator in his late 20s to early 30s with a sm
 A relatable, expressive 22-year-old young male with a clear bright midrange voice (`~135-155 Hz`), casual conversational American English delivery, slightly curious and occasionally anxious or playful tone, natural pauses and quick self-aware reactions.
 ```
 
-### `CustomVoice` Presets (`Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice`)
-- **Narrator (`speaker="Ryan"`):** `instruct="Speak in a warm, calm, engaging documentary storytelling tone at a steady conversational pace, lowering pitch slightly on dramatic turns and ending statements firmly."`
-- **Zico (`speaker="Aiden"`):** `instruct="Speak like a curious, relatable 22-year-old reacting spontaneously—bright, casual, slightly surprised or thoughtful."`
+### `CustomVoice` Presets (`Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice` / `1.7B-CustomVoice`)
+- **Narrator (`speaker="ryan"`):** Crisp grounded baritone (`~115–134 Hz` typical F0). For `1.7B-CustomVoice`, pass `instruct="Speak in a warm, calm, engaging documentary storytelling tone at a steady conversational pace, lowering pitch slightly on dramatic turns and ending statements firmly."`
+- **Zico (`speaker="aiden"`):** Brighter young adult voice (`~170 Hz` typical F0). For `1.7B-CustomVoice`, pass `instruct="Speak like a curious, relatable 22-year-old reacting spontaneously—bright, casual, slightly surprised or thoughtful."`
+
+### Apple Silicon (`mps`) Runtime Notes (Verified)
+- Cached workspace model: `Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice` stored in `<repo>/.cache/huggingface` (`HF_HOME`).
+- Always use **`dtype=torch.float32`** on `mps` (`float16` triggers `probability tensor contains inf/nan` during generation).
+- Always pass **`language="english"`** (lowercase full name, not `"en"`) and lowercase speakers **`"ryan"` / `"aiden"`**.
+- Do **not** set `HF_HUB_OFFLINE=1` when passing a repo ID (let `transformers` resolve the cached snapshot, or pass the explicit snapshot path). Note that the `0.6B-CustomVoice` weights ignore `instruct`.
 
 ---
 

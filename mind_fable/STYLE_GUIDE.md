@@ -33,13 +33,23 @@ Analyzed from Shorts `dEk3FEOvCN4` (*Don't Yawn in Your Job Interview*), `3lmt-R
    - Thick `#2B2B2B` cartoon ink outlines with clean flat + soft cel-shading.
    - Pure `#FFFFFF` characters contrast sharply against rich, moody editorial backgrounds (e.g., dark bedroom with warm string lights, bright teal medical lab, sunny suburban street vs dusty jungle tent, neutral office with Venetian blinds).
 2. **UI & Study Callout Overlays:**
-   - **Top-center pill badges** (`SLEPT: 2 HOURS`, `FINAL INTERVIEW`, `UH-OH`, `1 IN 5 WERE HOOKED`) and animated meters (`YAWN-O-METER` shifting green → yellow → red).
-   - **Clean white research cards** for psychology citations (e.g. `Robins (1974) ~900 Vietnam veterans`, `1 in 10 a year later`).
+   - **Top-center pill badges** (`SLEPT: 2 HOURS`, `YOUR BRAIN FIXES IT`, `UH-OH`, `1 IN 5 WERE HOOKED`) — keep labels simple enough for a 10-year-old (3–4 plain words, never scientific jargon).
+   - **Clean white research cards** for psychology citations (e.g. `Adelson, 1995 · MIT`, `Robins (1974) ~900 Vietnam veterans`) — hold static cards `<= 2 s` and always add slow camera zoom or character motion so no still frame sits `> 3 s`.
    - **Comic punctuation:** Dotted trajectory arcs, tremble lines, sweat drops, `?` / `!` icons.
-3. **Captions:**
-   - Placed in the lower-center safe band (`y ≈ 1380–1450` on `1080×1920`).
-   - **2–4 words per phrase**, bold white sans-serif with thick `#151820` outline.
+3. **Captions & Mute-Readable Hooks:**
+   - **0:00 Hook Question:** When opening with a viewer question/riddle, display the **complete question** in bold white text with dark outline right from frame `0:00` (`0–3 s`) so mute viewers read the full challenge immediately without waiting for word-by-word reveals.
+   - **Lower-center captions:** Placed in `y ≈ 1380–1460` on `1080×1920`, **2–3 words per phrase**, bold sans-serif (`~58–62 px`) with `#151820` stroke (`lineWidth ≤ 9 px`).
+   - **Word spacing (`gap`):** Leave **`>= 28–30 px`** between words so thick outlines and `1.10×` word-pop animations never touch or fuse (`"It looks much"`, never `"Itlooksmuch"`).
    - **Key words highlighted in `#F4B400` / `#FFC400` yellow** (often ALL-CAPS for emotional/scientific punch: `HEROIN addiction.`, `PANICKED.`, `WEIRD part.`, `the old CUES.`).
+4. **Zico Rigging & Visual QA Rules:**
+   - **Shared Canonical Rig:** Always use [`characters/zico_rig.js`](./characters/zico_rig.js) (`MindFableZico.drawZico`, previewed in [`characters/zico_preview.html`](./characters/zico_preview.html)) instead of re-drawing ad-hoc stick/block shapes. Symlink `zico_rig.js` into each story/thumb dir so `skills/lemo-opuscar`'s static server (`serve.mjs`) serves it inside `/@film/` without `403`.
+   - **Signature `@mindFable079` Anatomy & Outfit (verified from channel frames):**
+     - **Hair:** Sharp swept-right coffee-brown spiky flame tufts (`#38261E`) using tapered cusp tips + warm zigzag wisps (`#5C4033`) + bangs clear of the eyebrow line (never puffy/cloud curves).
+     - **Head & Face:** Wide marshmallow dome (`#FFFFFF`) with soft lower-left `#E3E8F0` cheek rim shading, tiny side ears under sideburns, `uh-oh` wide sclera+pinpoint eyes & sweat drops for shock beats, and `Path2D`-clipped mouths (`#6B191C` throat + `#EA6958` coral tongue).
+     - **Hoodie:** Open `#F4B400` zip hoodie showing a white crew-neck tee inside, plush rolled neck collar, white bead-tipped drawstrings, diagonal pocket slits, and `#2A3F6F` navy backpack with outer collar straps.
+   - **Lip-sync & expression gating:** Drive mouth openness from `rms_60fps` strictly during Zico's own lines (`role === "zico"`); keep closed/expressive poses (`curious ?`, `thinking`, `surprised !`, `happy` wave) cleanly matched to the narrator's beat.
+   - **Seamless Shorts loop:** At `t = duration`, ease UI pills, camera framing, and Zico visibility back to match Frame `0` (`t = 0.00`) for clean autoplay looping.
+   - **Visual & optical proof QA:** Inspect key stills (`still.mjs`) for layout overlap before full `video.mjs` rendering. For optical/perception proofs, verify exact rendered pixel values with Pillow on `t_0.00.jpg` and reveal frames, use smooth blurred shadows (`multiply`) rather than tile-snapped shading so illusions hold genuinely, and keep background boards/objects at **full colour & contrast** during proof reveals so the viewer clearly sees the comparison.
 
 ---
 
@@ -68,3 +78,14 @@ mind_fable/
 └── stories/
     └── <dd-mmm-yy>_<story_slug>/
 ```
+
+---
+
+## 5. Standard Export & Thumbnail Package
+
+For every completed MindFable episode, export into `output_video/mind_fable/<dd-mmm-yy>_<story_slug>/` (and visually inspect both thumbnails before delivering):
+1. `<Story_Title>.mp4` (`1080×1920`, `60 fps`, `-14.0 LUFS`, true peak `<= -1.0 dBTP`, symlinked inside `stories/<dd-mmm-yy>_<story_slug>/`).
+2. `Cover.jpg` (`1080×1920` Shorts feed cover: keep hook text `<= 3` words + Zico + focal visual centered inside `y = 480..1460` safe band).
+3. `Thumbnail_16x9.jpg` (`1280×720`: pad left-edge text cleanly away from `x = 0`, leave bottom-right empty for YouTube's duration timestamp).
+4. `publish_guide.md` (primary + A/B titles, engagement pinned comment question, SEO description, hashtags, Studio backend tags, upload checklist).
+5. `CREDITS.md` & `cues_report.json` (`earshot` audited: `p_real >= 0.77`, `launch-grade`, zero critical/major issues).

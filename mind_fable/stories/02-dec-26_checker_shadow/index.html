@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Your Eyes Lie About These Squares — MindFable</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1080px; height: 1920px; overflow: hidden; background: #FAF8F3; }
+  canvas { display: block; width: 1080px; height: 1920px; }
+</style>
+</head>
+<body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<script src="./zico_rig.js"></script>
+<script>
+const W = 1080, H = 1920;
+const canvas = document.getElementById('c');
+const ctx = canvas.getContext('2d');
+
+// Offscreen canvas for true pixel-accurate Adelson Checker Shadow board + cast umbra
+const boardBuf = document.createElement('canvas');
+boardBuf.width = W;
+boardBuf.height = H;
+const bctx = boardBuf.getContext('2d');
+
+// Separate offscreen layer for blurred smooth shadow cone
+const shadBuf = document.createElement('canvas');
+shadBuf.width = W;
+shadBuf.height = H;
+const sctx = shadBuf.getContext('2d');
+
+// MindFable + Zico Palette
+const COL = {
+  bg: '#FAF8F3',
+  bgWarm: '#EFE9DA',
+  ink: '#2B2B2B',
+  hair: '#2E2623',
+  black: '#151820',
+  white: '#FFFFFF',
+  yellow: '#F4B400',
+  yellowShade: '#D99B00',
+  navy: '#2A3F6F',
+  cream: '#F7E8C6',
+  red: '#E8343F',
+  cylTop: '#68C483',
+  cylSide: '#3E965A',
+  cylDark: '#235E38',
+  sameGrey: '#787878', // Exact RGB(120,120,120) shared by Square A, Square B, and the Bridge
+};
+
+let TIMING = null;
+window.DUR = 28.36;
+
+const clamp = (v, lo = 0, hi = 1) => Math.max(lo, Math.min(hi, v));
+const lerp = (a, b, t) => a + (b - a) * t;
+const invLerp = (a, b, v) => clamp((v - a) / (b - a));
+const smooth = t => { t = clamp(t); return t * t * (3 - 2 * t); };
+const easeOutCubic = t => { t = clamp(t); return 1 - Math.pow(1 - t, 3); };
+const easeInOutCubic = t => { t = clamp(t); return t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2; };
+const easeOutBack = (t, s = 1.70158) => { t = clamp(t) - 1; return 1 + t * t * ((s + 1) * t + s); };
+const seg = (t, a, b, fn = smooth) => fn(invLerp(a, b, t));
+
+// Board isometric projection (5x5 grid)
+// A = (r=0, c=1) lit dark square -> rgb(120,120,120)
+// B = (r=2, c=2) shadowed light square -> 240 * 0.50 = rgb(120,120,120)
+function isoPt(r, c, cx, cy, tileW, tileH) {
+  const dr = r - 2.5;
+  const dc = c - 2.5;
+  return {
+    x: cx + (dc - dr) * (tileW * 0.5),
+    y: cy + (dc + dr) * (tileH * 0.5),
+  };
+}
+
+function drawPoly(c2d, pts, fill, stroke = null, lw = 2) {
+  c2d.beginPath();
+  c2d.moveTo(pts[0].x, pts[0].y);
+  for (let i = 1; i < pts.length; i++) c2d.lineTo(pts[i].x, pts[i].y);
+  c2d.closePath();
+  if (fill) {
+    c2d.fillStyle = fill;
+    c2d.fill();
+  }
+  if (stroke) {
+    c2d.strokeStyle = stroke;
+    c2d.lineWidth = lw;
+    c2d.stroke();
+  }
+}
+
+// Draw Adelson Checker Shadow Board with realistic smooth cylinder cast shadow
+function drawCheckerBoard(t) {
+  // Smooth choreography: Big close-up at start & seamless loop back at end (~28.36s)
+  const zicoPhase = seg(t, 4.3, 5.4, easeInOutCubic) * (1 - seg(t, 26.15, 27.65, easeInOutCubic));
+  const boardScale = lerp(1.26, 1.03, zicoPhase);
+  const boardCX = lerp(540, 565, zicoPhase);
+  const boardCY = lerp(900, 775, zicoPhase);
+
+  // FIX 2: Keep checkerboard and green cylinder at FULL colour and FULL contrast during the reveal!
+  const bgBoardAlpha = 1.0;
+
+  // Bridge growth (10.55 -> 12.60s) and fade-out (16.30 -> 17.15s)
+  const bridgeGrow = seg(t, 10.55, 12.60, easeInOutCubic);
+  const bridgeFade = 1.0 - seg(t, 16.30, 17.15, easeInOutCubic);
+  const bridgeAmt = bridgeGrow * bridgeFade;
+
+  // Reveal clarity pulse (13.20 -> 16.20s)
+  const revealBeat = seg(t, 13.15, 13.75, easeInOutCubic) * (1 - seg(t, 16.05, 16.70, easeInOutCubic));
+
+  // Shadow explanation glow (17.00 -> 22.25s)
+  const shadowExplain = seg(t, 17.0, 17.8, easeOutCubic) * (1 - seg(t, 21.7, 22.3, easeInOutCubic));
+
+  const tileW = 148 * boardScale;
+  const tileH = 82 * boardScale;
+
+  const AR = 0, AC = 1;
+  const BR = 2, BC = 2;
+
+  const b0 = isoPt(0, 0, boardCX, boardCY, tileW, tileH);
+  const b1 = isoPt(0, 5, boardCX, boardCY, tileW, tileH);
+  const b2 = isoPt(5, 5, boardCX, boardCY, tileW, tileH);
+  const b3 = isoPt(5, 0, boardCX, boardCY, tileW, tileH);
+
+  // 1) Board plinth / 3D slab edge
+  if (bgBoardAlpha > 0.02) {
+    ctx.save();
+    ctx.globalAlpha = bgBoardAlpha;
+    const depth = 26 * boardScale;
+    ctx.fillStyle = 'rgba(21, 24, 32, 0.11)';
+    ctx.beginPath();
+    ctx.moveTo(b3.x - 14, b3.y + depth + 16);
+    ctx.lineTo(b2.x, b2.y + depth + 24);
+    ctx.lineTo(b1.x + 14, b1.y + depth + 16);
+    ctx.lineTo(b0.x, b0.y + depth);
+    ctx.closePath();
+    ctx.fill();
+
+    drawPoly(ctx, [b3, b2, { x: b2.x, y: b2.y + depth }, { x: b3.x, y: b3.y + depth }], '#DAD5C9', COL.ink, 3.2);
+    drawPoly(ctx, [b2, b1, { x: b1.x, y: b1.y + depth }, { x: b2.x, y: b2.y + depth }], '#BEB8AA', COL.ink, 3.2);
+    ctx.restore();
+  }
+
+  // 2) Render full checkerboard + smooth blurred cast shadow on offscreen buffer
+  // Light unshadowed tile = 240, Dark unshadowed tile = 120 (#787878).
+  // Shadow umbra = multiply by 128/255 (~0.50196) -> 240 * 0.50196 = 120.47 -> rgb(120,120,120)!
+  bctx.clearRect(0, 0, W, H);
+  bctx.save();
+  bctx.beginPath();
+  bctx.moveTo(b0.x, b0.y); bctx.lineTo(b1.x, b1.y); bctx.lineTo(b2.x, b2.y); bctx.lineTo(b3.x, b3.y);
+  bctx.closePath();
+  bctx.clip();
+
+  // Draw unshadowed 5x5 tiles
+  for (let r = 0; r < 5; r++) {
+    for (let c = 0; c < 5; c++) {
+      const isLight = (r + c) % 2 === 0;
+      const pts = [
+        isoPt(r, c, boardCX, boardCY, tileW, tileH),
+        isoPt(r, c + 1, boardCX, boardCY, tileW, tileH),
+        isoPt(r + 1, c + 1, boardCX, boardCY, tileW, tileH),
+        isoPt(r + 1, c, boardCX, boardCY, tileW, tileH),
+      ];
+      const fill = isLight ? 'rgb(240,240,240)' : 'rgb(120,120,120)';
+      // Tiny expand via stroke of same color eliminates hairline seams
+      drawPoly(bctx, pts, fill, fill, 0.8);
+    }
+  }
+
+  // Build smooth diagonal cast shadow cone from cylinder at (1.05, 3.85) toward lower-left
+  sctx.clearRect(0, 0, W, H);
+  sctx.fillStyle = '#FFFFFF';
+  sctx.fillRect(0, 0, W, H);
+
+  const cylBase = isoPt(1.05, 3.85, boardCX, boardCY, tileW, tileH);
+  const shFarL = isoPt(4.2, 0.9, boardCX, boardCY, tileW, tileH);
+  const shFarR = isoPt(1.9, 0.7, boardCX, boardCY, tileW, tileH);
+  const bCenter = isoPt(BR + 0.5, BC + 0.5, boardCX, boardCY, tileW, tileH);
+
+  sctx.save();
+  sctx.filter = `blur(${Math.round(28 * boardScale)}px)`;
+  sctx.fillStyle = 'rgb(128,128,128)';
+  sctx.beginPath();
+  // Envelope from cylinder base curving broadly over B (2.5,2.5) toward bottom-left
+  const cylSpreadY = 58 * boardScale;
+  sctx.moveTo(cylBase.x + 12 * boardScale, cylBase.y - cylSpreadY * 0.85);
+  sctx.quadraticCurveTo(bCenter.x - 10 * boardScale, bCenter.y - 105 * boardScale, shFarR.x - 30 * boardScale, shFarR.y);
+  sctx.lineTo(shFarL.x - 10 * boardScale, shFarL.y + 45 * boardScale);
+  sctx.quadraticCurveTo(bCenter.x + 40 * boardScale, bCenter.y + 92 * boardScale, cylBase.x + 18 * boardScale, cylBase.y + cylSpreadY * 0.75);
+  sctx.closePath();
+  sctx.fill();
+  sctx.restore();
+
+  // Multiply shadow onto the checkerboard
+  bctx.globalCompositeOperation = 'multiply';
+  bctx.drawImage(shadBuf, 0, 0);
+  bctx.globalCompositeOperation = 'source-over';
+  bctx.restore();
+
+  // Composite board buffer onto main canvas at bgBoardAlpha
+  if (bgBoardAlpha > 0.02) {
+    ctx.save();
+    ctx.globalAlpha = bgBoardAlpha;
+    ctx.drawImage(boardBuf, 0, 0);
+
+    // Subtle crisp board border
+    ctx.beginPath();
+    ctx.moveTo(b0.x, b0.y); bctx.lineTo(b1.x, b1.y); bctx.lineTo(b2.x, b2.y); bctx.lineTo(b3.x, b3.y);
+    ctx.closePath();
+    ctx.strokeStyle = COL.ink;
+    ctx.lineWidth = 4.5;
+    ctx.stroke();
+    ctx.restore();
+  }
+
+  // 3) Guarantee exact pixel-identical #787878 on Square A and Square B regardless of blur edges
+  // (drawn flat #787878 so both squares are strictly rgb(120,120,120) at every interior pixel!)
+  const aPts = [
+    isoPt(AR, AC, boardCX, boardCY, tileW, tileH),
+    isoPt(AR, AC + 1, boardCX, boardCY, tileW, tileH),
+    isoPt(AR + 1, AC + 1, boardCX, boardCY, tileW, tileH),
+    isoPt(AR + 1, AC, boardCX, boardCY, tileW, tileH),
+  ];
+  const bPts = [
+    isoPt(BR, BC, boardCX, boardCY, tileW, tileH),
+    isoPt(BR, BC + 1, boardCX, boardCY, tileW, tileH),
+    isoPt(BR + 1, BC + 1, boardCX, boardCY, tileW, tileH),
+    isoPt(BR + 1, BC, boardCX, boardCY, tileW, tileH),
+  ];
+  drawPoly(ctx, aPts, COL.sameGrey, null);
+  drawPoly(ctx, bPts, COL.sameGrey, null);
+
+  // Highlight shadow boundary with dashed yellow during explanation beat (17.0 - 22.3s)
+  if (shadowExplain > 0.02 && bgBoardAlpha > 0.05) {
+    ctx.save();
+    ctx.globalAlpha = shadowExplain * bgBoardAlpha * 0.95;
+    ctx.strokeStyle = COL.yellow;
+    ctx.lineWidth = 5;
+    ctx.setLineDash([14, 10]);
+    ctx.beginPath();
+    ctx.ellipse(bCenter.x + 12 * boardScale, bCenter.y + 4 * boardScale, tileW * 1.48, tileH * 1.45, -0.18, 0, Math.PI * 2);
+    ctx.stroke();
+    ctx.restore();
+  }
+
+  // 4) Connecting Bridge Strip (#787878 exact match!) joining A (0,1) -> B (2,2)
+  const aCenter = isoPt(AR + 0.5, AC + 0.5, boardCX, boardCY, tileW, tileH);
+  if (bridgeAmt > 0.01) {
+    const endX = lerp(aCenter.x, bCenter.x, bridgeGrow);
+    const endY = lerp(aCenter.y, bCenter.y, bridgeGrow);
+
+    ctx.save();
+    ctx.globalAlpha = bridgeFade;
+    ctx.lineCap = 'butt';
+    ctx.strokeStyle = COL.sameGrey;
+    ctx.lineWidth = 60 * boardScale;
+    ctx.beginPath();
+    ctx.moveTo(aCenter.x, aCenter.y);
+    ctx.lineTo(endX, endY);
+    ctx.stroke();
+
+    // Subtle yellow construction guides only while the bridge is extending (disappear cleanly for full #787878 reveal!)
+    const guideAlpha = (1.0 - revealBeat) * 0.65;
+    if (guideAlpha > 0.02) {
+      const dx = endX - aCenter.x, dy = endY - aCenter.y;
+      const len = Math.hypot(dx, dy) || 1;
+      const nx = (-dy / len) * 28 * boardScale;
+      const ny = (dx / len) * 28 * boardScale;
+      ctx.strokeStyle = `rgba(244, 180, 0, ${guideAlpha})`;
+      ctx.lineWidth = 3.5;
+      ctx.setLineDash([10, 8]);
+      ctx.beginPath();
+      ctx.moveTo(aCenter.x + nx, aCenter.y + ny); ctx.lineTo(endX + nx, endY + ny);
+      ctx.moveTo(aCenter.x - nx, aCenter.y - ny); ctx.lineTo(endX - nx, endY - ny);
+      ctx.stroke();
+    }
+    ctx.restore();
+  }
+
+  // 5) Crisp Labels "A" and "B" (pushed slightly off-center-corner? Keep centered & clean, leaving pure #787878 pixels around them!)
+  const drawSquareLabel = (pt, letter, highlightAmt) => {
+    ctx.save();
+    const sc = 1 + highlightAmt * 0.16;
+    ctx.translate(pt.x, pt.y);
+    ctx.scale(sc, sc);
+    if (highlightAmt > 0.05) {
+      ctx.strokeStyle = `rgba(244, 180, 0, ${highlightAmt})`;
+      ctx.lineWidth = 5;
+      ctx.beginPath();
+      ctx.arc(0, 0, 29 * boardScale, 0, Math.PI * 2);
+      ctx.stroke();
+    }
+    ctx.font = `900 ${Math.round(42 * boardScale)}px -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif`;
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+    ctx.lineJoin = 'round';
+    ctx.strokeStyle = COL.ink;
+    ctx.lineWidth = 7;
+    ctx.strokeText(letter, 0, 2);
+    ctx.fillStyle = highlightAmt > 0.3 ? COL.yellow : COL.white;
+    ctx.fillText(letter, 0, 2);
+    ctx.restore();
+  };
+
+  const hiA = Math.max(
+    Math.sin(seg(t, 0.8, 1.8) * Math.PI) * 0.9,
+    Math.sin(seg(t, 3.8, 4.9) * Math.PI) * 0.8,
+    seg(t, 7.3, 7.8) * (1 - seg(t, 9.8, 10.3))
+  );
+  const hiB = Math.max(
+    Math.sin(seg(t, 2.2, 3.2) * Math.PI) * 0.9,
+    Math.sin(seg(t, 5.2, 6.4) * Math.PI) * 0.8
+  );
+
+  drawSquareLabel(aCenter, 'A', hiA);
+  drawSquareLabel(bCenter, 'B', hiB);
+
+  // 6) Green Cylinder sitting at top-right (r=1.05, c=3.85)
+  if (bgBoardAlpha > 0.02) {
+    const cylR = 54 * boardScale;
+    const cylH = 154 * boardScale;
+
+    ctx.save();
+    ctx.globalAlpha = bgBoardAlpha;
+
+    const grad = ctx.createLinearGradient(cylBase.x - cylR, cylBase.y, cylBase.x + cylR, cylBase.y);
+    grad.addColorStop(0, COL.cylDark);
+    grad.addColorStop(0.45, COL.cylSide);
+    grad.addColorStop(0.80, COL.cylTop);
+    grad.addColorStop(1, COL.cylSide);
+
+    ctx.fillStyle = grad;
+    ctx.strokeStyle = COL.ink;
+    ctx.lineWidth = 4.5;
+    ctx.beginPath();
+    ctx.moveTo(cylBase.x - cylR, cylBase.y - cylH);
+    ctx.lineTo(cylBase.x - cylR, cylBase.y);
+    ctx.ellipse(cylBase.x, cylBase.y, cylR, cylR * 0.48, 0, Math.PI, 0, true);
+    ctx.lineTo(cylBase.x + cylR, cylBase.y - cylH);
+    ctx.closePath();
+    ctx.fill();
+    ctx.stroke();
+
+    ctx.fillStyle = COL.cylTop;
+    ctx.beginPath();
+    ctx.ellipse(cylBase.x, cylBase.y - cylH, cylR, cylR * 0.48, 0, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.stroke();
+
+    if (shadowExplain > 0.05) {
+      ctx.save();
+      ctx.globalAlpha = shadowExplain * 0.92;
+      ctx.strokeStyle = COL.yellow;
+      ctx.lineWidth = 5;
+      ctx.setLineDash([10, 8]);
+      ctx.beginPath();
+      ctx.moveTo(cylBase.x + 130, cylBase.y - cylH - 95);
+      ctx.lineTo(bCenter.x - 16, bCenter.y - 24);
+      ctx.stroke();
+      ctx.restore();
+    }
+    ctx.restore();
+  }
+}
+
+// Draw Zico (faithful to Zico_Character_Design_Sheet.jpg & @mindFable079 videos)
+function drawZico(t, voiceRMS) {
+  const enter = seg(t, 4.30, 5.15, easeOutBack);
+  const exit = seg(t, 26.25, 27.35, easeInOutCubic);
+  const vis = enter * (1 - exit);
+  if (vis <= 0.01) return;
+
+  const px = lerp(-150, 235, enter) - exit * 380;
+  const py = 1320;
+  const scale = 1.44;
+
+  let expr = 'curious';
+  let mouthOpen = 0;
+  let armR = { dx: 64, dy: -88 };
+  let armL = { dx: -54, dy: -66 };
+  let bob = Math.sin(t * 3.2) * 3;
+  let headTilt = 0;
+  let badge = null;
+
+  if (t < 7.2) {
+    expr = 'curious';
+    armR = { dx: 34, dy: -124 }; // hand up thinking near chin
+    headTilt = -0.05;
+    badge = '?';
+  } else if (t < 10.3) {
+    expr = 'confident';
+    const pt = seg(t, 7.2, 7.6, easeOutBack);
+    armR = { dx: lerp(34, 96, pt), dy: lerp(-124, -172, pt) };
+    headTilt = 0.04;
+    if (t >= 7.40 && t <= 10.15) {
+      mouthOpen = clamp(voiceRMS * 6.5, 0.08, 1.0);
+    }
+  } else if (t < 13.20) {
+    expr = 'curious';
+    armR = { dx: 64, dy: -86 };
+    headTilt = -0.04;
+  } else if (t < 16.25) {
+    expr = 'surprised';
+    const pop = Math.sin(seg(t, 13.20, 13.75) * Math.PI);
+    bob -= pop * 24;
+    armL = { dx: -68, dy: -162 }; // hands up shocked near head
+    armR = { dx: 68, dy: -162 };
+    badge = '!';
+  } else if (t < 19.40) {
+    expr = 'thinking';
+    armR = { dx: 34, dy: -122 };
+    headTilt = -0.06;
+    badge = '?';
+  } else if (t < 22.35) {
+    expr = 'excited';
+    armL = { dx: -72, dy: -145 };
+    armR = { dx: 76, dy: -152 };
+    badge = '!';
+  } else if (t < 25.80) {
+    // Active pointing/leaning posture during "Adelson, 1995 · MIT" & "Your eyes can lie too."
+    expr = 'curious';
+    const lean = Math.sin(seg(t, 22.35, 24.40) * Math.PI);
+    headTilt = 0.06 * lean;
+    armL = { dx: -56, dy: -74 };
+    armR = { dx: 76, dy: lerp(-132, -158, lean) };
+  } else {
+    expr = 'happy';
+    const wave = Math.sin(t * 14) * 18;
+    armL = { dx: -54, dy: -66 };
+    armR = { dx: 76 + wave * 0.4, dy: -154 + wave * 0.3 };
+  }
+
+  const blinkPhase = (t * 0.45) % 1;
+  const blink = blinkPhase > 0.95 ? Math.sin(((blinkPhase - 0.95) / 0.05) * Math.PI) : 0;
+
+  window.MindFableZico.drawZico(ctx, {
+    x: px,
+    y: py,
+    scale,
+    expr,
+    mouthOpen,
+    armL,
+    armR,
+    bob,
+    headTilt,
+    blink,
+    badge,
+    lookX: 3,
+    lookY: -1,
+    backpack: true,
+  });
+}
+
+// Top UI Pill & Citation Card (safely at y = 290..390; Fix 3 + Fix 4 + clean loop back)
+function drawTopUI(t) {
+  let label = 'OPTICAL ILLUSION';
+  let bg = COL.navy, fg = COL.cream;
+  let progress = null;
+  let subCard = null;
+
+  if (t < 3.60 || t >= 28.05) {
+    label = 'OPTICAL ILLUSION';
+  } else if (t < 7.25) {
+    label = 'PICK NOW: A OR B?';
+    bg = COL.yellow; fg = COL.ink;
+    progress = invLerp(3.76, 7.08, t);
+  } else if (t < 10.25) {
+    label = 'ZICO PICKS: A';
+    bg = COL.yellow; fg = COL.ink;
+  } else if (t < 13.15) {
+    label = 'WATCH THE BRIDGE';
+    bg = COL.navy; fg = COL.white;
+  } else if (t < 16.10) {
+    label = 'IDENTICAL: #787878';
+    bg = COL.ink; fg = COL.yellow;
+  } else if (t < 22.35) {
+    label = 'YOUR BRAIN FIXES IT';
+    bg = COL.navy; fg = COL.cream;
+  } else if (t < 24.35) {
+    label = 'Adelson, 1995 · MIT';
+    bg = COL.white; fg = COL.ink;
+    subCard = 'Checker Shadow Illusion';
+  } else if (t < 25.78) {
+    label = 'YOUR EYES CAN LIE TOO';
+    bg = COL.navy; fg = COL.yellow;
+  } else {
+    label = 'TRY IT ON A FRIEND';
+    bg = COL.navy; fg = COL.cream;
+  }
+
+  ctx.save();
+  ctx.translate(540, 290);
+  ctx.font = '800 32px -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif';
+  const tw = ctx.measureText(label).width;
+  const pw = tw + 68, ph = subCard ? 104 : 62;
+
+  ctx.fillStyle = 'rgba(21,24,32,0.12)';
+  ctx.beginPath(); ctx.roundRect(-pw / 2 + 3, -31 + 5, pw, ph, 24); ctx.fill();
+
+  ctx.fillStyle = bg;
+  ctx.strokeStyle = COL.ink;
+  ctx.lineWidth = 4;
+  ctx.beginPath(); ctx.roundRect(-pw / 2, -31, pw, ph, 24); ctx.fill(); ctx.stroke();
+
+  ctx.fillStyle = fg;
+  ctx.textAlign = 'center';
+  ctx.textBaseline = 'middle';
+  ctx.fillText(label, 0, 1);
+
+  if (subCard) {
+    ctx.font = '600 24px -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif';
+    ctx.fillStyle = '#555B66';
+    ctx.fillText(subCard, 0, 44);
+  }
+
+  if (progress !== null) {
+    const bw = 380, bh = 14;
+    ctx.fillStyle = '#E6E2D6';
+    ctx.strokeStyle = COL.ink;
+    ctx.lineWidth = 3;
+    ctx.beginPath(); ctx.roundRect(-bw / 2, 50, bw, bh, 7); ctx.fill(); ctx.stroke();
+    ctx.fillStyle = progress > 0.7 ? COL.red : COL.yellow;
+    ctx.beginPath(); ctx.roundRect(-bw / 2 + 2, 52, Math.max(8, (bw - 4) * progress), bh - 4, 5); ctx.fill();
+  }
+  ctx.restore();
+}
+
+// MindFable Word-Timed Captions (y = 1455, crisp legible word spacing, active word highlighted in #F4B400)
+const KEY_WORDS = new Set(['darker', 'a', 'b', 'pick', 'now', 'much', 'look', 'line', 'join', 'same', 'grey', 'brain', 'shadow', 'fixes', 'colour', 'lies', 'help', 'adelson', '1995', 'eyes', 'lie', 'friend']);
+
+function drawCaptions(t) {
+  // FIX 1: Show FULL opening question as one large white bold caption with dark outline from 0:00 (0.00 - 3.60s)
+  if (t < 3.60 || t >= 28.15) {
+    const alpha = t < 3.60 ? (1.0 - seg(t, 3.40, 3.60)) : seg(t, 28.15, 28.34);
+    ctx.save();
+    ctx.globalAlpha = alpha;
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+    ctx.lineJoin = 'round';
+    ctx.font = '900 62px -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif';
+    ctx.strokeStyle = COL.black;
+    ctx.lineWidth = 11;
+    ctx.fillStyle = COL.white;
+    const lines = ['Which square is', 'darker, A or B?'];
+    const baseY = 1282;
+    lines.forEach((ln, idx) => {
+      const ly = baseY + idx * 76;
+      ctx.strokeText(ln, 540, ly);
+      ctx.fillText(ln, 540, ly);
+    });
+    ctx.restore();
+    if (t < 3.60) return;
+  }
+
+  if (!TIMING) return;
+  const words = TIMING.words.filter(w => w.line_id !== '01_hook');
+  const phrases = [];
+  let cur = [];
+  for (const w of words) {
+    if (cur.length && (cur.length >= 3 || cur[0].line_id !== w.line_id)) {
+      phrases.push(cur);
+      cur = [];
+    }
+    cur.push(w);
+  }
+  if (cur.length) phrases.push(cur);
+
+  let activePhrase = null;
+  for (const ph of phrases) {
+    const pStart = ph[0].start - 0.04;
+    const pEnd = ph[ph.length - 1].end + 0.14;
+    if (t >= pStart && t <= pEnd) {
+      activePhrase = ph;
+      break;
+    }
+  }
+  if (!activePhrase) return;
+
+  const fontSize = 58;
+  ctx.save();
+  ctx.font = `900 ${fontSize}px -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif`;
+  const gap = 30; // Generous gap so 9px strokes & 1.12x word pops never touch
+  const widths = activePhrase.map(w => ctx.measureText(w.word).width);
+  const totalW = widths.reduce((a, b) => a + b, 0) + gap * (activePhrase.length - 1);
+  let cx = 540 - totalW / 2;
+  const cy = 1455;
+
+  for (let i = 0; i < activePhrase.length; i++) {
+    const w = activePhrase[i];
+    const ww = widths[i];
+    const wx = cx + ww / 2;
+    const isActive = t >= w.start - 0.03 && t <= w.end + 0.05;
+    const clean = w.word.toLowerCase().replace(/[^a-z0-9]/g, '');
+    const isKey = KEY_WORDS.has(clean);
+
+    const pop = isActive ? easeOutBack(clamp((t - w.start + 0.03) / 0.12)) : 1.0;
+    const sc = isActive ? lerp(1.0, 1.10, pop) : 1.0;
+
+    ctx.save();
+    ctx.translate(wx, cy);
+    ctx.scale(sc, sc);
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+    ctx.lineJoin = 'round';
+    ctx.font = `900 ${fontSize}px -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif`;
+    ctx.strokeStyle = COL.black;
+    ctx.lineWidth = 9;
+    ctx.strokeText(w.word, 0, 0);
+    ctx.fillStyle = (isActive || isKey) ? COL.yellow : COL.white;
+    ctx.fillText(w.word, 0, 0);
+    ctx.restore();
+
+    cx += ww + gap;
+  }
+  ctx.restore();
+}
+
+window.render = function(t) {
+  ctx.save();
+  ctx.fillStyle = COL.bg;
+  ctx.fillRect(0, 0, W, H);
+  const bgGrad = ctx.createRadialGradient(540, 860, 80, 540, 860, 860);
+  bgGrad.addColorStop(0, 'rgba(255,255,255,0.88)');
+  bgGrad.addColorStop(1, 'rgba(239,233,218,0.68)');
+  ctx.fillStyle = bgGrad;
+  ctx.fillRect(0, 0, W, H);
+
+  const fIdx = clamp(Math.floor(t * 60), 0, (TIMING?.rms_60fps?.length || 1) - 1);
+  const voiceRMS = TIMING ? TIMING.rms_60fps[fIdx] : 0;
+
+  // FIX 4: Slow smooth zoom-in on Zico and the board during the 2-second Adelson credit (22.35 - 24.35s)
+  const adelsonZoomIn = seg(t, 22.35, 24.35, easeInOutCubic) * (1 - seg(t, 24.35, 25.80, easeInOutCubic));
+  const camScale = lerp(1.0, 1.12, adelsonZoomIn);
+
+  ctx.save();
+  ctx.translate(450, 960);
+  ctx.scale(camScale, camScale);
+  ctx.translate(-450, -960);
+  drawCheckerBoard(t);
+  drawZico(t, voiceRMS);
+  ctx.restore();
+
+  drawTopUI(t);
+  drawCaptions(t);
+
+  ctx.restore();
+};
+
+fetch('./voice_timings.json')
+  .then(r => r.json())
+  .then(data => {
+    TIMING = data;
+    window.DUR = data.duration;
+    window.READY = true;
+    window.render(0);
+  });
+</script>
+</body>
+</html>

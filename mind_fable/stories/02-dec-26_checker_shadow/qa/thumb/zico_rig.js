@@ -1,0 +1,1 @@
+../../../../characters/zico_rig.js

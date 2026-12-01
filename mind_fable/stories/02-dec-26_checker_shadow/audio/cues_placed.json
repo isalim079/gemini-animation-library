@@ -1,0 +1,106 @@
+[
+  {
+    "t": 0.04,
+    "end": 0.203,
+    "label": "hook_pop_A",
+    "gain_db": -10.0,
+    "pan": -0.25,
+    "source": "01_3_Popping_Pops_48k.wav"
+  },
+  {
+    "t": 2.67,
+    "end": 2.826,
+    "label": "hook_pop_B",
+    "gain_db": -11.0,
+    "pan": 0.25,
+    "source": "01_3_Popping_Pops_48k.wav"
+  },
+  {
+    "t": 3.762,
+    "end": 6.962,
+    "label": "pick_clock_tick",
+    "gain_db": -14.0,
+    "pan": 0.0,
+    "source": "01_Clock_ticking_48k.wav"
+  },
+  {
+    "t": 7.309,
+    "end": 7.472,
+    "label": "zico_enter_pop",
+    "gain_db": -9.0,
+    "pan": -0.35,
+    "source": "01_3_Popping_Pops_48k.wav"
+  },
+  {
+    "t": 7.979,
+    "end": 8.103,
+    "label": "zico_point_A",
+    "gain_db": -12.0,
+    "pan": -0.2,
+    "source": "mk-1131_mechanical-tool-click.wav"
+  },
+  {
+    "t": 11.496,
+    "end": 11.786,
+    "label": "bridge_extend",
+    "gain_db": -8.5,
+    "pan": 0.0,
+    "source": "mk-1489_air-woosh.wav"
+  },
+  {
+    "t": 13.292,
+    "end": 13.821,
+    "label": "same_grey_reveal_chime",
+    "gain_db": -8.5,
+    "pan": 0.0,
+    "source": "mk-2183_glass-hitting-a-metal.wav"
+  },
+  {
+    "t": 13.342,
+    "end": 13.466,
+    "label": "tiles_fade_click",
+    "gain_db": -9.5,
+    "pan": 0.0,
+    "source": "mk-1131_mechanical-tool-click.wav"
+  },
+  {
+    "t": 14.192,
+    "end": 14.348,
+    "label": "zico_shock_pop",
+    "gain_db": -10.0,
+    "pan": -0.3,
+    "source": "01_3_Popping_Pops_48k.wav"
+  },
+  {
+    "t": 16.073,
+    "end": 16.355,
+    "label": "board_return_whoosh",
+    "gain_db": -11.0,
+    "pan": 0.0,
+    "source": "mk-1490_fast-whoosh-transition.wav"
+  },
+  {
+    "t": 19.023,
+    "end": 19.552,
+    "label": "zico_lightbulb_ding",
+    "gain_db": -12.5,
+    "pan": -0.25,
+    "source": "mk-2183_glass-hitting-a-metal.wav"
+  },
+  {
+    "t": 22.413,
+    "end": 22.576,
+    "label": "study_card_pop",
+    "gain_db": -10.5,
+    "pan": 0.0,
+    "source": "01_3_Popping_Pops_48k.wav"
+  },
+  {
+    "t": 25.739,
+    "end": 26.029,
+    "label": "loop_reset_whoosh",
+    "gain_db": -11.0,
+    "pan": 0.0,
+    "source": "mk-1489_air-woosh.wav"
+  }
+]

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Zico Expression Lineup</title>
+<style>
+  * { margin: 0; padding: 0; }
+  body { background: #FAF8F3; width: 1200px; height: 420px; overflow: hidden; }
+</style>
+</head>
+<body>
+<canvas id="c" width="1200" height="420"></canvas>
+<script src="./zico_rig.js"></script>
+<script>
+const ctx = document.getElementById('c').getContext('2d');
+function draw() {
+  ctx.fillStyle = '#FAF8F3';
+  ctx.fillRect(0, 0, 1200, 420);
+  const poses = [
+    { label: 'Confident / Point', expr: 'confident', armL: { dx: -56, dy: -66 }, armR: { dx: 92, dy: -165 }, mouthOpen: 0, badge: null },
+    { label: 'Talking', expr: 'confident', armL: { dx: -56, dy: -66 }, armR: { dx: 64, dy: -94 }, mouthOpen: 0.75, badge: null },
+    { label: 'Curious / Thinking', expr: 'thinking', armL: { dx: -54, dy: -66 }, armR: { dx: 32, dy: -128 }, mouthOpen: 0, badge: '?' },
+    { label: 'Surprised / Shock', expr: 'surprised', armL: { dx: -68, dy: -158 }, armR: { dx: 68, dy: -158 }, mouthOpen: 0, badge: '!' },
+    { label: 'Happy / Wave', expr: 'happy', armL: { dx: -56, dy: -66 }, armR: { dx: 76, dy: -156 }, mouthOpen: 0, badge: null },
+  ];
+  poses.forEach((p, i) => {
+    const cx = 130 + i * 235;
+    window.MindFableZico.drawZico(ctx, { x: cx, y: 340, scale: 1.15, ...p });
+    ctx.fillStyle = '#2B2B2B';
+    ctx.font = '700 18px -apple-system, BlinkMacSystemFont, sans-serif';
+    ctx.textAlign = 'center';
+    ctx.fillText(p.label, cx, 392);
+  });
+}
+window.render = draw;
+window.READY = true;
+draw();
+</script>
+</body>
+</html>

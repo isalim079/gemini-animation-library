@@ -8,3 +8,7 @@
 - **`docs/`**: Workspace documentation and master prompts.
 
 Keep source files, generated inputs, and temporary renders inside their story/project folders. For `18-nov-26_v1`, use `tools/export_paths.py` so rendering and verification select the same output path.
+
+## Channel Workflows & Continuous Improvement
+- Before starting a channel video, read its guide first (`mind_fable/STYLE_GUIDE.md` + `mind_fable/voice_profile/VOICE_PROFILE.md` for `@mindFable079`; `tiny_transistor/characters/` + latest story for Tiny Transistor) and apply its visual QA, still-frame inspection (`still.mjs`), audio (`earshot`), thumbnail, and `publish_guide.md` requirements.
+- When the user points out a channel fix, aesthetic improvement, or recurring pitfall, update the relevant channel guide (and `README.md` only if setup/CLI changes) with the concrete rule — never overwrite unrelated docs blindly.

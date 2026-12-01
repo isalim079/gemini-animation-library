@@ -13,7 +13,8 @@ A complete, Antigravity-ready production workspace for creating **9:16 (1080×19
 ├── .agents/skills/                     # Workspace-scoped Antigravity skills (real-sfx, real-sound, earshot, openverse)
 │
 ├── output_video/                       # (Git-ignored) ALL final exported MP4s, SFX stems, covers & credits
-│   ├── mind_fable/                     # Final videos for @mindFable079 (Zico)
+│   ├── mind_fable/                     # Final videos, covers & publish guides for @mindFable079 (Zico)
+│   │   └── 02-dec-26_checker_shadow/   # Your_Eyes_Lie_About_These_Squares.mp4, Cover.jpg, Thumbnail_16x9.jpg, publish_guide.md
 │   ├── tiny_transistor/
 │   │   ├── 01-dec-26_line_short/       # Tiny_Transistor_Line_Short.mp4 (60fps), _sfx.wav, Cover.jpg, CREDITS.md
 │   │   ├── 19-nov-26_the_tiny_transistor/
@@ -22,10 +23,10 @@ A complete, Antigravity-ready production workspace for creating **9:16 (1080×19
 │
 ├── mind_fable/                         # Channel root for @mindFable079 (Zico)
 │   ├── characters/                     # Zico_Character_Design_Sheet.jpg
-│   ├── STYLE_GUIDE.md                  # Visual, caption & story formula analyzed from @mindFable079
+│   ├── STYLE_GUIDE.md                  # Visual, caption, Zico rigging & export rules for @mindFable079
 │   ├── voice_profile/                  # Qwen3-TTS voice specs, ref_narrator.wav, ref_zico.wav & CLI helper
 │   ├── output_video -> ../output_video/mind_fable
-│   └── stories/                        # <dd-mmm-yy>_<story_slug>/ per video/short
+│   └── stories/                        # <dd-mmm-yy>_<story_slug>/ (e.g. 02-dec-26_checker_shadow)
 │
 ├── tiny_transistor/                    # Series root for "The Tiny Transistor"
 │   ├── characters/                     # Character design sheets (T1 MOSFET, C1 Capacitor)
@@ -143,16 +144,17 @@ FLOW_MCP_USE_DEFAULT_PROFILE=false npm run login
 ```
 
 ### How to Prompt Antigravity for a New Short
-Give Antigravity a story beat-by-beat (for example, in English or Banglish) and specify:
-1. **Series / Character:** e.g. *Tiny Transistor (`T1`)* using [`tiny_transistor/characters/T1 Transistor Character Design Sheet.png`](./tiny_transistor/characters/T1%20Transistor%20Character%20Design%20Sheet.png).
-2. **Audio Preference:** *No TTS + real downloaded SFX* vs *Qwen3-TTS / Edge-TTS narration + captions*.
-3. **Format & Pacing:** e.g. *9:16 YouTube Short, 60 fps, 20–25 s*.
+Give Antigravity a script or beat-by-beat idea and specify the **target channel/series**:
+1. **Channel / Character:**
+   - **MindFable (`@mindFable079`):** Follows [`mind_fable/STYLE_GUIDE.md`](./mind_fable/STYLE_GUIDE.md) and [`mind_fable/voice_profile/VOICE_PROFILE.md`](./mind_fable/voice_profile/VOICE_PROFILE.md) (Zico character sheet, dual Narrator `ryan` + Zico `aiden` voices, `>= 28 px` word-pop captions, seamless loop).
+   - **Tiny Transistor (`T1`):** Uses [`tiny_transistor/characters/T1 Transistor Character Design Sheet.png`](./tiny_transistor/characters/T1%20Transistor%20Character%20Design%20Sheet.png) (non-narrated physical comedy + SFX).
+2. **Format & Pacing:** e.g. *9:16 YouTube Short, 60 fps, ~25–35 s*.
+3. **Channel Guideline Updates:** When you give channel-specific feedback or fixes during review, Antigravity updates the matching channel guide (and `README.md` if CLI/setup changed) so recurring preferences stick across future productions.
 
 Antigravity will automatically:
-- Create `tiny_transistor/stories/<dd-mmm-yy>_<story_slug>/<story_slug>.md`, `timeline.json`, and `index.html`.
-- Render key stills (`still.mjs`) and visually inspect character poses/framing.
-- Render full `60 fps` video (`video.mjs`), download CC0/CC-BY SFX (`openverse.py`), audition & verify `p_real` + sync (`earshot`), and master (`mux.sh`).
-- Export the final MP4, SFX WAV, `Cover.jpg`, and `CREDITS.md` to `output_video/tiny_transistor/<dd-mmm-yy>_<story_slug>/`.
+- Create `<channel>/stories/<dd-mmm-yy>_<story_slug>/` with script `.md`, audio scripts, QA checks, and `index.html`.
+- Render key stills (`still.mjs`) and inspect layout, characters, and visual proof pixels before rendering full `60 fps` video (`video.mjs`).
+- Audition & verify real SFX sync/loudness with `earshot`, master to `-14.0 LUFS` (`mux.sh`), render/inspect `Cover.jpg` + `Thumbnail_16x9.jpg`, and export everything with `CREDITS.md` and `publish_guide.md` to `output_video/<channel>/<dd-mmm-yy>_<story_slug>/`.
 
 ---
 
@@ -195,8 +197,15 @@ Antigravity will automatically:
    skills/lemo-opuscar/.venv/bin/python tiny_transistor/stories/01-dec-26_line_short/qa/qa_audio.py
    ```
 
-### Workflow B: Narrated Shorts (`Qwen3-TTS` / `edge-tts` + `librosa`)
-See [`docs/DOCUMENTATION.md`](./docs/DOCUMENTATION.md) and [`docs/master_prompt.md`](./docs/master_prompt.md) for generating voiceovers, extracting `rms_24fps` + `word_timings.json`, and rendering lower-safe-zone pop captions.
+### Workflow B: Narrated Channel Short (`@mindFable079` Example: `02-dec-26_checker_shadow`)
+Run `Qwen3-TTS` (Apple Silicon `mps` with `dtype=torch.float32`, `language="english"`, lowercase speakers `"ryan"` / `"aiden"`, cached in `.cache/huggingface`), generate `voice_timings.json` + ducked SFX mix, render, QA with `earshot`, and generate dual covers:
+```bash
+skills/lemo-opuscar/.venv/bin/python mind_fable/stories/02-dec-26_checker_shadow/generate_voices.py
+skills/lemo-opuscar/.venv/bin/python mind_fable/stories/02-dec-26_checker_shadow/build_voice_and_timings.py
+skills/lemo-opuscar/.venv/bin/python mind_fable/stories/02-dec-26_checker_shadow/audio/build_audio.py
+skills/lemo-opuscar/.venv/bin/python mind_fable/stories/02-dec-26_checker_shadow/qa/qa_audio.py
+```
+See [`mind_fable/STYLE_GUIDE.md`](./mind_fable/STYLE_GUIDE.md), [`mind_fable/voice_profile/VOICE_PROFILE.md`](./mind_fable/voice_profile/VOICE_PROFILE.md), and [`docs/DOCUMENTATION.md`](./docs/DOCUMENTATION.md) for full details.
 
 ### Workflow C: Reverse-Engineering Reference Videos (`rea-video`)
 ```bash
