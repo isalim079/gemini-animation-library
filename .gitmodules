@@ -1,18 +1,18 @@
-[submodule "Qwen3-TTS"]
-	path = Qwen3-TTS
+[submodule "skills/Qwen3-TTS"]
+	path = skills/Qwen3-TTS
 	url = https://github.com/QwenLM/Qwen3-TTS.git
-[submodule "lemo-opuscar"]
-	path = lemo-opuscar
+[submodule "skills/lemo-opuscar"]
+	path = skills/lemo-opuscar
 	url = https://github.com/lemomo-ai/lemo-opuscar.git
-[submodule "librosa"]
-	path = librosa
+[submodule "skills/librosa"]
+	path = skills/librosa
 	url = https://github.com/librosa/librosa.git
-[submodule "rea-video"]
-	path = rea-video
+[submodule "skills/rea-video"]
+	path = skills/rea-video
 	url = https://github.com/JuneYaooo/rea-video.git
-[submodule "youtube-scout"]
-	path = youtube-scout
+[submodule "skills/youtube-scout"]
+	path = skills/youtube-scout
 	url = https://github.com/AgriciDaniel/youtube-scout
-[submodule "earshot"]
-	path = earshot
+[submodule "skills/earshot"]
+	path = skills/earshot
 	url = https://github.com/Leonxlnx/earshot.git

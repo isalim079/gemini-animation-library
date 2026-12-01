@@ -1,0 +1,22 @@
+title: "Poor Garifield (Director's Cut)"
+story: |
+  Hook: Angelina and a rich bulldog laugh at Garifield's empty food bowl.
+  Grind: Garifield delivers parcels in pouring rain, catches a slipping box, and cleans skyscraper windows.
+  Low Point & Spark: Shivering in a soggy cardboard box, one gold coin rolls to his paw.
+  Payoff: He arrives in a golden car with a mountain of fish; Angelina's jaw drops, and he shares every bite with Momo, not her.
+dimension: 2d
+style: chicken-2d
+voice: none
+language: en
+format: [9x16]
+length_s: 45
+captions: none
+route: code
+characters:
+  - id: GARIFIELD
+    ref_images: [/Volumes/Salim_EX/salim/2D_animation_test/characters/catzz_characters/garifield_2d.png]
+  - id: ANGELINA
+    ref_images: [/Volumes/Salim_EX/salim/2D_animation_test/characters/catzz_characters/angelina_2d.png]
+  - id: MOMO
+    ref_images: [/Volumes/Salim_EX/salim/2D_animation_test/characters/catzz_characters/momo_2d.jpg]
+channel: Catzz

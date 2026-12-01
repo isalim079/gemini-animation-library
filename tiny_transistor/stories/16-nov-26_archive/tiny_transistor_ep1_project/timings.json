@@ -1,0 +1,5686 @@
+{
+  "shots": [
+    {
+      "shot": 1,
+      "start": 0.0,
+      "end": 3.2,
+      "duration": 3.2,
+      "lines": [
+        {
+          "speaker": "T1",
+          "text": "Only one of us runs this computer.",
+          "start": 0.15,
+          "end": 1.91,
+          "words": [
+            {
+              "word": "Only",
+              "start": 0.15,
+              "end": 0.401
+            },
+            {
+              "word": "one",
+              "start": 0.401,
+              "end": 0.59
+            },
+            {
+              "word": "of",
+              "start": 0.59,
+              "end": 0.716
+            },
+            {
+              "word": "us",
+              "start": 0.716,
+              "end": 0.842
+            },
+            {
+              "word": "runs",
+              "start": 0.842,
+              "end": 1.093
+            },
+            {
+              "word": "this",
+              "start": 1.093,
+              "end": 1.345
+            },
+            {
+              "word": "computer.",
+              "start": 1.345,
+              "end": 1.91
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "shot": 2,
+      "start": 3.2,
+      "end": 8.522,
+      "duration": 5.322,
+      "lines": [
+        {
+          "speaker": "C1",
+          "text": "Cute. I remember everything. You remember nothing.",
+          "start": 3.35,
+          "end": 8.172,
+          "words": [
+            {
+              "word": "Cute.",
+              "start": 3.35,
+              "end": 3.898
+            },
+            {
+              "word": "I",
+              "start": 3.898,
+              "end": 4.008
+            },
+            {
+              "word": "remember",
+              "start": 4.008,
+              "end": 4.884
+            },
+            {
+              "word": "everything.",
+              "start": 4.884,
+              "end": 6.09
+            },
+            {
+              "word": "You",
+              "start": 6.09,
+              "end": 6.419
+            },
+            {
+              "word": "remember",
+              "start": 6.419,
+              "end": 7.295
+            },
+            {
+              "word": "nothing.",
+              "start": 7.295,
+              "end": 8.172
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "shot": 3,
+      "start": 8.522,
+      "end": 16.322,
+      "duration": 7.8,
+      "lines": [
+        {
+          "speaker": "Narrator",
+          "text": "Inside your phone, a switch and a bucket are at war. One decides. One remembers. So who really runs your memory?",
+          "start": 8.672,
+          "end": 15.28,
+          "words": [
+            {
+              "word": "Inside",
+              "start": 8.672,
+              "end": 9.103
+            },
+            {
+              "word": "your",
+              "start": 9.103,
+              "end": 9.39
+            },
+            {
+              "word": "phone,",
+              "start": 9.39,
+              "end": 9.821
+            },
+            {
+              "word": "a",
+              "start": 9.821,
+              "end": 9.893
+            },
+            {
+              "word": "switch",
+              "start": 9.893,
+              "end": 10.324
+            },
+            {
+              "word": "and",
+              "start": 10.324,
+              "end": 10.539
+            },
+            {
+              "word": "a",
+              "start": 10.539,
+              "end": 10.611
+            },
+            {
+              "word": "bucket",
+              "start": 10.611,
+              "end": 11.042
+            },
+            {
+              "word": "are",
+              "start": 11.042,
+              "end": 11.258
+            },
+            {
+              "word": "at",
+              "start": 11.258,
+              "end": 11.401
+            },
+            {
+              "word": "war.",
+              "start": 11.401,
+              "end": 11.688
+            },
+            {
+              "word": "One",
+              "start": 11.688,
+              "end": 11.904
+            },
+            {
+              "word": "decides.",
+              "start": 11.904,
+              "end": 12.479
+            },
+            {
+              "word": "One",
+              "start": 12.479,
+              "end": 12.694
+            },
+            {
+              "word": "remembers.",
+              "start": 12.694,
+              "end": 13.412
+            },
+            {
+              "word": "So",
+              "start": 13.412,
+              "end": 13.556
+            },
+            {
+              "word": "who",
+              "start": 13.556,
+              "end": 13.771
+            },
+            {
+              "word": "really",
+              "start": 13.771,
+              "end": 14.202
+            },
+            {
+              "word": "runs",
+              "start": 14.202,
+              "end": 14.49
+            },
+            {
+              "word": "your",
+              "start": 14.49,
+              "end": 14.777
+            },
+            {
+              "word": "memory?",
+              "start": 14.777,
+              "end": 15.28
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "shot": 4,
+      "start": 16.322,
+      "end": 20.822,
+      "duration": 4.5,
+      "lines": [
+        {
+          "speaker": "Narrator",
+          "text": "Stay to the end. The answer surprises both of them.",
+          "start": 16.572,
+          "end": 19.212,
+          "words": [
+            {
+              "word": "Stay",
+              "start": 16.572,
+              "end": 16.823
+            },
+            {
+              "word": "to",
+              "start": 16.823,
+              "end": 16.949
+            },
+            {
+              "word": "the",
+              "start": 16.949,
+              "end": 17.138
+            },
+            {
+              "word": "end.",
+              "start": 17.138,
+              "end": 17.389
+            },
+            {
+              "word": "The",
+              "start": 17.389,
+              "end": 17.578
+            },
+            {
+              "word": "answer",
+              "start": 17.578,
+              "end": 17.955
+            },
+            {
+              "word": "surprises",
+              "start": 17.955,
+              "end": 18.52
+            },
+            {
+              "word": "both",
+              "start": 18.52,
+              "end": 18.772
+            },
+            {
+              "word": "of",
+              "start": 18.772,
+              "end": 18.897
+            },
+            {
+              "word": "them.",
+              "start": 18.897,
+              "end": 19.212
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "shot": 5,
+      "start": 20.822,
+      "end": 23.322,
+      "duration": 2.5,
+      "lines": []
+    },
+    {
+      "shot": 6,
+      "start": 23.322,
+      "end": 28.822,
+      "duration": 5.5,
+      "lines": [
+        {
+          "speaker": "Narrator",
+          "text": "Welcome to Chip City, where every part has a job. Let's meet the first fighter.",
+          "start": 23.572,
+          "end": 27.849,
+          "words": [
+            {
+              "word": "Welcome",
+              "start": 23.572,
+              "end": 24.033
+            },
+            {
+              "word": "to",
+              "start": 24.033,
+              "end": 24.164
+            },
+            {
+              "word": "Chip",
+              "start": 24.164,
+              "end": 24.427
+            },
+            {
+              "word": "City,",
+              "start": 24.427,
+              "end": 24.756
+            },
+            {
+              "word": "where",
+              "start": 24.756,
+              "end": 25.085
+            },
+            {
+              "word": "every",
+              "start": 25.085,
+              "end": 25.414
+            },
+            {
+              "word": "part",
+              "start": 25.414,
+              "end": 25.678
+            },
+            {
+              "word": "has",
+              "start": 25.678,
+              "end": 25.875
+            },
+            {
+              "word": "a",
+              "start": 25.875,
+              "end": 25.941
+            },
+            {
+              "word": "job.",
+              "start": 25.941,
+              "end": 26.204
+            },
+            {
+              "word": "Let's",
+              "start": 26.204,
+              "end": 26.533
+            },
+            {
+              "word": "meet",
+              "start": 26.533,
+              "end": 26.796
+            },
+            {
+              "word": "the",
+              "start": 26.796,
+              "end": 26.993
+            },
+            {
+              "word": "first",
+              "start": 26.993,
+              "end": 27.322
+            },
+            {
+              "word": "fighter.",
+              "start": 27.322,
+              "end": 27.849
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "shot": 7,
+      "start": 28.822,
+      "end": 37.324,
+      "duration": 8.502,
+      "lines": [
+        {
+          "speaker": "Narrator",
+          "text": "T1 is a transistor, a MOSFET. He has three pins: gate, source and drain. Think of him as a switch with strong opinions.",
+          "start": 29.022,
+          "end": 36.974,
+          "words": [
+            {
+              "word": "T1",
+              "start": 29.022,
+              "end": 29.186
+            },
+            {
+              "word": "is",
+              "start": 29.186,
+              "end": 29.35
+            },
+            {
+              "word": "a",
+              "start": 29.35,
+              "end": 29.432
+            },
+            {
+              "word": "transistor,",
+              "start": 29.432,
+              "end": 30.334
+            },
+            {
+              "word": "a",
+              "start": 30.334,
+              "end": 30.416
+            },
+            {
+              "word": "MOSFET.",
+              "start": 30.416,
+              "end": 30.989
+            },
+            {
+              "word": "He",
+              "start": 30.989,
+              "end": 31.153
+            },
+            {
+              "word": "has",
+              "start": 31.153,
+              "end": 31.399
+            },
+            {
+              "word": "three",
+              "start": 31.399,
+              "end": 31.809
+            },
+            {
+              "word": "pins:",
+              "start": 31.809,
+              "end": 32.219
+            },
+            {
+              "word": "gate,",
+              "start": 32.219,
+              "end": 32.629
+            },
+            {
+              "word": "source",
+              "start": 32.629,
+              "end": 33.121
+            },
+            {
+              "word": "and",
+              "start": 33.121,
+              "end": 33.367
+            },
+            {
+              "word": "drain.",
+              "start": 33.367,
+              "end": 33.859
+            },
+            {
+              "word": "Think",
+              "start": 33.859,
+              "end": 34.268
+            },
+            {
+              "word": "of",
+              "start": 34.268,
+              "end": 34.432
+            },
+            {
+              "word": "him",
+              "start": 34.432,
+              "end": 34.678
+            },
+            {
+              "word": "as",
+              "start": 34.678,
+              "end": 34.842
+            },
+            {
+              "word": "a",
+              "start": 34.842,
+              "end": 34.924
+            },
+            {
+              "word": "switch",
+              "start": 34.924,
+              "end": 35.416
+            },
+            {
+              "word": "with",
+              "start": 35.416,
+              "end": 35.744
+            },
+            {
+              "word": "strong",
+              "start": 35.744,
+              "end": 36.236
+            },
+            {
+              "word": "opinions.",
+              "start": 36.236,
+              "end": 36.974
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "shot": 8,
+      "start": 37.324,
+      "end": 50.824,
+      "duration": 13.5,
+      "lines": [
+        {
+          "speaker": "Narrator",
+          "text": "A small voltage on the gate opens a channel between source and drain, and current flows. Remove it, and the door slams shut. The gate never touches the current. It just pushes with an electric field.",
+          "start": 37.524,
+          "end": 48.598,
+          "words": [
+            {
+              "word": "A",
+              "start": 37.524,
+              "end": 37.591
+            },
+            {
+              "word": "small",
+              "start": 37.591,
+              "end": 37.929
+            },
+            {
+              "word": "voltage",
+              "start": 37.929,
+              "end": 38.402
+            },
+            {
+              "word": "on",
+              "start": 38.402,
+              "end": 38.537
+            },
+            {
+              "word": "the",
+              "start": 38.537,
+              "end": 38.739
+            },
+            {
+              "word": "gate",
+              "start": 38.739,
+              "end": 39.009
+            },
+            {
+              "word": "opens",
+              "start": 39.009,
+              "end": 39.347
+            },
+            {
+              "word": "a",
+              "start": 39.347,
+              "end": 39.414
+            },
+            {
+              "word": "channel",
+              "start": 39.414,
+              "end": 39.887
+            },
+            {
+              "word": "between",
+              "start": 39.887,
+              "end": 40.36
+            },
+            {
+              "word": "source",
+              "start": 40.36,
+              "end": 40.765
+            },
+            {
+              "word": "and",
+              "start": 40.765,
+              "end": 40.968
+            },
+            {
+              "word": "drain,",
+              "start": 40.968,
+              "end": 41.373
+            },
+            {
+              "word": "and",
+              "start": 41.373,
+              "end": 41.575
+            },
+            {
+              "word": "current",
+              "start": 41.575,
+              "end": 42.048
+            },
+            {
+              "word": "flows.",
+              "start": 42.048,
+              "end": 42.453
+            },
+            {
+              "word": "Remove",
+              "start": 42.453,
+              "end": 42.858
+            },
+            {
+              "word": "it,",
+              "start": 42.858,
+              "end": 43.061
+            },
+            {
+              "word": "and",
+              "start": 43.061,
+              "end": 43.264
+            },
+            {
+              "word": "the",
+              "start": 43.264,
+              "end": 43.466
+            },
+            {
+              "word": "door",
+              "start": 43.466,
+              "end": 43.736
+            },
+            {
+              "word": "slams",
+              "start": 43.736,
+              "end": 44.074
+            },
+            {
+              "word": "shut.",
+              "start": 44.074,
+              "end": 44.411
+            },
+            {
+              "word": "The",
+              "start": 44.411,
+              "end": 44.614
+            },
+            {
+              "word": "gate",
+              "start": 44.614,
+              "end": 44.884
+            },
+            {
+              "word": "never",
+              "start": 44.884,
+              "end": 45.222
+            },
+            {
+              "word": "touches",
+              "start": 45.222,
+              "end": 45.694
+            },
+            {
+              "word": "the",
+              "start": 45.694,
+              "end": 45.897
+            },
+            {
+              "word": "current.",
+              "start": 45.897,
+              "end": 46.437
+            },
+            {
+              "word": "It",
+              "start": 46.437,
+              "end": 46.572
+            },
+            {
+              "word": "just",
+              "start": 46.572,
+              "end": 46.842
+            },
+            {
+              "word": "pushes",
+              "start": 46.842,
+              "end": 47.248
+            },
+            {
+              "word": "with",
+              "start": 47.248,
+              "end": 47.518
+            },
+            {
+              "word": "an",
+              "start": 47.518,
+              "end": 47.653
+            },
+            {
+              "word": "electric",
+              "start": 47.653,
+              "end": 48.193
+            },
+            {
+              "word": "field.",
+              "start": 48.193,
+              "end": 48.598
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "shot": 9,
+      "start": 50.824,
+      "end": 58.465,
+      "duration": 7.641,
+      "lines": [
+        {
+          "speaker": "C1",
+          "text": "I'm C1. I hold things.",
+          "start": 51.024,
+          "end": 53.763,
+          "words": [
+            {
+              "word": "I'm",
+              "start": 51.024,
+              "end": 51.48
+            },
+            {
+              "word": "C1.",
+              "start": 51.48,
+              "end": 51.937
+            },
+            {
+              "word": "I",
+              "start": 51.937,
+              "end": 52.089
+            },
+            {
+              "word": "hold",
+              "start": 52.089,
+              "end": 52.698
+            },
+            {
+              "word": "things.",
+              "start": 52.698,
+              "end": 53.763
+            }
+          ]
+        },
+        {
+          "speaker": "Narrator",
+          "text": "Meet C1, a capacitor. Two metal plates with a tiny gap between them.",
+          "start": 54.013,
+          "end": 58.115,
+          "words": [
+            {
+              "word": "Meet",
+              "start": 54.013,
+              "end": 54.306
+            },
+            {
+              "word": "C1,",
+              "start": 54.306,
+              "end": 54.526
+            },
+            {
+              "word": "a",
+              "start": 54.526,
+              "end": 54.599
+            },
+            {
+              "word": "capacitor.",
+              "start": 54.599,
+              "end": 55.331
+            },
+            {
+              "word": "Two",
+              "start": 55.331,
+              "end": 55.551
+            },
+            {
+              "word": "metal",
+              "start": 55.551,
+              "end": 55.917
+            },
+            {
+              "word": "plates",
+              "start": 55.917,
+              "end": 56.357
+            },
+            {
+              "word": "with",
+              "start": 56.357,
+              "end": 56.65
+            },
+            {
+              "word": "a",
+              "start": 56.65,
+              "end": 56.723
+            },
+            {
+              "word": "tiny",
+              "start": 56.723,
+              "end": 57.016
+            },
+            {
+              "word": "gap",
+              "start": 57.016,
+              "end": 57.236
+            },
+            {
+              "word": "between",
+              "start": 57.236,
+              "end": 57.749
+            },
+            {
+              "word": "them.",
+              "start": 57.749,
+              "end": 58.115
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "shot": 10,
+      "start": 58.465,
+      "end": 68.465,
+      "duration": 10.0,
+      "lines": [
+        {
+          "speaker": "Narrator",
+          "text": "Feed her electricity and charge builds up on her plates, storing energy in the field between them. Cut the supply, and she holds on. A bucket for electricity.",
+          "start": 58.665,
+          "end": 67.825,
+          "words": [
+            {
+              "word": "Feed",
+              "start": 58.665,
+              "end": 58.945
+            },
+            {
+              "word": "her",
+              "start": 58.945,
+              "end": 59.154
+            },
+            {
+              "word": "electricity",
+              "start": 59.154,
+              "end": 59.924
+            },
+            {
+              "word": "and",
+              "start": 59.924,
+              "end": 60.133
+            },
+            {
+              "word": "charge",
+              "start": 60.133,
+              "end": 60.553
+            },
+            {
+              "word": "builds",
+              "start": 60.553,
+              "end": 60.973
+            },
+            {
+              "word": "up",
+              "start": 60.973,
+              "end": 61.112
+            },
+            {
+              "word": "on",
+              "start": 61.112,
+              "end": 61.252
+            },
+            {
+              "word": "her",
+              "start": 61.252,
+              "end": 61.462
+            },
+            {
+              "word": "plates,",
+              "start": 61.462,
+              "end": 61.952
+            },
+            {
+              "word": "storing",
+              "start": 61.952,
+              "end": 62.441
+            },
+            {
+              "word": "energy",
+              "start": 62.441,
+              "end": 62.861
+            },
+            {
+              "word": "in",
+              "start": 62.861,
+              "end": 63.0
+            },
+            {
+              "word": "the",
+              "start": 63.0,
+              "end": 63.21
+            },
+            {
+              "word": "field",
+              "start": 63.21,
+              "end": 63.56
+            },
+            {
+              "word": "between",
+              "start": 63.56,
+              "end": 64.049
+            },
+            {
+              "word": "them.",
+              "start": 64.049,
+              "end": 64.399
+            },
+            {
+              "word": "Cut",
+              "start": 64.399,
+              "end": 64.609
+            },
+            {
+              "word": "the",
+              "start": 64.609,
+              "end": 64.819
+            },
+            {
+              "word": "supply,",
+              "start": 64.819,
+              "end": 65.308
+            },
+            {
+              "word": "and",
+              "start": 65.308,
+              "end": 65.518
+            },
+            {
+              "word": "she",
+              "start": 65.518,
+              "end": 65.728
+            },
+            {
+              "word": "holds",
+              "start": 65.728,
+              "end": 66.077
+            },
+            {
+              "word": "on.",
+              "start": 66.077,
+              "end": 66.287
+            },
+            {
+              "word": "A",
+              "start": 66.287,
+              "end": 66.357
+            },
+            {
+              "word": "bucket",
+              "start": 66.357,
+              "end": 66.776
+            },
+            {
+              "word": "for",
+              "start": 66.776,
+              "end": 66.986
+            },
+            {
+              "word": "electricity.",
+              "start": 66.986,
+              "end": 67.825
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "shot": 11,
+      "start": 68.465,
+      "end": 71.665,
+      "duration": 3.2,
+      "lines": [
+        {
+          "speaker": "Narrator",
+          "text": "Round one: speed.",
+          "start": 68.865,
+          "end": 69.977,
+          "words": [
+            {
+              "word": "Round",
+              "start": 68.865,
+              "end": 69.236
+            },
+            {
+              "word": "one:",
+              "start": 69.236,
+              "end": 69.532
+            },
+            {
+              "word": "speed.",
+              "start": 69.532,
+              "end": 69.977
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "shot": 12,
+      "start": 71.665,
+      "end": 85.165,
+      "duration": 13.5,
+      "lines": [
+        {
+          "speaker": "Narrator",
+          "text": "T1 can flip on and off billions of times every second. C1? Filling a bucket takes time: fast at first, then slower and slower as she tops off.",
+          "start": 71.865,
+          "end": 81.403,
+          "words": [
+            {
+              "word": "T1",
+              "start": 71.865,
+              "end": 72.031
+            },
+            {
+              "word": "can",
+              "start": 72.031,
+              "end": 72.28
+            },
+            {
+              "word": "flip",
+              "start": 72.28,
+              "end": 72.611
+            },
+            {
+              "word": "on",
+              "start": 72.611,
+              "end": 72.777
+            },
+            {
+              "word": "and",
+              "start": 72.777,
+              "end": 73.026
+            },
+            {
+              "word": "off",
+              "start": 73.026,
+              "end": 73.275
+            },
+            {
+              "word": "billions",
+              "start": 73.275,
+              "end": 73.939
+            },
+            {
+              "word": "of",
+              "start": 73.939,
+              "end": 74.104
+            },
+            {
+              "word": "times",
+              "start": 74.104,
+              "end": 74.519
+            },
+            {
+              "word": "every",
+              "start": 74.519,
+              "end": 74.934
+            },
+            {
+              "word": "second.",
+              "start": 74.934,
+              "end": 75.514
+            },
+            {
+              "word": "C1?",
+              "start": 75.514,
+              "end": 75.763
+            },
+            {
+              "word": "Filling",
+              "start": 75.763,
+              "end": 76.344
+            },
+            {
+              "word": "a",
+              "start": 76.344,
+              "end": 76.427
+            },
+            {
+              "word": "bucket",
+              "start": 76.427,
+              "end": 76.924
+            },
+            {
+              "word": "takes",
+              "start": 76.924,
+              "end": 77.339
+            },
+            {
+              "word": "time:",
+              "start": 77.339,
+              "end": 77.754
+            },
+            {
+              "word": "fast",
+              "start": 77.754,
+              "end": 78.086
+            },
+            {
+              "word": "at",
+              "start": 78.086,
+              "end": 78.251
+            },
+            {
+              "word": "first,",
+              "start": 78.251,
+              "end": 78.749
+            },
+            {
+              "word": "then",
+              "start": 78.749,
+              "end": 79.081
+            },
+            {
+              "word": "slower",
+              "start": 79.081,
+              "end": 79.579
+            },
+            {
+              "word": "and",
+              "start": 79.579,
+              "end": 79.827
+            },
+            {
+              "word": "slower",
+              "start": 79.827,
+              "end": 80.325
+            },
+            {
+              "word": "as",
+              "start": 80.325,
+              "end": 80.491
+            },
+            {
+              "word": "she",
+              "start": 80.491,
+              "end": 80.74
+            },
+            {
+              "word": "tops",
+              "start": 80.74,
+              "end": 81.071
+            },
+            {
+              "word": "off.",
+              "start": 81.071,
+              "end": 81.403
+            }
+          ]
+        },
+        {
+          "speaker": "T1",
+          "text": "Too easy.",
+          "start": 81.603,
+          "end": 82.255,
+          "words": [
+            {
+              "word": "Too",
+              "start": 81.603,
+              "end": 81.848
+            },
+            {
+              "word": "easy.",
+              "start": 81.848,
+              "end": 82.255
+            }
+          ]
+        },
+        {
+          "speaker": "C1",
+          "text": "Almost... there...",
+          "start": 82.455,
+          "end": 83.585,
+          "words": [
+            {
+              "word": "Almost...",
+              "start": 82.455,
+              "end": 83.054
+            },
+            {
+              "word": "there...",
+              "start": 83.054,
+              "end": 83.585
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "shot": 13,
+      "start": 85.165,
+      "end": 88.165,
+      "duration": 3.0,
+      "lines": [
+        {
+          "speaker": "Narrator",
+          "text": "Round two: memory.",
+          "start": 85.565,
+          "end": 86.743,
+          "words": [
+            {
+              "word": "Round",
+              "start": 85.565,
+              "end": 85.933
+            },
+            {
+              "word": "two:",
+              "start": 85.933,
+              "end": 86.228
+            },
+            {
+              "word": "memory.",
+              "start": 86.228,
+              "end": 86.743
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "shot": 14,
+      "start": 88.165,
+      "end": 101.665,
+      "duration": 13.5,
+      "lines": [
+        {
+          "speaker": "Narrator",
+          "text": "Hand T1 a bit of data and close his gate, and it's gone. One switch on its own can't keep anything. Hand it to C1 and she holds on: charged means one, empty means zero.",
+          "start": 88.365,
+          "end": 98.549,
+          "words": [
+            {
+              "word": "Hand",
+              "start": 88.365,
+              "end": 88.669
+            },
+            {
+              "word": "T1",
+              "start": 88.669,
+              "end": 88.821
+            },
+            {
+              "word": "a",
+              "start": 88.821,
+              "end": 88.897
+            },
+            {
+              "word": "bit",
+              "start": 88.897,
+              "end": 89.125
+            },
+            {
+              "word": "of",
+              "start": 89.125,
+              "end": 89.277
+            },
+            {
+              "word": "data",
+              "start": 89.277,
+              "end": 89.581
+            },
+            {
+              "word": "and",
+              "start": 89.581,
+              "end": 89.809
+            },
+            {
+              "word": "close",
+              "start": 89.809,
+              "end": 90.189
+            },
+            {
+              "word": "his",
+              "start": 90.189,
+              "end": 90.417
+            },
+            {
+              "word": "gate,",
+              "start": 90.417,
+              "end": 90.797
+            },
+            {
+              "word": "and",
+              "start": 90.797,
+              "end": 91.025
+            },
+            {
+              "word": "it's",
+              "start": 91.025,
+              "end": 91.329
+            },
+            {
+              "word": "gone.",
+              "start": 91.329,
+              "end": 91.709
+            },
+            {
+              "word": "One",
+              "start": 91.709,
+              "end": 91.937
+            },
+            {
+              "word": "switch",
+              "start": 91.937,
+              "end": 92.393
+            },
+            {
+              "word": "on",
+              "start": 92.393,
+              "end": 92.545
+            },
+            {
+              "word": "its",
+              "start": 92.545,
+              "end": 92.773
+            },
+            {
+              "word": "own",
+              "start": 92.773,
+              "end": 93.001
+            },
+            {
+              "word": "can't",
+              "start": 93.001,
+              "end": 93.381
+            },
+            {
+              "word": "keep",
+              "start": 93.381,
+              "end": 93.685
+            },
+            {
+              "word": "anything.",
+              "start": 93.685,
+              "end": 94.369
+            },
+            {
+              "word": "Hand",
+              "start": 94.369,
+              "end": 94.673
+            },
+            {
+              "word": "it",
+              "start": 94.673,
+              "end": 94.825
+            },
+            {
+              "word": "to",
+              "start": 94.825,
+              "end": 94.977
+            },
+            {
+              "word": "C1",
+              "start": 94.977,
+              "end": 95.129
+            },
+            {
+              "word": "and",
+              "start": 95.129,
+              "end": 95.357
+            },
+            {
+              "word": "she",
+              "start": 95.357,
+              "end": 95.585
+            },
+            {
+              "word": "holds",
+              "start": 95.585,
+              "end": 95.965
+            },
+            {
+              "word": "on:",
+              "start": 95.965,
+              "end": 96.193
+            },
+            {
+              "word": "charged",
+              "start": 96.193,
+              "end": 96.725
+            },
+            {
+              "word": "means",
+              "start": 96.725,
+              "end": 97.105
+            },
+            {
+              "word": "one,",
+              "start": 97.105,
+              "end": 97.409
+            },
+            {
+              "word": "empty",
+              "start": 97.409,
+              "end": 97.789
+            },
+            {
+              "word": "means",
+              "start": 97.789,
+              "end": 98.169
+            },
+            {
+              "word": "zero.",
+              "start": 98.169,
+              "end": 98.549
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "shot": 15,
+      "start": 101.665,
+      "end": 104.665,
+      "duration": 3.0,
+      "lines": [
+        {
+          "speaker": "Narrator",
+          "text": "Round three: hold on.",
+          "start": 102.065,
+          "end": 103.529,
+          "words": [
+            {
+              "word": "Round",
+              "start": 102.065,
+              "end": 102.472
+            },
+            {
+              "word": "three:",
+              "start": 102.472,
+              "end": 102.96
+            },
+            {
+              "word": "hold",
+              "start": 102.96,
+              "end": 103.285
+            },
+            {
+              "word": "on.",
+              "start": 103.285,
+              "end": 103.529
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "shot": 16,
+      "start": 104.665,
+      "end": 119.165,
+      "duration": 14.5,
+      "lines": [
+        {
+          "speaker": "Narrator",
+          "text": "How long can they hold on? Here is C1's secret: she leaks. Her charge slips away, and some of it escapes through T1's own tiny leaks. Within milliseconds, a one starts to look like a zero.",
+          "start": 104.865,
+          "end": 116.744,
+          "words": [
+            {
+              "word": "How",
+              "start": 104.865,
+              "end": 105.098
+            },
+            {
+              "word": "long",
+              "start": 105.098,
+              "end": 105.408
+            },
+            {
+              "word": "can",
+              "start": 105.408,
+              "end": 105.641
+            },
+            {
+              "word": "they",
+              "start": 105.641,
+              "end": 105.952
+            },
+            {
+              "word": "hold",
+              "start": 105.952,
+              "end": 106.262
+            },
+            {
+              "word": "on?",
+              "start": 106.262,
+              "end": 106.495
+            },
+            {
+              "word": "Here",
+              "start": 106.495,
+              "end": 106.806
+            },
+            {
+              "word": "is",
+              "start": 106.806,
+              "end": 106.961
+            },
+            {
+              "word": "C1's",
+              "start": 106.961,
+              "end": 107.272
+            },
+            {
+              "word": "secret:",
+              "start": 107.272,
+              "end": 107.815
+            },
+            {
+              "word": "she",
+              "start": 107.815,
+              "end": 108.048
+            },
+            {
+              "word": "leaks.",
+              "start": 108.048,
+              "end": 108.514
+            },
+            {
+              "word": "Her",
+              "start": 108.514,
+              "end": 108.747
+            },
+            {
+              "word": "charge",
+              "start": 108.747,
+              "end": 109.213
+            },
+            {
+              "word": "slips",
+              "start": 109.213,
+              "end": 109.601
+            },
+            {
+              "word": "away,",
+              "start": 109.601,
+              "end": 109.989
+            },
+            {
+              "word": "and",
+              "start": 109.989,
+              "end": 110.222
+            },
+            {
+              "word": "some",
+              "start": 110.222,
+              "end": 110.533
+            },
+            {
+              "word": "of",
+              "start": 110.533,
+              "end": 110.688
+            },
+            {
+              "word": "it",
+              "start": 110.688,
+              "end": 110.843
+            },
+            {
+              "word": "escapes",
+              "start": 110.843,
+              "end": 111.387
+            },
+            {
+              "word": "through",
+              "start": 111.387,
+              "end": 111.93
+            },
+            {
+              "word": "T1's",
+              "start": 111.93,
+              "end": 112.241
+            },
+            {
+              "word": "own",
+              "start": 112.241,
+              "end": 112.474
+            },
+            {
+              "word": "tiny",
+              "start": 112.474,
+              "end": 112.784
+            },
+            {
+              "word": "leaks.",
+              "start": 112.784,
+              "end": 113.25
+            },
+            {
+              "word": "Within",
+              "start": 113.25,
+              "end": 113.716
+            },
+            {
+              "word": "milliseconds,",
+              "start": 113.716,
+              "end": 114.725
+            },
+            {
+              "word": "a",
+              "start": 114.725,
+              "end": 114.803
+            },
+            {
+              "word": "one",
+              "start": 114.803,
+              "end": 115.036
+            },
+            {
+              "word": "starts",
+              "start": 115.036,
+              "end": 115.501
+            },
+            {
+              "word": "to",
+              "start": 115.501,
+              "end": 115.657
+            },
+            {
+              "word": "look",
+              "start": 115.657,
+              "end": 115.967
+            },
+            {
+              "word": "like",
+              "start": 115.967,
+              "end": 116.278
+            },
+            {
+              "word": "a",
+              "start": 116.278,
+              "end": 116.355
+            },
+            {
+              "word": "zero.",
+              "start": 116.355,
+              "end": 116.744
+            }
+          ]
+        },
+        {
+          "speaker": "T1",
+          "text": "That's not me.",
+          "start": 116.944,
+          "end": 117.8,
+          "words": [
+            {
+              "word": "That's",
+              "start": 116.944,
+              "end": 117.372
+            },
+            {
+              "word": "not",
+              "start": 117.372,
+              "end": 117.586
+            },
+            {
+              "word": "me.",
+              "start": 117.586,
+              "end": 117.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "shot": 17,
+      "start": 119.165,
+      "end": 126.165,
+      "duration": 7.0,
+      "lines": [
+        {
+          "speaker": "Narrator",
+          "text": "So they fight, and while they fight, the data fades. That one is turning into a zero.",
+          "start": 119.365,
+          "end": 124.421,
+          "words": [
+            {
+              "word": "So",
+              "start": 119.365,
+              "end": 119.512
+            },
+            {
+              "word": "they",
+              "start": 119.512,
+              "end": 119.805
+            },
+            {
+              "word": "fight,",
+              "start": 119.805,
+              "end": 120.244
+            },
+            {
+              "word": "and",
+              "start": 120.244,
+              "end": 120.464
+            },
+            {
+              "word": "while",
+              "start": 120.464,
+              "end": 120.83
+            },
+            {
+              "word": "they",
+              "start": 120.83,
+              "end": 121.123
+            },
+            {
+              "word": "fight,",
+              "start": 121.123,
+              "end": 121.563
+            },
+            {
+              "word": "the",
+              "start": 121.563,
+              "end": 121.783
+            },
+            {
+              "word": "data",
+              "start": 121.783,
+              "end": 122.076
+            },
+            {
+              "word": "fades.",
+              "start": 122.076,
+              "end": 122.516
+            },
+            {
+              "word": "That",
+              "start": 122.516,
+              "end": 122.809
+            },
+            {
+              "word": "one",
+              "start": 122.809,
+              "end": 123.028
+            },
+            {
+              "word": "is",
+              "start": 123.028,
+              "end": 123.175
+            },
+            {
+              "word": "turning",
+              "start": 123.175,
+              "end": 123.688
+            },
+            {
+              "word": "into",
+              "start": 123.688,
+              "end": 123.981
+            },
+            {
+              "word": "a",
+              "start": 123.981,
+              "end": 124.054
+            },
+            {
+              "word": "zero.",
+              "start": 124.054,
+              "end": 124.421
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "shot": 18,
+      "start": 126.165,
+      "end": 132.365,
+      "duration": 6.2,
+      "lines": [
+        {
+          "speaker": "T1",
+          "text": "I could guard the door.",
+          "start": 126.965,
+          "end": 128.053,
+          "words": [
+            {
+              "word": "I",
+              "start": 126.965,
+              "end": 127.022
+            },
+            {
+              "word": "could",
+              "start": 127.022,
+              "end": 127.309
+            },
+            {
+              "word": "guard",
+              "start": 127.309,
+              "end": 127.595
+            },
+            {
+              "word": "the",
+              "start": 127.595,
+              "end": 127.767
+            },
+            {
+              "word": "door.",
+              "start": 127.767,
+              "end": 128.053
+            }
+          ]
+        },
+        {
+          "speaker": "C1",
+          "text": "And I could hold the data.",
+          "start": 128.303,
+          "end": 129.588,
+          "words": [
+            {
+              "word": "And",
+              "start": 128.303,
+              "end": 128.487
+            },
+            {
+              "word": "I",
+              "start": 128.487,
+              "end": 128.548
+            },
+            {
+              "word": "could",
+              "start": 128.548,
+              "end": 128.854
+            },
+            {
+              "word": "hold",
+              "start": 128.854,
+              "end": 129.099
+            },
+            {
+              "word": "the",
+              "start": 129.099,
+              "end": 129.282
+            },
+            {
+              "word": "data.",
+              "start": 129.282,
+              "end": 129.588
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "shot": 19,
+      "start": 132.365,
+      "end": 147.865,
+      "duration": 15.5,
+      "lines": [
+        {
+          "speaker": "Narrator",
+          "text": "So they build the smallest memory in the world: one transistor plus one capacitor. T1 is the door. C1 is the bucket. Open the door and data flows in or out. Close it, and she holds on. Together, they store exactly one bit.",
+          "start": 132.565,
+          "end": 147.091,
+          "words": [
+            {
+              "word": "So",
+              "start": 132.565,
+              "end": 132.726
+            },
+            {
+              "word": "they",
+              "start": 132.726,
+              "end": 133.049
+            },
+            {
+              "word": "build",
+              "start": 133.049,
+              "end": 133.453
+            },
+            {
+              "word": "the",
+              "start": 133.453,
+              "end": 133.695
+            },
+            {
+              "word": "smallest",
+              "start": 133.695,
+              "end": 134.34
+            },
+            {
+              "word": "memory",
+              "start": 134.34,
+              "end": 134.825
+            },
+            {
+              "word": "in",
+              "start": 134.825,
+              "end": 134.986
+            },
+            {
+              "word": "the",
+              "start": 134.986,
+              "end": 135.228
+            },
+            {
+              "word": "world:",
+              "start": 135.228,
+              "end": 135.712
+            },
+            {
+              "word": "one",
+              "start": 135.712,
+              "end": 135.954
+            },
+            {
+              "word": "transistor",
+              "start": 135.954,
+              "end": 136.761
+            },
+            {
+              "word": "plus",
+              "start": 136.761,
+              "end": 137.084
+            },
+            {
+              "word": "one",
+              "start": 137.084,
+              "end": 137.326
+            },
+            {
+              "word": "capacitor.",
+              "start": 137.326,
+              "end": 138.133
+            },
+            {
+              "word": "T1",
+              "start": 138.133,
+              "end": 138.295
+            },
+            {
+              "word": "is",
+              "start": 138.295,
+              "end": 138.456
+            },
+            {
+              "word": "the",
+              "start": 138.456,
+              "end": 138.698
+            },
+            {
+              "word": "door.",
+              "start": 138.698,
+              "end": 139.102
+            },
+            {
+              "word": "C1",
+              "start": 139.102,
+              "end": 139.263
+            },
+            {
+              "word": "is",
+              "start": 139.263,
+              "end": 139.424
+            },
+            {
+              "word": "the",
+              "start": 139.424,
+              "end": 139.666
+            },
+            {
+              "word": "bucket.",
+              "start": 139.666,
+              "end": 140.231
+            },
+            {
+              "word": "Open",
+              "start": 140.231,
+              "end": 140.554
+            },
+            {
+              "word": "the",
+              "start": 140.554,
+              "end": 140.796
+            },
+            {
+              "word": "door",
+              "start": 140.796,
+              "end": 141.119
+            },
+            {
+              "word": "and",
+              "start": 141.119,
+              "end": 141.361
+            },
+            {
+              "word": "data",
+              "start": 141.361,
+              "end": 141.684
+            },
+            {
+              "word": "flows",
+              "start": 141.684,
+              "end": 142.087
+            },
+            {
+              "word": "in",
+              "start": 142.087,
+              "end": 142.249
+            },
+            {
+              "word": "or",
+              "start": 142.249,
+              "end": 142.41
+            },
+            {
+              "word": "out.",
+              "start": 142.41,
+              "end": 142.733
+            },
+            {
+              "word": "Close",
+              "start": 142.733,
+              "end": 143.137
+            },
+            {
+              "word": "it,",
+              "start": 143.137,
+              "end": 143.379
+            },
+            {
+              "word": "and",
+              "start": 143.379,
+              "end": 143.621
+            },
+            {
+              "word": "she",
+              "start": 143.621,
+              "end": 143.863
+            },
+            {
+              "word": "holds",
+              "start": 143.863,
+              "end": 144.266
+            },
+            {
+              "word": "on.",
+              "start": 144.266,
+              "end": 144.508
+            },
+            {
+              "word": "Together,",
+              "start": 144.508,
+              "end": 145.235
+            },
+            {
+              "word": "they",
+              "start": 145.235,
+              "end": 145.558
+            },
+            {
+              "word": "store",
+              "start": 145.558,
+              "end": 145.961
+            },
+            {
+              "word": "exactly",
+              "start": 145.961,
+              "end": 146.526
+            },
+            {
+              "word": "one",
+              "start": 146.526,
+              "end": 146.768
+            },
+            {
+              "word": "bit.",
+              "start": 146.768,
+              "end": 147.091
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "shot": 20,
+      "start": 147.865,
+      "end": 156.665,
+      "duration": 8.8,
+      "lines": [
+        {
+          "speaker": "Narrator",
+          "text": "Full means one. Empty means zero. To read a bit, T1 opens his gate and checks how full the bucket is.",
+          "start": 148.065,
+          "end": 154.605,
+          "words": [
+            {
+              "word": "Full",
+              "start": 148.065,
+              "end": 148.388
+            },
+            {
+              "word": "means",
+              "start": 148.388,
+              "end": 148.792
+            },
+            {
+              "word": "one.",
+              "start": 148.792,
+              "end": 149.115
+            },
+            {
+              "word": "Empty",
+              "start": 149.115,
+              "end": 149.518
+            },
+            {
+              "word": "means",
+              "start": 149.518,
+              "end": 149.922
+            },
+            {
+              "word": "zero.",
+              "start": 149.922,
+              "end": 150.326
+            },
+            {
+              "word": "To",
+              "start": 150.326,
+              "end": 150.487
+            },
+            {
+              "word": "read",
+              "start": 150.487,
+              "end": 150.81
+            },
+            {
+              "word": "a",
+              "start": 150.81,
+              "end": 150.891
+            },
+            {
+              "word": "bit,",
+              "start": 150.891,
+              "end": 151.214
+            },
+            {
+              "word": "T1",
+              "start": 151.214,
+              "end": 151.375
+            },
+            {
+              "word": "opens",
+              "start": 151.375,
+              "end": 151.779
+            },
+            {
+              "word": "his",
+              "start": 151.779,
+              "end": 152.021
+            },
+            {
+              "word": "gate",
+              "start": 152.021,
+              "end": 152.344
+            },
+            {
+              "word": "and",
+              "start": 152.344,
+              "end": 152.586
+            },
+            {
+              "word": "checks",
+              "start": 152.586,
+              "end": 153.071
+            },
+            {
+              "word": "how",
+              "start": 153.071,
+              "end": 153.313
+            },
+            {
+              "word": "full",
+              "start": 153.313,
+              "end": 153.636
+            },
+            {
+              "word": "the",
+              "start": 153.636,
+              "end": 153.878
+            },
+            {
+              "word": "bucket",
+              "start": 153.878,
+              "end": 154.362
+            },
+            {
+              "word": "is.",
+              "start": 154.362,
+              "end": 154.605
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "shot": 21,
+      "start": 156.665,
+      "end": 170.165,
+      "duration": 13.5,
+      "lines": [
+        {
+          "speaker": "Narrator",
+          "text": "But C1 still leaks, so typically every 64 milliseconds, T1 sprints through. He opens his gate, reads her charge and tops her up. That refresh is why it's called dynamic memory, or DRAM.",
+          "start": 156.865,
+          "end": 168.924,
+          "words": [
+            {
+              "word": "But",
+              "start": 156.865,
+              "end": 157.101
+            },
+            {
+              "word": "C1",
+              "start": 157.101,
+              "end": 157.259
+            },
+            {
+              "word": "still",
+              "start": 157.259,
+              "end": 157.653
+            },
+            {
+              "word": "leaks,",
+              "start": 157.653,
+              "end": 158.126
+            },
+            {
+              "word": "so",
+              "start": 158.126,
+              "end": 158.284
+            },
+            {
+              "word": "typically",
+              "start": 158.284,
+              "end": 158.993
+            },
+            {
+              "word": "every",
+              "start": 158.993,
+              "end": 159.387
+            },
+            {
+              "word": "64",
+              "start": 159.387,
+              "end": 159.545
+            },
+            {
+              "word": "milliseconds,",
+              "start": 159.545,
+              "end": 160.569
+            },
+            {
+              "word": "T1",
+              "start": 160.569,
+              "end": 160.727
+            },
+            {
+              "word": "sprints",
+              "start": 160.727,
+              "end": 161.279
+            },
+            {
+              "word": "through.",
+              "start": 161.279,
+              "end": 161.909
+            },
+            {
+              "word": "He",
+              "start": 161.909,
+              "end": 162.067
+            },
+            {
+              "word": "opens",
+              "start": 162.067,
+              "end": 162.461
+            },
+            {
+              "word": "his",
+              "start": 162.461,
+              "end": 162.697
+            },
+            {
+              "word": "gate,",
+              "start": 162.697,
+              "end": 163.091
+            },
+            {
+              "word": "reads",
+              "start": 163.091,
+              "end": 163.485
+            },
+            {
+              "word": "her",
+              "start": 163.485,
+              "end": 163.722
+            },
+            {
+              "word": "charge",
+              "start": 163.722,
+              "end": 164.195
+            },
+            {
+              "word": "and",
+              "start": 164.195,
+              "end": 164.431
+            },
+            {
+              "word": "tops",
+              "start": 164.431,
+              "end": 164.746
+            },
+            {
+              "word": "her",
+              "start": 164.746,
+              "end": 164.983
+            },
+            {
+              "word": "up.",
+              "start": 164.983,
+              "end": 165.219
+            },
+            {
+              "word": "That",
+              "start": 165.219,
+              "end": 165.535
+            },
+            {
+              "word": "refresh",
+              "start": 165.535,
+              "end": 166.086
+            },
+            {
+              "word": "is",
+              "start": 166.086,
+              "end": 166.244
+            },
+            {
+              "word": "why",
+              "start": 166.244,
+              "end": 166.48
+            },
+            {
+              "word": "it's",
+              "start": 166.48,
+              "end": 166.796
+            },
+            {
+              "word": "called",
+              "start": 166.796,
+              "end": 167.269
+            },
+            {
+              "word": "dynamic",
+              "start": 167.269,
+              "end": 167.82
+            },
+            {
+              "word": "memory,",
+              "start": 167.82,
+              "end": 168.372
+            },
+            {
+              "word": "or",
+              "start": 168.372,
+              "end": 168.53
+            },
+            {
+              "word": "DRAM.",
+              "start": 168.53,
+              "end": 168.924
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "shot": 22,
+      "start": 170.165,
+      "end": 181.665,
+      "duration": 11.5,
+      "lines": [
+        {
+          "speaker": "Narrator",
+          "text": "Pull the plug, and the refresh stops. The charge drains in a fraction of a second, and the data is gone for good.",
+          "start": 170.365,
+          "end": 176.754,
+          "words": [
+            {
+              "word": "Pull",
+              "start": 170.365,
+              "end": 170.646
+            },
+            {
+              "word": "the",
+              "start": 170.646,
+              "end": 170.856
+            },
+            {
+              "word": "plug,",
+              "start": 170.856,
+              "end": 171.208
+            },
+            {
+              "word": "and",
+              "start": 171.208,
+              "end": 171.418
+            },
+            {
+              "word": "the",
+              "start": 171.418,
+              "end": 171.629
+            },
+            {
+              "word": "refresh",
+              "start": 171.629,
+              "end": 172.12
+            },
+            {
+              "word": "stops.",
+              "start": 172.12,
+              "end": 172.542
+            },
+            {
+              "word": "The",
+              "start": 172.542,
+              "end": 172.752
+            },
+            {
+              "word": "charge",
+              "start": 172.752,
+              "end": 173.174
+            },
+            {
+              "word": "drains",
+              "start": 173.174,
+              "end": 173.595
+            },
+            {
+              "word": "in",
+              "start": 173.595,
+              "end": 173.735
+            },
+            {
+              "word": "a",
+              "start": 173.735,
+              "end": 173.805
+            },
+            {
+              "word": "fraction",
+              "start": 173.805,
+              "end": 174.367
+            },
+            {
+              "word": "of",
+              "start": 174.367,
+              "end": 174.508
+            },
+            {
+              "word": "a",
+              "start": 174.508,
+              "end": 174.578
+            },
+            {
+              "word": "second,",
+              "start": 174.578,
+              "end": 175.069
+            },
+            {
+              "word": "and",
+              "start": 175.069,
+              "end": 175.28
+            },
+            {
+              "word": "the",
+              "start": 175.28,
+              "end": 175.491
+            },
+            {
+              "word": "data",
+              "start": 175.491,
+              "end": 175.771
+            },
+            {
+              "word": "is",
+              "start": 175.771,
+              "end": 175.912
+            },
+            {
+              "word": "gone",
+              "start": 175.912,
+              "end": 176.193
+            },
+            {
+              "word": "for",
+              "start": 176.193,
+              "end": 176.403
+            },
+            {
+              "word": "good.",
+              "start": 176.403,
+              "end": 176.754
+            }
+          ]
+        },
+        {
+          "speaker": "Narrator",
+          "text": "That is why RAM forgets everything when your computer turns off.",
+          "start": 177.754,
+          "end": 180.744,
+          "words": [
+            {
+              "word": "That",
+              "start": 177.754,
+              "end": 177.976
+            },
+            {
+              "word": "is",
+              "start": 177.976,
+              "end": 178.087
+            },
+            {
+              "word": "why",
+              "start": 178.087,
+              "end": 178.253
+            },
+            {
+              "word": "RAM",
+              "start": 178.253,
+              "end": 178.419
+            },
+            {
+              "word": "forgets",
+              "start": 178.419,
+              "end": 178.806
+            },
+            {
+              "word": "everything",
+              "start": 178.806,
+              "end": 179.36
+            },
+            {
+              "word": "when",
+              "start": 179.36,
+              "end": 179.582
+            },
+            {
+              "word": "your",
+              "start": 179.582,
+              "end": 179.803
+            },
+            {
+              "word": "computer",
+              "start": 179.803,
+              "end": 180.246
+            },
+            {
+              "word": "turns",
+              "start": 180.246,
+              "end": 180.523
+            },
+            {
+              "word": "off.",
+              "start": 180.523,
+              "end": 180.744
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "shot": 23,
+      "start": 181.665,
+      "end": 189.665,
+      "duration": 8.0,
+      "lines": [
+        {
+          "speaker": "Narrator",
+          "text": "An 8-gigabyte memory stick holds about sixty-four billion of these pairs. Every one is a tiny truce.",
+          "start": 181.865,
+          "end": 188.025,
+          "words": [
+            {
+              "word": "An",
+              "start": 181.865,
+              "end": 182.012
+            },
+            {
+              "word": "8-gigabyte",
+              "start": 182.012,
+              "end": 182.745
+            },
+            {
+              "word": "memory",
+              "start": 182.745,
+              "end": 183.185
+            },
+            {
+              "word": "stick",
+              "start": 183.185,
+              "end": 183.552
+            },
+            {
+              "word": "holds",
+              "start": 183.552,
+              "end": 183.918
+            },
+            {
+              "word": "about",
+              "start": 183.918,
+              "end": 184.285
+            },
+            {
+              "word": "sixty-four",
+              "start": 184.285,
+              "end": 185.018
+            },
+            {
+              "word": "billion",
+              "start": 185.018,
+              "end": 185.531
+            },
+            {
+              "word": "of",
+              "start": 185.531,
+              "end": 185.678
+            },
+            {
+              "word": "these",
+              "start": 185.678,
+              "end": 186.045
+            },
+            {
+              "word": "pairs.",
+              "start": 186.045,
+              "end": 186.485
+            },
+            {
+              "word": "Every",
+              "start": 186.485,
+              "end": 186.851
+            },
+            {
+              "word": "one",
+              "start": 186.851,
+              "end": 187.071
+            },
+            {
+              "word": "is",
+              "start": 187.071,
+              "end": 187.218
+            },
+            {
+              "word": "a",
+              "start": 187.218,
+              "end": 187.291
+            },
+            {
+              "word": "tiny",
+              "start": 187.291,
+              "end": 187.585
+            },
+            {
+              "word": "truce.",
+              "start": 187.585,
+              "end": 188.025
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "shot": 24,
+      "start": 189.665,
+      "end": 199.486,
+      "duration": 9.821,
+      "lines": [
+        {
+          "speaker": "Narrator",
+          "text": "But there is another kind of memory with no capacitor at all. Just a gang of transistors. How many? Guess in the comments, and pick a team: T1 or C1?",
+          "start": 189.865,
+          "end": 199.136,
+          "words": [
+            {
+              "word": "But",
+              "start": 189.865,
+              "end": 190.097
+            },
+            {
+              "word": "there",
+              "start": 190.097,
+              "end": 190.483
+            },
+            {
+              "word": "is",
+              "start": 190.483,
+              "end": 190.638
+            },
+            {
+              "word": "another",
+              "start": 190.638,
+              "end": 191.178
+            },
+            {
+              "word": "kind",
+              "start": 191.178,
+              "end": 191.487
+            },
+            {
+              "word": "of",
+              "start": 191.487,
+              "end": 191.642
+            },
+            {
+              "word": "memory",
+              "start": 191.642,
+              "end": 192.105
+            },
+            {
+              "word": "with",
+              "start": 192.105,
+              "end": 192.414
+            },
+            {
+              "word": "no",
+              "start": 192.414,
+              "end": 192.569
+            },
+            {
+              "word": "capacitor",
+              "start": 192.569,
+              "end": 193.264
+            },
+            {
+              "word": "at",
+              "start": 193.264,
+              "end": 193.419
+            },
+            {
+              "word": "all.",
+              "start": 193.419,
+              "end": 193.728
+            },
+            {
+              "word": "Just",
+              "start": 193.728,
+              "end": 194.037
+            },
+            {
+              "word": "a",
+              "start": 194.037,
+              "end": 194.114
+            },
+            {
+              "word": "gang",
+              "start": 194.114,
+              "end": 194.423
+            },
+            {
+              "word": "of",
+              "start": 194.423,
+              "end": 194.578
+            },
+            {
+              "word": "transistors.",
+              "start": 194.578,
+              "end": 195.505
+            },
+            {
+              "word": "How",
+              "start": 195.505,
+              "end": 195.736
+            },
+            {
+              "word": "many?",
+              "start": 195.736,
+              "end": 196.123
+            },
+            {
+              "word": "Guess",
+              "start": 196.123,
+              "end": 196.509
+            },
+            {
+              "word": "in",
+              "start": 196.509,
+              "end": 196.663
+            },
+            {
+              "word": "the",
+              "start": 196.663,
+              "end": 196.895
+            },
+            {
+              "word": "comments,",
+              "start": 196.895,
+              "end": 197.59
+            },
+            {
+              "word": "and",
+              "start": 197.59,
+              "end": 197.822
+            },
+            {
+              "word": "pick",
+              "start": 197.822,
+              "end": 198.131
+            },
+            {
+              "word": "a",
+              "start": 198.131,
+              "end": 198.209
+            },
+            {
+              "word": "team:",
+              "start": 198.209,
+              "end": 198.595
+            },
+            {
+              "word": "T1",
+              "start": 198.595,
+              "end": 198.749
+            },
+            {
+              "word": "or",
+              "start": 198.749,
+              "end": 198.904
+            },
+            {
+              "word": "C1?",
+              "start": 198.904,
+              "end": 199.136
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "shot": 25,
+      "start": 199.486,
+      "end": 205.986,
+      "duration": 6.5,
+      "lines": [
+        {
+          "speaker": "Narrator",
+          "text": "Next time: the six-transistor gang. See you in Chip City.",
+          "start": 199.786,
+          "end": 203.14,
+          "words": [
+            {
+              "word": "Next",
+              "start": 199.786,
+              "end": 200.065
+            },
+            {
+              "word": "time:",
+              "start": 200.065,
+              "end": 200.414
+            },
+            {
+              "word": "the",
+              "start": 200.414,
+              "end": 200.624
+            },
+            {
+              "word": "six-transistor",
+              "start": 200.624,
+              "end": 201.602
+            },
+            {
+              "word": "gang.",
+              "start": 201.602,
+              "end": 201.952
+            },
+            {
+              "word": "See",
+              "start": 201.952,
+              "end": 202.161
+            },
+            {
+              "word": "you",
+              "start": 202.161,
+              "end": 202.371
+            },
+            {
+              "word": "in",
+              "start": 202.371,
+              "end": 202.511
+            },
+            {
+              "word": "Chip",
+              "start": 202.511,
+              "end": 202.79
+            },
+            {
+              "word": "City.",
+              "start": 202.79,
+              "end": 203.14
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "captions": [
+    {
+      "shot": 1,
+      "speaker": "T1",
+      "text": "Only one of us runs this computer.",
+      "start": 0.15,
+      "end": 1.91,
+      "words": [
+        {
+          "word": "Only",
+          "start": 0.15,
+          "end": 0.401
+        },
+        {
+          "word": "one",
+          "start": 0.401,
+          "end": 0.59
+        },
+        {
+          "word": "of",
+          "start": 0.59,
+          "end": 0.716
+        },
+        {
+          "word": "us",
+          "start": 0.716,
+          "end": 0.842
+        },
+        {
+          "word": "runs",
+          "start": 0.842,
+          "end": 1.093
+        },
+        {
+          "word": "this",
+          "start": 1.093,
+          "end": 1.345
+        },
+        {
+          "word": "computer.",
+          "start": 1.345,
+          "end": 1.91
+        }
+      ]
+    },
+    {
+      "shot": 2,
+      "speaker": "C1",
+      "text": "Cute. I remember everything. You remember nothing.",
+      "start": 3.35,
+      "end": 8.172,
+      "words": [
+        {
+          "word": "Cute.",
+          "start": 3.35,
+          "end": 3.898
+        },
+        {
+          "word": "I",
+          "start": 3.898,
+          "end": 4.008
+        },
+        {
+          "word": "remember",
+          "start": 4.008,
+          "end": 4.884
+        },
+        {
+          "word": "everything.",
+          "start": 4.884,
+          "end": 6.09
+        },
+        {
+          "word": "You",
+          "start": 6.09,
+          "end": 6.419
+        },
+        {
+          "word": "remember",
+          "start": 6.419,
+          "end": 7.295
+        },
+        {
+          "word": "nothing.",
+          "start": 7.295,
+          "end": 8.172
+        }
+      ]
+    },
+    {
+      "shot": 3,
+      "speaker": "Narrator",
+      "text": "Inside your phone, a switch and a bucket are at war. One decides. One remembers. So who really runs your memory?",
+      "start": 8.672,
+      "end": 15.28,
+      "words": [
+        {
+          "word": "Inside",
+          "start": 8.672,
+          "end": 9.103
+        },
+        {
+          "word": "your",
+          "start": 9.103,
+          "end": 9.39
+        },
+        {
+          "word": "phone,",
+          "start": 9.39,
+          "end": 9.821
+        },
+        {
+          "word": "a",
+          "start": 9.821,
+          "end": 9.893
+        },
+        {
+          "word": "switch",
+          "start": 9.893,
+          "end": 10.324
+        },
+        {
+          "word": "and",
+          "start": 10.324,
+          "end": 10.539
+        },
+        {
+          "word": "a",
+          "start": 10.539,
+          "end": 10.611
+        },
+        {
+          "word": "bucket",
+          "start": 10.611,
+          "end": 11.042
+        },
+        {
+          "word": "are",
+          "start": 11.042,
+          "end": 11.258
+        },
+        {
+          "word": "at",
+          "start": 11.258,
+          "end": 11.401
+        },
+        {
+          "word": "war.",
+          "start": 11.401,
+          "end": 11.688
+        },
+        {
+          "word": "One",
+          "start": 11.688,
+          "end": 11.904
+        },
+        {
+          "word": "decides.",
+          "start": 11.904,
+          "end": 12.479
+        },
+        {
+          "word": "One",
+          "start": 12.479,
+          "end": 12.694
+        },
+        {
+          "word": "remembers.",
+          "start": 12.694,
+          "end": 13.412
+        },
+        {
+          "word": "So",
+          "start": 13.412,
+          "end": 13.556
+        },
+        {
+          "word": "who",
+          "start": 13.556,
+          "end": 13.771
+        },
+        {
+          "word": "really",
+          "start": 13.771,
+          "end": 14.202
+        },
+        {
+          "word": "runs",
+          "start": 14.202,
+          "end": 14.49
+        },
+        {
+          "word": "your",
+          "start": 14.49,
+          "end": 14.777
+        },
+        {
+          "word": "memory?",
+          "start": 14.777,
+          "end": 15.28
+        }
+      ]
+    },
+    {
+      "shot": 4,
+      "speaker": "Narrator",
+      "text": "Stay to the end. The answer surprises both of them.",
+      "start": 16.572,
+      "end": 19.212,
+      "words": [
+        {
+          "word": "Stay",
+          "start": 16.572,
+          "end": 16.823
+        },
+        {
+          "word": "to",
+          "start": 16.823,
+          "end": 16.949
+        },
+        {
+          "word": "the",
+          "start": 16.949,
+          "end": 17.138
+        },
+        {
+          "word": "end.",
+          "start": 17.138,
+          "end": 17.389
+        },
+        {
+          "word": "The",
+          "start": 17.389,
+          "end": 17.578
+        },
+        {
+          "word": "answer",
+          "start": 17.578,
+          "end": 17.955
+        },
+        {
+          "word": "surprises",
+          "start": 17.955,
+          "end": 18.52
+        },
+        {
+          "word": "both",
+          "start": 18.52,
+          "end": 18.772
+        },
+        {
+          "word": "of",
+          "start": 18.772,
+          "end": 18.897
+        },
+        {
+          "word": "them.",
+          "start": 18.897,
+          "end": 19.212
+        }
+      ]
+    },
+    {
+      "shot": 6,
+      "speaker": "Narrator",
+      "text": "Welcome to Chip City, where every part has a job. Let's meet the first fighter.",
+      "start": 23.572,
+      "end": 27.849,
+      "words": [
+        {
+          "word": "Welcome",
+          "start": 23.572,
+          "end": 24.033
+        },
+        {
+          "word": "to",
+          "start": 24.033,
+          "end": 24.164
+        },
+        {
+          "word": "Chip",
+          "start": 24.164,
+          "end": 24.427
+        },
+        {
+          "word": "City,",
+          "start": 24.427,
+          "end": 24.756
+        },
+        {
+          "word": "where",
+          "start": 24.756,
+          "end": 25.085
+        },
+        {
+          "word": "every",
+          "start": 25.085,
+          "end": 25.414
+        },
+        {
+          "word": "part",
+          "start": 25.414,
+          "end": 25.678
+        },
+        {
+          "word": "has",
+          "start": 25.678,
+          "end": 25.875
+        },
+        {
+          "word": "a",
+          "start": 25.875,
+          "end": 25.941
+        },
+        {
+          "word": "job.",
+          "start": 25.941,
+          "end": 26.204
+        },
+        {
+          "word": "Let's",
+          "start": 26.204,
+          "end": 26.533
+        },
+        {
+          "word": "meet",
+          "start": 26.533,
+          "end": 26.796
+        },
+        {
+          "word": "the",
+          "start": 26.796,
+          "end": 26.993
+        },
+        {
+          "word": "first",
+          "start": 26.993,
+          "end": 27.322
+        },
+        {
+          "word": "fighter.",
+          "start": 27.322,
+          "end": 27.849
+        }
+      ]
+    },
+    {
+      "shot": 7,
+      "speaker": "Narrator",
+      "text": "T1 is a transistor, a MOSFET. He has three pins: gate, source and drain. Think of him as a switch with strong opinions.",
+      "start": 29.022,
+      "end": 36.974,
+      "words": [
+        {
+          "word": "T1",
+          "start": 29.022,
+          "end": 29.186
+        },
+        {
+          "word": "is",
+          "start": 29.186,
+          "end": 29.35
+        },
+        {
+          "word": "a",
+          "start": 29.35,
+          "end": 29.432
+        },
+        {
+          "word": "transistor,",
+          "start": 29.432,
+          "end": 30.334
+        },
+        {
+          "word": "a",
+          "start": 30.334,
+          "end": 30.416
+        },
+        {
+          "word": "MOSFET.",
+          "start": 30.416,
+          "end": 30.989
+        },
+        {
+          "word": "He",
+          "start": 30.989,
+          "end": 31.153
+        },
+        {
+          "word": "has",
+          "start": 31.153,
+          "end": 31.399
+        },
+        {
+          "word": "three",
+          "start": 31.399,
+          "end": 31.809
+        },
+        {
+          "word": "pins:",
+          "start": 31.809,
+          "end": 32.219
+        },
+        {
+          "word": "gate,",
+          "start": 32.219,
+          "end": 32.629
+        },
+        {
+          "word": "source",
+          "start": 32.629,
+          "end": 33.121
+        },
+        {
+          "word": "and",
+          "start": 33.121,
+          "end": 33.367
+        },
+        {
+          "word": "drain.",
+          "start": 33.367,
+          "end": 33.859
+        },
+        {
+          "word": "Think",
+          "start": 33.859,
+          "end": 34.268
+        },
+        {
+          "word": "of",
+          "start": 34.268,
+          "end": 34.432
+        },
+        {
+          "word": "him",
+          "start": 34.432,
+          "end": 34.678
+        },
+        {
+          "word": "as",
+          "start": 34.678,
+          "end": 34.842
+        },
+        {
+          "word": "a",
+          "start": 34.842,
+          "end": 34.924
+        },
+        {
+          "word": "switch",
+          "start": 34.924,
+          "end": 35.416
+        },
+        {
+          "word": "with",
+          "start": 35.416,
+          "end": 35.744
+        },
+        {
+          "word": "strong",
+          "start": 35.744,
+          "end": 36.236
+        },
+        {
+          "word": "opinions.",
+          "start": 36.236,
+          "end": 36.974
+        }
+      ]
+    },
+    {
+      "shot": 8,
+      "speaker": "Narrator",
+      "text": "A small voltage on the gate opens a channel between source and drain, and current flows. Remove it, and the door slams shut. The gate never touches the current. It just pushes with an electric field.",
+      "start": 37.524,
+      "end": 48.598,
+      "words": [
+        {
+          "word": "A",
+          "start": 37.524,
+          "end": 37.591
+        },
+        {
+          "word": "small",
+          "start": 37.591,
+          "end": 37.929
+        },
+        {
+          "word": "voltage",
+          "start": 37.929,
+          "end": 38.402
+        },
+        {
+          "word": "on",
+          "start": 38.402,
+          "end": 38.537
+        },
+        {
+          "word": "the",
+          "start": 38.537,
+          "end": 38.739
+        },
+        {
+          "word": "gate",
+          "start": 38.739,
+          "end": 39.009
+        },
+        {
+          "word": "opens",
+          "start": 39.009,
+          "end": 39.347
+        },
+        {
+          "word": "a",
+          "start": 39.347,
+          "end": 39.414
+        },
+        {
+          "word": "channel",
+          "start": 39.414,
+          "end": 39.887
+        },
+        {
+          "word": "between",
+          "start": 39.887,
+          "end": 40.36
+        },
+        {
+          "word": "source",
+          "start": 40.36,
+          "end": 40.765
+        },
+        {
+          "word": "and",
+          "start": 40.765,
+          "end": 40.968
+        },
+        {
+          "word": "drain,",
+          "start": 40.968,
+          "end": 41.373
+        },
+        {
+          "word": "and",
+          "start": 41.373,
+          "end": 41.575
+        },
+        {
+          "word": "current",
+          "start": 41.575,
+          "end": 42.048
+        },
+        {
+          "word": "flows.",
+          "start": 42.048,
+          "end": 42.453
+        },
+        {
+          "word": "Remove",
+          "start": 42.453,
+          "end": 42.858
+        },
+        {
+          "word": "it,",
+          "start": 42.858,
+          "end": 43.061
+        },
+        {
+          "word": "and",
+          "start": 43.061,
+          "end": 43.264
+        },
+        {
+          "word": "the",
+          "start": 43.264,
+          "end": 43.466
+        },
+        {
+          "word": "door",
+          "start": 43.466,
+          "end": 43.736
+        },
+        {
+          "word": "slams",
+          "start": 43.736,
+          "end": 44.074
+        },
+        {
+          "word": "shut.",
+          "start": 44.074,
+          "end": 44.411
+        },
+        {
+          "word": "The",
+          "start": 44.411,
+          "end": 44.614
+        },
+        {
+          "word": "gate",
+          "start": 44.614,
+          "end": 44.884
+        },
+        {
+          "word": "never",
+          "start": 44.884,
+          "end": 45.222
+        },
+        {
+          "word": "touches",
+          "start": 45.222,
+          "end": 45.694
+        },
+        {
+          "word": "the",
+          "start": 45.694,
+          "end": 45.897
+        },
+        {
+          "word": "current.",
+          "start": 45.897,
+          "end": 46.437
+        },
+        {
+          "word": "It",
+          "start": 46.437,
+          "end": 46.572
+        },
+        {
+          "word": "just",
+          "start": 46.572,
+          "end": 46.842
+        },
+        {
+          "word": "pushes",
+          "start": 46.842,
+          "end": 47.248
+        },
+        {
+          "word": "with",
+          "start": 47.248,
+          "end": 47.518
+        },
+        {
+          "word": "an",
+          "start": 47.518,
+          "end": 47.653
+        },
+        {
+          "word": "electric",
+          "start": 47.653,
+          "end": 48.193
+        },
+        {
+          "word": "field.",
+          "start": 48.193,
+          "end": 48.598
+        }
+      ]
+    },
+    {
+      "shot": 9,
+      "speaker": "C1",
+      "text": "I'm C1. I hold things.",
+      "start": 51.024,
+      "end": 53.763,
+      "words": [
+        {
+          "word": "I'm",
+          "start": 51.024,
+          "end": 51.48
+        },
+        {
+          "word": "C1.",
+          "start": 51.48,
+          "end": 51.937
+        },
+        {
+          "word": "I",
+          "start": 51.937,
+          "end": 52.089
+        },
+        {
+          "word": "hold",
+          "start": 52.089,
+          "end": 52.698
+        },
+        {
+          "word": "things.",
+          "start": 52.698,
+          "end": 53.763
+        }
+      ]
+    },
+    {
+      "shot": 9,
+      "speaker": "Narrator",
+      "text": "Meet C1, a capacitor. Two metal plates with a tiny gap between them.",
+      "start": 54.013,
+      "end": 58.115,
+      "words": [
+        {
+          "word": "Meet",
+          "start": 54.013,
+          "end": 54.306
+        },
+        {
+          "word": "C1,",
+          "start": 54.306,
+          "end": 54.526
+        },
+        {
+          "word": "a",
+          "start": 54.526,
+          "end": 54.599
+        },
+        {
+          "word": "capacitor.",
+          "start": 54.599,
+          "end": 55.331
+        },
+        {
+          "word": "Two",
+          "start": 55.331,
+          "end": 55.551
+        },
+        {
+          "word": "metal",
+          "start": 55.551,
+          "end": 55.917
+        },
+        {
+          "word": "plates",
+          "start": 55.917,
+          "end": 56.357
+        },
+        {
+          "word": "with",
+          "start": 56.357,
+          "end": 56.65
+        },
+        {
+          "word": "a",
+          "start": 56.65,
+          "end": 56.723
+        },
+        {
+          "word": "tiny",
+          "start": 56.723,
+          "end": 57.016
+        },
+        {
+          "word": "gap",
+          "start": 57.016,
+          "end": 57.236
+        },
+        {
+          "word": "between",
+          "start": 57.236,
+          "end": 57.749
+        },
+        {
+          "word": "them.",
+          "start": 57.749,
+          "end": 58.115
+        }
+      ]
+    },
+    {
+      "shot": 10,
+      "speaker": "Narrator",
+      "text": "Feed her electricity and charge builds up on her plates, storing energy in the field between them. Cut the supply, and she holds on. A bucket for electricity.",
+      "start": 58.665,
+      "end": 67.825,
+      "words": [
+        {
+          "word": "Feed",
+          "start": 58.665,
+          "end": 58.945
+        },
+        {
+          "word": "her",
+          "start": 58.945,
+          "end": 59.154
+        },
+        {
+          "word": "electricity",
+          "start": 59.154,
+          "end": 59.924
+        },
+        {
+          "word": "and",
+          "start": 59.924,
+          "end": 60.133
+        },
+        {
+          "word": "charge",
+          "start": 60.133,
+          "end": 60.553
+        },
+        {
+          "word": "builds",
+          "start": 60.553,
+          "end": 60.973
+        },
+        {
+          "word": "up",
+          "start": 60.973,
+          "end": 61.112
+        },
+        {
+          "word": "on",
+          "start": 61.112,
+          "end": 61.252
+        },
+        {
+          "word": "her",
+          "start": 61.252,
+          "end": 61.462
+        },
+        {
+          "word": "plates,",
+          "start": 61.462,
+          "end": 61.952
+        },
+        {
+          "word": "storing",
+          "start": 61.952,
+          "end": 62.441
+        },
+        {
+          "word": "energy",
+          "start": 62.441,
+          "end": 62.861
+        },
+        {
+          "word": "in",
+          "start": 62.861,
+          "end": 63.0
+        },
+        {
+          "word": "the",
+          "start": 63.0,
+          "end": 63.21
+        },
+        {
+          "word": "field",
+          "start": 63.21,
+          "end": 63.56
+        },
+        {
+          "word": "between",
+          "start": 63.56,
+          "end": 64.049
+        },
+        {
+          "word": "them.",
+          "start": 64.049,
+          "end": 64.399
+        },
+        {
+          "word": "Cut",
+          "start": 64.399,
+          "end": 64.609
+        },
+        {
+          "word": "the",
+          "start": 64.609,
+          "end": 64.819
+        },
+        {
+          "word": "supply,",
+          "start": 64.819,
+          "end": 65.308
+        },
+        {
+          "word": "and",
+          "start": 65.308,
+          "end": 65.518
+        },
+        {
+          "word": "she",
+          "start": 65.518,
+          "end": 65.728
+        },
+        {
+          "word": "holds",
+          "start": 65.728,
+          "end": 66.077
+        },
+        {
+          "word": "on.",
+          "start": 66.077,
+          "end": 66.287
+        },
+        {
+          "word": "A",
+          "start": 66.287,
+          "end": 66.357
+        },
+        {
+          "word": "bucket",
+          "start": 66.357,
+          "end": 66.776
+        },
+        {
+          "word": "for",
+          "start": 66.776,
+          "end": 66.986
+        },
+        {
+          "word": "electricity.",
+          "start": 66.986,
+          "end": 67.825
+        }
+      ]
+    },
+    {
+      "shot": 11,
+      "speaker": "Narrator",
+      "text": "Round one: speed.",
+      "start": 68.865,
+      "end": 69.977,
+      "words": [
+        {
+          "word": "Round",
+          "start": 68.865,
+          "end": 69.236
+        },
+        {
+          "word": "one:",
+          "start": 69.236,
+          "end": 69.532
+        },
+        {
+          "word": "speed.",
+          "start": 69.532,
+          "end": 69.977
+        }
+      ]
+    },
+    {
+      "shot": 12,
+      "speaker": "Narrator",
+      "text": "T1 can flip on and off billions of times every second. C1? Filling a bucket takes time: fast at first, then slower and slower as she tops off.",
+      "start": 71.865,
+      "end": 81.403,
+      "words": [
+        {
+          "word": "T1",
+          "start": 71.865,
+          "end": 72.031
+        },
+        {
+          "word": "can",
+          "start": 72.031,
+          "end": 72.28
+        },
+        {
+          "word": "flip",
+          "start": 72.28,
+          "end": 72.611
+        },
+        {
+          "word": "on",
+          "start": 72.611,
+          "end": 72.777
+        },
+        {
+          "word": "and",
+          "start": 72.777,
+          "end": 73.026
+        },
+        {
+          "word": "off",
+          "start": 73.026,
+          "end": 73.275
+        },
+        {
+          "word": "billions",
+          "start": 73.275,
+          "end": 73.939
+        },
+        {
+          "word": "of",
+          "start": 73.939,
+          "end": 74.104
+        },
+        {
+          "word": "times",
+          "start": 74.104,
+          "end": 74.519
+        },
+        {
+          "word": "every",
+          "start": 74.519,
+          "end": 74.934
+        },
+        {
+          "word": "second.",
+          "start": 74.934,
+          "end": 75.514
+        },
+        {
+          "word": "C1?",
+          "start": 75.514,
+          "end": 75.763
+        },
+        {
+          "word": "Filling",
+          "start": 75.763,
+          "end": 76.344
+        },
+        {
+          "word": "a",
+          "start": 76.344,
+          "end": 76.427
+        },
+        {
+          "word": "bucket",
+          "start": 76.427,
+          "end": 76.924
+        },
+        {
+          "word": "takes",
+          "start": 76.924,
+          "end": 77.339
+        },
+        {
+          "word": "time:",
+          "start": 77.339,
+          "end": 77.754
+        },
+        {
+          "word": "fast",
+          "start": 77.754,
+          "end": 78.086
+        },
+        {
+          "word": "at",
+          "start": 78.086,
+          "end": 78.251
+        },
+        {
+          "word": "first,",
+          "start": 78.251,
+          "end": 78.749
+        },
+        {
+          "word": "then",
+          "start": 78.749,
+          "end": 79.081
+        },
+        {
+          "word": "slower",
+          "start": 79.081,
+          "end": 79.579
+        },
+        {
+          "word": "and",
+          "start": 79.579,
+          "end": 79.827
+        },
+        {
+          "word": "slower",
+          "start": 79.827,
+          "end": 80.325
+        },
+        {
+          "word": "as",
+          "start": 80.325,
+          "end": 80.491
+        },
+        {
+          "word": "she",
+          "start": 80.491,
+          "end": 80.74
+        },
+        {
+          "word": "tops",
+          "start": 80.74,
+          "end": 81.071
+        },
+        {
+          "word": "off.",
+          "start": 81.071,
+          "end": 81.403
+        }
+      ]
+    },
+    {
+      "shot": 12,
+      "speaker": "T1",
+      "text": "Too easy.",
+      "start": 81.603,
+      "end": 82.255,
+      "words": [
+        {
+          "word": "Too",
+          "start": 81.603,
+          "end": 81.848
+        },
+        {
+          "word": "easy.",
+          "start": 81.848,
+          "end": 82.255
+        }
+      ]
+    },
+    {
+      "shot": 12,
+      "speaker": "C1",
+      "text": "Almost... there...",
+      "start": 82.455,
+      "end": 83.585,
+      "words": [
+        {
+          "word": "Almost...",
+          "start": 82.455,
+          "end": 83.054
+        },
+        {
+          "word": "there...",
+          "start": 83.054,
+          "end": 83.585
+        }
+      ]
+    },
+    {
+      "shot": 13,
+      "speaker": "Narrator",
+      "text": "Round two: memory.",
+      "start": 85.565,
+      "end": 86.743,
+      "words": [
+        {
+          "word": "Round",
+          "start": 85.565,
+          "end": 85.933
+        },
+        {
+          "word": "two:",
+          "start": 85.933,
+          "end": 86.228
+        },
+        {
+          "word": "memory.",
+          "start": 86.228,
+          "end": 86.743
+        }
+      ]
+    },
+    {
+      "shot": 14,
+      "speaker": "Narrator",
+      "text": "Hand T1 a bit of data and close his gate, and it's gone. One switch on its own can't keep anything. Hand it to C1 and she holds on: charged means one, empty means zero.",
+      "start": 88.365,
+      "end": 98.549,
+      "words": [
+        {
+          "word": "Hand",
+          "start": 88.365,
+          "end": 88.669
+        },
+        {
+          "word": "T1",
+          "start": 88.669,
+          "end": 88.821
+        },
+        {
+          "word": "a",
+          "start": 88.821,
+          "end": 88.897
+        },
+        {
+          "word": "bit",
+          "start": 88.897,
+          "end": 89.125
+        },
+        {
+          "word": "of",
+          "start": 89.125,
+          "end": 89.277
+        },
+        {
+          "word": "data",
+          "start": 89.277,
+          "end": 89.581
+        },
+        {
+          "word": "and",
+          "start": 89.581,
+          "end": 89.809
+        },
+        {
+          "word": "close",
+          "start": 89.809,
+          "end": 90.189
+        },
+        {
+          "word": "his",
+          "start": 90.189,
+          "end": 90.417
+        },
+        {
+          "word": "gate,",
+          "start": 90.417,
+          "end": 90.797
+        },
+        {
+          "word": "and",
+          "start": 90.797,
+          "end": 91.025
+        },
+        {
+          "word": "it's",
+          "start": 91.025,
+          "end": 91.329
+        },
+        {
+          "word": "gone.",
+          "start": 91.329,
+          "end": 91.709
+        },
+        {
+          "word": "One",
+          "start": 91.709,
+          "end": 91.937
+        },
+        {
+          "word": "switch",
+          "start": 91.937,
+          "end": 92.393
+        },
+        {
+          "word": "on",
+          "start": 92.393,
+          "end": 92.545
+        },
+        {
+          "word": "its",
+          "start": 92.545,
+          "end": 92.773
+        },
+        {
+          "word": "own",
+          "start": 92.773,
+          "end": 93.001
+        },
+        {
+          "word": "can't",
+          "start": 93.001,
+          "end": 93.381
+        },
+        {
+          "word": "keep",
+          "start": 93.381,
+          "end": 93.685
+        },
+        {
+          "word": "anything.",
+          "start": 93.685,
+          "end": 94.369
+        },
+        {
+          "word": "Hand",
+          "start": 94.369,
+          "end": 94.673
+        },
+        {
+          "word": "it",
+          "start": 94.673,
+          "end": 94.825
+        },
+        {
+          "word": "to",
+          "start": 94.825,
+          "end": 94.977
+        },
+        {
+          "word": "C1",
+          "start": 94.977,
+          "end": 95.129
+        },
+        {
+          "word": "and",
+          "start": 95.129,
+          "end": 95.357
+        },
+        {
+          "word": "she",
+          "start": 95.357,
+          "end": 95.585
+        },
+        {
+          "word": "holds",
+          "start": 95.585,
+          "end": 95.965
+        },
+        {
+          "word": "on:",
+          "start": 95.965,
+          "end": 96.193
+        },
+        {
+          "word": "charged",
+          "start": 96.193,
+          "end": 96.725
+        },
+        {
+          "word": "means",
+          "start": 96.725,
+          "end": 97.105
+        },
+        {
+          "word": "one,",
+          "start": 97.105,
+          "end": 97.409
+        },
+        {
+          "word": "empty",
+          "start": 97.409,
+          "end": 97.789
+        },
+        {
+          "word": "means",
+          "start": 97.789,
+          "end": 98.169
+        },
+        {
+          "word": "zero.",
+          "start": 98.169,
+          "end": 98.549
+        }
+      ]
+    },
+    {
+      "shot": 15,
+      "speaker": "Narrator",
+      "text": "Round three: hold on.",
+      "start": 102.065,
+      "end": 103.529,
+      "words": [
+        {
+          "word": "Round",
+          "start": 102.065,
+          "end": 102.472
+        },
+        {
+          "word": "three:",
+          "start": 102.472,
+          "end": 102.96
+        },
+        {
+          "word": "hold",
+          "start": 102.96,
+          "end": 103.285
+        },
+        {
+          "word": "on.",
+          "start": 103.285,
+          "end": 103.529
+        }
+      ]
+    },
+    {
+      "shot": 16,
+      "speaker": "Narrator",
+      "text": "How long can they hold on? Here is C1's secret: she leaks. Her charge slips away, and some of it escapes through T1's own tiny leaks. Within milliseconds, a one starts to look like a zero.",
+      "start": 104.865,
+      "end": 116.744,
+      "words": [
+        {
+          "word": "How",
+          "start": 104.865,
+          "end": 105.098
+        },
+        {
+          "word": "long",
+          "start": 105.098,
+          "end": 105.408
+        },
+        {
+          "word": "can",
+          "start": 105.408,
+          "end": 105.641
+        },
+        {
+          "word": "they",
+          "start": 105.641,
+          "end": 105.952
+        },
+        {
+          "word": "hold",
+          "start": 105.952,
+          "end": 106.262
+        },
+        {
+          "word": "on?",
+          "start": 106.262,
+          "end": 106.495
+        },
+        {
+          "word": "Here",
+          "start": 106.495,
+          "end": 106.806
+        },
+        {
+          "word": "is",
+          "start": 106.806,
+          "end": 106.961
+        },
+        {
+          "word": "C1's",
+          "start": 106.961,
+          "end": 107.272
+        },
+        {
+          "word": "secret:",
+          "start": 107.272,
+          "end": 107.815
+        },
+        {
+          "word": "she",
+          "start": 107.815,
+          "end": 108.048
+        },
+        {
+          "word": "leaks.",
+          "start": 108.048,
+          "end": 108.514
+        },
+        {
+          "word": "Her",
+          "start": 108.514,
+          "end": 108.747
+        },
+        {
+          "word": "charge",
+          "start": 108.747,
+          "end": 109.213
+        },
+        {
+          "word": "slips",
+          "start": 109.213,
+          "end": 109.601
+        },
+        {
+          "word": "away,",
+          "start": 109.601,
+          "end": 109.989
+        },
+        {
+          "word": "and",
+          "start": 109.989,
+          "end": 110.222
+        },
+        {
+          "word": "some",
+          "start": 110.222,
+          "end": 110.533
+        },
+        {
+          "word": "of",
+          "start": 110.533,
+          "end": 110.688
+        },
+        {
+          "word": "it",
+          "start": 110.688,
+          "end": 110.843
+        },
+        {
+          "word": "escapes",
+          "start": 110.843,
+          "end": 111.387
+        },
+        {
+          "word": "through",
+          "start": 111.387,
+          "end": 111.93
+        },
+        {
+          "word": "T1's",
+          "start": 111.93,
+          "end": 112.241
+        },
+        {
+          "word": "own",
+          "start": 112.241,
+          "end": 112.474
+        },
+        {
+          "word": "tiny",
+          "start": 112.474,
+          "end": 112.784
+        },
+        {
+          "word": "leaks.",
+          "start": 112.784,
+          "end": 113.25
+        },
+        {
+          "word": "Within",
+          "start": 113.25,
+          "end": 113.716
+        },
+        {
+          "word": "milliseconds,",
+          "start": 113.716,
+          "end": 114.725
+        },
+        {
+          "word": "a",
+          "start": 114.725,
+          "end": 114.803
+        },
+        {
+          "word": "one",
+          "start": 114.803,
+          "end": 115.036
+        },
+        {
+          "word": "starts",
+          "start": 115.036,
+          "end": 115.501
+        },
+        {
+          "word": "to",
+          "start": 115.501,
+          "end": 115.657
+        },
+        {
+          "word": "look",
+          "start": 115.657,
+          "end": 115.967
+        },
+        {
+          "word": "like",
+          "start": 115.967,
+          "end": 116.278
+        },
+        {
+          "word": "a",
+          "start": 116.278,
+          "end": 116.355
+        },
+        {
+          "word": "zero.",
+          "start": 116.355,
+          "end": 116.744
+        }
+      ]
+    },
+    {
+      "shot": 16,
+      "speaker": "T1",
+      "text": "That's not me.",
+      "start": 116.944,
+      "end": 117.8,
+      "words": [
+        {
+          "word": "That's",
+          "start": 116.944,
+          "end": 117.372
+        },
+        {
+          "word": "not",
+          "start": 117.372,
+          "end": 117.586
+        },
+        {
+          "word": "me.",
+          "start": 117.586,
+          "end": 117.8
+        }
+      ]
+    },
+    {
+      "shot": 17,
+      "speaker": "Narrator",
+      "text": "So they fight, and while they fight, the data fades. That one is turning into a zero.",
+      "start": 119.365,
+      "end": 124.421,
+      "words": [
+        {
+          "word": "So",
+          "start": 119.365,
+          "end": 119.512
+        },
+        {
+          "word": "they",
+          "start": 119.512,
+          "end": 119.805
+        },
+        {
+          "word": "fight,",
+          "start": 119.805,
+          "end": 120.244
+        },
+        {
+          "word": "and",
+          "start": 120.244,
+          "end": 120.464
+        },
+        {
+          "word": "while",
+          "start": 120.464,
+          "end": 120.83
+        },
+        {
+          "word": "they",
+          "start": 120.83,
+          "end": 121.123
+        },
+        {
+          "word": "fight,",
+          "start": 121.123,
+          "end": 121.563
+        },
+        {
+          "word": "the",
+          "start": 121.563,
+          "end": 121.783
+        },
+        {
+          "word": "data",
+          "start": 121.783,
+          "end": 122.076
+        },
+        {
+          "word": "fades.",
+          "start": 122.076,
+          "end": 122.516
+        },
+        {
+          "word": "That",
+          "start": 122.516,
+          "end": 122.809
+        },
+        {
+          "word": "one",
+          "start": 122.809,
+          "end": 123.028
+        },
+        {
+          "word": "is",
+          "start": 123.028,
+          "end": 123.175
+        },
+        {
+          "word": "turning",
+          "start": 123.175,
+          "end": 123.688
+        },
+        {
+          "word": "into",
+          "start": 123.688,
+          "end": 123.981
+        },
+        {
+          "word": "a",
+          "start": 123.981,
+          "end": 124.054
+        },
+        {
+          "word": "zero.",
+          "start": 124.054,
+          "end": 124.421
+        }
+      ]
+    },
+    {
+      "shot": 18,
+      "speaker": "T1",
+      "text": "I could guard the door.",
+      "start": 126.965,
+      "end": 128.053,
+      "words": [
+        {
+          "word": "I",
+          "start": 126.965,
+          "end": 127.022
+        },
+        {
+          "word": "could",
+          "start": 127.022,
+          "end": 127.309
+        },
+        {
+          "word": "guard",
+          "start": 127.309,
+          "end": 127.595
+        },
+        {
+          "word": "the",
+          "start": 127.595,
+          "end": 127.767
+        },
+        {
+          "word": "door.",
+          "start": 127.767,
+          "end": 128.053
+        }
+      ]
+    },
+    {
+      "shot": 18,
+      "speaker": "C1",
+      "text": "And I could hold the data.",
+      "start": 128.303,
+      "end": 129.588,
+      "words": [
+        {
+          "word": "And",
+          "start": 128.303,
+          "end": 128.487
+        },
+        {
+          "word": "I",
+          "start": 128.487,
+          "end": 128.548
+        },
+        {
+          "word": "could",
+          "start": 128.548,
+          "end": 128.854
+        },
+        {
+          "word": "hold",
+          "start": 128.854,
+          "end": 129.099
+        },
+        {
+          "word": "the",
+          "start": 129.099,
+          "end": 129.282
+        },
+        {
+          "word": "data.",
+          "start": 129.282,
+          "end": 129.588
+        }
+      ]
+    },
+    {
+      "shot": 19,
+      "speaker": "Narrator",
+      "text": "So they build the smallest memory in the world: one transistor plus one capacitor. T1 is the door. C1 is the bucket. Open the door and data flows in or out. Close it, and she holds on. Together, they store exactly one bit.",
+      "start": 132.565,
+      "end": 147.091,
+      "words": [
+        {
+          "word": "So",
+          "start": 132.565,
+          "end": 132.726
+        },
+        {
+          "word": "they",
+          "start": 132.726,
+          "end": 133.049
+        },
+        {
+          "word": "build",
+          "start": 133.049,
+          "end": 133.453
+        },
+        {
+          "word": "the",
+          "start": 133.453,
+          "end": 133.695
+        },
+        {
+          "word": "smallest",
+          "start": 133.695,
+          "end": 134.34
+        },
+        {
+          "word": "memory",
+          "start": 134.34,
+          "end": 134.825
+        },
+        {
+          "word": "in",
+          "start": 134.825,
+          "end": 134.986
+        },
+        {
+          "word": "the",
+          "start": 134.986,
+          "end": 135.228
+        },
+        {
+          "word": "world:",
+          "start": 135.228,
+          "end": 135.712
+        },
+        {
+          "word": "one",
+          "start": 135.712,
+          "end": 135.954
+        },
+        {
+          "word": "transistor",
+          "start": 135.954,
+          "end": 136.761
+        },
+        {
+          "word": "plus",
+          "start": 136.761,
+          "end": 137.084
+        },
+        {
+          "word": "one",
+          "start": 137.084,
+          "end": 137.326
+        },
+        {
+          "word": "capacitor.",
+          "start": 137.326,
+          "end": 138.133
+        },
+        {
+          "word": "T1",
+          "start": 138.133,
+          "end": 138.295
+        },
+        {
+          "word": "is",
+          "start": 138.295,
+          "end": 138.456
+        },
+        {
+          "word": "the",
+          "start": 138.456,
+          "end": 138.698
+        },
+        {
+          "word": "door.",
+          "start": 138.698,
+          "end": 139.102
+        },
+        {
+          "word": "C1",
+          "start": 139.102,
+          "end": 139.263
+        },
+        {
+          "word": "is",
+          "start": 139.263,
+          "end": 139.424
+        },
+        {
+          "word": "the",
+          "start": 139.424,
+          "end": 139.666
+        },
+        {
+          "word": "bucket.",
+          "start": 139.666,
+          "end": 140.231
+        },
+        {
+          "word": "Open",
+          "start": 140.231,
+          "end": 140.554
+        },
+        {
+          "word": "the",
+          "start": 140.554,
+          "end": 140.796
+        },
+        {
+          "word": "door",
+          "start": 140.796,
+          "end": 141.119
+        },
+        {
+          "word": "and",
+          "start": 141.119,
+          "end": 141.361
+        },
+        {
+          "word": "data",
+          "start": 141.361,
+          "end": 141.684
+        },
+        {
+          "word": "flows",
+          "start": 141.684,
+          "end": 142.087
+        },
+        {
+          "word": "in",
+          "start": 142.087,
+          "end": 142.249
+        },
+        {
+          "word": "or",
+          "start": 142.249,
+          "end": 142.41
+        },
+        {
+          "word": "out.",
+          "start": 142.41,
+          "end": 142.733
+        },
+        {
+          "word": "Close",
+          "start": 142.733,
+          "end": 143.137
+        },
+        {
+          "word": "it,",
+          "start": 143.137,
+          "end": 143.379
+        },
+        {
+          "word": "and",
+          "start": 143.379,
+          "end": 143.621
+        },
+        {
+          "word": "she",
+          "start": 143.621,
+          "end": 143.863
+        },
+        {
+          "word": "holds",
+          "start": 143.863,
+          "end": 144.266
+        },
+        {
+          "word": "on.",
+          "start": 144.266,
+          "end": 144.508
+        },
+        {
+          "word": "Together,",
+          "start": 144.508,
+          "end": 145.235
+        },
+        {
+          "word": "they",
+          "start": 145.235,
+          "end": 145.558
+        },
+        {
+          "word": "store",
+          "start": 145.558,
+          "end": 145.961
+        },
+        {
+          "word": "exactly",
+          "start": 145.961,
+          "end": 146.526
+        },
+        {
+          "word": "one",
+          "start": 146.526,
+          "end": 146.768
+        },
+        {
+          "word": "bit.",
+          "start": 146.768,
+          "end": 147.091
+        }
+      ]
+    },
+    {
+      "shot": 20,
+      "speaker": "Narrator",
+      "text": "Full means one. Empty means zero. To read a bit, T1 opens his gate and checks how full the bucket is.",
+      "start": 148.065,
+      "end": 154.605,
+      "words": [
+        {
+          "word": "Full",
+          "start": 148.065,
+          "end": 148.388
+        },
+        {
+          "word": "means",
+          "start": 148.388,
+          "end": 148.792
+        },
+        {
+          "word": "one.",
+          "start": 148.792,
+          "end": 149.115
+        },
+        {
+          "word": "Empty",
+          "start": 149.115,
+          "end": 149.518
+        },
+        {
+          "word": "means",
+          "start": 149.518,
+          "end": 149.922
+        },
+        {
+          "word": "zero.",
+          "start": 149.922,
+          "end": 150.326
+        },
+        {
+          "word": "To",
+          "start": 150.326,
+          "end": 150.487
+        },
+        {
+          "word": "read",
+          "start": 150.487,
+          "end": 150.81
+        },
+        {
+          "word": "a",
+          "start": 150.81,
+          "end": 150.891
+        },
+        {
+          "word": "bit,",
+          "start": 150.891,
+          "end": 151.214
+        },
+        {
+          "word": "T1",
+          "start": 151.214,
+          "end": 151.375
+        },
+        {
+          "word": "opens",
+          "start": 151.375,
+          "end": 151.779
+        },
+        {
+          "word": "his",
+          "start": 151.779,
+          "end": 152.021
+        },
+        {
+          "word": "gate",
+          "start": 152.021,
+          "end": 152.344
+        },
+        {
+          "word": "and",
+          "start": 152.344,
+          "end": 152.586
+        },
+        {
+          "word": "checks",
+          "start": 152.586,
+          "end": 153.071
+        },
+        {
+          "word": "how",
+          "start": 153.071,
+          "end": 153.313
+        },
+        {
+          "word": "full",
+          "start": 153.313,
+          "end": 153.636
+        },
+        {
+          "word": "the",
+          "start": 153.636,
+          "end": 153.878
+        },
+        {
+          "word": "bucket",
+          "start": 153.878,
+          "end": 154.362
+        },
+        {
+          "word": "is.",
+          "start": 154.362,
+          "end": 154.605
+        }
+      ]
+    },
+    {
+      "shot": 21,
+      "speaker": "Narrator",
+      "text": "But C1 still leaks, so typically every 64 milliseconds, T1 sprints through. He opens his gate, reads her charge and tops her up. That refresh is why it's called dynamic memory, or DRAM.",
+      "start": 156.865,
+      "end": 168.924,
+      "words": [
+        {
+          "word": "But",
+          "start": 156.865,
+          "end": 157.101
+        },
+        {
+          "word": "C1",
+          "start": 157.101,
+          "end": 157.259
+        },
+        {
+          "word": "still",
+          "start": 157.259,
+          "end": 157.653
+        },
+        {
+          "word": "leaks,",
+          "start": 157.653,
+          "end": 158.126
+        },
+        {
+          "word": "so",
+          "start": 158.126,
+          "end": 158.284
+        },
+        {
+          "word": "typically",
+          "start": 158.284,
+          "end": 158.993
+        },
+        {
+          "word": "every",
+          "start": 158.993,
+          "end": 159.387
+        },
+        {
+          "word": "64",
+          "start": 159.387,
+          "end": 159.545
+        },
+        {
+          "word": "milliseconds,",
+          "start": 159.545,
+          "end": 160.569
+        },
+        {
+          "word": "T1",
+          "start": 160.569,
+          "end": 160.727
+        },
+        {
+          "word": "sprints",
+          "start": 160.727,
+          "end": 161.279
+        },
+        {
+          "word": "through.",
+          "start": 161.279,
+          "end": 161.909
+        },
+        {
+          "word": "He",
+          "start": 161.909,
+          "end": 162.067
+        },
+        {
+          "word": "opens",
+          "start": 162.067,
+          "end": 162.461
+        },
+        {
+          "word": "his",
+          "start": 162.461,
+          "end": 162.697
+        },
+        {
+          "word": "gate,",
+          "start": 162.697,
+          "end": 163.091
+        },
+        {
+          "word": "reads",
+          "start": 163.091,
+          "end": 163.485
+        },
+        {
+          "word": "her",
+          "start": 163.485,
+          "end": 163.722
+        },
+        {
+          "word": "charge",
+          "start": 163.722,
+          "end": 164.195
+        },
+        {
+          "word": "and",
+          "start": 164.195,
+          "end": 164.431
+        },
+        {
+          "word": "tops",
+          "start": 164.431,
+          "end": 164.746
+        },
+        {
+          "word": "her",
+          "start": 164.746,
+          "end": 164.983
+        },
+        {
+          "word": "up.",
+          "start": 164.983,
+          "end": 165.219
+        },
+        {
+          "word": "That",
+          "start": 165.219,
+          "end": 165.535
+        },
+        {
+          "word": "refresh",
+          "start": 165.535,
+          "end": 166.086
+        },
+        {
+          "word": "is",
+          "start": 166.086,
+          "end": 166.244
+        },
+        {
+          "word": "why",
+          "start": 166.244,
+          "end": 166.48
+        },
+        {
+          "word": "it's",
+          "start": 166.48,
+          "end": 166.796
+        },
+        {
+          "word": "called",
+          "start": 166.796,
+          "end": 167.269
+        },
+        {
+          "word": "dynamic",
+          "start": 167.269,
+          "end": 167.82
+        },
+        {
+          "word": "memory,",
+          "start": 167.82,
+          "end": 168.372
+        },
+        {
+          "word": "or",
+          "start": 168.372,
+          "end": 168.53
+        },
+        {
+          "word": "DRAM.",
+          "start": 168.53,
+          "end": 168.924
+        }
+      ]
+    },
+    {
+      "shot": 22,
+      "speaker": "Narrator",
+      "text": "Pull the plug, and the refresh stops. The charge drains in a fraction of a second, and the data is gone for good.",
+      "start": 170.365,
+      "end": 176.754,
+      "words": [
+        {
+          "word": "Pull",
+          "start": 170.365,
+          "end": 170.646
+        },
+        {
+          "word": "the",
+          "start": 170.646,
+          "end": 170.856
+        },
+        {
+          "word": "plug,",
+          "start": 170.856,
+          "end": 171.208
+        },
+        {
+          "word": "and",
+          "start": 171.208,
+          "end": 171.418
+        },
+        {
+          "word": "the",
+          "start": 171.418,
+          "end": 171.629
+        },
+        {
+          "word": "refresh",
+          "start": 171.629,
+          "end": 172.12
+        },
+        {
+          "word": "stops.",
+          "start": 172.12,
+          "end": 172.542
+        },
+        {
+          "word": "The",
+          "start": 172.542,
+          "end": 172.752
+        },
+        {
+          "word": "charge",
+          "start": 172.752,
+          "end": 173.174
+        },
+        {
+          "word": "drains",
+          "start": 173.174,
+          "end": 173.595
+        },
+        {
+          "word": "in",
+          "start": 173.595,
+          "end": 173.735
+        },
+        {
+          "word": "a",
+          "start": 173.735,
+          "end": 173.805
+        },
+        {
+          "word": "fraction",
+          "start": 173.805,
+          "end": 174.367
+        },
+        {
+          "word": "of",
+          "start": 174.367,
+          "end": 174.508
+        },
+        {
+          "word": "a",
+          "start": 174.508,
+          "end": 174.578
+        },
+        {
+          "word": "second,",
+          "start": 174.578,
+          "end": 175.069
+        },
+        {
+          "word": "and",
+          "start": 175.069,
+          "end": 175.28
+        },
+        {
+          "word": "the",
+          "start": 175.28,
+          "end": 175.491
+        },
+        {
+          "word": "data",
+          "start": 175.491,
+          "end": 175.771
+        },
+        {
+          "word": "is",
+          "start": 175.771,
+          "end": 175.912
+        },
+        {
+          "word": "gone",
+          "start": 175.912,
+          "end": 176.193
+        },
+        {
+          "word": "for",
+          "start": 176.193,
+          "end": 176.403
+        },
+        {
+          "word": "good.",
+          "start": 176.403,
+          "end": 176.754
+        }
+      ]
+    },
+    {
+      "shot": 22,
+      "speaker": "Narrator",
+      "text": "That is why RAM forgets everything when your computer turns off.",
+      "start": 177.754,
+      "end": 180.744,
+      "words": [
+        {
+          "word": "That",
+          "start": 177.754,
+          "end": 177.976
+        },
+        {
+          "word": "is",
+          "start": 177.976,
+          "end": 178.087
+        },
+        {
+          "word": "why",
+          "start": 178.087,
+          "end": 178.253
+        },
+        {
+          "word": "RAM",
+          "start": 178.253,
+          "end": 178.419
+        },
+        {
+          "word": "forgets",
+          "start": 178.419,
+          "end": 178.806
+        },
+        {
+          "word": "everything",
+          "start": 178.806,
+          "end": 179.36
+        },
+        {
+          "word": "when",
+          "start": 179.36,
+          "end": 179.582
+        },
+        {
+          "word": "your",
+          "start": 179.582,
+          "end": 179.803
+        },
+        {
+          "word": "computer",
+          "start": 179.803,
+          "end": 180.246
+        },
+        {
+          "word": "turns",
+          "start": 180.246,
+          "end": 180.523
+        },
+        {
+          "word": "off.",
+          "start": 180.523,
+          "end": 180.744
+        }
+      ]
+    },
+    {
+      "shot": 23,
+      "speaker": "Narrator",
+      "text": "An 8-gigabyte memory stick holds about sixty-four billion of these pairs. Every one is a tiny truce.",
+      "start": 181.865,
+      "end": 188.025,
+      "words": [
+        {
+          "word": "An",
+          "start": 181.865,
+          "end": 182.012
+        },
+        {
+          "word": "8-gigabyte",
+          "start": 182.012,
+          "end": 182.745
+        },
+        {
+          "word": "memory",
+          "start": 182.745,
+          "end": 183.185
+        },
+        {
+          "word": "stick",
+          "start": 183.185,
+          "end": 183.552
+        },
+        {
+          "word": "holds",
+          "start": 183.552,
+          "end": 183.918
+        },
+        {
+          "word": "about",
+          "start": 183.918,
+          "end": 184.285
+        },
+        {
+          "word": "sixty-four",
+          "start": 184.285,
+          "end": 185.018
+        },
+        {
+          "word": "billion",
+          "start": 185.018,
+          "end": 185.531
+        },
+        {
+          "word": "of",
+          "start": 185.531,
+          "end": 185.678
+        },
+        {
+          "word": "these",
+          "start": 185.678,
+          "end": 186.045
+        },
+        {
+          "word": "pairs.",
+          "start": 186.045,
+          "end": 186.485
+        },
+        {
+          "word": "Every",
+          "start": 186.485,
+          "end": 186.851
+        },
+        {
+          "word": "one",
+          "start": 186.851,
+          "end": 187.071
+        },
+        {
+          "word": "is",
+          "start": 187.071,
+          "end": 187.218
+        },
+        {
+          "word": "a",
+          "start": 187.218,
+          "end": 187.291
+        },
+        {
+          "word": "tiny",
+          "start": 187.291,
+          "end": 187.585
+        },
+        {
+          "word": "truce.",
+          "start": 187.585,
+          "end": 188.025
+        }
+      ]
+    },
+    {
+      "shot": 24,
+      "speaker": "Narrator",
+      "text": "But there is another kind of memory with no capacitor at all. Just a gang of transistors. How many? Guess in the comments, and pick a team: T1 or C1?",
+      "start": 189.865,
+      "end": 199.136,
+      "words": [
+        {
+          "word": "But",
+          "start": 189.865,
+          "end": 190.097
+        },
+        {
+          "word": "there",
+          "start": 190.097,
+          "end": 190.483
+        },
+        {
+          "word": "is",
+          "start": 190.483,
+          "end": 190.638
+        },
+        {
+          "word": "another",
+          "start": 190.638,
+          "end": 191.178
+        },
+        {
+          "word": "kind",
+          "start": 191.178,
+          "end": 191.487
+        },
+        {
+          "word": "of",
+          "start": 191.487,
+          "end": 191.642
+        },
+        {
+          "word": "memory",
+          "start": 191.642,
+          "end": 192.105
+        },
+        {
+          "word": "with",
+          "start": 192.105,
+          "end": 192.414
+        },
+        {
+          "word": "no",
+          "start": 192.414,
+          "end": 192.569
+        },
+        {
+          "word": "capacitor",
+          "start": 192.569,
+          "end": 193.264
+        },
+        {
+          "word": "at",
+          "start": 193.264,
+          "end": 193.419
+        },
+        {
+          "word": "all.",
+          "start": 193.419,
+          "end": 193.728
+        },
+        {
+          "word": "Just",
+          "start": 193.728,
+          "end": 194.037
+        },
+        {
+          "word": "a",
+          "start": 194.037,
+          "end": 194.114
+        },
+        {
+          "word": "gang",
+          "start": 194.114,
+          "end": 194.423
+        },
+        {
+          "word": "of",
+          "start": 194.423,
+          "end": 194.578
+        },
+        {
+          "word": "transistors.",
+          "start": 194.578,
+          "end": 195.505
+        },
+        {
+          "word": "How",
+          "start": 195.505,
+          "end": 195.736
+        },
+        {
+          "word": "many?",
+          "start": 195.736,
+          "end": 196.123
+        },
+        {
+          "word": "Guess",
+          "start": 196.123,
+          "end": 196.509
+        },
+        {
+          "word": "in",
+          "start": 196.509,
+          "end": 196.663
+        },
+        {
+          "word": "the",
+          "start": 196.663,
+          "end": 196.895
+        },
+        {
+          "word": "comments,",
+          "start": 196.895,
+          "end": 197.59
+        },
+        {
+          "word": "and",
+          "start": 197.59,
+          "end": 197.822
+        },
+        {
+          "word": "pick",
+          "start": 197.822,
+          "end": 198.131
+        },
+        {
+          "word": "a",
+          "start": 198.131,
+          "end": 198.209
+        },
+        {
+          "word": "team:",
+          "start": 198.209,
+          "end": 198.595
+        },
+        {
+          "word": "T1",
+          "start": 198.595,
+          "end": 198.749
+        },
+        {
+          "word": "or",
+          "start": 198.749,
+          "end": 198.904
+        },
+        {
+          "word": "C1?",
+          "start": 198.904,
+          "end": 199.136
+        }
+      ]
+    },
+    {
+      "shot": 25,
+      "speaker": "Narrator",
+      "text": "Next time: the six-transistor gang. See you in Chip City.",
+      "start": 199.786,
+      "end": 203.14,
+      "words": [
+        {
+          "word": "Next",
+          "start": 199.786,
+          "end": 200.065
+        },
+        {
+          "word": "time:",
+          "start": 200.065,
+          "end": 200.414
+        },
+        {
+          "word": "the",
+          "start": 200.414,
+          "end": 200.624
+        },
+        {
+          "word": "six-transistor",
+          "start": 200.624,
+          "end": 201.602
+        },
+        {
+          "word": "gang.",
+          "start": 201.602,
+          "end": 201.952
+        },
+        {
+          "word": "See",
+          "start": 201.952,
+          "end": 202.161
+        },
+        {
+          "word": "you",
+          "start": 202.161,
+          "end": 202.371
+        },
+        {
+          "word": "in",
+          "start": 202.371,
+          "end": 202.511
+        },
+        {
+          "word": "Chip",
+          "start": 202.511,
+          "end": 202.79
+        },
+        {
+          "word": "City.",
+          "start": 202.79,
+          "end": 203.14
+        }
+      ]
+    }
+  ],
+  "total_duration": 205.986
+}

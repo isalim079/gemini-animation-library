@@ -12,27 +12,27 @@ Use this skill to query and download openly-licensed media (CC0, PDM, CC-BY) fro
 ## 1. Quick CLI Tool Usage
 
 In this project, a pre-configured CLI and Python module is located at:
-[`/Volumes/Salim_EX/salim/2D_animation_test/tools/openverse.py`](file:///Volumes/Salim_EX/salim/2D_animation_test/tools/openverse.py)
+[`/Volumes/Salim_EX/salim/2D_animation_test/skills/tools/openverse.py`](file:///Volumes/Salim_EX/salim/2D_animation_test/skills/tools/openverse.py)
 
 ### Search Audio & SFX:
 ```bash
 # Search for sound effects (e.g. whoosh, splat, boing, electrical hum)
-python3 tools/openverse.py audio "whoosh" --limit 5
+python3 skills/tools/openverse.py audio "whoosh" --limit 5
 
 # Search specifically for short SFX with CC0 license
-python3 tools/openverse.py audio "splat" --duration short --license cc0 --limit 5
+python3 skills/tools/openverse.py audio "splat" --duration short --license cc0 --limit 5
 
 # Download specific items (e.g. item 1 and 3) to the project's audio folder
-python3 tools/openverse.py audio "boing" --download 1 --dest ./reference/audio --convert-wav
+python3 skills/tools/openverse.py audio "boing" --download 1 --dest ./reference/audio --convert-wav
 ```
 
 ### Search Reference Images:
 ```bash
 # Search for CC0 or CC-BY reference photos
-python3 tools/openverse.py image "motherboard macro" --limit 5
+python3 skills/tools/openverse.py image "motherboard macro" --limit 5
 
 # Download reference image #1
-python3 tools/openverse.py image "transistor to-220" --download 1 --dest ./reference/images
+python3 skills/tools/openverse.py image "transistor to-220" --download 1 --dest ./reference/images
 ```
 
 ---
@@ -43,7 +43,7 @@ You can also import and use Openverse directly in Python pipelines:
 
 ```python
 import sys
-sys.path.append("/Volumes/Salim_EX/salim/2D_animation_test")
+sys.path.append("/Volumes/Salim_EX/salim/2D_animation_test/skills")
 
 from tools.openverse import search_audio, search_images, download_file, convert_audio_to_wav
 

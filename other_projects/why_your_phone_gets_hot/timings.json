@@ -1,0 +1,814 @@
+{
+  "shots": [
+    {
+      "shot": 1,
+      "start": 0.0,
+      "end": 4.784,
+      "duration": 4.784,
+      "lines": [
+        {
+          "speaker": "Narrator",
+          "text": "Every time your phone burns your hand, this tiny switch is fighting for his life.",
+          "start": 0.12,
+          "end": 4.534,
+          "words": [
+            {
+              "word": "Every",
+              "start": 0.12,
+              "end": 0.46
+            },
+            {
+              "word": "time",
+              "start": 0.46,
+              "end": 0.731
+            },
+            {
+              "word": "your",
+              "start": 0.731,
+              "end": 1.003
+            },
+            {
+              "word": "phone",
+              "start": 1.003,
+              "end": 1.342
+            },
+            {
+              "word": "burns",
+              "start": 1.342,
+              "end": 1.682
+            },
+            {
+              "word": "your",
+              "start": 1.682,
+              "end": 1.953
+            },
+            {
+              "word": "hand,",
+              "start": 1.953,
+              "end": 2.225
+            },
+            {
+              "word": "this",
+              "start": 2.225,
+              "end": 2.497
+            },
+            {
+              "word": "tiny",
+              "start": 2.497,
+              "end": 2.768
+            },
+            {
+              "word": "switch",
+              "start": 2.768,
+              "end": 3.176
+            },
+            {
+              "word": "is",
+              "start": 3.176,
+              "end": 3.312
+            },
+            {
+              "word": "fighting",
+              "start": 3.312,
+              "end": 3.855
+            },
+            {
+              "word": "for",
+              "start": 3.855,
+              "end": 4.059
+            },
+            {
+              "word": "his",
+              "start": 4.059,
+              "end": 4.262
+            },
+            {
+              "word": "life.",
+              "start": 4.262,
+              "end": 4.534
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "shot": 2,
+      "start": 4.784,
+      "end": 10.242,
+      "duration": 5.459,
+      "lines": [
+        {
+          "speaker": "Narrator",
+          "text": "Inside your processor, fifteen billion of them flip on and off millions of times a second.",
+          "start": 4.934,
+          "end": 9.992,
+          "words": [
+            {
+              "word": "Inside",
+              "start": 4.934,
+              "end": 5.35
+            },
+            {
+              "word": "your",
+              "start": 5.35,
+              "end": 5.627
+            },
+            {
+              "word": "processor,",
+              "start": 5.627,
+              "end": 6.251
+            },
+            {
+              "word": "fifteen",
+              "start": 6.251,
+              "end": 6.736
+            },
+            {
+              "word": "billion",
+              "start": 6.736,
+              "end": 7.221
+            },
+            {
+              "word": "of",
+              "start": 7.221,
+              "end": 7.359
+            },
+            {
+              "word": "them",
+              "start": 7.359,
+              "end": 7.636
+            },
+            {
+              "word": "flip",
+              "start": 7.636,
+              "end": 7.914
+            },
+            {
+              "word": "on",
+              "start": 7.914,
+              "end": 8.052
+            },
+            {
+              "word": "and",
+              "start": 8.052,
+              "end": 8.26
+            },
+            {
+              "word": "off",
+              "start": 8.26,
+              "end": 8.468
+            },
+            {
+              "word": "millions",
+              "start": 8.468,
+              "end": 9.022
+            },
+            {
+              "word": "of",
+              "start": 9.022,
+              "end": 9.161
+            },
+            {
+              "word": "times",
+              "start": 9.161,
+              "end": 9.507
+            },
+            {
+              "word": "a",
+              "start": 9.507,
+              "end": 9.577
+            },
+            {
+              "word": "second.",
+              "start": 9.577,
+              "end": 9.992
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "shot": 3,
+      "start": 10.242,
+      "end": 14.742,
+      "duration": 4.5,
+      "lines": [
+        {
+          "speaker": "Narrator",
+          "text": "Open one heavy game, and",
+          "start": 10.362,
+          "end": 11.752,
+          "words": [
+            {
+              "word": "Open",
+              "start": 10.362,
+              "end": 10.655
+            },
+            {
+              "word": "one",
+              "start": 10.655,
+              "end": 10.874
+            },
+            {
+              "word": "heavy",
+              "start": 10.874,
+              "end": 11.24
+            },
+            {
+              "word": "game,",
+              "start": 11.24,
+              "end": 11.533
+            },
+            {
+              "word": "and",
+              "start": 11.533,
+              "end": 11.752
+            }
+          ]
+        },
+        {
+          "speaker": "C1",
+          "text": "We're at ninety five degrees!",
+          "start": 11.832,
+          "end": 13.298,
+          "words": [
+            {
+              "word": "We're",
+              "start": 11.832,
+              "end": 12.137
+            },
+            {
+              "word": "at",
+              "start": 12.137,
+              "end": 12.26
+            },
+            {
+              "word": "ninety",
+              "start": 12.26,
+              "end": 12.626
+            },
+            {
+              "word": "five",
+              "start": 12.626,
+              "end": 12.87
+            },
+            {
+              "word": "degrees!",
+              "start": 12.87,
+              "end": 13.298
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "shot": 4,
+      "start": 14.742,
+      "end": 17.328,
+      "duration": 2.586,
+      "lines": [
+        {
+          "speaker": "Narrator",
+          "text": "One heavy app equals thermal meltdown.",
+          "start": 14.922,
+          "end": 17.078,
+          "words": [
+            {
+              "word": "One",
+              "start": 14.922,
+              "end": 15.125
+            },
+            {
+              "word": "heavy",
+              "start": 15.125,
+              "end": 15.461
+            },
+            {
+              "word": "app",
+              "start": 15.461,
+              "end": 15.664
+            },
+            {
+              "word": "equals",
+              "start": 15.664,
+              "end": 16.068
+            },
+            {
+              "word": "thermal",
+              "start": 16.068,
+              "end": 16.539
+            },
+            {
+              "word": "meltdown.",
+              "start": 16.539,
+              "end": 17.078
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "shot": 5,
+      "start": 17.328,
+      "end": 22.128,
+      "duration": 4.8,
+      "lines": [
+        {
+          "speaker": "Narrator",
+          "text": "The moment you close your background apps, the circuit finally breathes.",
+          "start": 17.508,
+          "end": 20.944,
+          "words": [
+            {
+              "word": "The",
+              "start": 17.508,
+              "end": 17.68
+            },
+            {
+              "word": "moment",
+              "start": 17.68,
+              "end": 18.024
+            },
+            {
+              "word": "you",
+              "start": 18.024,
+              "end": 18.196
+            },
+            {
+              "word": "close",
+              "start": 18.196,
+              "end": 18.482
+            },
+            {
+              "word": "your",
+              "start": 18.482,
+              "end": 18.711
+            },
+            {
+              "word": "background",
+              "start": 18.711,
+              "end": 19.284
+            },
+            {
+              "word": "apps,",
+              "start": 19.284,
+              "end": 19.513
+            },
+            {
+              "word": "the",
+              "start": 19.513,
+              "end": 19.684
+            },
+            {
+              "word": "circuit",
+              "start": 19.684,
+              "end": 20.085
+            },
+            {
+              "word": "finally",
+              "start": 20.085,
+              "end": 20.486
+            },
+            {
+              "word": "breathes.",
+              "start": 20.486,
+              "end": 20.944
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "shot": 6,
+      "start": 22.128,
+      "end": 24.928,
+      "duration": 2.8,
+      "lines": [
+        {
+          "speaker": "Narrator",
+          "text": "Until you open that game again.",
+          "start": 22.278,
+          "end": 23.612,
+          "words": [
+            {
+              "word": "Until",
+              "start": 22.278,
+              "end": 22.545
+            },
+            {
+              "word": "you",
+              "start": 22.545,
+              "end": 22.705
+            },
+            {
+              "word": "open",
+              "start": 22.705,
+              "end": 22.918
+            },
+            {
+              "word": "that",
+              "start": 22.918,
+              "end": 23.132
+            },
+            {
+              "word": "game",
+              "start": 23.132,
+              "end": 23.345
+            },
+            {
+              "word": "again.",
+              "start": 23.345,
+              "end": 23.612
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "captions": [
+    {
+      "shot": 1,
+      "speaker": "Narrator",
+      "text": "Every time your phone burns your hand, this tiny switch is fighting for his life.",
+      "start": 0.12,
+      "end": 4.534,
+      "words": [
+        {
+          "word": "Every",
+          "start": 0.12,
+          "end": 0.46
+        },
+        {
+          "word": "time",
+          "start": 0.46,
+          "end": 0.731
+        },
+        {
+          "word": "your",
+          "start": 0.731,
+          "end": 1.003
+        },
+        {
+          "word": "phone",
+          "start": 1.003,
+          "end": 1.342
+        },
+        {
+          "word": "burns",
+          "start": 1.342,
+          "end": 1.682
+        },
+        {
+          "word": "your",
+          "start": 1.682,
+          "end": 1.953
+        },
+        {
+          "word": "hand,",
+          "start": 1.953,
+          "end": 2.225
+        },
+        {
+          "word": "this",
+          "start": 2.225,
+          "end": 2.497
+        },
+        {
+          "word": "tiny",
+          "start": 2.497,
+          "end": 2.768
+        },
+        {
+          "word": "switch",
+          "start": 2.768,
+          "end": 3.176
+        },
+        {
+          "word": "is",
+          "start": 3.176,
+          "end": 3.312
+        },
+        {
+          "word": "fighting",
+          "start": 3.312,
+          "end": 3.855
+        },
+        {
+          "word": "for",
+          "start": 3.855,
+          "end": 4.059
+        },
+        {
+          "word": "his",
+          "start": 4.059,
+          "end": 4.262
+        },
+        {
+          "word": "life.",
+          "start": 4.262,
+          "end": 4.534
+        }
+      ]
+    },
+    {
+      "shot": 2,
+      "speaker": "Narrator",
+      "text": "Inside your processor, fifteen billion of them flip on and off millions of times a second.",
+      "start": 4.934,
+      "end": 9.992,
+      "words": [
+        {
+          "word": "Inside",
+          "start": 4.934,
+          "end": 5.35
+        },
+        {
+          "word": "your",
+          "start": 5.35,
+          "end": 5.627
+        },
+        {
+          "word": "processor,",
+          "start": 5.627,
+          "end": 6.251
+        },
+        {
+          "word": "fifteen",
+          "start": 6.251,
+          "end": 6.736
+        },
+        {
+          "word": "billion",
+          "start": 6.736,
+          "end": 7.221
+        },
+        {
+          "word": "of",
+          "start": 7.221,
+          "end": 7.359
+        },
+        {
+          "word": "them",
+          "start": 7.359,
+          "end": 7.636
+        },
+        {
+          "word": "flip",
+          "start": 7.636,
+          "end": 7.914
+        },
+        {
+          "word": "on",
+          "start": 7.914,
+          "end": 8.052
+        },
+        {
+          "word": "and",
+          "start": 8.052,
+          "end": 8.26
+        },
+        {
+          "word": "off",
+          "start": 8.26,
+          "end": 8.468
+        },
+        {
+          "word": "millions",
+          "start": 8.468,
+          "end": 9.022
+        },
+        {
+          "word": "of",
+          "start": 9.022,
+          "end": 9.161
+        },
+        {
+          "word": "times",
+          "start": 9.161,
+          "end": 9.507
+        },
+        {
+          "word": "a",
+          "start": 9.507,
+          "end": 9.577
+        },
+        {
+          "word": "second.",
+          "start": 9.577,
+          "end": 9.992
+        }
+      ]
+    },
+    {
+      "shot": 3,
+      "speaker": "Narrator",
+      "text": "Open one heavy game, and",
+      "start": 10.362,
+      "end": 11.752,
+      "words": [
+        {
+          "word": "Open",
+          "start": 10.362,
+          "end": 10.655
+        },
+        {
+          "word": "one",
+          "start": 10.655,
+          "end": 10.874
+        },
+        {
+          "word": "heavy",
+          "start": 10.874,
+          "end": 11.24
+        },
+        {
+          "word": "game,",
+          "start": 11.24,
+          "end": 11.533
+        },
+        {
+          "word": "and",
+          "start": 11.533,
+          "end": 11.752
+        }
+      ]
+    },
+    {
+      "shot": 3,
+      "speaker": "C1",
+      "text": "We're at ninety five degrees!",
+      "start": 11.832,
+      "end": 13.298,
+      "words": [
+        {
+          "word": "We're",
+          "start": 11.832,
+          "end": 12.137
+        },
+        {
+          "word": "at",
+          "start": 12.137,
+          "end": 12.26
+        },
+        {
+          "word": "ninety",
+          "start": 12.26,
+          "end": 12.626
+        },
+        {
+          "word": "five",
+          "start": 12.626,
+          "end": 12.87
+        },
+        {
+          "word": "degrees!",
+          "start": 12.87,
+          "end": 13.298
+        }
+      ]
+    },
+    {
+      "shot": 4,
+      "speaker": "Narrator",
+      "text": "One heavy app equals thermal meltdown.",
+      "start": 14.922,
+      "end": 17.078,
+      "words": [
+        {
+          "word": "One",
+          "start": 14.922,
+          "end": 15.125
+        },
+        {
+          "word": "heavy",
+          "start": 15.125,
+          "end": 15.461
+        },
+        {
+          "word": "app",
+          "start": 15.461,
+          "end": 15.664
+        },
+        {
+          "word": "equals",
+          "start": 15.664,
+          "end": 16.068
+        },
+        {
+          "word": "thermal",
+          "start": 16.068,
+          "end": 16.539
+        },
+        {
+          "word": "meltdown.",
+          "start": 16.539,
+          "end": 17.078
+        }
+      ]
+    },
+    {
+      "shot": 5,
+      "speaker": "Narrator",
+      "text": "The moment you close your background apps, the circuit finally breathes.",
+      "start": 17.508,
+      "end": 20.944,
+      "words": [
+        {
+          "word": "The",
+          "start": 17.508,
+          "end": 17.68
+        },
+        {
+          "word": "moment",
+          "start": 17.68,
+          "end": 18.024
+        },
+        {
+          "word": "you",
+          "start": 18.024,
+          "end": 18.196
+        },
+        {
+          "word": "close",
+          "start": 18.196,
+          "end": 18.482
+        },
+        {
+          "word": "your",
+          "start": 18.482,
+          "end": 18.711
+        },
+        {
+          "word": "background",
+          "start": 18.711,
+          "end": 19.284
+        },
+        {
+          "word": "apps,",
+          "start": 19.284,
+          "end": 19.513
+        },
+        {
+          "word": "the",
+          "start": 19.513,
+          "end": 19.684
+        },
+        {
+          "word": "circuit",
+          "start": 19.684,
+          "end": 20.085
+        },
+        {
+          "word": "finally",
+          "start": 20.085,
+          "end": 20.486
+        },
+        {
+          "word": "breathes.",
+          "start": 20.486,
+          "end": 20.944
+        }
+      ]
+    },
+    {
+      "shot": 6,
+      "speaker": "Narrator",
+      "text": "Until you open that game again.",
+      "start": 22.278,
+      "end": 23.612,
+      "words": [
+        {
+          "word": "Until",
+          "start": 22.278,
+          "end": 22.545
+        },
+        {
+          "word": "you",
+          "start": 22.545,
+          "end": 22.705
+        },
+        {
+          "word": "open",
+          "start": 22.705,
+          "end": 22.918
+        },
+        {
+          "word": "that",
+          "start": 22.918,
+          "end": 23.132
+        },
+        {
+          "word": "game",
+          "start": 23.132,
+          "end": 23.345
+        },
+        {
+          "word": "again.",
+          "start": 23.345,
+          "end": 23.612
+        }
+      ]
+    }
+  ],
+  "total_duration": 24.928
+}

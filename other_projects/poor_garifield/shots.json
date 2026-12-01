@@ -1,0 +1,12 @@
+[
+  {"id": "S01", "beat": 1, "t_in": 0.0, "dur": 2.5, "function": "Hook", "framing": "ECU->LowAngle", "camera": "shake + low-angle look up", "fx": ["impact_frame"], "sfx": ["tin_clink", "mock_laugh"]},
+  {"id": "S02", "beat": 1, "t_in": 2.5, "dur": 2.5, "function": "IntroTitle", "framing": "Wide", "camera": "squash-settle title + car wipe-by", "fx": ["car_wipe"], "sfx": ["whoosh", "ding"]},
+  {"id": "S03", "beat": 2, "t_in": 5.0, "dur": 5.5, "function": "Grind", "framing": "Medium", "camera": "24fps tracking + 12fps walk-on-2s", "fx": ["rain", "speed_lines"], "sfx": ["rain_bed", "splash"]},
+  {"id": "S04", "beat": 3, "t_in": 10.5, "dur": 4.5, "function": "Pressure", "framing": "Dutch->Low", "camera": "dutch tilt slip -> impact shake catch", "fx": ["impact_frame", "speed_lines"], "sfx": ["skid", "catch_thump"]},
+  {"id": "S05", "beat": 4, "t_in": 15.0, "dur": 5.0, "function": "Escalation", "framing": "GlassPOV", "camera": "locked-off glass squeegee wipe", "fx": ["rain"], "sfx": ["squeegee_chirp"]},
+  {"id": "S06", "beat": 5, "t_in": 20.0, "dur": 5.0, "function": "RockBottomAndSpark", "framing": "Wide->ECU", "camera": "slow push-in + radial focus lines on coin", "fx": ["focus_lines", "impact_frame"], "sfx": ["silence", "coin_shimmer"]},
+  {"id": "S07", "beat": 6, "t_in": 25.0, "dur": 5.0, "function": "HustleRise", "framing": "CU->Hero", "camera": "fast montage + bow-tie sunrise", "fx": ["focus_lines"], "sfx": ["coin_stack", "chime"]},
+  {"id": "S08", "beat": 7, "t_in": 30.0, "dur": 5.0, "function": "GoldenArrival", "framing": "LowBumper", "camera": "car glide-in + 1.5s silence hold", "fx": [], "sfx": ["car_purr", "silence"]},
+  {"id": "S09", "beat": 8, "t_in": 35.0, "dur": 5.0, "function": "ClimaxAndJawDrop", "framing": "Wide->ECU", "camera": "white streak flash -> anime snap zoom", "fx": ["white_flash", "focus_lines"], "sfx": ["bass_boom", "jawdrop_boing"]},
+  {"id": "S10", "beat": 9, "t_in": 40.0, "dur": 5.0, "function": "LoyaltyAndCredits", "framing": "TwoShot", "camera": "warm sunset hold -> 1-card credits (3s)", "fx": [], "sfx": ["warm_resolve", "click"]}
+]

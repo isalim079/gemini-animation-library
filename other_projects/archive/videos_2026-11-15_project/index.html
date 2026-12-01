@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Jensen Huang → NVIDIA (40s Short)</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 100%; height: 100%; background: #07090D; overflow: hidden; }
+  canvas { display: block; width: 100vw; height: 100vh; }
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<script>
+const canvas = document.getElementById('c');
+const ctx = canvas.getContext('2d');
+
+window.DUR = 40.0;
+window.READY = false;
+let SYNC = { tempo_bpm: 120, beat_times: [], onset_times: [], rms_24fps: [], onset_24fps: [] };
+
+fetch('./audio_sync.json')
+  .then(r => r.json())
+  .then(d => { SYNC = d; window.READY = true; })
+  .catch(() => { window.READY = true; });
+
+// Deterministic helpers
+const clamp = (v, a = 0, b = 1) => Math.max(a, Math.min(b, v));
+const lerp = (a, b, t) => a + (b - a) * t;
+const invLerp = (a, b, v) => clamp((v - a) / (b - a));
+const easeOutCubic = t => 1 - Math.pow(1 - clamp(t), 3);
+const easeOutBack = (t, s = 1.35) => {
+  const x = clamp(t) - 1;
+  return 1 + (s + 1) * x * x * x + s * x * x;
+};
+
+function hash(n) {
+  const x = Math.sin(n * 127.1 + 311.7) * 43758.5453123;
+  return x - Math.floor(x);
+}
+
+function scrambleText(target, p, seed = 1) {
+  if (p >= 1) return target;
+  const chars = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789$+-';
+  let out = '';
+  const locked = Math.floor(p * target.length);
+  for (let i = 0; i < target.length; i++) {
+    const ch = target[i];
+    if (ch === ' ' || ch === '.' || ch === ',' || ch === '·' || ch === '→' || i < locked) {
+      out += ch;
+    } else {
+      out += chars[Math.floor(hash(i * 19 + Math.floor(p * 40) + seed) * chars.length)];
+    }
+  }
+  return out;
+}
+
+function getAudioState(t) {
+  const idx = Math.min(SYNC.rms_24fps.length - 1, Math.max(0, Math.floor(t * 24)));
+  const rms = SYNC.rms_24fps[idx] || 0;
+  const onset = SYNC.onset_24fps[idx] || 0;
+  let beatPulse = 0;
+  for (let i = 0; i < SYNC.beat_times.length; i++) {
+    const dt = t - SYNC.beat_times[i];
+    if (dt >= 0 && dt < 0.45) {
+      beatPulse = Math.max(beatPulse, Math.exp(-dt * 9.5));
+    }
+  }
+  return { rms, onset, beatPulse };
+}
+
+function roundRect(x, y, w, h, r) {
+  ctx.beginPath();
+  ctx.moveTo(x + r, y);
+  ctx.arcTo(x + w, y, x + w, y + h, r);
+  ctx.arcTo(x + w, y + h, x, y + h, r);
+  ctx.arcTo(x, y + h, x, y, r);
+  ctx.arcTo(x, y, x + w, y, r);
+  ctx.closePath();
+}
+
+function drawCard(x, y, w, h, accent, alpha = 1, glow = 0) {
+  ctx.save();
+  ctx.globalAlpha = alpha;
+  if (glow > 0) {
+    ctx.shadowColor = accent;
+    ctx.shadowBlur = 28 * glow;
+  }
+  roundRect(x, y, w, h, 24);
+  ctx.fillStyle = '#0E131B';
+  ctx.fill();
+  ctx.shadowBlur = 0;
+  ctx.lineWidth = 1.5;
+  ctx.strokeStyle = 'rgba(255,255,255,0.10)';
+  ctx.stroke();
+
+  // Top 1px inner highlight
+  ctx.beginPath();
+  ctx.moveTo(x + 24, y + 1.5);
+  ctx.lineTo(x + w - 24, y + 1.5);
+  ctx.strokeStyle = 'rgba(255,255,255,0.18)';
+  ctx.lineWidth = 1;
+  ctx.stroke();
+  ctx.restore();
+}
+
+function drawBadge(x, y, text, color, alpha = 1) {
+  ctx.save();
+  ctx.globalAlpha = alpha;
+  ctx.font = '600 22px "SF Mono", Menlo, monospace';
+  const tw = ctx.measureText(text).width;
+  const pw = tw + 36, ph = 46;
+  roundRect(x, y, pw, ph, 23);
+  ctx.fillStyle = 'rgba(255,255,255,0.05)';
+  ctx.fill();
+  ctx.lineWidth = 1.2;
+  ctx.strokeStyle = color;
+  ctx.stroke();
+
+  // Dot
+  ctx.beginPath();
+  ctx.arc(x + 20, y + ph / 2, 5, 0, Math.PI * 2);
+  ctx.fillStyle = color;
+  ctx.fill();
+
+  ctx.fillStyle = '#F5F7FA';
+  ctx.textBaseline = 'middle';
+  ctx.fillText(text, x + 34, y + ph / 2 + 1);
+  ctx.restore();
+  return pw;
+}
+
+function drawStage(W, H, accent, audio, isCrisis) {
+  // Base near-black
+  ctx.fillStyle = '#07090D';
+  ctx.fillRect(0, 0, W, H);
+
+  // Upper center cool lift + accent glow
+  const g1 = ctx.createRadialGradient(W * 0.5, H * 0.24, 40, W * 0.5, H * 0.28, W * 0.95);
+  g1.addColorStop(0, isCrisis ? 'rgba(255,69,58,0.14)' : 'rgba(118,185,0,0.13)');
+  g1.addColorStop(0.5, 'rgba(20,30,45,0.18)');
+  g1.addColorStop(1, 'rgba(7,9,13,0)');
+  ctx.fillStyle = g1;
+  ctx.fillRect(0, 0, W, H);
+
+  // Hairline 48px grid reacting subtly to librosa beatPulse
+  const step = 48;
+  const boost = audio.beatPulse * 0.035;
+  ctx.save();
+  for (let x = 0; x <= W; x += step) {
+    const major = (x / step) % 4 === 0;
+    ctx.strokeStyle = `rgba(255,255,255,${(major ? 0.055 : 0.024) + boost})`;
+    ctx.lineWidth = 1;
+    ctx.beginPath();
+    ctx.moveTo(x + 0.5, 0);
+    ctx.lineTo(x + 0.5, H);
+    ctx.stroke();
+  }
+  for (let y = 0; y <= H; y += step) {
+    const major = (y / step) % 4 === 0;
+    ctx.strokeStyle = `rgba(255,255,255,${(major ? 0.055 : 0.024) + boost})`;
+    ctx.lineWidth = 1;
+    ctx.beginPath();
+    ctx.moveTo(0, y + 0.5);
+    ctx.lineTo(W, y + 0.5);
+    ctx.stroke();
+  }
+  ctx.restore();
+
+  // Corner vignette
+  const vig = ctx.createRadialGradient(W / 2, H / 2, W * 0.3, W / 2, H / 2, H * 0.72);
+  vig.addColorStop(0, 'rgba(0,0,0,0)');
+  vig.addColorStop(1, 'rgba(0,0,0,0.58)');
+  ctx.fillStyle = vig;
+  ctx.fillRect(0, 0, W, H);
+}
+
+function drawGPUChip(cx, cy, size, accent, t, audio) {
+  ctx.save();
+  ctx.translate(cx, cy);
+  const s = size * (1 + audio.beatPulse * 0.025);
+  const half = s / 2;
+
+  // Outer pins
+  const pins = 7;
+  for (let i = 0; i < pins; i++) {
+    const off = lerp(-half * 0.72, half * 0.72, i / (pins - 1));
+    const lit = ((Math.floor(t * 8) + i) % 3 === 0) ? 0.85 : 0.25;
+    ctx.strokeStyle = lit > 0.5 ? accent : 'rgba(255,255,255,0.22)';
+    ctx.lineWidth = 4;
+    // Top & bottom
+    ctx.beginPath(); ctx.moveTo(off, -half - 26); ctx.lineTo(off, -half); ctx.stroke();
+    ctx.beginPath(); ctx.moveTo(off, half); ctx.lineTo(off, half + 26); ctx.stroke();
+    // Left & right
+    ctx.beginPath(); ctx.moveTo(-half - 26, off); ctx.lineTo(-half, off); ctx.stroke();
+    ctx.beginPath(); ctx.moveTo(half, off); ctx.lineTo(half + 26, off); ctx.stroke();
+  }
+
+  // Package body
+  roundRect(-half, -half, s, s, 28);
+  ctx.fillStyle = '#0D1219';
+  ctx.fill();
+  ctx.lineWidth = 2.5;
+  ctx.strokeStyle = accent;
+  ctx.stroke();
+
+  // Inner silicon die
+  const ds = s * 0.56;
+  roundRect(-ds / 2, -ds / 2, ds, ds, 14);
+  ctx.fillStyle = '#131C26';
+  ctx.fill();
+  ctx.lineWidth = 1.5;
+  ctx.strokeStyle = 'rgba(255,255,255,0.22)';
+  ctx.stroke();
+
+  // Core grid inside die
+  const cols = 4;
+  const pad = 12;
+  const cw = (ds - pad * (cols + 1)) / cols;
+  for (let r = 0; r < cols; r++) {
+    for (let c = 0; c < cols; c++) {
+      const rx = -ds / 2 + pad + c * (cw + pad);
+      const ry = -ds / 2 + pad + r * (cw + pad);
+      const active = hash(r * 13 + c * 7 + Math.floor(t * 4)) > 0.45;
+      ctx.fillStyle = active ? accent : 'rgba(255,255,255,0.08)';
+      ctx.globalAlpha = active ? (0.45 + 0.55 * audio.beatPulse) : 1;
+      roundRect(rx, ry, cw, cw, 4);
+      ctx.fill();
+      ctx.globalAlpha = 1;
+    }
+  }
+  ctx.restore();
+}
+
+function drawLeatherJacket(cx, cy, scale, accent, sweepP) {
+  ctx.save();
+  ctx.translate(cx, cy);
+  ctx.scale(scale, scale);
+
+  // Jacket silhouette
+  ctx.beginPath();
+  ctx.moveTo(-45, -110);
+  ctx.lineTo(-115, -80);
+  ctx.lineTo(-145, 75);
+  ctx.lineTo(-95, 85);
+  ctx.lineTo(-80, -15);
+  ctx.lineTo(-78, 120);
+  ctx.lineTo(78, 120);
+  ctx.lineTo(80, -15);
+  ctx.lineTo(95, 85);
+  ctx.lineTo(145, 75);
+  ctx.lineTo(115, -80);
+  ctx.lineTo(45, -110);
+  ctx.lineTo(22, -85);
+  ctx.lineTo(0, -65);
+  ctx.lineTo(-22, -85);
+  ctx.closePath();
+
+  ctx.fillStyle = '#12161E';
+  ctx.fill();
+  ctx.lineWidth = 3;
+  ctx.strokeStyle = 'rgba(255,255,255,0.28)';
+  ctx.stroke();
+
+  // Center zipper & lapels
+  ctx.beginPath();
+  ctx.moveTo(0, -65);
+  ctx.lineTo(0, 120);
+  ctx.strokeStyle = accent;
+  ctx.lineWidth = 3.5;
+  ctx.stroke();
+
+  // Lapels
+  ctx.beginPath();
+  ctx.moveTo(-45, -110); ctx.lineTo(-18, -50); ctx.lineTo(-55, -35);
+  ctx.moveTo(45, -110); ctx.lineTo(18, -50); ctx.lineTo(55, -35);
+  ctx.strokeStyle = 'rgba(255,255,255,0.35)';
+  ctx.lineWidth = 2.5;
+  ctx.stroke();
+
+  // Light sweep across jacket
+  if (sweepP > 0 && sweepP < 1) {
+    ctx.clip();
+    const sx = lerp(-220, 220, sweepP);
+    const g = ctx.createLinearGradient(sx - 60, -130, sx + 60, 130);
+    g.addColorStop(0, 'rgba(255,255,255,0)');
+    g.addColorStop(0.5, 'rgba(255,255,255,0.18)');
+    g.addColorStop(1, 'rgba(255,255,255,0)');
+    ctx.fillStyle = g;
+    ctx.fillRect(-200, -150, 400, 300);
+  }
+  ctx.restore();
+}
+
+function drawLibrosaFooter(W, H, accent, audio, t) {
+  // Subtle audio-reactive bar at y=1700 (above Shorts bottom UI)
+  const bars = 32;
+  const totalW = 640;
+  const x0 = (W - totalW) / 2;
+  const bw = 10;
+  const gap = (totalW - bars * bw) / (bars - 1);
+  const cy = 1690;
+
+  ctx.save();
+  for (let i = 0; i < bars; i++) {
+    const centerWeight = 1 - Math.abs(i - bars / 2) / (bars / 2);
+    const wave = 0.35 + 0.65 * Math.abs(Math.sin(t * 7.5 + i * 0.45));
+    const h = 6 + (audio.rms * 34 + audio.onset * 24) * centerWeight * wave;
+    ctx.fillStyle = accent;
+    ctx.globalAlpha = 0.35 + 0.55 * centerWeight;
+    roundRect(x0 + i * (bw + gap), cy - h / 2, bw, h, 4);
+    ctx.fill();
+  }
+  ctx.restore();
+}
+
+function drawToast(W, y, text, accent, alpha = 1) {
+  if (alpha <= 0.01) return;
+  ctx.save();
+  ctx.globalAlpha = alpha;
+  ctx.font = '500 32px -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif';
+  const tw = ctx.measureText(text).width;
+  const pw = Math.min(W - 120, tw + 76);
+  const px = (W - pw) / 2;
+  roundRect(px, y, pw, 72, 36);
+  ctx.fillStyle = 'rgba(14,19,27,0.9)';
+  ctx.fill();
+  ctx.lineWidth = 1.2;
+  ctx.strokeStyle = 'rgba(255,255,255,0.14)';
+  ctx.stroke();
+
+  ctx.beginPath();
+  ctx.arc(px + 32, y + 36, 6, 0, Math.PI * 2);
+  ctx.fillStyle = accent;
+  ctx.fill();
+
+  ctx.fillStyle = '#F5F7FA';
+  ctx.textAlign = 'left';
+  ctx.textBaseline = 'middle';
+  ctx.fillText(text, px + 52, y + 37);
+  ctx.restore();
+}
+
+window.render = function(t) {
+  const W = canvas.width = window.innerWidth || 1080;
+  const H = canvas.height = window.innerHeight || 1920;
+
+  const audio = getAudioState(t);
+  const isCrisis = (t >= 21.5 && t < 31.5);
+  const NV_GREEN = '#8CE600';
+  const RED = '#FF453A';
+  const accent = isCrisis ? RED : NV_GREEN;
+
+  drawStage(W, H, accent, audio, isCrisis);
+
+  // Top channel/topic pill (always inside safe zone y=220)
+  drawBadge(84, 220, isCrisis ? 'BREAKING · NOV 2026' : 'KEYNOTE BRIEFING · NVIDIA', accent, 0.92);
+
+  // =========================================================
+  // SCENE 1 (0.0s - 5.5s): THE HOOK — 33 YEARS -> GONE IN 4 DAYS
+  // =========================================================
+  if (t < 5.5) {
+    const enter = easeOutBack(invLerp(0.0, 0.45, t));
+    const exit = 1 - easeOutCubic(invLerp(5.1, 5.5, t));
+    ctx.save();
+    ctx.globalAlpha = exit;
+
+    // GPU Chip centerpiece
+    drawGPUChip(W / 2, 620, 290 * enter, NV_GREEN, t, audio);
+
+    // Giant number
+    ctx.textAlign = 'center';
+    ctx.fillStyle = NV_GREEN;
+    ctx.font = '800 132px -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif';
+    const numStr = scrambleText('33 YEARS', invLerp(0.2, 1.1, t), 1);
+    ctx.fillText(numStr, W / 2, 950);
+
+    // Headline
+    ctx.fillStyle = '#F5F7FA';
+    ctx.font = '700 58px -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif';
+    ctx.fillText('JENSEN HUANG → NVIDIA', W / 2, 1055);
+
+    // Sub-punch
+    const p2 = easeOutBack(invLerp(1.6, 2.2, t));
+    if (p2 > 0) {
+      drawCard(110, 1140 + (1 - p2) * 30, W - 220, 180, RED, p2, 0.25);
+      ctx.fillStyle = '#FF453A';
+      ctx.font = '800 54px -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif';
+      ctx.fillText('ENDED IN 4 DAYS', W / 2, 1215 + (1 - p2) * 30);
+      ctx.fillStyle = '#94A3B8';
+      ctx.font = '500 30px -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif';
+      ctx.fillText('Nov 8 investigation → Nov 12 resignation', W / 2, 1275 + (1 - p2) * 30);
+    }
+
+    drawToast(W, 1520, 'How AI’s biggest empire lost its founder', NV_GREEN, invLerp(0.4, 0.8, t));
+    ctx.restore();
+  }
+
+  // =========================================================
+  // SCENE 2 (5.5s - 13.5s): THE RISE (1993 DENNY'S -> 1999 GPU -> AI)
+  // =========================================================
+  else if (t >= 5.5 && t < 13.5) {
+    const st = t - 5.5;
+    const exit = 1 - easeOutCubic(invLerp(7.6, 8.0, st));
+    ctx.save();
+    ctx.globalAlpha = exit;
+
+    ctx.textAlign = 'left';
+    ctx.fillStyle = '#94A3B8';
+    ctx.font = '600 26px "SF Mono", Menlo, monospace';
+    ctx.fillText('CHAPTER 01 // ORIGIN', 84, 340);
+
+    ctx.fillStyle = '#F5F7FA';
+    ctx.font = '800 68px -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif';
+    ctx.fillText('FROM DENNY’S TO AI', 84, 420);
+
+    // Card 1: 1993
+    const c1 = easeOutBack(invLerp(0.2, 0.75, st));
+    if (c1 > 0) {
+      const y1 = 500 + (1 - c1) * 40;
+      drawCard(84, y1, W - 168, 250, NV_GREEN, c1, audio.beatPulse * 0.3);
+      ctx.fillStyle = NV_GREEN;
+      ctx.font = '800 64px -apple-system, sans-serif';
+      ctx.fillText(scrambleText('1993', invLerp(0.3, 0.9, st), 2), 130, y1 + 88);
+      ctx.fillStyle = '#F5F7FA';
+      ctx.font = '700 36px -apple-system, sans-serif';
+      ctx.fillText('Co-founded at a Denny’s booth', 130, y1 + 148);
+      ctx.fillStyle = '#94A3B8';
+      ctx.font = '500 27px -apple-system, sans-serif';
+      ctx.fillText('Motto: “30 days from going out of business”', 130, y1 + 198);
+    }
+
+    // Card 2: 1999
+    const c2 = easeOutBack(invLerp(2.0, 2.55, st));
+    if (c2 > 0) {
+      const y2 = 790 + (1 - c2) * 40;
+      drawCard(84, y2, W - 168, 250, NV_GREEN, c2, audio.beatPulse * 0.3);
+      ctx.fillStyle = NV_GREEN;
+      ctx.font = '800 64px -apple-system, sans-serif';
+      ctx.fillText(scrambleText('1999', invLerp(2.1, 2.7, st), 3), 130, y2 + 88);
+      ctx.fillStyle = '#F5F7FA';
+      ctx.font = '700 36px -apple-system, sans-serif';
+      ctx.fillText('Invented the first GPU', 130, y2 + 148);
+      ctx.fillStyle = '#94A3B8';
+      ctx.font = '500 27px -apple-system, sans-serif';
+      ctx.fillText('Gaming → Data Centers → Generative AI boom', 130, y2 + 198);
+    }
+
+    // Card 3: Compute Growth Curve
+    const c3 = easeOutBack(invLerp(4.0, 4.55, st));
+    if (c3 > 0) {
+      const y3 = 1080 + (1 - c3) * 40;
+      drawCard(84, y3, W - 168, 340, NV_GREEN, c3, 0.2);
+      ctx.fillStyle = '#94A3B8';
+      ctx.font = '600 24px "SF Mono", Menlo, monospace';
+      ctx.fillText('COMPUTE & MARKET TRAJECTORY', 130, y3 + 56);
+
+      // Exponential curve
+      const prog = easeOutCubic(invLerp(4.2, 6.2, st));
+      ctx.beginPath();
+      const gx0 = 130, gy0 = y3 + 275, gw = W - 260, gh = 160;
+      for (let i = 0; i <= 40; i++) {
+        const u = (i / 40) * prog;
+        const px = gx0 + u * gw;
+        const py = gy0 - Math.pow(u, 2.7) * gh;
+        if (i === 0) ctx.moveTo(px, py);
+        else ctx.lineTo(px, py);
+      }
+      ctx.strokeStyle = NV_GREEN;
+      ctx.lineWidth = 6;
+      ctx.stroke();
+
+      // End node
+      const ex = gx0 + prog * gw;
+      const ey = gy0 - Math.pow(prog, 2.7) * gh;
+      ctx.beginPath();
+      ctx.arc(ex, ey, 11 + audio.beatPulse * 5, 0, Math.PI * 2);
+      ctx.fillStyle = NV_GREEN;
+      ctx.fill();
+    }
+
+    drawToast(W, 1520, 'Built into a multi-trillion-dollar AI powerhouse', NV_GREEN, invLerp(0.5, 1.0, st));
+    ctx.restore();
+  }
+
+  // =========================================================
+  // SCENE 3 (13.5s - 21.5s): THE ICON — LEATHER JACKET ($960K)
+  // =========================================================
+  else if (t >= 13.5 && t < 21.5) {
+    const st = t - 13.5;
+    const exit = 1 - easeOutCubic(invLerp(7.6, 8.0, st));
+    ctx.save();
+    ctx.globalAlpha = exit;
+
+    ctx.textAlign = 'center';
+    ctx.fillStyle = '#94A3B8';
+    ctx.font = '600 26px "SF Mono", Menlo, monospace';
+    ctx.fillText('CHAPTER 02 // THE ICON', W / 2, 340);
+
+    ctx.fillStyle = '#F5F7FA';
+    ctx.font = '800 66px -apple-system, sans-serif';
+    ctx.fillText('THE LEATHER JACKET', W / 2, 420);
+
+    // Jacket graphic with light sweep
+    const jScale = 1.45 * easeOutBack(invLerp(0.1, 0.7, st));
+    drawLeatherJacket(W / 2, 680, jScale, NV_GREEN, invLerp(0.8, 2.2, st));
+
+    // Giant auction stat
+    const c1 = easeOutBack(invLerp(2.0, 2.6, st));
+    if (c1 > 0) {
+      drawCard(96, 940 + (1 - c1) * 30, W - 192, 340, NV_GREEN, c1, 0.35);
+      ctx.fillStyle = NV_GREEN;
+      ctx.font = '800 116px -apple-system, sans-serif';
+      ctx.fillText(scrambleText('$960,000', invLerp(2.1, 3.1, st), 5), W / 2, 1085 + (1 - c1) * 30);
+
+      ctx.fillStyle = '#F5F7FA';
+      ctx.font = '700 34px -apple-system, sans-serif';
+      ctx.fillText('SOTHEBY’S CHARITY AUCTION · JULY 2026', W / 2, 1175 + (1 - c1) * 30);
+
+      ctx.fillStyle = '#94A3B8';
+      ctx.font = '500 28px -apple-system, sans-serif';
+      ctx.fillText('Sold for 16× its high estimate', W / 2, 1230 + (1 - c1) * 30);
+    }
+
+    drawToast(W, 1520, 'Silicon Valley’s ultimate rockstar CEO', NV_GREEN, invLerp(0.4, 0.9, st));
+    ctx.restore();
+  }
+
+  // =========================================================
+  // SCENE 4 (21.5s - 31.5s): NOV 2026 SHOCKWAVE (PROBLEM RED)
+  // =========================================================
+  else if (t >= 21.5 && t < 31.5) {
+    const st = t - 21.5;
+    const exit = 1 - easeOutCubic(invLerp(9.6, 10.0, st));
+    ctx.save();
+    ctx.globalAlpha = exit;
+
+    ctx.textAlign = 'left';
+    ctx.fillStyle = RED;
+    ctx.font = '600 26px "SF Mono", Menlo, monospace';
+    ctx.fillText('CHAPTER 03 // THE EXIT', 84, 340);
+
+    ctx.fillStyle = '#F5F7FA';
+    ctx.font = '800 66px -apple-system, sans-serif';
+    ctx.fillText('NOVEMBER 2026', 84, 420);
+
+    // Event 1: Nov 8
+    const e1 = easeOutBack(invLerp(0.2, 0.7, st));
+    if (e1 > 0) {
+      drawCard(84, 480, W - 168, 220, RED, e1, audio.beatPulse * 0.35);
+      ctx.fillStyle = RED;
+      ctx.font = '700 30px "SF Mono", Menlo, monospace';
+      ctx.fillText('NOV 8, 2026', 128, 545);
+      ctx.fillStyle = '#F5F7FA';
+      ctx.font = '700 36px -apple-system, sans-serif';
+      ctx.fillText('Board launches independent investigation', 128, 602);
+      ctx.fillStyle = '#94A3B8';
+      ctx.font = '500 26px -apple-system, sans-serif';
+      ctx.fillText('Affair disclosures & US export-control scrutiny', 128, 652);
+    }
+
+    // Event 2: Nov 12
+    const e2 = easeOutBack(invLerp(2.4, 2.95, st));
+    if (e2 > 0) {
+      drawCard(84, 735, W - 168, 240, RED, e2, audio.beatPulse * 0.4);
+      ctx.fillStyle = RED;
+      ctx.font = '700 30px "SF Mono", Menlo, monospace';
+      ctx.fillText('NOV 12, 2026', 128, 800);
+      ctx.fillStyle = '#F5F7FA';
+      ctx.font = '800 44px -apple-system, sans-serif';
+      ctx.fillText('JENSEN HUANG RESIGNS', 128, 862);
+      ctx.fillStyle = '#94A3B8';
+      ctx.font = '500 27px -apple-system, sans-serif';
+      ctx.fillText('CFO Colette Kress appointed Interim CEO', 128, 920);
+    }
+
+    // Impact Stat: -$600B+
+    const e3 = easeOutBack(invLerp(5.0, 5.6, st));
+    if (e3 > 0) {
+      drawCard(84, 1015, W - 168, 340, RED, e3, 0.45);
+      ctx.textAlign = 'center';
+      ctx.fillStyle = RED;
+      ctx.font = '800 124px -apple-system, sans-serif';
+      ctx.fillText(scrambleText('-$600B+', invLerp(5.1, 6.0, st), 9), W / 2, 1170);
+      ctx.fillStyle = '#F5F7FA';
+      ctx.font = '700 32px -apple-system, sans-serif';
+      ctx.fillText('Market value wiped during the crisis', W / 2, 1245);
+      ctx.fillStyle = '#94A3B8';
+      ctx.font = '500 26px -apple-system, sans-serif';
+      ctx.fillText('Denny’s founding booth plaque removed (Nov 14)', W / 2, 1298);
+    }
+
+    drawToast(W, 1520, 'Ending 33 years at the company he built', RED, invLerp(0.4, 0.9, st));
+    ctx.restore();
+  }
+
+  // =========================================================
+  // SCENE 5 (31.5s - 40.0s): THE NEW ERA (RETURN TO NVIDIA GREEN)
+  // =========================================================
+  else {
+    const st = t - 31.5;
+    const enter = easeOutBack(invLerp(0.0, 0.7, st));
+
+    // Single glowing node at upper center
+    ctx.save();
+    const r = 42 + audio.beatPulse * 14;
+    ctx.beginPath();
+    ctx.arc(W / 2, 560, r * 2.2, 0, Math.PI * 2);
+    ctx.fillStyle = 'rgba(140,230,0,0.08)';
+    ctx.fill();
+
+    ctx.beginPath();
+    ctx.arc(W / 2, 560, r, 0, Math.PI * 2);
+    ctx.fillStyle = NV_GREEN;
+    ctx.shadowColor = NV_GREEN;
+    ctx.shadowBlur = 45;
+    ctx.fill();
+    ctx.restore();
+
+    ctx.textAlign = 'center';
+    ctx.globalAlpha = enter;
+
+    ctx.fillStyle = '#94A3B8';
+    ctx.font = '600 28px "SF Mono", Menlo, monospace';
+    ctx.fillText('INTERIM CEO · COLETTE KRESS', W / 2, 740);
+
+    ctx.fillStyle = '#F5F7FA';
+    ctx.font = '800 84px -apple-system, sans-serif';
+    ctx.fillText('33 YEARS.', W / 2, 890);
+    ctx.fillStyle = NV_GREEN;
+    ctx.fillText('1 AI EMPIRE.', W / 2, 995);
+
+    const q = easeOutBack(invLerp(2.0, 2.7, st));
+    if (q > 0) {
+      drawCard(100, 1100 + (1 - q) * 30, W - 200, 220, NV_GREEN, q, 0.3);
+      ctx.fillStyle = '#F5F7FA';
+      ctx.font = '700 46px -apple-system, sans-serif';
+      ctx.fillText('Can NVIDIA thrive without', W / 2, 1185 + (1 - q) * 30);
+      ctx.fillStyle = NV_GREEN;
+      ctx.fillText('its founder?', W / 2, 1250 + (1 - q) * 30);
+    }
+
+    drawToast(W, 1520, 'Comment your take below ↓', NV_GREEN, invLerp(2.4, 3.0, st));
+    ctx.globalAlpha = 1;
+  }
+
+  // Librosa beat-synced spectrum footer on every frame
+  drawLibrosaFooter(W, H, accent, audio, t);
+};
+</script>
+</body>
+</html>

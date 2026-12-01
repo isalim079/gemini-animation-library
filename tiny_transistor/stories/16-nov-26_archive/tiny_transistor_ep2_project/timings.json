@@ -1,0 +1,3014 @@
+{
+  "shots": [
+    {
+      "shot": 1,
+      "start": 0.0,
+      "end": 7.047,
+      "duration": 7.047,
+      "lines": [
+        {
+          "speaker": "S6",
+          "text": "Six transistors. Zero capacitors. We don't leak, and we never wait.",
+          "start": 0.25,
+          "end": 6.597,
+          "words": [
+            {
+              "word": "Six",
+              "start": 0.25,
+              "end": 0.584
+            },
+            {
+              "word": "transistors.",
+              "start": 0.584,
+              "end": 1.92
+            },
+            {
+              "word": "Zero",
+              "start": 1.92,
+              "end": 2.366
+            },
+            {
+              "word": "capacitors.",
+              "start": 2.366,
+              "end": 3.591
+            },
+            {
+              "word": "We",
+              "start": 3.591,
+              "end": 3.813
+            },
+            {
+              "word": "don't",
+              "start": 3.813,
+              "end": 4.37
+            },
+            {
+              "word": "leak,",
+              "start": 4.37,
+              "end": 4.927
+            },
+            {
+              "word": "and",
+              "start": 4.927,
+              "end": 5.261
+            },
+            {
+              "word": "we",
+              "start": 5.261,
+              "end": 5.484
+            },
+            {
+              "word": "never",
+              "start": 5.484,
+              "end": 6.04
+            },
+            {
+              "word": "wait.",
+              "start": 6.04,
+              "end": 6.597
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "shot": 2,
+      "start": 7.047,
+      "end": 12.119,
+      "duration": 5.072,
+      "lines": [
+        {
+          "speaker": "C1",
+          "text": "Wait... no capacitor?",
+          "start": 7.247,
+          "end": 8.786,
+          "words": [
+            {
+              "word": "Wait...",
+              "start": 7.247,
+              "end": 7.814
+            },
+            {
+              "word": "no",
+              "start": 7.814,
+              "end": 7.976
+            },
+            {
+              "word": "capacitor?",
+              "start": 7.976,
+              "end": 8.786
+            }
+          ]
+        },
+        {
+          "speaker": "T1",
+          "text": "They're fast. Really fast.",
+          "start": 9.086,
+          "end": 11.669,
+          "words": [
+            {
+              "word": "They're",
+              "start": 9.086,
+              "end": 9.872
+            },
+            {
+              "word": "fast.",
+              "start": 9.872,
+              "end": 10.434
+            },
+            {
+              "word": "Really",
+              "start": 10.434,
+              "end": 11.107
+            },
+            {
+              "word": "fast.",
+              "start": 11.107,
+              "end": 11.669
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "shot": 3,
+      "start": 12.119,
+      "end": 21.65,
+      "duration": 9.531,
+      "lines": [
+        {
+          "speaker": "Narrator",
+          "text": "In episode one, T1 and C1 built DRAM. One switch, one bucket, one bit. Now meet their biggest rival in Chip City: SRAM.",
+          "start": 12.369,
+          "end": 21.2,
+          "words": [
+            {
+              "word": "In",
+              "start": 12.369,
+              "end": 12.551
+            },
+            {
+              "word": "episode",
+              "start": 12.551,
+              "end": 13.188
+            },
+            {
+              "word": "one,",
+              "start": 13.188,
+              "end": 13.552
+            },
+            {
+              "word": "T1",
+              "start": 13.552,
+              "end": 13.734
+            },
+            {
+              "word": "and",
+              "start": 13.734,
+              "end": 14.008
+            },
+            {
+              "word": "C1",
+              "start": 14.008,
+              "end": 14.19
+            },
+            {
+              "word": "built",
+              "start": 14.19,
+              "end": 14.645
+            },
+            {
+              "word": "DRAM.",
+              "start": 14.645,
+              "end": 15.1
+            },
+            {
+              "word": "One",
+              "start": 15.1,
+              "end": 15.373
+            },
+            {
+              "word": "switch,",
+              "start": 15.373,
+              "end": 16.011
+            },
+            {
+              "word": "one",
+              "start": 16.011,
+              "end": 16.284
+            },
+            {
+              "word": "bucket,",
+              "start": 16.284,
+              "end": 16.921
+            },
+            {
+              "word": "one",
+              "start": 16.921,
+              "end": 17.194
+            },
+            {
+              "word": "bit.",
+              "start": 17.194,
+              "end": 17.558
+            },
+            {
+              "word": "Now",
+              "start": 17.558,
+              "end": 17.832
+            },
+            {
+              "word": "meet",
+              "start": 17.832,
+              "end": 18.196
+            },
+            {
+              "word": "their",
+              "start": 18.196,
+              "end": 18.651
+            },
+            {
+              "word": "biggest",
+              "start": 18.651,
+              "end": 19.288
+            },
+            {
+              "word": "rival",
+              "start": 19.288,
+              "end": 19.744
+            },
+            {
+              "word": "in",
+              "start": 19.744,
+              "end": 19.926
+            },
+            {
+              "word": "Chip",
+              "start": 19.926,
+              "end": 20.29
+            },
+            {
+              "word": "City:",
+              "start": 20.29,
+              "end": 20.745
+            },
+            {
+              "word": "SRAM.",
+              "start": 20.745,
+              "end": 21.2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "shot": 4,
+      "start": 21.65,
+      "end": 24.45,
+      "duration": 2.8,
+      "lines": []
+    },
+    {
+      "shot": 5,
+      "start": 24.45,
+      "end": 33.95,
+      "duration": 9.5,
+      "lines": [
+        {
+          "speaker": "Narrator",
+          "text": "Static RAM uses six transistors for a single bit. Four form two inverters locked in a tug-of-war. Two more act as doors.",
+          "start": 24.7,
+          "end": 32.439,
+          "words": [
+            {
+              "word": "Static",
+              "start": 24.7,
+              "end": 25.169
+            },
+            {
+              "word": "RAM",
+              "start": 25.169,
+              "end": 25.404
+            },
+            {
+              "word": "uses",
+              "start": 25.404,
+              "end": 25.716
+            },
+            {
+              "word": "six",
+              "start": 25.716,
+              "end": 25.951
+            },
+            {
+              "word": "transistors",
+              "start": 25.951,
+              "end": 26.811
+            },
+            {
+              "word": "for",
+              "start": 26.811,
+              "end": 27.045
+            },
+            {
+              "word": "a",
+              "start": 27.045,
+              "end": 27.124
+            },
+            {
+              "word": "single",
+              "start": 27.124,
+              "end": 27.593
+            },
+            {
+              "word": "bit.",
+              "start": 27.593,
+              "end": 27.905
+            },
+            {
+              "word": "Four",
+              "start": 27.905,
+              "end": 28.218
+            },
+            {
+              "word": "form",
+              "start": 28.218,
+              "end": 28.531
+            },
+            {
+              "word": "two",
+              "start": 28.531,
+              "end": 28.765
+            },
+            {
+              "word": "inverters",
+              "start": 28.765,
+              "end": 29.469
+            },
+            {
+              "word": "locked",
+              "start": 29.469,
+              "end": 29.938
+            },
+            {
+              "word": "in",
+              "start": 29.938,
+              "end": 30.094
+            },
+            {
+              "word": "a",
+              "start": 30.094,
+              "end": 30.172
+            },
+            {
+              "word": "tug-of-war.",
+              "start": 30.172,
+              "end": 31.032
+            },
+            {
+              "word": "Two",
+              "start": 31.032,
+              "end": 31.267
+            },
+            {
+              "word": "more",
+              "start": 31.267,
+              "end": 31.579
+            },
+            {
+              "word": "act",
+              "start": 31.579,
+              "end": 31.814
+            },
+            {
+              "word": "as",
+              "start": 31.814,
+              "end": 31.97
+            },
+            {
+              "word": "doors.",
+              "start": 31.97,
+              "end": 32.439
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "shot": 6,
+      "start": 33.95,
+      "end": 43.45,
+      "duration": 9.5,
+      "lines": [
+        {
+          "speaker": "Narrator",
+          "text": "When one side pushes high, the other pushes low. They hold each other in place. No bucket needed. No sixty-four millisecond refresh.",
+          "start": 34.2,
+          "end": 42.233,
+          "words": [
+            {
+              "word": "When",
+              "start": 34.2,
+              "end": 34.49
+            },
+            {
+              "word": "one",
+              "start": 34.49,
+              "end": 34.707
+            },
+            {
+              "word": "side",
+              "start": 34.707,
+              "end": 34.996
+            },
+            {
+              "word": "pushes",
+              "start": 34.996,
+              "end": 35.431
+            },
+            {
+              "word": "high,",
+              "start": 35.431,
+              "end": 35.792
+            },
+            {
+              "word": "the",
+              "start": 35.792,
+              "end": 36.01
+            },
+            {
+              "word": "other",
+              "start": 36.01,
+              "end": 36.371
+            },
+            {
+              "word": "pushes",
+              "start": 36.371,
+              "end": 36.806
+            },
+            {
+              "word": "low.",
+              "start": 36.806,
+              "end": 37.095
+            },
+            {
+              "word": "They",
+              "start": 37.095,
+              "end": 37.385
+            },
+            {
+              "word": "hold",
+              "start": 37.385,
+              "end": 37.674
+            },
+            {
+              "word": "each",
+              "start": 37.674,
+              "end": 37.964
+            },
+            {
+              "word": "other",
+              "start": 37.964,
+              "end": 38.325
+            },
+            {
+              "word": "in",
+              "start": 38.325,
+              "end": 38.47
+            },
+            {
+              "word": "place.",
+              "start": 38.47,
+              "end": 38.904
+            },
+            {
+              "word": "No",
+              "start": 38.904,
+              "end": 39.049
+            },
+            {
+              "word": "bucket",
+              "start": 39.049,
+              "end": 39.483
+            },
+            {
+              "word": "needed.",
+              "start": 39.483,
+              "end": 39.99
+            },
+            {
+              "word": "No",
+              "start": 39.99,
+              "end": 40.135
+            },
+            {
+              "word": "sixty-four",
+              "start": 40.135,
+              "end": 40.858
+            },
+            {
+              "word": "millisecond",
+              "start": 40.858,
+              "end": 41.654
+            },
+            {
+              "word": "refresh.",
+              "start": 41.654,
+              "end": 42.233
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "shot": 7,
+      "start": 43.45,
+      "end": 51.45,
+      "duration": 8.0,
+      "lines": [
+        {
+          "speaker": "Narrator",
+          "text": "That makes SRAM up to ten times faster than DRAM. Right next to the CPU, it feeds instructions in nanoseconds.",
+          "start": 43.7,
+          "end": 50.855,
+          "words": [
+            {
+              "word": "That",
+              "start": 43.7,
+              "end": 44.015
+            },
+            {
+              "word": "makes",
+              "start": 44.015,
+              "end": 44.408
+            },
+            {
+              "word": "SRAM",
+              "start": 44.408,
+              "end": 44.722
+            },
+            {
+              "word": "up",
+              "start": 44.722,
+              "end": 44.88
+            },
+            {
+              "word": "to",
+              "start": 44.88,
+              "end": 45.037
+            },
+            {
+              "word": "ten",
+              "start": 45.037,
+              "end": 45.273
+            },
+            {
+              "word": "times",
+              "start": 45.273,
+              "end": 45.666
+            },
+            {
+              "word": "faster",
+              "start": 45.666,
+              "end": 46.138
+            },
+            {
+              "word": "than",
+              "start": 46.138,
+              "end": 46.452
+            },
+            {
+              "word": "DRAM.",
+              "start": 46.452,
+              "end": 46.845
+            },
+            {
+              "word": "Right",
+              "start": 46.845,
+              "end": 47.238
+            },
+            {
+              "word": "next",
+              "start": 47.238,
+              "end": 47.553
+            },
+            {
+              "word": "to",
+              "start": 47.553,
+              "end": 47.71
+            },
+            {
+              "word": "the",
+              "start": 47.71,
+              "end": 47.946
+            },
+            {
+              "word": "CPU,",
+              "start": 47.946,
+              "end": 48.26
+            },
+            {
+              "word": "it",
+              "start": 48.26,
+              "end": 48.418
+            },
+            {
+              "word": "feeds",
+              "start": 48.418,
+              "end": 48.811
+            },
+            {
+              "word": "instructions",
+              "start": 48.811,
+              "end": 49.754
+            },
+            {
+              "word": "in",
+              "start": 49.754,
+              "end": 49.911
+            },
+            {
+              "word": "nanoseconds.",
+              "start": 49.911,
+              "end": 50.855
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "shot": 8,
+      "start": 51.45,
+      "end": 58.369,
+      "duration": 6.919,
+      "lines": [
+        {
+          "speaker": "C1",
+          "text": "So... you don't need me anymore?",
+          "start": 51.7,
+          "end": 53.52,
+          "words": [
+            {
+              "word": "So...",
+              "start": 51.7,
+              "end": 52.037
+            },
+            {
+              "word": "you",
+              "start": 52.037,
+              "end": 52.24
+            },
+            {
+              "word": "don't",
+              "start": 52.24,
+              "end": 52.577
+            },
+            {
+              "word": "need",
+              "start": 52.577,
+              "end": 52.846
+            },
+            {
+              "word": "me",
+              "start": 52.846,
+              "end": 52.981
+            },
+            {
+              "word": "anymore?",
+              "start": 52.981,
+              "end": 53.52
+            }
+          ]
+        },
+        {
+          "speaker": "S6",
+          "text": "Sorry, bucket. You're too slow for the frontlines.",
+          "start": 53.87,
+          "end": 57.919,
+          "words": [
+            {
+              "word": "Sorry,",
+              "start": 53.87,
+              "end": 54.435
+            },
+            {
+              "word": "bucket.",
+              "start": 54.435,
+              "end": 55.094
+            },
+            {
+              "word": "You're",
+              "start": 55.094,
+              "end": 55.659
+            },
+            {
+              "word": "too",
+              "start": 55.659,
+              "end": 55.942
+            },
+            {
+              "word": "slow",
+              "start": 55.942,
+              "end": 56.318
+            },
+            {
+              "word": "for",
+              "start": 56.318,
+              "end": 56.601
+            },
+            {
+              "word": "the",
+              "start": 56.601,
+              "end": 56.883
+            },
+            {
+              "word": "frontlines.",
+              "start": 56.883,
+              "end": 57.919
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "shot": 9,
+      "start": 58.369,
+      "end": 69.952,
+      "duration": 11.583,
+      "lines": [
+        {
+          "speaker": "T1",
+          "text": "Hold on. Look at the floor space.",
+          "start": 58.569,
+          "end": 61.274,
+          "words": [
+            {
+              "word": "Hold",
+              "start": 58.569,
+              "end": 58.97
+            },
+            {
+              "word": "on.",
+              "start": 58.97,
+              "end": 59.27
+            },
+            {
+              "word": "Look",
+              "start": 59.27,
+              "end": 59.671
+            },
+            {
+              "word": "at",
+              "start": 59.671,
+              "end": 59.871
+            },
+            {
+              "word": "the",
+              "start": 59.871,
+              "end": 60.172
+            },
+            {
+              "word": "floor",
+              "start": 60.172,
+              "end": 60.673
+            },
+            {
+              "word": "space.",
+              "start": 60.673,
+              "end": 61.274
+            }
+          ]
+        },
+        {
+          "speaker": "Narrator",
+          "text": "T1 spots the catch. Six transistors take up roughly four to six times more silicon area than one transistor and one capacitor.",
+          "start": 61.624,
+          "end": 69.502,
+          "words": [
+            {
+              "word": "T1",
+              "start": 61.624,
+              "end": 61.774
+            },
+            {
+              "word": "spots",
+              "start": 61.774,
+              "end": 62.149
+            },
+            {
+              "word": "the",
+              "start": 62.149,
+              "end": 62.374
+            },
+            {
+              "word": "catch.",
+              "start": 62.374,
+              "end": 62.824
+            },
+            {
+              "word": "Six",
+              "start": 62.824,
+              "end": 63.05
+            },
+            {
+              "word": "transistors",
+              "start": 63.05,
+              "end": 63.875
+            },
+            {
+              "word": "take",
+              "start": 63.875,
+              "end": 64.175
+            },
+            {
+              "word": "up",
+              "start": 64.175,
+              "end": 64.325
+            },
+            {
+              "word": "roughly",
+              "start": 64.325,
+              "end": 64.85
+            },
+            {
+              "word": "four",
+              "start": 64.85,
+              "end": 65.15
+            },
+            {
+              "word": "to",
+              "start": 65.15,
+              "end": 65.3
+            },
+            {
+              "word": "six",
+              "start": 65.3,
+              "end": 65.525
+            },
+            {
+              "word": "times",
+              "start": 65.525,
+              "end": 65.901
+            },
+            {
+              "word": "more",
+              "start": 65.901,
+              "end": 66.201
+            },
+            {
+              "word": "silicon",
+              "start": 66.201,
+              "end": 66.726
+            },
+            {
+              "word": "area",
+              "start": 66.726,
+              "end": 67.026
+            },
+            {
+              "word": "than",
+              "start": 67.026,
+              "end": 67.326
+            },
+            {
+              "word": "one",
+              "start": 67.326,
+              "end": 67.551
+            },
+            {
+              "word": "transistor",
+              "start": 67.551,
+              "end": 68.302
+            },
+            {
+              "word": "and",
+              "start": 68.302,
+              "end": 68.527
+            },
+            {
+              "word": "one",
+              "start": 68.527,
+              "end": 68.752
+            },
+            {
+              "word": "capacitor.",
+              "start": 68.752,
+              "end": 69.502
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "shot": 10,
+      "start": 69.952,
+      "end": 79.452,
+      "duration": 9.5,
+      "lines": [
+        {
+          "speaker": "Narrator",
+          "text": "That is why your CPU cache only holds megabytes of SRAM, while your RAM stick holds gigabytes of DRAM. Sixty-four billion tiny pairs.",
+          "start": 70.202,
+          "end": 78.576,
+          "words": [
+            {
+              "word": "That",
+              "start": 70.202,
+              "end": 70.504
+            },
+            {
+              "word": "is",
+              "start": 70.504,
+              "end": 70.655
+            },
+            {
+              "word": "why",
+              "start": 70.655,
+              "end": 70.881
+            },
+            {
+              "word": "your",
+              "start": 70.881,
+              "end": 71.183
+            },
+            {
+              "word": "CPU",
+              "start": 71.183,
+              "end": 71.409
+            },
+            {
+              "word": "cache",
+              "start": 71.409,
+              "end": 71.786
+            },
+            {
+              "word": "only",
+              "start": 71.786,
+              "end": 72.088
+            },
+            {
+              "word": "holds",
+              "start": 72.088,
+              "end": 72.465
+            },
+            {
+              "word": "megabytes",
+              "start": 72.465,
+              "end": 73.144
+            },
+            {
+              "word": "of",
+              "start": 73.144,
+              "end": 73.295
+            },
+            {
+              "word": "SRAM,",
+              "start": 73.295,
+              "end": 73.672
+            },
+            {
+              "word": "while",
+              "start": 73.672,
+              "end": 74.05
+            },
+            {
+              "word": "your",
+              "start": 74.05,
+              "end": 74.351
+            },
+            {
+              "word": "RAM",
+              "start": 74.351,
+              "end": 74.578
+            },
+            {
+              "word": "stick",
+              "start": 74.578,
+              "end": 74.955
+            },
+            {
+              "word": "holds",
+              "start": 74.955,
+              "end": 75.332
+            },
+            {
+              "word": "gigabytes",
+              "start": 75.332,
+              "end": 76.011
+            },
+            {
+              "word": "of",
+              "start": 76.011,
+              "end": 76.162
+            },
+            {
+              "word": "DRAM.",
+              "start": 76.162,
+              "end": 76.539
+            },
+            {
+              "word": "Sixty-four",
+              "start": 76.539,
+              "end": 77.294
+            },
+            {
+              "word": "billion",
+              "start": 77.294,
+              "end": 77.822
+            },
+            {
+              "word": "tiny",
+              "start": 77.822,
+              "end": 78.124
+            },
+            {
+              "word": "pairs.",
+              "start": 78.124,
+              "end": 78.576
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "shot": 11,
+      "start": 79.452,
+      "end": 88.652,
+      "duration": 9.2,
+      "lines": [
+        {
+          "speaker": "Narrator",
+          "text": "And here is the twist: pull the plug, and both SRAM and DRAM forget everything. Only solid-state flash keeps your files safe in the dark.",
+          "start": 79.702,
+          "end": 87.921,
+          "words": [
+            {
+              "word": "And",
+              "start": 79.702,
+              "end": 79.92
+            },
+            {
+              "word": "here",
+              "start": 79.92,
+              "end": 80.211
+            },
+            {
+              "word": "is",
+              "start": 80.211,
+              "end": 80.357
+            },
+            {
+              "word": "the",
+              "start": 80.357,
+              "end": 80.575
+            },
+            {
+              "word": "twist:",
+              "start": 80.575,
+              "end": 81.011
+            },
+            {
+              "word": "pull",
+              "start": 81.011,
+              "end": 81.302
+            },
+            {
+              "word": "the",
+              "start": 81.302,
+              "end": 81.52
+            },
+            {
+              "word": "plug,",
+              "start": 81.52,
+              "end": 81.884
+            },
+            {
+              "word": "and",
+              "start": 81.884,
+              "end": 82.102
+            },
+            {
+              "word": "both",
+              "start": 82.102,
+              "end": 82.393
+            },
+            {
+              "word": "SRAM",
+              "start": 82.393,
+              "end": 82.684
+            },
+            {
+              "word": "and",
+              "start": 82.684,
+              "end": 82.902
+            },
+            {
+              "word": "DRAM",
+              "start": 82.902,
+              "end": 83.193
+            },
+            {
+              "word": "forget",
+              "start": 83.193,
+              "end": 83.63
+            },
+            {
+              "word": "everything.",
+              "start": 83.63,
+              "end": 84.43
+            },
+            {
+              "word": "Only",
+              "start": 84.43,
+              "end": 84.721
+            },
+            {
+              "word": "solid-state",
+              "start": 84.721,
+              "end": 85.521
+            },
+            {
+              "word": "flash",
+              "start": 85.521,
+              "end": 85.884
+            },
+            {
+              "word": "keeps",
+              "start": 85.884,
+              "end": 86.248
+            },
+            {
+              "word": "your",
+              "start": 86.248,
+              "end": 86.539
+            },
+            {
+              "word": "files",
+              "start": 86.539,
+              "end": 86.902
+            },
+            {
+              "word": "safe",
+              "start": 86.902,
+              "end": 87.193
+            },
+            {
+              "word": "in",
+              "start": 87.193,
+              "end": 87.339
+            },
+            {
+              "word": "the",
+              "start": 87.339,
+              "end": 87.557
+            },
+            {
+              "word": "dark.",
+              "start": 87.557,
+              "end": 87.921
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "shot": 12,
+      "start": 88.652,
+      "end": 98.21,
+      "duration": 9.558,
+      "lines": [
+        {
+          "speaker": "Narrator",
+          "text": "Suddenly, the CPU demands a massive frame. SRAM caches the hot instructions. DRAM streams the gigabytes. Neither can do the other's job.",
+          "start": 88.902,
+          "end": 97.76,
+          "words": [
+            {
+              "word": "Suddenly,",
+              "start": 88.902,
+              "end": 89.595
+            },
+            {
+              "word": "the",
+              "start": 89.595,
+              "end": 89.826
+            },
+            {
+              "word": "CPU",
+              "start": 89.826,
+              "end": 90.057
+            },
+            {
+              "word": "demands",
+              "start": 90.057,
+              "end": 90.597
+            },
+            {
+              "word": "a",
+              "start": 90.597,
+              "end": 90.674
+            },
+            {
+              "word": "massive",
+              "start": 90.674,
+              "end": 91.213
+            },
+            {
+              "word": "frame.",
+              "start": 91.213,
+              "end": 91.675
+            },
+            {
+              "word": "SRAM",
+              "start": 91.675,
+              "end": 91.983
+            },
+            {
+              "word": "caches",
+              "start": 91.983,
+              "end": 92.445
+            },
+            {
+              "word": "the",
+              "start": 92.445,
+              "end": 92.676
+            },
+            {
+              "word": "hot",
+              "start": 92.676,
+              "end": 92.908
+            },
+            {
+              "word": "instructions.",
+              "start": 92.908,
+              "end": 93.909
+            },
+            {
+              "word": "DRAM",
+              "start": 93.909,
+              "end": 94.217
+            },
+            {
+              "word": "streams",
+              "start": 94.217,
+              "end": 94.756
+            },
+            {
+              "word": "the",
+              "start": 94.756,
+              "end": 94.987
+            },
+            {
+              "word": "gigabytes.",
+              "start": 94.987,
+              "end": 95.758
+            },
+            {
+              "word": "Neither",
+              "start": 95.758,
+              "end": 96.297
+            },
+            {
+              "word": "can",
+              "start": 96.297,
+              "end": 96.528
+            },
+            {
+              "word": "do",
+              "start": 96.528,
+              "end": 96.682
+            },
+            {
+              "word": "the",
+              "start": 96.682,
+              "end": 96.913
+            },
+            {
+              "word": "other's",
+              "start": 96.913,
+              "end": 97.452
+            },
+            {
+              "word": "job.",
+              "start": 97.452,
+              "end": 97.76
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "shot": 13,
+      "start": 98.21,
+      "end": 105.515,
+      "duration": 7.304,
+      "lines": [
+        {
+          "speaker": "S6",
+          "text": "Alright, bucket. You've got the space.",
+          "start": 98.46,
+          "end": 101.579,
+          "words": [
+            {
+              "word": "Alright,",
+              "start": 98.46,
+              "end": 99.216
+            },
+            {
+              "word": "bucket.",
+              "start": 99.216,
+              "end": 99.878
+            },
+            {
+              "word": "You've",
+              "start": 99.878,
+              "end": 100.445
+            },
+            {
+              "word": "got",
+              "start": 100.445,
+              "end": 100.728
+            },
+            {
+              "word": "the",
+              "start": 100.728,
+              "end": 101.012
+            },
+            {
+              "word": "space.",
+              "start": 101.012,
+              "end": 101.579
+            }
+          ]
+        },
+        {
+          "speaker": "C1",
+          "text": "And you've got the speed.",
+          "start": 101.879,
+          "end": 103.115,
+          "words": [
+            {
+              "word": "And",
+              "start": 101.879,
+              "end": 102.055
+            },
+            {
+              "word": "you've",
+              "start": 102.055,
+              "end": 102.408
+            },
+            {
+              "word": "got",
+              "start": 102.408,
+              "end": 102.585
+            },
+            {
+              "word": "the",
+              "start": 102.585,
+              "end": 102.761
+            },
+            {
+              "word": "speed.",
+              "start": 102.761,
+              "end": 103.115
+            }
+          ]
+        },
+        {
+          "speaker": "T1",
+          "text": "And I'm still opening the doors.",
+          "start": 103.415,
+          "end": 105.065,
+          "words": [
+            {
+              "word": "And",
+              "start": 103.415,
+              "end": 103.598
+            },
+            {
+              "word": "I'm",
+              "start": 103.598,
+              "end": 103.781
+            },
+            {
+              "word": "still",
+              "start": 103.781,
+              "end": 104.087
+            },
+            {
+              "word": "opening",
+              "start": 104.087,
+              "end": 104.515
+            },
+            {
+              "word": "the",
+              "start": 104.515,
+              "end": 104.698
+            },
+            {
+              "word": "doors.",
+              "start": 104.698,
+              "end": 105.065
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "shot": 14,
+      "start": 105.515,
+      "end": 115.015,
+      "duration": 9.5,
+      "lines": [
+        {
+          "speaker": "Narrator",
+          "text": "Speed at the top. Capacity in the middle. Storage at the base. That is how every computer stays alive. Thanks for visiting Chip City.",
+          "start": 105.815,
+          "end": 113.745,
+          "words": [
+            {
+              "word": "Speed",
+              "start": 105.815,
+              "end": 106.175
+            },
+            {
+              "word": "at",
+              "start": 106.175,
+              "end": 106.319
+            },
+            {
+              "word": "the",
+              "start": 106.319,
+              "end": 106.536
+            },
+            {
+              "word": "top.",
+              "start": 106.536,
+              "end": 106.824
+            },
+            {
+              "word": "Capacity",
+              "start": 106.824,
+              "end": 107.401
+            },
+            {
+              "word": "in",
+              "start": 107.401,
+              "end": 107.545
+            },
+            {
+              "word": "the",
+              "start": 107.545,
+              "end": 107.761
+            },
+            {
+              "word": "middle.",
+              "start": 107.761,
+              "end": 108.266
+            },
+            {
+              "word": "Storage",
+              "start": 108.266,
+              "end": 108.77
+            },
+            {
+              "word": "at",
+              "start": 108.77,
+              "end": 108.915
+            },
+            {
+              "word": "the",
+              "start": 108.915,
+              "end": 109.131
+            },
+            {
+              "word": "base.",
+              "start": 109.131,
+              "end": 109.491
+            },
+            {
+              "word": "That",
+              "start": 109.491,
+              "end": 109.78
+            },
+            {
+              "word": "is",
+              "start": 109.78,
+              "end": 109.924
+            },
+            {
+              "word": "how",
+              "start": 109.924,
+              "end": 110.14
+            },
+            {
+              "word": "every",
+              "start": 110.14,
+              "end": 110.501
+            },
+            {
+              "word": "computer",
+              "start": 110.501,
+              "end": 111.077
+            },
+            {
+              "word": "stays",
+              "start": 111.077,
+              "end": 111.438
+            },
+            {
+              "word": "alive.",
+              "start": 111.438,
+              "end": 111.87
+            },
+            {
+              "word": "Thanks",
+              "start": 111.87,
+              "end": 112.303
+            },
+            {
+              "word": "for",
+              "start": 112.303,
+              "end": 112.519
+            },
+            {
+              "word": "visiting",
+              "start": 112.519,
+              "end": 113.096
+            },
+            {
+              "word": "Chip",
+              "start": 113.096,
+              "end": 113.384
+            },
+            {
+              "word": "City.",
+              "start": 113.384,
+              "end": 113.745
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "captions": [
+    {
+      "shot": 1,
+      "speaker": "S6",
+      "text": "Six transistors. Zero capacitors. We don't leak, and we never wait.",
+      "start": 0.25,
+      "end": 6.597,
+      "words": [
+        {
+          "word": "Six",
+          "start": 0.25,
+          "end": 0.584
+        },
+        {
+          "word": "transistors.",
+          "start": 0.584,
+          "end": 1.92
+        },
+        {
+          "word": "Zero",
+          "start": 1.92,
+          "end": 2.366
+        },
+        {
+          "word": "capacitors.",
+          "start": 2.366,
+          "end": 3.591
+        },
+        {
+          "word": "We",
+          "start": 3.591,
+          "end": 3.813
+        },
+        {
+          "word": "don't",
+          "start": 3.813,
+          "end": 4.37
+        },
+        {
+          "word": "leak,",
+          "start": 4.37,
+          "end": 4.927
+        },
+        {
+          "word": "and",
+          "start": 4.927,
+          "end": 5.261
+        },
+        {
+          "word": "we",
+          "start": 5.261,
+          "end": 5.484
+        },
+        {
+          "word": "never",
+          "start": 5.484,
+          "end": 6.04
+        },
+        {
+          "word": "wait.",
+          "start": 6.04,
+          "end": 6.597
+        }
+      ]
+    },
+    {
+      "shot": 2,
+      "speaker": "C1",
+      "text": "Wait... no capacitor?",
+      "start": 7.247,
+      "end": 8.786,
+      "words": [
+        {
+          "word": "Wait...",
+          "start": 7.247,
+          "end": 7.814
+        },
+        {
+          "word": "no",
+          "start": 7.814,
+          "end": 7.976
+        },
+        {
+          "word": "capacitor?",
+          "start": 7.976,
+          "end": 8.786
+        }
+      ]
+    },
+    {
+      "shot": 2,
+      "speaker": "T1",
+      "text": "They're fast. Really fast.",
+      "start": 9.086,
+      "end": 11.669,
+      "words": [
+        {
+          "word": "They're",
+          "start": 9.086,
+          "end": 9.872
+        },
+        {
+          "word": "fast.",
+          "start": 9.872,
+          "end": 10.434
+        },
+        {
+          "word": "Really",
+          "start": 10.434,
+          "end": 11.107
+        },
+        {
+          "word": "fast.",
+          "start": 11.107,
+          "end": 11.669
+        }
+      ]
+    },
+    {
+      "shot": 3,
+      "speaker": "Narrator",
+      "text": "In episode one, T1 and C1 built DRAM. One switch, one bucket, one bit. Now meet their biggest rival in Chip City: SRAM.",
+      "start": 12.369,
+      "end": 21.2,
+      "words": [
+        {
+          "word": "In",
+          "start": 12.369,
+          "end": 12.551
+        },
+        {
+          "word": "episode",
+          "start": 12.551,
+          "end": 13.188
+        },
+        {
+          "word": "one,",
+          "start": 13.188,
+          "end": 13.552
+        },
+        {
+          "word": "T1",
+          "start": 13.552,
+          "end": 13.734
+        },
+        {
+          "word": "and",
+          "start": 13.734,
+          "end": 14.008
+        },
+        {
+          "word": "C1",
+          "start": 14.008,
+          "end": 14.19
+        },
+        {
+          "word": "built",
+          "start": 14.19,
+          "end": 14.645
+        },
+        {
+          "word": "DRAM.",
+          "start": 14.645,
+          "end": 15.1
+        },
+        {
+          "word": "One",
+          "start": 15.1,
+          "end": 15.373
+        },
+        {
+          "word": "switch,",
+          "start": 15.373,
+          "end": 16.011
+        },
+        {
+          "word": "one",
+          "start": 16.011,
+          "end": 16.284
+        },
+        {
+          "word": "bucket,",
+          "start": 16.284,
+          "end": 16.921
+        },
+        {
+          "word": "one",
+          "start": 16.921,
+          "end": 17.194
+        },
+        {
+          "word": "bit.",
+          "start": 17.194,
+          "end": 17.558
+        },
+        {
+          "word": "Now",
+          "start": 17.558,
+          "end": 17.832
+        },
+        {
+          "word": "meet",
+          "start": 17.832,
+          "end": 18.196
+        },
+        {
+          "word": "their",
+          "start": 18.196,
+          "end": 18.651
+        },
+        {
+          "word": "biggest",
+          "start": 18.651,
+          "end": 19.288
+        },
+        {
+          "word": "rival",
+          "start": 19.288,
+          "end": 19.744
+        },
+        {
+          "word": "in",
+          "start": 19.744,
+          "end": 19.926
+        },
+        {
+          "word": "Chip",
+          "start": 19.926,
+          "end": 20.29
+        },
+        {
+          "word": "City:",
+          "start": 20.29,
+          "end": 20.745
+        },
+        {
+          "word": "SRAM.",
+          "start": 20.745,
+          "end": 21.2
+        }
+      ]
+    },
+    {
+      "shot": 5,
+      "speaker": "Narrator",
+      "text": "Static RAM uses six transistors for a single bit. Four form two inverters locked in a tug-of-war. Two more act as doors.",
+      "start": 24.7,
+      "end": 32.439,
+      "words": [
+        {
+          "word": "Static",
+          "start": 24.7,
+          "end": 25.169
+        },
+        {
+          "word": "RAM",
+          "start": 25.169,
+          "end": 25.404
+        },
+        {
+          "word": "uses",
+          "start": 25.404,
+          "end": 25.716
+        },
+        {
+          "word": "six",
+          "start": 25.716,
+          "end": 25.951
+        },
+        {
+          "word": "transistors",
+          "start": 25.951,
+          "end": 26.811
+        },
+        {
+          "word": "for",
+          "start": 26.811,
+          "end": 27.045
+        },
+        {
+          "word": "a",
+          "start": 27.045,
+          "end": 27.124
+        },
+        {
+          "word": "single",
+          "start": 27.124,
+          "end": 27.593
+        },
+        {
+          "word": "bit.",
+          "start": 27.593,
+          "end": 27.905
+        },
+        {
+          "word": "Four",
+          "start": 27.905,
+          "end": 28.218
+        },
+        {
+          "word": "form",
+          "start": 28.218,
+          "end": 28.531
+        },
+        {
+          "word": "two",
+          "start": 28.531,
+          "end": 28.765
+        },
+        {
+          "word": "inverters",
+          "start": 28.765,
+          "end": 29.469
+        },
+        {
+          "word": "locked",
+          "start": 29.469,
+          "end": 29.938
+        },
+        {
+          "word": "in",
+          "start": 29.938,
+          "end": 30.094
+        },
+        {
+          "word": "a",
+          "start": 30.094,
+          "end": 30.172
+        },
+        {
+          "word": "tug-of-war.",
+          "start": 30.172,
+          "end": 31.032
+        },
+        {
+          "word": "Two",
+          "start": 31.032,
+          "end": 31.267
+        },
+        {
+          "word": "more",
+          "start": 31.267,
+          "end": 31.579
+        },
+        {
+          "word": "act",
+          "start": 31.579,
+          "end": 31.814
+        },
+        {
+          "word": "as",
+          "start": 31.814,
+          "end": 31.97
+        },
+        {
+          "word": "doors.",
+          "start": 31.97,
+          "end": 32.439
+        }
+      ]
+    },
+    {
+      "shot": 6,
+      "speaker": "Narrator",
+      "text": "When one side pushes high, the other pushes low. They hold each other in place. No bucket needed. No sixty-four millisecond refresh.",
+      "start": 34.2,
+      "end": 42.233,
+      "words": [
+        {
+          "word": "When",
+          "start": 34.2,
+          "end": 34.49
+        },
+        {
+          "word": "one",
+          "start": 34.49,
+          "end": 34.707
+        },
+        {
+          "word": "side",
+          "start": 34.707,
+          "end": 34.996
+        },
+        {
+          "word": "pushes",
+          "start": 34.996,
+          "end": 35.431
+        },
+        {
+          "word": "high,",
+          "start": 35.431,
+          "end": 35.792
+        },
+        {
+          "word": "the",
+          "start": 35.792,
+          "end": 36.01
+        },
+        {
+          "word": "other",
+          "start": 36.01,
+          "end": 36.371
+        },
+        {
+          "word": "pushes",
+          "start": 36.371,
+          "end": 36.806
+        },
+        {
+          "word": "low.",
+          "start": 36.806,
+          "end": 37.095
+        },
+        {
+          "word": "They",
+          "start": 37.095,
+          "end": 37.385
+        },
+        {
+          "word": "hold",
+          "start": 37.385,
+          "end": 37.674
+        },
+        {
+          "word": "each",
+          "start": 37.674,
+          "end": 37.964
+        },
+        {
+          "word": "other",
+          "start": 37.964,
+          "end": 38.325
+        },
+        {
+          "word": "in",
+          "start": 38.325,
+          "end": 38.47
+        },
+        {
+          "word": "place.",
+          "start": 38.47,
+          "end": 38.904
+        },
+        {
+          "word": "No",
+          "start": 38.904,
+          "end": 39.049
+        },
+        {
+          "word": "bucket",
+          "start": 39.049,
+          "end": 39.483
+        },
+        {
+          "word": "needed.",
+          "start": 39.483,
+          "end": 39.99
+        },
+        {
+          "word": "No",
+          "start": 39.99,
+          "end": 40.135
+        },
+        {
+          "word": "sixty-four",
+          "start": 40.135,
+          "end": 40.858
+        },
+        {
+          "word": "millisecond",
+          "start": 40.858,
+          "end": 41.654
+        },
+        {
+          "word": "refresh.",
+          "start": 41.654,
+          "end": 42.233
+        }
+      ]
+    },
+    {
+      "shot": 7,
+      "speaker": "Narrator",
+      "text": "That makes SRAM up to ten times faster than DRAM. Right next to the CPU, it feeds instructions in nanoseconds.",
+      "start": 43.7,
+      "end": 50.855,
+      "words": [
+        {
+          "word": "That",
+          "start": 43.7,
+          "end": 44.015
+        },
+        {
+          "word": "makes",
+          "start": 44.015,
+          "end": 44.408
+        },
+        {
+          "word": "SRAM",
+          "start": 44.408,
+          "end": 44.722
+        },
+        {
+          "word": "up",
+          "start": 44.722,
+          "end": 44.88
+        },
+        {
+          "word": "to",
+          "start": 44.88,
+          "end": 45.037
+        },
+        {
+          "word": "ten",
+          "start": 45.037,
+          "end": 45.273
+        },
+        {
+          "word": "times",
+          "start": 45.273,
+          "end": 45.666
+        },
+        {
+          "word": "faster",
+          "start": 45.666,
+          "end": 46.138
+        },
+        {
+          "word": "than",
+          "start": 46.138,
+          "end": 46.452
+        },
+        {
+          "word": "DRAM.",
+          "start": 46.452,
+          "end": 46.845
+        },
+        {
+          "word": "Right",
+          "start": 46.845,
+          "end": 47.238
+        },
+        {
+          "word": "next",
+          "start": 47.238,
+          "end": 47.553
+        },
+        {
+          "word": "to",
+          "start": 47.553,
+          "end": 47.71
+        },
+        {
+          "word": "the",
+          "start": 47.71,
+          "end": 47.946
+        },
+        {
+          "word": "CPU,",
+          "start": 47.946,
+          "end": 48.26
+        },
+        {
+          "word": "it",
+          "start": 48.26,
+          "end": 48.418
+        },
+        {
+          "word": "feeds",
+          "start": 48.418,
+          "end": 48.811
+        },
+        {
+          "word": "instructions",
+          "start": 48.811,
+          "end": 49.754
+        },
+        {
+          "word": "in",
+          "start": 49.754,
+          "end": 49.911
+        },
+        {
+          "word": "nanoseconds.",
+          "start": 49.911,
+          "end": 50.855
+        }
+      ]
+    },
+    {
+      "shot": 8,
+      "speaker": "C1",
+      "text": "So... you don't need me anymore?",
+      "start": 51.7,
+      "end": 53.52,
+      "words": [
+        {
+          "word": "So...",
+          "start": 51.7,
+          "end": 52.037
+        },
+        {
+          "word": "you",
+          "start": 52.037,
+          "end": 52.24
+        },
+        {
+          "word": "don't",
+          "start": 52.24,
+          "end": 52.577
+        },
+        {
+          "word": "need",
+          "start": 52.577,
+          "end": 52.846
+        },
+        {
+          "word": "me",
+          "start": 52.846,
+          "end": 52.981
+        },
+        {
+          "word": "anymore?",
+          "start": 52.981,
+          "end": 53.52
+        }
+      ]
+    },
+    {
+      "shot": 8,
+      "speaker": "S6",
+      "text": "Sorry, bucket. You're too slow for the frontlines.",
+      "start": 53.87,
+      "end": 57.919,
+      "words": [
+        {
+          "word": "Sorry,",
+          "start": 53.87,
+          "end": 54.435
+        },
+        {
+          "word": "bucket.",
+          "start": 54.435,
+          "end": 55.094
+        },
+        {
+          "word": "You're",
+          "start": 55.094,
+          "end": 55.659
+        },
+        {
+          "word": "too",
+          "start": 55.659,
+          "end": 55.942
+        },
+        {
+          "word": "slow",
+          "start": 55.942,
+          "end": 56.318
+        },
+        {
+          "word": "for",
+          "start": 56.318,
+          "end": 56.601
+        },
+        {
+          "word": "the",
+          "start": 56.601,
+          "end": 56.883
+        },
+        {
+          "word": "frontlines.",
+          "start": 56.883,
+          "end": 57.919
+        }
+      ]
+    },
+    {
+      "shot": 9,
+      "speaker": "T1",
+      "text": "Hold on. Look at the floor space.",
+      "start": 58.569,
+      "end": 61.274,
+      "words": [
+        {
+          "word": "Hold",
+          "start": 58.569,
+          "end": 58.97
+        },
+        {
+          "word": "on.",
+          "start": 58.97,
+          "end": 59.27
+        },
+        {
+          "word": "Look",
+          "start": 59.27,
+          "end": 59.671
+        },
+        {
+          "word": "at",
+          "start": 59.671,
+          "end": 59.871
+        },
+        {
+          "word": "the",
+          "start": 59.871,
+          "end": 60.172
+        },
+        {
+          "word": "floor",
+          "start": 60.172,
+          "end": 60.673
+        },
+        {
+          "word": "space.",
+          "start": 60.673,
+          "end": 61.274
+        }
+      ]
+    },
+    {
+      "shot": 9,
+      "speaker": "Narrator",
+      "text": "T1 spots the catch. Six transistors take up roughly four to six times more silicon area than one transistor and one capacitor.",
+      "start": 61.624,
+      "end": 69.502,
+      "words": [
+        {
+          "word": "T1",
+          "start": 61.624,
+          "end": 61.774
+        },
+        {
+          "word": "spots",
+          "start": 61.774,
+          "end": 62.149
+        },
+        {
+          "word": "the",
+          "start": 62.149,
+          "end": 62.374
+        },
+        {
+          "word": "catch.",
+          "start": 62.374,
+          "end": 62.824
+        },
+        {
+          "word": "Six",
+          "start": 62.824,
+          "end": 63.05
+        },
+        {
+          "word": "transistors",
+          "start": 63.05,
+          "end": 63.875
+        },
+        {
+          "word": "take",
+          "start": 63.875,
+          "end": 64.175
+        },
+        {
+          "word": "up",
+          "start": 64.175,
+          "end": 64.325
+        },
+        {
+          "word": "roughly",
+          "start": 64.325,
+          "end": 64.85
+        },
+        {
+          "word": "four",
+          "start": 64.85,
+          "end": 65.15
+        },
+        {
+          "word": "to",
+          "start": 65.15,
+          "end": 65.3
+        },
+        {
+          "word": "six",
+          "start": 65.3,
+          "end": 65.525
+        },
+        {
+          "word": "times",
+          "start": 65.525,
+          "end": 65.901
+        },
+        {
+          "word": "more",
+          "start": 65.901,
+          "end": 66.201
+        },
+        {
+          "word": "silicon",
+          "start": 66.201,
+          "end": 66.726
+        },
+        {
+          "word": "area",
+          "start": 66.726,
+          "end": 67.026
+        },
+        {
+          "word": "than",
+          "start": 67.026,
+          "end": 67.326
+        },
+        {
+          "word": "one",
+          "start": 67.326,
+          "end": 67.551
+        },
+        {
+          "word": "transistor",
+          "start": 67.551,
+          "end": 68.302
+        },
+        {
+          "word": "and",
+          "start": 68.302,
+          "end": 68.527
+        },
+        {
+          "word": "one",
+          "start": 68.527,
+          "end": 68.752
+        },
+        {
+          "word": "capacitor.",
+          "start": 68.752,
+          "end": 69.502
+        }
+      ]
+    },
+    {
+      "shot": 10,
+      "speaker": "Narrator",
+      "text": "That is why your CPU cache only holds megabytes of SRAM, while your RAM stick holds gigabytes of DRAM. Sixty-four billion tiny pairs.",
+      "start": 70.202,
+      "end": 78.576,
+      "words": [
+        {
+          "word": "That",
+          "start": 70.202,
+          "end": 70.504
+        },
+        {
+          "word": "is",
+          "start": 70.504,
+          "end": 70.655
+        },
+        {
+          "word": "why",
+          "start": 70.655,
+          "end": 70.881
+        },
+        {
+          "word": "your",
+          "start": 70.881,
+          "end": 71.183
+        },
+        {
+          "word": "CPU",
+          "start": 71.183,
+          "end": 71.409
+        },
+        {
+          "word": "cache",
+          "start": 71.409,
+          "end": 71.786
+        },
+        {
+          "word": "only",
+          "start": 71.786,
+          "end": 72.088
+        },
+        {
+          "word": "holds",
+          "start": 72.088,
+          "end": 72.465
+        },
+        {
+          "word": "megabytes",
+          "start": 72.465,
+          "end": 73.144
+        },
+        {
+          "word": "of",
+          "start": 73.144,
+          "end": 73.295
+        },
+        {
+          "word": "SRAM,",
+          "start": 73.295,
+          "end": 73.672
+        },
+        {
+          "word": "while",
+          "start": 73.672,
+          "end": 74.05
+        },
+        {
+          "word": "your",
+          "start": 74.05,
+          "end": 74.351
+        },
+        {
+          "word": "RAM",
+          "start": 74.351,
+          "end": 74.578
+        },
+        {
+          "word": "stick",
+          "start": 74.578,
+          "end": 74.955
+        },
+        {
+          "word": "holds",
+          "start": 74.955,
+          "end": 75.332
+        },
+        {
+          "word": "gigabytes",
+          "start": 75.332,
+          "end": 76.011
+        },
+        {
+          "word": "of",
+          "start": 76.011,
+          "end": 76.162
+        },
+        {
+          "word": "DRAM.",
+          "start": 76.162,
+          "end": 76.539
+        },
+        {
+          "word": "Sixty-four",
+          "start": 76.539,
+          "end": 77.294
+        },
+        {
+          "word": "billion",
+          "start": 77.294,
+          "end": 77.822
+        },
+        {
+          "word": "tiny",
+          "start": 77.822,
+          "end": 78.124
+        },
+        {
+          "word": "pairs.",
+          "start": 78.124,
+          "end": 78.576
+        }
+      ]
+    },
+    {
+      "shot": 11,
+      "speaker": "Narrator",
+      "text": "And here is the twist: pull the plug, and both SRAM and DRAM forget everything. Only solid-state flash keeps your files safe in the dark.",
+      "start": 79.702,
+      "end": 87.921,
+      "words": [
+        {
+          "word": "And",
+          "start": 79.702,
+          "end": 79.92
+        },
+        {
+          "word": "here",
+          "start": 79.92,
+          "end": 80.211
+        },
+        {
+          "word": "is",
+          "start": 80.211,
+          "end": 80.357
+        },
+        {
+          "word": "the",
+          "start": 80.357,
+          "end": 80.575
+        },
+        {
+          "word": "twist:",
+          "start": 80.575,
+          "end": 81.011
+        },
+        {
+          "word": "pull",
+          "start": 81.011,
+          "end": 81.302
+        },
+        {
+          "word": "the",
+          "start": 81.302,
+          "end": 81.52
+        },
+        {
+          "word": "plug,",
+          "start": 81.52,
+          "end": 81.884
+        },
+        {
+          "word": "and",
+          "start": 81.884,
+          "end": 82.102
+        },
+        {
+          "word": "both",
+          "start": 82.102,
+          "end": 82.393
+        },
+        {
+          "word": "SRAM",
+          "start": 82.393,
+          "end": 82.684
+        },
+        {
+          "word": "and",
+          "start": 82.684,
+          "end": 82.902
+        },
+        {
+          "word": "DRAM",
+          "start": 82.902,
+          "end": 83.193
+        },
+        {
+          "word": "forget",
+          "start": 83.193,
+          "end": 83.63
+        },
+        {
+          "word": "everything.",
+          "start": 83.63,
+          "end": 84.43
+        },
+        {
+          "word": "Only",
+          "start": 84.43,
+          "end": 84.721
+        },
+        {
+          "word": "solid-state",
+          "start": 84.721,
+          "end": 85.521
+        },
+        {
+          "word": "flash",
+          "start": 85.521,
+          "end": 85.884
+        },
+        {
+          "word": "keeps",
+          "start": 85.884,
+          "end": 86.248
+        },
+        {
+          "word": "your",
+          "start": 86.248,
+          "end": 86.539
+        },
+        {
+          "word": "files",
+          "start": 86.539,
+          "end": 86.902
+        },
+        {
+          "word": "safe",
+          "start": 86.902,
+          "end": 87.193
+        },
+        {
+          "word": "in",
+          "start": 87.193,
+          "end": 87.339
+        },
+        {
+          "word": "the",
+          "start": 87.339,
+          "end": 87.557
+        },
+        {
+          "word": "dark.",
+          "start": 87.557,
+          "end": 87.921
+        }
+      ]
+    },
+    {
+      "shot": 12,
+      "speaker": "Narrator",
+      "text": "Suddenly, the CPU demands a massive frame. SRAM caches the hot instructions. DRAM streams the gigabytes. Neither can do the other's job.",
+      "start": 88.902,
+      "end": 97.76,
+      "words": [
+        {
+          "word": "Suddenly,",
+          "start": 88.902,
+          "end": 89.595
+        },
+        {
+          "word": "the",
+          "start": 89.595,
+          "end": 89.826
+        },
+        {
+          "word": "CPU",
+          "start": 89.826,
+          "end": 90.057
+        },
+        {
+          "word": "demands",
+          "start": 90.057,
+          "end": 90.597
+        },
+        {
+          "word": "a",
+          "start": 90.597,
+          "end": 90.674
+        },
+        {
+          "word": "massive",
+          "start": 90.674,
+          "end": 91.213
+        },
+        {
+          "word": "frame.",
+          "start": 91.213,
+          "end": 91.675
+        },
+        {
+          "word": "SRAM",
+          "start": 91.675,
+          "end": 91.983
+        },
+        {
+          "word": "caches",
+          "start": 91.983,
+          "end": 92.445
+        },
+        {
+          "word": "the",
+          "start": 92.445,
+          "end": 92.676
+        },
+        {
+          "word": "hot",
+          "start": 92.676,
+          "end": 92.908
+        },
+        {
+          "word": "instructions.",
+          "start": 92.908,
+          "end": 93.909
+        },
+        {
+          "word": "DRAM",
+          "start": 93.909,
+          "end": 94.217
+        },
+        {
+          "word": "streams",
+          "start": 94.217,
+          "end": 94.756
+        },
+        {
+          "word": "the",
+          "start": 94.756,
+          "end": 94.987
+        },
+        {
+          "word": "gigabytes.",
+          "start": 94.987,
+          "end": 95.758
+        },
+        {
+          "word": "Neither",
+          "start": 95.758,
+          "end": 96.297
+        },
+        {
+          "word": "can",
+          "start": 96.297,
+          "end": 96.528
+        },
+        {
+          "word": "do",
+          "start": 96.528,
+          "end": 96.682
+        },
+        {
+          "word": "the",
+          "start": 96.682,
+          "end": 96.913
+        },
+        {
+          "word": "other's",
+          "start": 96.913,
+          "end": 97.452
+        },
+        {
+          "word": "job.",
+          "start": 97.452,
+          "end": 97.76
+        }
+      ]
+    },
+    {
+      "shot": 13,
+      "speaker": "S6",
+      "text": "Alright, bucket. You've got the space.",
+      "start": 98.46,
+      "end": 101.579,
+      "words": [
+        {
+          "word": "Alright,",
+          "start": 98.46,
+          "end": 99.216
+        },
+        {
+          "word": "bucket.",
+          "start": 99.216,
+          "end": 99.878
+        },
+        {
+          "word": "You've",
+          "start": 99.878,
+          "end": 100.445
+        },
+        {
+          "word": "got",
+          "start": 100.445,
+          "end": 100.728
+        },
+        {
+          "word": "the",
+          "start": 100.728,
+          "end": 101.012
+        },
+        {
+          "word": "space.",
+          "start": 101.012,
+          "end": 101.579
+        }
+      ]
+    },
+    {
+      "shot": 13,
+      "speaker": "C1",
+      "text": "And you've got the speed.",
+      "start": 101.879,
+      "end": 103.115,
+      "words": [
+        {
+          "word": "And",
+          "start": 101.879,
+          "end": 102.055
+        },
+        {
+          "word": "you've",
+          "start": 102.055,
+          "end": 102.408
+        },
+        {
+          "word": "got",
+          "start": 102.408,
+          "end": 102.585
+        },
+        {
+          "word": "the",
+          "start": 102.585,
+          "end": 102.761
+        },
+        {
+          "word": "speed.",
+          "start": 102.761,
+          "end": 103.115
+        }
+      ]
+    },
+    {
+      "shot": 13,
+      "speaker": "T1",
+      "text": "And I'm still opening the doors.",
+      "start": 103.415,
+      "end": 105.065,
+      "words": [
+        {
+          "word": "And",
+          "start": 103.415,
+          "end": 103.598
+        },
+        {
+          "word": "I'm",
+          "start": 103.598,
+          "end": 103.781
+        },
+        {
+          "word": "still",
+          "start": 103.781,
+          "end": 104.087
+        },
+        {
+          "word": "opening",
+          "start": 104.087,
+          "end": 104.515
+        },
+        {
+          "word": "the",
+          "start": 104.515,
+          "end": 104.698
+        },
+        {
+          "word": "doors.",
+          "start": 104.698,
+          "end": 105.065
+        }
+      ]
+    },
+    {
+      "shot": 14,
+      "speaker": "Narrator",
+      "text": "Speed at the top. Capacity in the middle. Storage at the base. That is how every computer stays alive. Thanks for visiting Chip City.",
+      "start": 105.815,
+      "end": 113.745,
+      "words": [
+        {
+          "word": "Speed",
+          "start": 105.815,
+          "end": 106.175
+        },
+        {
+          "word": "at",
+          "start": 106.175,
+          "end": 106.319
+        },
+        {
+          "word": "the",
+          "start": 106.319,
+          "end": 106.536
+        },
+        {
+          "word": "top.",
+          "start": 106.536,
+          "end": 106.824
+        },
+        {
+          "word": "Capacity",
+          "start": 106.824,
+          "end": 107.401
+        },
+        {
+          "word": "in",
+          "start": 107.401,
+          "end": 107.545
+        },
+        {
+          "word": "the",
+          "start": 107.545,
+          "end": 107.761
+        },
+        {
+          "word": "middle.",
+          "start": 107.761,
+          "end": 108.266
+        },
+        {
+          "word": "Storage",
+          "start": 108.266,
+          "end": 108.77
+        },
+        {
+          "word": "at",
+          "start": 108.77,
+          "end": 108.915
+        },
+        {
+          "word": "the",
+          "start": 108.915,
+          "end": 109.131
+        },
+        {
+          "word": "base.",
+          "start": 109.131,
+          "end": 109.491
+        },
+        {
+          "word": "That",
+          "start": 109.491,
+          "end": 109.78
+        },
+        {
+          "word": "is",
+          "start": 109.78,
+          "end": 109.924
+        },
+        {
+          "word": "how",
+          "start": 109.924,
+          "end": 110.14
+        },
+        {
+          "word": "every",
+          "start": 110.14,
+          "end": 110.501
+        },
+        {
+          "word": "computer",
+          "start": 110.501,
+          "end": 111.077
+        },
+        {
+          "word": "stays",
+          "start": 111.077,
+          "end": 111.438
+        },
+        {
+          "word": "alive.",
+          "start": 111.438,
+          "end": 111.87
+        },
+        {
+          "word": "Thanks",
+          "start": 111.87,
+          "end": 112.303
+        },
+        {
+          "word": "for",
+          "start": 112.303,
+          "end": 112.519
+        },
+        {
+          "word": "visiting",
+          "start": 112.519,
+          "end": 113.096
+        },
+        {
+          "word": "Chip",
+          "start": 113.096,
+          "end": 113.384
+        },
+        {
+          "word": "City.",
+          "start": 113.384,
+          "end": 113.745
+        }
+      ]
+    }
+  ],
+  "total_duration": 115.015
+}

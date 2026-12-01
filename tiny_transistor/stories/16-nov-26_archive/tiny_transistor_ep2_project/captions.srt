@@ -1,0 +1,71 @@
+1
+00:00:00,250 --> 00:00:06,597
+[S6] Six transistors. Zero capacitors. We don't leak, and we never wait.
+
+2
+00:00:07,247 --> 00:00:08,786
+[C1] Wait... no capacitor?
+
+3
+00:00:09,086 --> 00:00:11,669
+[T1] They're fast. Really fast.
+
+4
+00:00:12,369 --> 00:00:21,200
+In episode one, T1 and C1 built DRAM. One switch, one bucket, one bit. Now meet their biggest rival in Chip City: SRAM.
+
+5
+00:00:24,700 --> 00:00:32,439
+Static RAM uses six transistors for a single bit. Four form two inverters locked in a tug-of-war. Two more act as doors.
+
+6
+00:00:34,200 --> 00:00:42,233
+When one side pushes high, the other pushes low. They hold each other in place. No bucket needed. No sixty-four millisecond refresh.
+
+7
+00:00:43,700 --> 00:00:50,855
+That makes SRAM up to ten times faster than DRAM. Right next to the CPU, it feeds instructions in nanoseconds.
+
+8
+00:00:51,700 --> 00:00:53,520
+[C1] So... you don't need me anymore?
+
+9
+00:00:53,870 --> 00:00:57,919
+[S6] Sorry, bucket. You're too slow for the frontlines.
+
+10
+00:00:58,569 --> 00:01:01,274
+[T1] Hold on. Look at the floor space.
+
+11
+00:01:01,624 --> 00:01:09,502
+T1 spots the catch. Six transistors take up roughly four to six times more silicon area than one transistor and one capacitor.
+
+12
+00:01:10,202 --> 00:01:18,576
+That is why your CPU cache only holds megabytes of SRAM, while your RAM stick holds gigabytes of DRAM. Sixty-four billion tiny pairs.
+
+13
+00:01:19,702 --> 00:01:27,921
+And here is the twist: pull the plug, and both SRAM and DRAM forget everything. Only solid-state flash keeps your files safe in the dark.
+
+14
+00:01:28,902 --> 00:01:37,760
+Suddenly, the CPU demands a massive frame. SRAM caches the hot instructions. DRAM streams the gigabytes. Neither can do the other's job.
+
+15
+00:01:38,460 --> 00:01:41,579
+[S6] Alright, bucket. You've got the space.
+
+16
+00:01:41,879 --> 00:01:43,115
+[C1] And you've got the speed.
+
+17
+00:01:43,415 --> 00:01:45,065
+[T1] And I'm still opening the doors.
+
+18
+00:01:45,815 --> 00:01:53,745
+Speed at the top. Capacity in the middle. Storage at the base. That is how every computer stays alive. Thanks for visiting Chip City.

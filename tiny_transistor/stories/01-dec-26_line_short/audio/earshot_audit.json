@@ -1,0 +1,1532 @@
+[
+  {
+    "file": "/Volumes/Salim_EX/salim/2D_animation_test/tiny_transistor_line_short/audio/raw/pencil_0.wav",
+    "name": "pencil_0.wav",
+    "query": "pencil drawing a line on paper",
+    "candidates": [
+      {
+        "start": 0.0,
+        "end": 5.0,
+        "z": 5.13,
+        "cut": "",
+        "top_tags": [
+          [
+            "a page turning",
+            2.76
+          ],
+          [
+            "paper rustling",
+            2.7
+          ],
+          [
+            "a match being struck",
+            2.61
+          ]
+        ],
+        "audioset": [
+          [
+            "Zipper (clothing)",
+            0.33
+          ],
+          [
+            "Tearing",
+            0.24
+          ],
+          [
+            "Inside, small room",
+            0.07
+          ]
+        ],
+        "p_real": 0.898,
+        "verdict": "real or pro-produced"
+      },
+      {
+        "start": 25.0,
+        "end": 30.0,
+        "z": 4.86,
+        "cut": "",
+        "top_tags": [
+          [
+            "a page turning",
+            2.75
+          ],
+          [
+            "paper rustling",
+            2.65
+          ],
+          [
+            "a match being struck",
+            2.56
+          ]
+        ],
+        "audioset": [
+          [
+            "Tearing",
+            0.18
+          ],
+          [
+            "Writing",
+            0.13
+          ],
+          [
+            "Inside, small room",
+            0.08
+          ]
+        ],
+        "p_real": 0.948,
+        "verdict": "real or pro-produced"
+      }
+    ]
+  },
+  {
+    "file": "/Volumes/Salim_EX/salim/2D_animation_test/tiny_transistor_line_short/audio/raw/pencil_1.wav",
+    "name": "pencil_1.wav",
+    "query": "pencil drawing a line on paper",
+    "candidates": [
+      {
+        "start": 11.296,
+        "end": 13.806,
+        "z": 5.65,
+        "cut": "",
+        "top_tags": [
+          [
+            "a record scratch",
+            3.19
+          ],
+          [
+            "scissors cutting",
+            3.03
+          ],
+          [
+            "a small animal running through grass",
+            2.73
+          ]
+        ],
+        "audioset": [
+          [
+            "Rub",
+            0.1
+          ],
+          [
+            "Writing",
+            0.09
+          ]
+        ],
+        "p_real": 0.986,
+        "verdict": "real or pro-produced"
+      },
+      {
+        "start": 8.785,
+        "end": 11.296,
+        "z": 5.31,
+        "cut": "",
+        "top_tags": [
+          [
+            "a record scratch",
+            2.93
+          ],
+          [
+            "a small animal running through grass",
+            2.91
+          ],
+          [
+            "scissors cutting",
+            2.9
+          ]
+        ],
+        "audioset": [
+          [
+            "Writing",
+            0.23
+          ]
+        ],
+        "p_real": 0.984,
+        "verdict": "real or pro-produced"
+      }
+    ]
+  },
+  {
+    "file": "/Volumes/Salim_EX/salim/2D_animation_test/tiny_transistor_line_short/audio/raw/footsteps_wood_0.wav",
+    "name": "footsteps_wood_0.wav",
+    "query": "a single light footstep tap",
+    "candidates": [
+      {
+        "start": 2.901,
+        "end": 3.2,
+        "z": 3.41,
+        "cut": "",
+        "top_tags": [
+          [
+            "a heavy thud",
+            3.03
+          ],
+          [
+            "footsteps on wood",
+            2.94
+          ],
+          [
+            "a door slam",
+            2.82
+          ]
+        ],
+        "audioset": [
+          [
+            "Knock",
+            0.19
+          ],
+          [
+            "Slam",
+            0.09
+          ],
+          [
+            "Door",
+            0.08
+          ]
+        ],
+        "p_real": 0.983,
+        "verdict": "real or pro-produced"
+      },
+      {
+        "start": 7.912,
+        "end": 8.385,
+        "z": 3.27,
+        "cut": "",
+        "top_tags": [
+          [
+            "footsteps on wood",
+            3.18
+          ],
+          [
+            "a body falling on the ground",
+            2.97
+          ],
+          [
+            "high heels walking",
+            2.91
+          ]
+        ],
+        "audioset": [
+          [
+            "Knock",
+            0.43
+          ],
+          [
+            "Tap",
+            0.08
+          ]
+        ],
+        "p_real": 0.995,
+        "verdict": "real or pro-produced"
+      }
+    ]
+  },
+  {
+    "file": "/Volumes/Salim_EX/salim/2D_animation_test/tiny_transistor_line_short/audio/raw/footsteps_tiles_1.wav",
+    "name": "footsteps_tiles_1.wav",
+    "query": "a single light footstep tap",
+    "candidates": [
+      {
+        "start": 2.285,
+        "end": 2.595,
+        "z": 3.39,
+        "cut": "head cut, tail cut",
+        "top_tags": [
+          [
+            "footsteps on wood",
+            2.27
+          ],
+          [
+            "a body falling on the ground",
+            2.14
+          ],
+          [
+            "a quick swipe",
+            2.11
+          ]
+        ],
+        "audioset": [
+          [
+            "Speech",
+            0.06
+          ]
+        ],
+        "p_real": 0.995,
+        "verdict": "real or pro-produced"
+      },
+      {
+        "start": 20.716,
+        "end": 20.87,
+        "z": 3.38,
+        "cut": "head cut, tail cut",
+        "top_tags": [
+          [
+            "a body falling on the ground",
+            2.66
+          ],
+          [
+            "a punchy impact hit",
+            2.46
+          ],
+          [
+            "footsteps on wood",
+            2.25
+          ]
+        ],
+        "audioset": [
+          [
+            "Speech",
+            0.09
+          ]
+        ],
+        "p_real": 0.737,
+        "verdict": "uncertain"
+      }
+    ]
+  },
+  {
+    "file": "/Volumes/Salim_EX/salim/2D_animation_test/tiny-transistor/revision/audio/assets/kenney/footstep_concrete_002.ogg",
+    "name": "footstep_concrete_002.ogg",
+    "query": "a single light footstep tap",
+    "candidates": [
+      {
+        "start": 0.011,
+        "end": 0.065,
+        "z": 3.02,
+        "cut": "head cut, tail cut",
+        "top_tags": [
+          [
+            "an error buzz",
+            2.89
+          ],
+          [
+            "a body falling on the ground",
+            2.59
+          ],
+          [
+            "a soft key release click",
+            2.34
+          ]
+        ],
+        "audioset": [
+          [
+            "Sound effect",
+            0.07
+          ]
+        ],
+        "p_real": 0.893,
+        "verdict": "real or pro-produced"
+      }
+    ]
+  },
+  {
+    "file": "/Volumes/Salim_EX/salim/2D_animation_test/tiny_transistor_line_short/audio/raw/kick_stone_0.wav",
+    "name": "kick_stone_0.wav",
+    "query": "kicking a small stone",
+    "candidates": [
+      {
+        "start": 7.707,
+        "end": 8.009,
+        "z": 3.35,
+        "cut": "",
+        "top_tags": [
+          [
+            "lego bricks clicking",
+            3.21
+          ],
+          [
+            "ice cubes in a glass",
+            3.14
+          ],
+          [
+            "footsteps on gravel",
+            2.79
+          ]
+        ],
+        "audioset": [
+          [
+            "Speech",
+            0.13
+          ]
+        ],
+        "p_real": 0.862,
+        "verdict": "real or pro-produced"
+      },
+      {
+        "start": 0.873,
+        "end": 2.375,
+        "z": 3.33,
+        "cut": "",
+        "top_tags": [
+          [
+            "coins dropping",
+            3.39
+          ],
+          [
+            "lego bricks clicking",
+            3.2
+          ],
+          [
+            "dominoes falling",
+            3.15
+          ]
+        ],
+        "audioset": [
+          [
+            "Crack",
+            0.15
+          ],
+          [
+            "Sound effect",
+            0.05
+          ]
+        ],
+        "p_real": 0.869,
+        "verdict": "real or pro-produced"
+      }
+    ]
+  },
+  {
+    "file": "/Volumes/Salim_EX/salim/2D_animation_test/tiny-transistor/revision/audio/assets/sfx/mk-1489_air-woosh.wav",
+    "name": "mk-1489_air-woosh.wav",
+    "query": "a fast crisp air whoosh",
+    "candidates": [
+      {
+        "start": 0.497,
+        "end": 1.985,
+        "z": 4.18,
+        "cut": "",
+        "top_tags": [
+          [
+            "a fast whoosh",
+            4.08
+          ],
+          [
+            "a swoosh passing by",
+            3.09
+          ],
+          [
+            "a deep cinematic whoosh",
+            3.06
+          ]
+        ],
+        "audioset": [
+          [
+            "Whoosh, swoosh, swish",
+            0.29
+          ],
+          [
+            "Explosion",
+            0.27
+          ],
+          [
+            "Sound effect",
+            0.18
+          ]
+        ],
+        "p_real": 0.489,
+        "verdict": "uncertain"
+      },
+      {
+        "start": 0.069,
+        "end": 0.242,
+        "z": 3.35,
+        "cut": "tail cut",
+        "top_tags": [
+          [
+            "a soft air whoosh",
+            3.72
+          ],
+          [
+            "a fast whoosh",
+            3.42
+          ],
+          [
+            "a deep cinematic whoosh",
+            3.05
+          ]
+        ],
+        "audioset": [
+          [
+            "Sound effect",
+            0.12
+          ],
+          [
+            "Bang",
+            0.11
+          ],
+          [
+            "Speech",
+            0.08
+          ]
+        ],
+        "p_real": 0.83,
+        "verdict": "real or pro-produced"
+      }
+    ]
+  },
+  {
+    "file": "/Volumes/Salim_EX/salim/2D_animation_test/tiny-transistor/revision/audio/assets/sfx/mk-1490_fast-whoosh-transition.wav",
+    "name": "mk-1490_fast-whoosh-transition.wav",
+    "query": "a fast crisp air whoosh",
+    "candidates": [
+      {
+        "start": 0.393,
+        "end": 0.625,
+        "z": 2.67,
+        "cut": "tail cut",
+        "top_tags": [
+          [
+            "a reverse cymbal swell",
+            3.85
+          ],
+          [
+            "a quick swipe",
+            3.01
+          ],
+          [
+            "a zipper",
+            2.67
+          ]
+        ],
+        "audioset": [
+          [
+            "Music",
+            0.09
+          ],
+          [
+            "Sound effect",
+            0.08
+          ],
+          [
+            "Squeak",
+            0.06
+          ]
+        ],
+        "p_real": 0.931,
+        "verdict": "real or pro-produced"
+      },
+      {
+        "start": 0.625,
+        "end": 0.78,
+        "z": 2.6,
+        "cut": "head cut",
+        "top_tags": [
+          [
+            "a record scratch",
+            3.18
+          ],
+          [
+            "a balloon squeak",
+            2.97
+          ],
+          [
+            "a power drill",
+            2.33
+          ]
+        ],
+        "audioset": [
+          [
+            "Music",
+            0.06
+          ],
+          [
+            "Squeal",
+            0.06
+          ]
+        ],
+        "p_real": 0.773,
+        "verdict": "real or pro-produced"
+      }
+    ]
+  },
+  {
+    "file": "/Volumes/Salim_EX/salim/2D_animation_test/tiny-transistor/revision/audio/assets/kenney/impactSoft_heavy_001.ogg",
+    "name": "impactSoft_heavy_001.ogg",
+    "query": "a soft body fall thud",
+    "candidates": [
+      {
+        "start": 0.288,
+        "end": 0.323,
+        "z": 2.1,
+        "cut": "head cut, tail cut",
+        "top_tags": [
+          [
+            "a punchy impact hit",
+            2.93
+          ],
+          [
+            "a sub bass drop",
+            2.61
+          ],
+          [
+            "a heavy thud",
+            2.57
+          ]
+        ],
+        "audioset": [
+          [
+            "Sound effect",
+            0.04
+          ]
+        ],
+        "p_real": 0.556,
+        "verdict": "uncertain"
+      },
+      {
+        "start": 0.453,
+        "end": 0.505,
+        "z": 1.96,
+        "cut": "head cut, tail cut",
+        "top_tags": [
+          [
+            "a sub bass drop",
+            3.02
+          ],
+          [
+            "an electrical hum",
+            2.47
+          ],
+          [
+            "a low rumble",
+            2.36
+          ]
+        ],
+        "audioset": [
+          [
+            "Sound effect",
+            0.05
+          ]
+        ],
+        "p_real": 0.03,
+        "verdict": "likely code-synthesized"
+      }
+    ]
+  },
+  {
+    "file": "/Volumes/Salim_EX/salim/2D_animation_test/tiny-transistor/revision/audio/assets/sfx/mk-2198_strong-punches-to-the-body.wav",
+    "name": "mk-2198_strong-punches-to-the-body.wav",
+    "query": "a heavy body thud impact",
+    "candidates": [
+      {
+        "start": 0.109,
+        "end": 0.505,
+        "z": 3.34,
+        "cut": "",
+        "top_tags": [
+          [
+            "a punchy impact hit",
+            4.51
+          ],
+          [
+            "a fast whoosh",
+            3.3
+          ],
+          [
+            "a knife chopping on a board",
+            2.84
+          ]
+        ],
+        "audioset": [
+          [
+            "Bang",
+            0.47
+          ],
+          [
+            "Sound effect",
+            0.16
+          ],
+          [
+            "Gunshot, gunfire",
+            0.09
+          ]
+        ],
+        "p_real": 0.994,
+        "verdict": "real or pro-produced"
+      },
+      {
+        "start": 2.482,
+        "end": 2.83,
+        "z": 3.24,
+        "cut": "",
+        "top_tags": [
+          [
+            "a punchy impact hit",
+            3.73
+          ],
+          [
+            "a kick drum",
+            3.01
+          ],
+          [
+            "a stick swung fast through the air",
+            2.61
+          ]
+        ],
+        "audioset": [
+          [
+            "Machine gun",
+            0.22
+          ],
+          [
+            "Gunshot, gunfire",
+            0.18
+          ],
+          [
+            "Bang",
+            0.11
+          ]
+        ],
+        "p_real": 0.986,
+        "verdict": "real or pro-produced"
+      }
+    ]
+  },
+  {
+    "file": "/Volumes/Salim_EX/salim/2D_animation_test/tiny-transistor/revision/audio/assets/sfx/mk-2889_funny-cartoon-fast-splat.wav",
+    "name": "mk-2889_funny-cartoon-fast-splat.wav",
+    "query": "a funny cartoon splat fall",
+    "candidates": [
+      {
+        "start": 0.011,
+        "end": 0.565,
+        "z": 3.55,
+        "cut": "head cut",
+        "top_tags": [
+          [
+            "a punchy impact hit",
+            3.02
+          ],
+          [
+            "a squishy wet squelch",
+            2.55
+          ],
+          [
+            "an error buzz",
+            2.47
+          ]
+        ],
+        "audioset": [
+          [
+            "Fart",
+            0.55
+          ],
+          [
+            "Music",
+            0.06
+          ],
+          [
+            "Sound effect",
+            0.06
+          ]
+        ],
+        "p_real": 0.564,
+        "verdict": "uncertain"
+      }
+    ]
+  },
+  {
+    "file": "/Volumes/Salim_EX/salim/2D_animation_test/tiny_transistor_line_short/audio/raw/scream_ouch_0.wav",
+    "name": "scream_ouch_0.wav",
+    "query": "a man screaming in pain ouch",
+    "candidates": [
+      {
+        "start": 0.833,
+        "end": 1.09,
+        "z": 6.69,
+        "cut": "",
+        "top_tags": [
+          [
+            "a punchy impact hit",
+            3.2
+          ],
+          [
+            "a snare hit",
+            2.42
+          ],
+          [
+            "a triangle hit",
+            2.41
+          ]
+        ],
+        "audioset": [
+          [
+            "Speech",
+            0.31
+          ],
+          [
+            "Gasp",
+            0.19
+          ],
+          [
+            "Sigh",
+            0.14
+          ]
+        ],
+        "p_real": 0.993,
+        "verdict": "real or pro-produced"
+      },
+      {
+        "start": 0.011,
+        "end": 0.59,
+        "z": 5.89,
+        "cut": "",
+        "top_tags": [
+          [
+            "a punchy impact hit",
+            2.64
+          ],
+          [
+            "a crowd cheering",
+            2.54
+          ],
+          [
+            "a snare hit",
+            2.47
+          ]
+        ],
+        "audioset": [
+          [
+            "Groan",
+            0.34
+          ],
+          [
+            "Speech",
+            0.14
+          ],
+          [
+            "Sigh",
+            0.11
+          ]
+        ],
+        "p_real": 0.982,
+        "verdict": "real or pro-produced"
+      }
+    ]
+  },
+  {
+    "file": "/Volumes/Salim_EX/salim/2D_animation_test/tiny_transistor_line_short/audio/raw/scream_ow_0.wav",
+    "name": "scream_ow_0.wav",
+    "query": "a painful cartoon yell ow",
+    "candidates": [
+      {
+        "start": 0.66,
+        "end": 0.895,
+        "z": 6.94,
+        "cut": "head cut",
+        "top_tags": [
+          [
+            "a cow mooing",
+            2.53
+          ],
+          [
+            "a punchy impact hit",
+            2.49
+          ],
+          [
+            "a cat meowing",
+            2.24
+          ]
+        ],
+        "audioset": [
+          [
+            "Speech",
+            0.45
+          ],
+          [
+            "Gasp",
+            0.16
+          ],
+          [
+            "Throat clearing",
+            0.12
+          ]
+        ],
+        "p_real": 0.967,
+        "verdict": "real or pro-produced"
+      },
+      {
+        "start": 1.902,
+        "end": 2.555,
+        "z": 6.71,
+        "cut": "head cut",
+        "top_tags": [
+          [
+            "a cow mooing",
+            2.58
+          ],
+          [
+            "a metal scrape",
+            2.31
+          ],
+          [
+            "a punchy impact hit",
+            2.2
+          ]
+        ],
+        "audioset": [
+          [
+            "Speech",
+            0.19
+          ],
+          [
+            "Whimper",
+            0.09
+          ],
+          [
+            "Groan",
+            0.06
+          ]
+        ],
+        "p_real": 0.994,
+        "verdict": "real or pro-produced"
+      }
+    ]
+  },
+  {
+    "file": "/Volumes/Salim_EX/salim/2D_animation_test/tiny_transistor_line_short/audio/raw/breath_0.wav",
+    "name": "breath_0.wav",
+    "query": "a deep breath inhale",
+    "candidates": [
+      {
+        "start": 1.277,
+        "end": 2.835,
+        "z": 5.25,
+        "cut": "",
+        "top_tags": [
+          [
+            "a gust of wind rushing past",
+            4.04
+          ],
+          [
+            "a soft air whoosh",
+            3.76
+          ],
+          [
+            "a spray can hissing",
+            2.91
+          ]
+        ],
+        "audioset": [
+          [
+            "Sigh",
+            0.47
+          ],
+          [
+            "Gasp",
+            0.38
+          ],
+          [
+            "Snort",
+            0.37
+          ]
+        ],
+        "p_real": 0.954,
+        "verdict": "real or pro-produced"
+      },
+      {
+        "start": 0.05,
+        "end": 0.1,
+        "z": 2.0,
+        "cut": "tail cut",
+        "top_tags": [
+          [
+            "a soft key release click",
+            3.16
+          ],
+          [
+            "an error buzz",
+            2.52
+          ],
+          [
+            "a soft air whoosh",
+            2.33
+          ]
+        ],
+        "audioset": [
+          [
+            "Sound effect",
+            0.06
+          ]
+        ],
+        "p_real": 0.842,
+        "verdict": "real or pro-produced"
+      }
+    ]
+  },
+  {
+    "file": "/Volumes/Salim_EX/salim/2D_animation_test/tiny_transistor_line_short/audio/raw/breath_0.wav",
+    "name": "breath_0.wav",
+    "query": "a deep breath exhale",
+    "candidates": [
+      {
+        "start": 1.277,
+        "end": 2.835,
+        "z": 4.97,
+        "cut": "",
+        "top_tags": [
+          [
+            "a gust of wind rushing past",
+            4.04
+          ],
+          [
+            "a soft air whoosh",
+            3.76
+          ],
+          [
+            "a spray can hissing",
+            2.91
+          ]
+        ],
+        "audioset": [
+          [
+            "Sigh",
+            0.47
+          ],
+          [
+            "Gasp",
+            0.38
+          ],
+          [
+            "Snort",
+            0.37
+          ]
+        ],
+        "p_real": 0.954,
+        "verdict": "real or pro-produced"
+      },
+      {
+        "start": 0.05,
+        "end": 0.1,
+        "z": 1.81,
+        "cut": "tail cut",
+        "top_tags": [
+          [
+            "a soft key release click",
+            3.16
+          ],
+          [
+            "an error buzz",
+            2.52
+          ],
+          [
+            "a soft air whoosh",
+            2.33
+          ]
+        ],
+        "audioset": [
+          [
+            "Sound effect",
+            0.06
+          ]
+        ],
+        "p_real": 0.842,
+        "verdict": "real or pro-produced"
+      }
+    ]
+  },
+  {
+    "file": "/Volumes/Salim_EX/salim/2D_animation_test/tiny_transistor_line_short/audio/raw/boing_0.wav",
+    "name": "boing_0.wav",
+    "query": "a bouncy cartoon spring boing",
+    "candidates": [
+      {
+        "start": 0.029,
+        "end": 0.505,
+        "z": 5.92,
+        "cut": "",
+        "top_tags": [
+          [
+            "a rubber stretch",
+            3.27
+          ],
+          [
+            "a sustained glass harp tone",
+            3.11
+          ],
+          [
+            "a finger squeaking on glass",
+            2.36
+          ]
+        ],
+        "audioset": [
+          [
+            "Boing",
+            0.91
+          ],
+          [
+            "Music",
+            0.08
+          ]
+        ],
+        "p_real": 0.978,
+        "verdict": "real or pro-produced"
+      },
+      {
+        "start": 0.536,
+        "end": 0.62,
+        "z": 1.99,
+        "cut": "tail cut",
+        "top_tags": [
+          [
+            "a soft key release click",
+            3.11
+          ],
+          [
+            "a soft UI button tap",
+            2.48
+          ],
+          [
+            "a single mechanical keyboard key press",
+            2.47
+          ]
+        ],
+        "audioset": [
+          [
+            "Speech",
+            0.09
+          ],
+          [
+            "Music",
+            0.07
+          ]
+        ],
+        "p_real": 0.965,
+        "verdict": "real or pro-produced"
+      }
+    ]
+  },
+  {
+    "file": "/Volumes/Salim_EX/salim/2D_animation_test/tiny_transistor_line_short/audio/raw/jump_0.wav",
+    "name": "jump_0.wav",
+    "query": "a cartoon jump sound",
+    "candidates": [
+      {
+        "start": 1.96,
+        "end": 2.495,
+        "z": 4.57,
+        "cut": "head cut",
+        "top_tags": [
+          [
+            "a glass ting",
+            3.05
+          ],
+          [
+            "a wine glass ring",
+            2.4
+          ],
+          [
+            "a notification ding",
+            2.16
+          ]
+        ],
+        "audioset": [
+          [
+            "Speech",
+            0.31
+          ],
+          [
+            "Ding",
+            0.21
+          ],
+          [
+            "Clang",
+            0.1
+          ]
+        ],
+        "p_real": 0.919,
+        "verdict": "real or pro-produced"
+      },
+      {
+        "start": 0.358,
+        "end": 0.865,
+        "z": 4.54,
+        "cut": "head cut",
+        "top_tags": [
+          [
+            "a glass ting",
+            2.62
+          ],
+          [
+            "a kalimba note",
+            2.33
+          ],
+          [
+            "a dog barking",
+            2.16
+          ]
+        ],
+        "audioset": [
+          [
+            "Speech",
+            0.38
+          ],
+          [
+            "Ding",
+            0.17
+          ],
+          [
+            "Clang",
+            0.09
+          ]
+        ],
+        "p_real": 0.925,
+        "verdict": "real or pro-produced"
+      }
+    ]
+  },
+  {
+    "file": "/Volumes/Salim_EX/salim/2D_animation_test/tiny_transistor_line_short/audio/raw/jump_1.wav",
+    "name": "jump_1.wav",
+    "query": "a cartoon jump sound",
+    "candidates": [
+      {
+        "start": 0.028,
+        "end": 0.965,
+        "z": 4.47,
+        "cut": "",
+        "top_tags": [
+          [
+            "a rubber stretch",
+            3.38
+          ],
+          [
+            "an error buzz",
+            2.59
+          ],
+          [
+            "a balloon squeak",
+            2.49
+          ]
+        ],
+        "audioset": [
+          [
+            "Music",
+            0.12
+          ],
+          [
+            "Speech",
+            0.11
+          ],
+          [
+            "Sound effect",
+            0.07
+          ]
+        ],
+        "p_real": 0.712,
+        "verdict": "uncertain"
+      }
+    ]
+  },
+  {
+    "file": "/Volumes/Salim_EX/salim/2D_animation_test/tiny_transistor_line_short/audio/raw/taunt_0.wav",
+    "name": "taunt_0.wav",
+    "query": "a funny cartoon tongue raspberry taunt",
+    "candidates": [
+      {
+        "start": 8.045,
+        "end": 9.3,
+        "z": 5.41,
+        "cut": "",
+        "top_tags": [
+          [
+            "ice cubes in a glass",
+            2.7
+          ],
+          [
+            "a sustained glass harp tone",
+            2.54
+          ],
+          [
+            "bubbles underwater",
+            2.45
+          ]
+        ],
+        "audioset": [
+          [
+            "Snicker",
+            0.1
+          ],
+          [
+            "Sound effect",
+            0.09
+          ],
+          [
+            "Chuckle, chortle",
+            0.08
+          ]
+        ],
+        "p_real": 0.877,
+        "verdict": "real or pro-produced"
+      },
+      {
+        "start": 5.703,
+        "end": 7.24,
+        "z": 5.23,
+        "cut": "",
+        "top_tags": [
+          [
+            "a sub bass drop",
+            2.85
+          ],
+          [
+            "a record scratch",
+            2.47
+          ],
+          [
+            "bubbles underwater",
+            2.37
+          ]
+        ],
+        "audioset": [
+          [
+            "Speech",
+            0.16
+          ],
+          [
+            "Sound effect",
+            0.12
+          ],
+          [
+            "Snicker",
+            0.08
+          ]
+        ],
+        "p_real": 0.896,
+        "verdict": "real or pro-produced"
+      }
+    ]
+  },
+  {
+    "file": "/Volumes/Salim_EX/salim/2D_animation_test/tiny_transistor_line_short/audio/raw/whistle_tune_0.wav",
+    "name": "whistle_tune_0.wav",
+    "query": "a cheerful human whistling melody",
+    "candidates": [
+      {
+        "start": 13.204,
+        "end": 16.977,
+        "z": 2.23,
+        "cut": "",
+        "top_tags": [
+          [
+            "a sustained glass harp tone",
+            2.26
+          ],
+          [
+            "a music box melody",
+            2.26
+          ],
+          [
+            "a kalimba note",
+            2.08
+          ]
+        ],
+        "audioset": [
+          [
+            "Music",
+            0.77
+          ],
+          [
+            "Ice cream truck, ice cream van",
+            0.11
+          ],
+          [
+            "Doorbell",
+            0.09
+          ]
+        ],
+        "p_real": 0.569,
+        "verdict": "uncertain"
+      },
+      {
+        "start": 0.0,
+        "end": 3.773,
+        "z": 2.15,
+        "cut": "",
+        "top_tags": [
+          [
+            "a sustained glass harp tone",
+            2.55
+          ],
+          [
+            "a success chime",
+            2.39
+          ],
+          [
+            "a kalimba note",
+            1.83
+          ]
+        ],
+        "audioset": [
+          [
+            "Music",
+            0.65
+          ],
+          [
+            "Flute",
+            0.57
+          ],
+          [
+            "Wind instrument, woodwind instrument",
+            0.34
+          ]
+        ],
+        "p_real": 0.717,
+        "verdict": "uncertain"
+      }
+    ]
+  },
+  {
+    "file": "/Volumes/Salim_EX/salim/2D_animation_test/tiny_transistor_line_short/audio/raw/whistle_tune_1.wav",
+    "name": "whistle_tune_1.wav",
+    "query": "a cheerful human whistling melody",
+    "candidates": [
+      {
+        "start": 0.197,
+        "end": 1.108,
+        "z": 3.59,
+        "cut": "head cut",
+        "top_tags": [
+          [
+            "a finger squeaking on glass",
+            3.2
+          ],
+          [
+            "a balloon squeak",
+            3.1
+          ],
+          [
+            "a sustained glass harp tone",
+            2.93
+          ]
+        ],
+        "audioset": [
+          [
+            "Sound effect",
+            0.19
+          ],
+          [
+            "Ringtone",
+            0.17
+          ],
+          [
+            "Music",
+            0.11
+          ]
+        ],
+        "p_real": 0.332,
+        "verdict": "uncertain"
+      },
+      {
+        "start": 0.031,
+        "end": 0.1,
+        "z": 1.05,
+        "cut": "",
+        "top_tags": [
+          [
+            "an error buzz",
+            3.47
+          ],
+          [
+            "a soft key release click",
+            2.42
+          ],
+          [
+            "a chat message pop",
+            2.31
+          ]
+        ],
+        "audioset": [
+          [
+            "Frog",
+            0.18
+          ],
+          [
+            "Beep, bleep",
+            0.09
+          ],
+          [
+            "Speech",
+            0.07
+          ]
+        ],
+        "p_real": 0.517,
+        "verdict": "uncertain"
+      }
+    ]
+  },
+  {
+    "file": "/Volumes/Salim_EX/salim/2D_animation_test/tiny_transistor_line_short/audio/raw/room_tone_1.wav",
+    "name": "room_tone_1.wav",
+    "query": "quiet indoor room tone",
+    "candidates": [
+      {
+        "start": 27.689,
+        "end": 32.689,
+        "z": 4.78,
+        "cut": "",
+        "top_tags": [
+          [
+            "a quiet room at night",
+            3.89
+          ],
+          [
+            "a quiet room tone",
+            3.36
+          ],
+          [
+            "crickets at night",
+            2.84
+          ]
+        ],
+        "audioset": [
+          [
+            "Silence",
+            0.11
+          ],
+          [
+            "White noise",
+            0.06
+          ],
+          [
+            "Static",
+            0.05
+          ]
+        ],
+        "p_real": 0.923,
+        "verdict": "real or pro-produced"
+      },
+      {
+        "start": 12.5,
+        "end": 17.5,
+        "z": 4.45,
+        "cut": "",
+        "top_tags": [
+          [
+            "a quiet room at night",
+            4.03
+          ],
+          [
+            "a quiet room tone",
+            3.25
+          ],
+          [
+            "crickets at night",
+            2.7
+          ]
+        ],
+        "audioset": [
+          [
+            "White noise",
+            0.09
+          ],
+          [
+            "Silence",
+            0.07
+          ]
+        ],
+        "p_real": 0.944,
+        "verdict": "real or pro-produced"
+      }
+    ]
+  }
+]

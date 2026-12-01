@@ -1,0 +1,119 @@
+1
+00:00:00,150 --> 00:00:01,910
+[T1] Only one of us runs this computer.
+
+2
+00:00:03,350 --> 00:00:08,172
+[C1] Cute. I remember everything. You remember nothing.
+
+3
+00:00:08,672 --> 00:00:15,280
+Inside your phone, a switch and a bucket are at war. One decides. One remembers. So who really runs your memory?
+
+4
+00:00:16,572 --> 00:00:19,212
+Stay to the end. The answer surprises both of them.
+
+5
+00:00:23,572 --> 00:00:27,849
+Welcome to Chip City, where every part has a job. Let's meet the first fighter.
+
+6
+00:00:29,022 --> 00:00:36,974
+T1 is a transistor, a MOSFET. He has three pins: gate, source and drain. Think of him as a switch with strong opinions.
+
+7
+00:00:37,524 --> 00:00:48,598
+A small voltage on the gate opens a channel between source and drain, and current flows. Remove it, and the door slams shut. The gate never touches the current. It just pushes with an electric field.
+
+8
+00:00:51,024 --> 00:00:53,763
+[C1] I'm C1. I hold things.
+
+9
+00:00:54,013 --> 00:00:58,115
+Meet C1, a capacitor. Two metal plates with a tiny gap between them.
+
+10
+00:00:58,665 --> 00:01:07,825
+Feed her electricity and charge builds up on her plates, storing energy in the field between them. Cut the supply, and she holds on. A bucket for electricity.
+
+11
+00:01:08,865 --> 00:01:09,977
+Round one: speed.
+
+12
+00:01:11,865 --> 00:01:21,403
+T1 can flip on and off billions of times every second. C1? Filling a bucket takes time: fast at first, then slower and slower as she tops off.
+
+13
+00:01:21,603 --> 00:01:22,255
+[T1] Too easy.
+
+14
+00:01:22,455 --> 00:01:23,585
+[C1] Almost... there...
+
+15
+00:01:25,565 --> 00:01:26,743
+Round two: memory.
+
+16
+00:01:28,365 --> 00:01:38,549
+Hand T1 a bit of data and close his gate, and it's gone. One switch on its own can't keep anything. Hand it to C1 and she holds on: charged means one, empty means zero.
+
+17
+00:01:42,065 --> 00:01:43,529
+Round three: hold on.
+
+18
+00:01:44,865 --> 00:01:56,744
+How long can they hold on? Here is C1's secret: she leaks. Her charge slips away, and some of it escapes through T1's own tiny leaks. Within milliseconds, a one starts to look like a zero.
+
+19
+00:01:56,944 --> 00:01:57,800
+[T1] That's not me.
+
+20
+00:01:59,365 --> 00:02:04,421
+So they fight, and while they fight, the data fades. That one is turning into a zero.
+
+21
+00:02:06,965 --> 00:02:08,053
+[T1] I could guard the door.
+
+22
+00:02:08,303 --> 00:02:09,588
+[C1] And I could hold the data.
+
+23
+00:02:12,565 --> 00:02:27,091
+So they build the smallest memory in the world: one transistor plus one capacitor. T1 is the door. C1 is the bucket. Open the door and data flows in or out. Close it, and she holds on. Together, they store exactly one bit.
+
+24
+00:02:28,065 --> 00:02:34,605
+Full means one. Empty means zero. To read a bit, T1 opens his gate and checks how full the bucket is.
+
+25
+00:02:36,865 --> 00:02:48,924
+But C1 still leaks, so typically every 64 milliseconds, T1 sprints through. He opens his gate, reads her charge and tops her up. That refresh is why it's called dynamic memory, or DRAM.
+
+26
+00:02:50,365 --> 00:02:56,754
+Pull the plug, and the refresh stops. The charge drains in a fraction of a second, and the data is gone for good.
+
+27
+00:02:57,754 --> 00:03:00,744
+That is why RAM forgets everything when your computer turns off.
+
+28
+00:03:01,865 --> 00:03:08,025
+An 8-gigabyte memory stick holds about sixty-four billion of these pairs. Every one is a tiny truce.
+
+29
+00:03:09,865 --> 00:03:19,136
+But there is another kind of memory with no capacitor at all. Just a gang of transistors. How many? Guess in the comments, and pick a team: T1 or C1?
+
+30
+00:03:19,786 --> 00:03:23,140
+Next time: the six-transistor gang. See you in Chip City.
