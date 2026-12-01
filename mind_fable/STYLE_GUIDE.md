@@ -83,9 +83,8 @@ mind_fable/
 
 ## 5. Standard Export & Thumbnail Package
 
-For every completed MindFable episode, export into `output_video/mind_fable/<dd-mmm-yy>_<story_slug>/` (and visually inspect both thumbnails before delivering):
+For every completed MindFable episode, export into `output_video/mind_fable/<dd-mmm-yy>_<story_slug>/` (and visually inspect the cover/thumbnail before delivering):
 1. `<Story_Title>.mp4` (`1080×1920`, `60 fps`, `-14.0 LUFS`, true peak `<= -1.0 dBTP`, symlinked inside `stories/<dd-mmm-yy>_<story_slug>/`).
-2. `Cover.jpg` (`1080×1920` Shorts feed cover: keep hook text `<= 3` words + Zico + focal visual centered inside `y = 480..1460` safe band).
-3. `Thumbnail_16x9.jpg` (`1280×720`: pad left-edge text cleanly away from `x = 0`, leave bottom-right empty for YouTube's duration timestamp).
-4. `publish_guide.md` (primary + A/B titles, engagement pinned comment question, SEO description, hashtags, Studio backend tags, upload checklist).
-5. `CREDITS.md` & `cues_report.json` (`earshot` audited: `p_real >= 0.77`, `launch-grade`, zero critical/major issues).
+2. `Cover.jpg` (`1080×1920` `9:16` Shorts thumbnail matching the Shorts video ratio — keep hook text `<= 3` words + Zico + focal visual centered inside `y = 480..1460` safe band; only create a `16:9` `1280×720` thumbnail when producing a `16:9` long-form video).
+3. `publish_guide.md` (primary + A/B titles, engagement pinned comment question, SEO description, hashtags, Studio backend tags, upload checklist).
+4. `CREDITS.md` & `cues_report.json` (`earshot` audited: `p_real >= 0.77`, `launch-grade`, zero critical/major issues).

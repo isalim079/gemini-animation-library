@@ -28,6 +28,7 @@ voice/
 /flow-mcp/
 /.flow-mcp/
 /mind_fable/research/
+/other_projects/reference/
 .env
 .env.*
 !.env.example

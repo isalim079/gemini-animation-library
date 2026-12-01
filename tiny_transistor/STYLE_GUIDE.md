@@ -13,4 +13,12 @@
    - **Tiny Transistor Shorts use pure real SFX + Foley + spatial ambience only — NO background music**, unless explicitly requested.
    - Layer decorrelated L/R real room tone & diegetic ambience (e.g., 60Hz transformer hum + high-voltage thermal sizzle shaped to heat states), non-repetitive alternating footsteps (`footsteps_wood_0/1`, `footsteps_tiles_0`) panning with T1's screen X, real whistling, stop-down tension dips before big ideas (`💡`), and `earshot`-audited CC0/CC-BY/Mixkit sounds (`p_real >= 0.77`, `-14.0 LUFS`, `-1.5 dBTP`).
 3. **Standard Export (`output_video/tiny_transistor/<dd-mmm-yy>_<story_slug>/`):**
-   - Final `.mp4` (`60 fps`, `-14.0 LUFS`), `_sfx.wav` stem, `Cover.jpg` (`1080×1920`), `Thumbnail_16x9.jpg` (`1280×720`), `CREDITS.md`, `publish_guide.md`, and `cues_report.json`.
+   - Final `.mp4` (`60 fps`, `-14.0 LUFS`), `_sfx.wav` stem, **matching-ratio thumbnail `Cover.jpg`** (`1080×1920` `9:16` for Shorts — do NOT generate mismatched `16:9` thumbnails for Shorts), `CREDITS.md`, concise+thorough `publish_guide.md` (A/B titles, thumbnail strategy, copy-paste SEO description with CC-BY URLs, backend tags `< 500` chars, pinned comment, Studio checklist), and `cues_report.json`.
+   - Also symlink the `.mp4` and `Cover.jpg` directly inside `tiny_transistor/stories/<dd-mmm-yy>_<story_slug>/` (relative links to `../../../output_video/...`) for quick browsing.
+
+## Painterly & Krita Hybrid Direction (Future Evolution)
+
+Inspired by Seth Boyden's *An Object At Rest* (`NBVCIgfyciA`, analyzed via `rea-video` & `earshot`):
+- **Target Look:** Organic ink outlines with uneven weight & subtle hatching over mottled watercolor paper washes, warm lifted-black shadows (avoid stark `#000000` / `#FFFFFF`), era/mood-coded color palettes, blurred foreground vignettes, and subtle diagonal light shafts.
+- **Stepped Character + Smooth Camera Cadence:** Animate character acting poses **on 2s/3s (`12 fps` / `8 fps`)** for tactile storybook weight while running camera pans, slow push-ins, multi-plane parallax, and atmosphere smoothly in a `24/60 fps` compositor. Keep `1–2.5 s` story beats for `9:16` Shorts retention.
+- **Krita Hybrid Workflow:** Paint paper grain overlays, watercolor washes, and expressive T1 cel/prop sprites in **Krita Desktop** (`/Applications/Krita.app`, using `cli-anything-krita` for layer/filter management and `krita --export-sequence` for frame sequence export), then composite camera motion, multi-plane depth, and `earshot`-audited pure-SFX dynamics (warm ~600 Hz spectral centroid, quiet breath dips before reveals, `-14.0 LUFS`).
