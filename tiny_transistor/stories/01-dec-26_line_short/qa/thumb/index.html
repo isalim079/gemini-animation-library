@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Tiny Transistor Line Short — Thumbnail Renderer</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { overflow: hidden; background: #ffffff; }
+  canvas { display: block; }
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<script>
+const params = new URLSearchParams(location.search);
+const MODE = params.get('mode') || '16x9'; // '16x9' (1280x720) or '9x16' (1080x1920)
+const W = MODE === '9x16' ? 1080 : 1280;
+const H = MODE === '9x16' ? 1920 : 720;
+
+const canvas = document.getElementById('c');
+canvas.width = W;
+canvas.height = H;
+canvas.style.width = W + 'px';
+canvas.style.height = H + 'px';
+const ctx = canvas.getContext('2d');
+
+const COL = {
+  bg: '#FFFFFF',
+  ink: '#151820',
+  body: '#2D3139',
+  bodyHi: '#3C424E',
+  bodyLo: '#20242B',
+  metal: '#C8CCD2',
+  metalLo: '#A3A9B2',
+  yellow: '#FFC400',
+  yellowLo: '#E0A400',
+  white: '#FFFFFF',
+  red: '#E8343F',
+  pink: '#FF6B81',
+  pebble: '#7B828E',
+  pebbleHi: '#9FA6B2',
+};
+
+function drawLimb(x0, y0, xm, ym, x1, y1, thickness, fill, outline) {
+  ctx.save();
+  ctx.lineCap = 'round';
+  ctx.lineJoin = 'round';
+  ctx.beginPath();
+  ctx.moveTo(x0, y0);
+  ctx.quadraticCurveTo(xm, ym, x1, y1);
+  ctx.strokeStyle = outline;
+  ctx.lineWidth = thickness + 8;
+  ctx.stroke();
+  ctx.strokeStyle = fill;
+  ctx.lineWidth = thickness;
+  ctx.stroke();
+  ctx.restore();
+}
+
+function drawGlove(x, y, angleDeg, flip = 1) {
+  ctx.save();
+  ctx.translate(x, y);
+  ctx.rotate((angleDeg * Math.PI) / 180);
+  ctx.scale(flip, 1);
+  ctx.fillStyle = COL.yellowLo;
+  ctx.strokeStyle = COL.ink;
+  ctx.lineWidth = 4;
+  ctx.beginPath(); ctx.roundRect(-12, -8, 24, 10, 4); ctx.fill(); ctx.stroke();
+  ctx.fillStyle = COL.yellow;
+  ctx.beginPath(); ctx.ellipse(0, 5, 14, 13, 0, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+  ctx.beginPath(); ctx.ellipse(11, 1, 6, 8, 0.4, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+  ctx.restore();
+}
+
+function drawBoot(x, y, angleDeg, redFlash = 0) {
+  ctx.save();
+  ctx.translate(x, y);
+  ctx.rotate((angleDeg * Math.PI) / 180);
+  const bootFill = redFlash > 0 ? '#EE443E' : COL.yellow;
+  ctx.strokeStyle = COL.ink;
+  ctx.lineWidth = 4.2;
+  ctx.lineJoin = 'round';
+  ctx.fillStyle = bootFill;
+  ctx.beginPath();
+  ctx.moveTo(-13, -18);
+  ctx.lineTo(10, -18);
+  ctx.lineTo(12, -3);
+  ctx.quadraticCurveTo(28, -2, 28, 9);
+  ctx.lineTo(28, 13);
+  ctx.lineTo(-15, 13);
+  ctx.closePath();
+  ctx.fill(); ctx.stroke();
+  ctx.fillStyle = redFlash > 0 ? '#A8222B' : COL.yellowLo;
+  ctx.beginPath(); ctx.roundRect(-14, 7, 41, 6, 3); ctx.fill(); ctx.stroke();
+  ctx.restore();
+}
+
+function drawHeroT1(px, py, scale, rotDeg = -8) {
+  const legLen = 44;
+  const bodyH = 104, bodyW = 102;
+  const bodyCY = -legLen - bodyH * 0.5;
+
+  ctx.save();
+  ctx.translate(px, py);
+  ctx.scale(scale, scale);
+  ctx.translate(0, bodyCY);
+  ctx.rotate((rotDeg * Math.PI) / 180);
+  ctx.translate(0, -bodyCY);
+
+  const shoulderY = bodyCY - 12;
+  const hipY = bodyCY + bodyH * 0.5 - 8;
+
+  const footL = { dx: -16, dy: 0, ang: 12 };
+  const footR = { dx: 28, dy: -14, ang: 18 };
+  const handL = { dx: -24, dy: -18, ang: 28 };
+  const handR = { dx: 56, dy: -24, ang: -25 };
+
+  const arm = (side, hand) => {
+    const sx0 = side * (bodyW * 0.5 - 4);
+    const ex = (sx0 + hand.dx) * 0.5 + side * 20;
+    const ey = (shoulderY + hand.dy) * 0.5 + 14;
+    drawLimb(sx0, shoulderY, ex, ey, hand.dx, hand.dy, 10, COL.metal, COL.ink);
+    drawGlove(hand.dx, hand.dy, hand.ang, side);
+  };
+
+  const leg = (side, foot, isRight) => {
+    const lx0 = side * 23;
+    const fx = foot.dx, fy = foot.dy - 12;
+    const kx = (lx0 + fx) * 0.5 + 14;
+    const ky = (hipY + fy) * 0.5 - 4;
+    drawLimb(lx0, hipY, kx, ky, fx, fy, 11, COL.metal, COL.ink);
+    drawBoot(fx, fy + 2, foot.ang, isRight ? 1 : 0);
+  };
+
+  arm(-1, handL);
+  leg(-1, footL, false);
+  leg(1, footR, true);
+
+  // Silver Mounting Tab
+  ctx.save();
+  ctx.translate(0, bodyCY - bodyH * 0.5 + 4);
+  const tabW = 68, tabH = 38;
+  ctx.fillStyle = COL.metal;
+  ctx.strokeStyle = COL.ink;
+  ctx.lineWidth = 4.5;
+  ctx.beginPath(); ctx.roundRect(-tabW / 2, -tabH, tabW, tabH + 8, 11); ctx.fill(); ctx.stroke();
+  ctx.fillStyle = COL.metalLo;
+  ctx.beginPath(); ctx.roundRect(-tabW / 2 + 5, -tabH + 4, tabW - 10, 6, 3); ctx.fill();
+  ctx.fillStyle = COL.white;
+  ctx.beginPath(); ctx.ellipse(0, -tabH * 0.52, 11, 11, 0, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+  ctx.restore();
+
+  // MOSFET Body
+  ctx.save();
+  ctx.translate(0, bodyCY);
+  const bx = -bodyW / 2, by = -bodyH / 2;
+  ctx.fillStyle = COL.body;
+  ctx.beginPath(); ctx.roundRect(bx, by, bodyW, bodyH, 16); ctx.fill();
+  ctx.fillStyle = COL.bodyHi;
+  ctx.beginPath(); ctx.roundRect(bx + 7, by + 5, bodyW - 14, 14, 8); ctx.fill();
+  ctx.fillStyle = COL.bodyLo;
+  ctx.beginPath(); ctx.roundRect(bx + 6, by + bodyH - 14, bodyW - 12, 9, 5); ctx.fill();
+  ctx.strokeStyle = COL.ink;
+  ctx.lineWidth = 5;
+  ctx.beginPath(); ctx.roundRect(bx, by, bodyW, bodyH, 16); ctx.stroke();
+
+  // T1 Badge
+  ctx.fillStyle = COL.white;
+  ctx.font = '800 20px -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif';
+  ctx.textAlign = 'center';
+  ctx.textBaseline = 'middle';
+  ctx.fillText('T1', 0, bodyH * 0.34);
+
+  // Expressive > < Pain + Wide Scream Face (super readable at 160px!)
+  ctx.save();
+  ctx.translate(0, -12);
+  ctx.strokeStyle = COL.white;
+  ctx.lineWidth = 5.2;
+  ctx.lineCap = 'round';
+  ctx.lineJoin = 'round';
+  ctx.beginPath();
+  ctx.moveTo(-28, -14); ctx.lineTo(-12, -6); ctx.lineTo(-28, 2);
+  ctx.moveTo(28, -14); ctx.lineTo(12, -6); ctx.lineTo(28, 2);
+  ctx.stroke();
+
+  // Big Scream Mouth
+  ctx.save();
+  ctx.translate(0, 16);
+  ctx.fillStyle = '#380D12';
+  ctx.strokeStyle = COL.white;
+  ctx.lineWidth = 3.2;
+  ctx.beginPath(); ctx.ellipse(0, 2, 18, 15, 0, 0, Math.PI * 2); ctx.fill();
+  ctx.fillStyle = COL.pink;
+  ctx.beginPath(); ctx.ellipse(0, 8, 10, 6, 0, 0, Math.PI * 2); ctx.fill();
+  ctx.stroke();
+  ctx.restore();
+  ctx.restore();
+  ctx.restore();
+
+  arm(1, handR);
+  ctx.restore();
+}
+
+function drawPebble(px, py, scale) {
+  ctx.save();
+  ctx.translate(px, py);
+  ctx.scale(scale, scale);
+  ctx.fillStyle = 'rgba(21,24,32,0.18)';
+  ctx.beginPath(); ctx.ellipse(0, 2, 18, 5, 0, 0, Math.PI * 2); ctx.fill();
+  ctx.fillStyle = COL.pebble;
+  ctx.strokeStyle = COL.ink;
+  ctx.lineWidth = 3.5;
+  ctx.lineJoin = 'round';
+  ctx.beginPath();
+  ctx.moveTo(-14, 0); ctx.lineTo(-11, -11); ctx.lineTo(-2, -16);
+  ctx.lineTo(9, -13); ctx.lineTo(15, -4); ctx.lineTo(13, 0);
+  ctx.closePath();
+  ctx.fill(); ctx.stroke();
+  ctx.fillStyle = COL.pebbleHi;
+  ctx.beginPath();
+  ctx.moveTo(-9, -9); ctx.lineTo(-2, -13); ctx.lineTo(6, -10); ctx.lineTo(1, -6);
+  ctx.closePath();
+  ctx.fill();
+  ctx.restore();
+}
+
+function drawRadialBurst(cx, cy, rOuter) {
+  ctx.save();
+  const grad = ctx.createRadialGradient(cx, cy, 20, cx, cy, rOuter);
+  grad.addColorStop(0, 'rgba(255, 196, 0, 0.34)');
+  grad.addColorStop(0.55, 'rgba(255, 224, 110, 0.14)');
+  grad.addColorStop(1, 'rgba(255, 255, 255, 0.0)');
+  ctx.fillStyle = grad;
+  ctx.fillRect(0, 0, W, H);
+
+  // Subtle comic speed rays
+  ctx.translate(cx, cy);
+  const rays = 18;
+  for (let i = 0; i < rays; i++) {
+    const a0 = (i / rays) * Math.PI * 2;
+    const a1 = a0 + 0.09;
+    ctx.fillStyle = 'rgba(255, 196, 0, 0.10)';
+    ctx.beginPath();
+    ctx.moveTo(0, 0);
+    ctx.lineTo(Math.cos(a0) * rOuter * 1.4, Math.sin(a0) * rOuter * 1.4);
+    ctx.lineTo(Math.cos(a1) * rOuter * 1.4, Math.sin(a1) * rOuter * 1.4);
+    ctx.closePath();
+    ctx.fill();
+  }
+  ctx.restore();
+}
+
+function drawCurvedArrow(x0, y0, cx, cy, x1, y1, color = COL.red, lw = 10) {
+  ctx.save();
+  ctx.strokeStyle = COL.ink;
+  ctx.lineWidth = lw + 6;
+  ctx.lineCap = 'round';
+  ctx.beginPath();
+  ctx.moveTo(x0, y0);
+  ctx.quadraticCurveTo(cx, cy, x1, y1);
+  ctx.stroke();
+
+  ctx.strokeStyle = color;
+  ctx.lineWidth = lw;
+  ctx.stroke();
+
+  // Arrowhead
+  const ang = Math.atan2(y1 - cy, x1 - cx);
+  const head = 28;
+  ctx.translate(x1, y1);
+  ctx.rotate(ang);
+  ctx.fillStyle = color;
+  ctx.strokeStyle = COL.ink;
+  ctx.lineWidth = 4;
+  ctx.beginPath();
+  ctx.moveTo(10, 0);
+  ctx.lineTo(-head, -head * 0.65);
+  ctx.lineTo(-head * 0.72, 0);
+  ctx.lineTo(-head, head * 0.65);
+  ctx.closePath();
+  ctx.fill(); ctx.stroke();
+  ctx.restore();
+}
+
+function drawComicText(lines, x, y, size, rotDeg = -4) {
+  ctx.save();
+  ctx.translate(x, y);
+  ctx.rotate((rotDeg * Math.PI) / 180);
+  ctx.textAlign = 'center';
+  ctx.textBaseline = 'middle';
+  ctx.lineJoin = 'round';
+  lines.forEach((line, i) => {
+    const ly = (i - (lines.length - 1) / 2) * (size * 1.06);
+    ctx.font = `900 ${size}px -apple-system, BlinkMacSystemFont, "Arial Black", "Helvetica Neue", sans-serif`;
+    // Hard comic shadow
+    ctx.fillStyle = COL.ink;
+    ctx.fillText(line.text, 7, ly + 8);
+    ctx.strokeStyle = COL.ink;
+    ctx.lineWidth = Math.max(10, size * 0.16);
+    ctx.strokeText(line.text, 0, ly);
+    ctx.fillStyle = line.color;
+    ctx.fillText(line.text, 0, ly);
+  });
+  ctx.restore();
+}
+
+// Render Background
+ctx.fillStyle = COL.bg;
+ctx.fillRect(0, 0, W, H);
+
+if (MODE === '9x16') {
+  const lineY = 1365;
+  const heroX = 520, heroY = 1230;
+  const pebX = 635, pebY = lineY;
+
+  drawRadialBurst(heroX, 940, 680);
+
+  // Ground line
+  ctx.strokeStyle = COL.ink;
+  ctx.lineWidth = 9;
+  ctx.beginPath(); ctx.moveTo(0, lineY); ctx.lineTo(W, lineY); ctx.stroke();
+
+  // Contact shadow under hopping T1
+  ctx.fillStyle = 'rgba(21,24,32,0.14)';
+  ctx.beginPath(); ctx.ellipse(heroX, lineY + 4, 130, 18, 0, 0, Math.PI * 2); ctx.fill();
+
+  // Tiny Pebble + Red Target Ring
+  drawPebble(pebX, pebY, 1.9);
+  ctx.save();
+  ctx.strokeStyle = COL.red;
+  ctx.lineWidth = 7;
+  ctx.setLineDash([14, 10]);
+  ctx.beginPath(); ctx.arc(pebX, pebY - 14, 46, 0, Math.PI * 2); ctx.stroke();
+  ctx.restore();
+
+  // Huge Hero T1
+  drawHeroT1(heroX - 30, heroY, 3.05, -7);
+
+  // Pain burst lines around sore boot
+  ctx.save();
+  ctx.translate(heroX + 45, heroY - 50);
+  ctx.strokeStyle = COL.red;
+  ctx.lineWidth = 7;
+  ctx.lineCap = 'round';
+  for (let i = 0; i < 6; i++) {
+    const a = -0.5 + i * 0.35;
+    ctx.beginPath();
+    ctx.moveTo(Math.cos(a) * 65, Math.sin(a) * 65);
+    ctx.lineTo(Math.cos(a) * 95, Math.sin(a) * 95);
+    ctx.stroke();
+  }
+  ctx.restore();
+
+  // Sweat drops (clear of red arrow)
+  ctx.fillStyle = '#56AFF5';
+  ctx.strokeStyle = COL.ink;
+  ctx.lineWidth = 4;
+  [[225, 765, 14], [190, 910, 11], [765, 735, 15]].forEach(([sx, sy, sr]) => {
+    ctx.beginPath(); ctx.arc(sx, sy, sr, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+  });
+
+  // Bold 2-word hook in upper-center safe zone (y = 430-600)
+  drawComicText([
+    { text: 'TINY', color: COL.yellow },
+    { text: 'ROCK?!', color: COL.red },
+  ], 540, 470, 128, -3);
+
+  // Arrow pointing down-right from text toward tiny pebble
+  drawCurvedArrow(800, 565, 920, 960, 705, 1315, COL.red, 11);
+
+} else {
+  // 16:9 YouTube Thumbnail (1280 x 720)
+  const lineY = 605;
+  const heroX = 900, heroY = 530;
+  const pebX = 560, pebY = lineY;
+
+  drawRadialBurst(heroX, 340, 520);
+
+  // Ground line
+  ctx.strokeStyle = COL.ink;
+  ctx.lineWidth = 8;
+  ctx.beginPath(); ctx.moveTo(0, lineY); ctx.lineTo(W, lineY); ctx.stroke();
+
+  // Contact shadow
+  ctx.fillStyle = 'rgba(21,24,32,0.14)';
+  ctx.beginPath(); ctx.ellipse(heroX, lineY + 3, 115, 15, 0, 0, Math.PI * 2); ctx.fill();
+
+  // Pebble + Red Target Ring
+  drawPebble(pebX, pebY, 1.85);
+  ctx.save();
+  ctx.strokeStyle = COL.red;
+  ctx.lineWidth = 6;
+  ctx.setLineDash([12, 9]);
+  ctx.beginPath(); ctx.arc(pebX, pebY - 12, 42, 0, Math.PI * 2); ctx.stroke();
+  ctx.restore();
+
+  // Hero T1 on right half
+  drawHeroT1(heroX, heroY, 2.55, -8);
+
+  // Pain burst lines near sore boot
+  ctx.save();
+  ctx.translate(heroX + 55, heroY - 40);
+  ctx.strokeStyle = COL.red;
+  ctx.lineWidth = 6;
+  ctx.lineCap = 'round';
+  for (let i = 0; i < 5; i++) {
+    const a = -0.3 + i * 0.35;
+    ctx.beginPath();
+    ctx.moveTo(Math.cos(a) * 58, Math.sin(a) * 58);
+    ctx.lineTo(Math.cos(a) * 85, Math.sin(a) * 85);
+    ctx.stroke();
+  }
+  ctx.restore();
+
+  // Sweat drops
+  ctx.fillStyle = '#56AFF5';
+  ctx.strokeStyle = COL.ink;
+  ctx.lineWidth = 3.5;
+  [[675, 155, 12], [1125, 130, 14], [1155, 225, 10]].forEach(([sx, sy, sr]) => {
+    ctx.beginPath(); ctx.arc(sx, sy, sr, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+  });
+
+  // Left half: bold 2-word hook
+  drawComicText([
+    { text: 'TINY', color: COL.yellow },
+    { text: 'ROCK?!', color: COL.red },
+  ], 315, 240, 126, -4);
+
+  // Curved arrow from text to tiny pebble
+  drawCurvedArrow(360, 395, 410, 520, 505, 575, COL.red, 10);
+}
+
+window.render = () => {};
+window.READY = true;
+</script>
+</body>
+</html>
