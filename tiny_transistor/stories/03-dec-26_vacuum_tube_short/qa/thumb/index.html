@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Cover 9:16 — The Tiny Transistor vs The Vacuum Tube</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1080px; height: 1920px; overflow: hidden; background: #FFFFFF; }
+  canvas { display: block; width: 1080px; height: 1920px; }
+</style>
+</head>
+<body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<script src="./t1_rig.js"></script>
+<script src="./vacuum_tube_rig.js"></script>
+<script>
+const W = 1080, H = 1920;
+const canvas = document.getElementById('c');
+const ctx = canvas.getContext('2d');
+
+function drawCover() {
+  ctx.fillStyle = '#FFFFFF';
+  ctx.fillRect(0, 0, W, H);
+
+  // Comic radial bursts centered around the matchup inside y=480..1450
+  ctx.save();
+  ctx.translate(540, 1020);
+  for (let i = 0; i < 20; i++) {
+    ctx.rotate((Math.PI * 2) / 20);
+    ctx.fillStyle = i % 2 === 0 ? 'rgba(255, 196, 0, 0.11)' : 'rgba(255, 255, 255, 0)';
+    ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(-120, -1000); ctx.lineTo(120, -1000); ctx.closePath(); ctx.fill();
+  }
+  ctx.restore();
+
+  const LINE_Y = 1320;
+  ctx.strokeStyle = '#151820'; ctx.lineWidth = 7; ctx.lineCap = 'round';
+  ctx.beginPath(); ctx.moveTo(40, LINE_Y); ctx.lineTo(1040, LINE_Y); ctx.stroke();
+
+  // Canonical vintage glass Vacuum Tube on right-center (stunned expression!)
+  window.TinyVacuumTubeRig.drawVacuumTube(ctx, {
+    x: 720,
+    y: LINE_Y,
+    scale: 1.15,
+    t: 15.8,
+    heat: 0.72,
+    expr: 'shock',
+    lookSide: -1,
+  });
+
+  // Giant Amplified Golden Wave blasting directly from T1's right palm (rendered behind T1)
+  ctx.strokeStyle = '#151820'; ctx.lineWidth = 18; ctx.lineCap = 'round';
+  ctx.beginPath();
+  for (let i = 0; i <= 50; i++) {
+    const f = i / 50;
+    const x = 412 + f * 580;
+    const y = 1205 + Math.sin(f * Math.PI * 3.5) * 85 * Math.min(1, f * 3);
+    if (i === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+  }
+  ctx.stroke();
+  ctx.strokeStyle = '#FFC400'; ctx.lineWidth = 10; ctx.stroke();
+
+  // Heroic ON-Glowing T1 on left (x = 275)
+  window.TinyT1Rig.drawT1(ctx, {
+    px: 270,
+    py: LINE_Y,
+    scale: 1.55,
+    expr: 'onGlow',
+    onEnergy: 1.0,
+    lookX: 1,
+    handL: { dx: -80, dy: -76, ang: 30 },
+    handR: { dx: 92, dy: -74, ang: -10 },
+  });
+
+  // 3-Word Giant Headline inside 9:16 Safe Center Zone (y = 570)
+  ctx.save();
+  ctx.translate(540, 560);
+  ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round';
+  ctx.font = '900 108px -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif';
+  ctx.strokeStyle = '#151820'; ctx.lineWidth = 20;
+  ctx.strokeText('TINY VS GIANT!', 0, 0);
+  ctx.fillStyle = '#FFC400'; ctx.fillText('TINY VS GIANT!', 0, 0);
+  ctx.restore();
+}
+
+window.render = drawCover;
+window.READY = true;
+drawCover();
+</script>
+</body>
+</html>

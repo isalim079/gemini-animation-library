@@ -1,0 +1,30 @@
+{
+  "fps": 60,
+  "duration": 25.50,
+  "total_frames": 1530,
+  "line_y": 1360,
+  "vacuum_x": 432,
+  "turnback_x": 864,
+  "events": [
+    { "t": 0.04, "id": "hum_start", "desc": "Vacuum tube 60Hz hum + heat sizzle opens" },
+    { "t": 1.15, "id": "whistle_enter", "desc": "T1 enters off-screen left whistling cheerfully" },
+    { "t": 4.30, "id": "stop_skid", "desc": "T1 stops sharply in front of Vacuum Tube at x=265" },
+    { "t": 4.65, "id": "scan_bottom", "desc": "T1 looks down at Vacuum Tube heavy pin base" },
+    { "t": 5.30, "id": "scan_up", "desc": "T1 cranes neck slowly up to glass dome top" },
+    { "t": 6.45, "id": "shock_gasp", "desc": "Wide-eyed jaw drop (obaak) at tube height" },
+    { "t": 7.35, "id": "heat_flare", "desc": "Vacuum Tube flares hot + electrical sparks" },
+    { "t": 8.40, "id": "bully_glare", "desc": "Vacuum Tube glares menacingly (chokh rangani) & evil grin" },
+    { "t": 10.65, "id": "chin_think", "desc": "T1 hand on chin thinking" },
+    { "t": 11.10, "id": "thought_bubble", "desc": "'What can I do?' thought bubble opens" },
+    { "t": 13.45, "id": "idea_ding", "desc": "Golden lightbulb IDEA! flashes above T1" },
+    { "t": 14.40, "id": "weak_signal", "desc": "Tiny weak signal enters T1 left palm" },
+    { "t": 15.20, "id": "amplify_blast", "desc": "T1 ON glowing eyes amplify weak wave into massive golden beam!" },
+    { "t": 17.85, "id": "crouch_leap", "desc": "T1 crouches & launches high over Vacuum Tube" },
+    { "t": 18.12, "id": "leap_peak", "desc": "Airborne high over Vacuum Tube dome" },
+    { "t": 19.65, "id": "land_right", "desc": "T1 lands cleanly on right side (x=685)" },
+    { "t": 21.45, "id": "stop_80pct", "desc": "T1 reaches 80% screen width (x=864) and looks back" },
+    { "t": 21.65, "id": "evil_laugh", "desc": "T1 bursts into cocky evil laugh (ottro hashi!)" },
+    { "t": 23.40, "id": "heroic_exit", "desc": "T1 puffs chest heroically (bir dorpon e) and exits right" },
+    { "t": 25.50, "id": "end", "desc": "Clean end frame after T1 exits off-screen" }
+  ]
+}

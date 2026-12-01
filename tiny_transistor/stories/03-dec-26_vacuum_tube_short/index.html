@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Tiny Transistor vs The Vacuum Tube</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1080px; height: 1920px; overflow: hidden; background: #FFFFFF; }
+  canvas { display: block; width: 1080px; height: 1920px; }
+</style>
+</head>
+<body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<script src="./t1_rig.js"></script>
+<script src="./vacuum_tube_rig.js"></script>
+<script>
+const W = 1080, H = 1920;
+const canvas = document.getElementById('c');
+const ctx = canvas.getContext('2d');
+
+const LINE_Y = 1360;
+const VAC_X = 432;      // 40% from left edge
+const STOP_X = 250;     // T1 stops right in front of Vacuum Tube
+const TURN_X = 864;     // 80% from left edge (turn back & evil laugh!)
+
+window.DUR = 25.50;
+window.READY = true;
+
+const clamp = (v, lo = 0, hi = 1) => Math.max(lo, Math.min(hi, v));
+const lerp = (a, b, t) => a + (b - a) * t;
+const invLerp = (a, b, v) => clamp((v - a) / (b - a));
+const smooth = t => { t = clamp(t); return t * t * (3 - 2 * t); };
+const easeOutCubic = t => { t = clamp(t); return 1 - Math.pow(1 - t, 3); };
+const easeInOutCubic = t => { t = clamp(t); return t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2; };
+const easeOutBack = (t, s = 1.70158) => { t = clamp(t) - 1; return 1 + t * t * ((s + 1) * t + s); };
+const seg = (t, a, b, fn = smooth) => fn(invLerp(a, b, t));
+
+const COL = {
+  white: '#FFFFFF',
+  ink: '#151820',
+  yellow: '#FFC400',
+  yellowLo: '#D99E00',
+  orange: '#FF6B1A',
+  orangeHot: '#FF3D1F',
+  amberGlow: '#FFB84D',
+  glass: 'rgba(214, 232, 245, 0.45)',
+  glassRim: '#7D99B3',
+  metalDark: '#262B36',
+  metalMid: '#586275',
+  metalSilver: '#B8C2D1',
+  weakSignal: '#7890A8',
+  red: '#E8343F',
+};
+
+// Vintage Glass Vacuum Tube Rig loaded from ./vacuum_tube_rig.js
+function drawVacuumTube(t, s) {
+  window.TinyVacuumTubeRig.drawVacuumTube(ctx, {
+    x: VAC_X,
+    y: LINE_Y,
+    scale: 1.0,
+    t,
+    heat: s.vacHeat,
+    glare: s.vacGlare,
+    rattle: s.vacRattle,
+    expr: s.vacExpr,
+    lookSide: -1,
+  });
+}
+
+// Compute Full Frame State at time t
+function computeState(t) {
+  let px = -90, py = LINE_Y, facing = 1, rot = 0, sx = 1, sy = 1, crouch = 0, chestPuff = 0;
+  let headShift = 0, lookX = 0, lookY = 0, expr = 'happy', blink = 0, screamOpen = 0;
+  let onEnergy = 0, tabLag = 0;
+  let footL = { dx: -22, dy: 0, ang: 0 }, footR = { dx: 22, dy: 0, ang: 0 };
+  let handL = { dx: -68, dy: -66, ang: 15 }, handR = { dx: 68, dy: -66, ang: -15 };
+
+  // Vacuum Tube default state
+  let vacHeat = 0.45, vacGlare = 0.0, vacRattle = 0.0, vacExpr = 'smug';
+
+  // Subtle idle blink
+  const bp = (t * 0.42) % 1;
+  blink = bp > 0.96 ? Math.sin(((bp - 0.96) / 0.04) * Math.PI) : 0;
+
+  if (t < 4.30) {
+    // BEAT 1-2: Cheerful whistling entry cleanly from outside off-screen left to STOP_X
+    const walkFrac = seg(t, 1.15, 4.25, easeOutCubic);
+    px = lerp(-180, STOP_X, walkFrac);
+    const cyc = t * 7.8;
+    const moving = t > 1.15 && t < 4.25 ? 1 : 0;
+    const stride = Math.sin(cyc) * 26 * moving;
+    const liftL = Math.max(0, -Math.cos(cyc)) * 16 * moving;
+    const liftR = Math.max(0, Math.cos(cyc)) * 16 * moving;
+    py = LINE_Y - Math.abs(Math.sin(cyc)) * 5 * moving;
+    footL = { dx: -18 - stride, dy: -liftL, ang: -stride * 0.4 };
+    footR = { dx: 18 + stride, dy: -liftR, ang: stride * 0.4 };
+    handL = { dx: -66 + stride * 0.6, dy: -64, ang: 15 - stride * 0.5 };
+    handR = { dx: 66 - stride * 0.6, dy: -64, ang: -15 + stride * 0.5 };
+    expr = 'whistle';
+    lookX = 0.7;
+    vacHeat = 0.45;
+  } else if (t < 7.30) {
+    // BEAT 3: Stop abruptly & scan huge Vacuum Tube bottom-to-top ("nich theke upor obdhi obaak")
+    px = STOP_X;
+    const skid = Math.sin(seg(t, 4.30, 4.60) * Math.PI);
+    rot = -skid * 8;
+    const scanDown = seg(t, 4.55, 5.10, smooth);
+    const scanUp = seg(t, 5.20, 6.45, easeInOutCubic);
+    lookX = 0.85;
+    lookY = lerp(0, 0.95, scanDown) - lerp(0, 1.85, scanUp); // scans feet -> sky-high dome
+    rot -= scanUp * 11; // leans torso backward gazing UP at towering tube!
+    headShift = lerp(0.1, 0.4, scanUp);
+    expr = t < 6.10 ? 'curious' : 'alarmed';
+    if (t >= 6.40) {
+      // Wide-eyed jaw drop bounce
+      const pop = Math.sin(seg(t, 6.40, 6.80) * Math.PI);
+      sy = 1 + pop * 0.10; sx = 1 - pop * 0.06;
+      handL = { dx: -74, dy: -96, ang: 25 };
+      handR = { dx: 74, dy: -96, ang: -25 };
+    }
+    vacHeat = lerp(0.45, 0.75, seg(t, 5.5, 7.3));
+  } else if (t < 10.60) {
+    // BEAT 4: Vacuum Tube flares ultra-hot & menacing bully glare + wicked grin!
+    px = STOP_X;
+    vacHeat = lerp(0.75, 1.0, seg(t, 7.3, 8.2));
+    vacGlare = seg(t, 7.9, 8.6, easeOutBack);
+    vacExpr = 'bully';
+    // T1 flinches slightly backward nervously
+    const flinch = seg(t, 8.1, 8.9, smooth);
+    crouch = flinch * 0.25;
+    rot = -flinch * 5;
+    expr = 'alarmed';
+    lookX = 0.85; lookY = -0.75;
+    handL = { dx: -64, dy: -82, ang: 20 };
+    handR = { dx: 62, dy: -86, ang: -20 };
+  } else if (t < 14.30) {
+    // BEAT 5: Hand on chin thinking "What can I do?" -> Porokkhonei IDEA lightbulb!
+    px = STOP_X;
+    vacHeat = 0.85; vacGlare = 0.4; vacExpr = 'bully';
+    const isIdea = t >= 13.45;
+    if (!isIdea) {
+      expr = 'thinking';
+      rot = -4;
+      lookX = -0.25; lookY = -0.65;
+      handL = { dx: -62, dy: -46, ang: 10 }; // hip
+      handR = { dx: 18, dy: -86, ang: -35 }; // yellow glove under chin!
+    } else {
+      const pop = Math.sin(seg(t, 13.45, 13.95) * Math.PI);
+      sy = 1 + pop * 0.14; sx = 1 - pop * 0.08;
+      expr = 'wink';
+      lookX = 0.6;
+      handL = { dx: -66, dy: -66, ang: 15 };
+      handR = { dx: 74, dy: -124, ang: -40 }; // finger snapped up!
+    }
+  } else if (t < 17.85) {
+    // BEAT 6: Weak signal IN (left Gate) -> ON Golden Glow Amplify -> Huge Signal OUT (right Drain)!
+    px = STOP_X;
+    const ampRamp = seg(t, 14.95, 15.65, easeOutCubic);
+    onEnergy = seg(t, 14.55, 15.20, easeOutCubic);
+    expr = onEnergy > 0.4 ? 'onGlow' : 'thinking';
+    lookX = 0.8;
+    // Left arm catches weak signal, right arm thrusts forward channeling MEGA wave!
+    handL = { dx: -82, dy: -78, ang: 35 };
+    handR = { dx: lerp(70, 96, ampRamp), dy: -74, ang: -10 };
+    sy = 1 + ampRamp * 0.05;
+    if (t >= 15.25) {
+      vacExpr = 'shock';
+      vacHeat = 0.40;
+      vacRattle = 1.0 - seg(t, 16.8, 17.8);
+    } else {
+      vacExpr = 'bully';
+      vacHeat = 0.8;
+    }
+  } else if (t < 20.45) {
+    // BEAT 7: Crouch & Heroic Parabolic Leap cleanly OVER the giant Vacuum Tube!
+    vacExpr = 'shock'; vacHeat = 0.35;
+    if (t < 18.18) {
+      const cr = seg(t, 17.85, 18.15, easeOutCubic);
+      px = STOP_X; crouch = cr * 0.9; sx = 1 + cr * 0.14; sy = 1 - cr * 0.14;
+      expr = 'hero'; lookX = 0.8; lookY = -0.6;
+      handL = { dx: -72, dy: -46, ang: 25 };
+      handR = { dx: 72, dy: -46, ang: -25 };
+    } else if (t < 19.72) {
+      const air = invLerp(18.18, 19.72, t);
+      px = lerp(STOP_X, 685, smooth(air));
+      py = LINE_Y - 585 * Math.sin(air * Math.PI); // High 585px arc cleanly clears 455px tube tip!
+      rot = lerp(-12, 16, air);
+      sx = 0.94; sy = 1.08;
+      tabLag = -rot * 0.5;
+      expr = 'joy';
+      footL = { dx: -26, dy: -16, ang: -30 };
+      footR = { dx: 24, dy: -28, ang: 28 };
+      handL = { dx: -72, dy: -115, ang: 40 };
+      handR = { dx: 76, dy: -135, ang: -45 };
+      if (air > 0.45) vacExpr = 'dizzy';
+    } else {
+      // Crisp landing squash & bounce at x=685
+      px = 685; vacExpr = 'dizzy';
+      const ld = seg(t, 19.72, 20.15);
+      const sq = Math.sin(ld * Math.PI);
+      crouch = sq * 0.45; sx = 1 + sq * 0.16; sy = 1 - sq * 0.14;
+      expr = 'hero';
+    }
+  } else if (t < 21.55) {
+    // BEAT 8A: Confident strut right to 80% screen mark (TURN_X = 864 px)
+    vacExpr = 'dizzy'; vacHeat = 0.25;
+    const tr = seg(t, 20.45, 21.45, smooth);
+    px = lerp(685, TURN_X, tr);
+    const cyc = t * 9.5;
+    const st = Math.sin(cyc) * 24;
+    py = LINE_Y - Math.abs(Math.sin(cyc)) * 6;
+    footL = { dx: -18 - st, dy: -Math.max(0, -Math.cos(cyc)) * 14, ang: -st * 0.3 };
+    footR = { dx: 18 + st, dy: -Math.max(0, Math.cos(cyc)) * 14, ang: st * 0.3 };
+    handL = { dx: -66 + st * 0.5, dy: -66, ang: 15 };
+    handR = { dx: 66 - st * 0.5, dy: -66, ang: -15 };
+    expr = 'hero'; lookX = 0.5;
+  } else if (t < 23.45) {
+    // BEAT 8B: At 80% (x=864), turns head/body back left & bursts into "ottro hashi" (evil laugh)!
+    px = TURN_X; vacExpr = 'dizzy'; vacHeat = 0.22;
+    facing = -1;
+    headShift = -0.35;
+    lookX = -0.8;
+    expr = 'evilLaugh';
+    screamOpen = 0.5 + 0.5 * Math.sin(t * 24);
+    const laughShake = Math.sin(t * 24);
+    py = LINE_Y - Math.abs(laughShake) * 6;
+    rot = laughShake * 6;
+    handL = { dx: -64, dy: -56 + laughShake * 8, ang: 20 }; // holding belly laughing!
+    handR = { dx: 68, dy: -98 - laughShake * 10, ang: -35 }; // pointing back laughing
+  } else {
+    // BEAT 9: Snaps proud chest ("bir dorpon e") and marches heroically off-screen right!
+    vacExpr = 'dizzy'; vacHeat = 0.18;
+    const go = seg(t, 23.45, 25.35, easeInOutCubic);
+    px = lerp(TURN_X, 1210, go);
+    facing = 1;
+    chestPuff = 0.42; // bold heroic puffed chest
+    rot = -6;         // proud backward swagger lean!
+    onEnergy = 0.25;
+    expr = 'hero';
+    lookX = 0.65;
+    const cyc = t * 10.5;
+    const st = Math.sin(cyc) * 28;
+    py = LINE_Y - Math.abs(Math.sin(cyc)) * 8;
+    footL = { dx: -18 - st, dy: -Math.max(0, -Math.cos(cyc)) * 18, ang: -st * 0.35 };
+    footR = { dx: 18 + st, dy: -Math.max(0, Math.cos(cyc)) * 18, ang: st * 0.35 };
+    handL = { dx: -62, dy: -62, ang: 18 };
+    handR = { dx: 64, dy: -62, ang: -18 };
+  }
+
+  return {
+    px, py, facing, rot, sx, sy, crouch, chestPuff, headShift, lookX, lookY,
+    expr, blink, screamOpen, onEnergy, tabLag,
+    footL, footR, handL, handR,
+    vacHeat, vacGlare, vacRattle, vacExpr,
+  };
+}
+
+// Signal Waves ("weak signal" IN left -> "amplified strong signal" OUT right)
+function drawAmplifyWaves(t, s) {
+  if (t < 14.35 || t > 17.80) return;
+
+  const wavePhase = t * 18;
+  const weakVis = seg(t, 14.35, 14.65) * (1 - seg(t, 17.20, 17.75));
+  const strongGrow = seg(t, 15.20, 15.85, easeOutCubic);
+  const strongFade = 1 - seg(t, 17.25, 17.80);
+  const strongVis = strongGrow * strongFade;
+
+  // 1) Weak tiny grey/blue incoming wave into left palm (x: 20 -> 170)
+  if (weakVis > 0.02) {
+    ctx.save();
+    ctx.globalAlpha = weakVis;
+    ctx.strokeStyle = COL.weakSignal;
+    ctx.lineWidth = 4;
+    ctx.lineCap = 'round';
+    ctx.beginPath();
+    const startX = s.px - 230, endX = s.px - 84, baseY = LINE_Y - 122;
+    for (let i = 0; i <= 36; i++) {
+      const f = i / 36;
+      const wx = lerp(startX, endX, f);
+      const wy = baseY + Math.sin(f * Math.PI * 6 - wavePhase) * 9;
+      if (i === 0) ctx.moveTo(wx, wy); else ctx.lineTo(wx, wy);
+    }
+    ctx.stroke();
+    // Little label badge "WEAK" subtly? Keep pure visual — amplitude difference speaks cleanly!
+    ctx.restore();
+  }
+
+  // 2) HUGE blazing Golden Amplified Sine Wave blasting directly out right palm
+  if (strongVis > 0.02) {
+    ctx.save();
+    ctx.globalAlpha = strongVis;
+    const startX = s.px + 96;
+    const endX = lerp(startX + 40, 1020, strongGrow);
+    const baseY = LINE_Y - 124;
+
+    // Outer glow aura
+    ctx.strokeStyle = 'rgba(255, 196, 0, 0.35)';
+    ctx.lineWidth = 24;
+    ctx.lineCap = 'round';
+    ctx.beginPath();
+    for (let i = 0; i <= 72; i++) {
+      const f = i / 72;
+      const wx = lerp(startX, endX, f);
+      const env = Math.min(1, f * 3.5);
+      const wy = baseY + Math.sin(f * Math.PI * 5 - wavePhase * 1.4) * (76 * env);
+      if (i === 0) ctx.moveTo(wx, wy); else ctx.lineTo(wx, wy);
+    }
+    ctx.stroke();
+
+    // Crisp black ink outline + blazing gold core
+    ctx.strokeStyle = COL.ink;
+    ctx.lineWidth = 14;
+    ctx.stroke();
+    ctx.strokeStyle = COL.yellow;
+    ctx.lineWidth = 8;
+    ctx.stroke();
+
+    // Expanding shockwave ring burst at right palm
+    const ringPhase = (t - 15.20) * 1.8;
+    for (let r = 0; r < 2; r++) {
+      const rp = (ringPhase + r * 0.45) % 1;
+      ctx.strokeStyle = `rgba(255, 196, 0, ${(1 - rp) * 0.85 * strongVis})`;
+      ctx.lineWidth = 5;
+      ctx.beginPath();
+      ctx.ellipse(startX + rp * 85, baseY, 16 + rp * 20, 48 + rp * 70, 0, 0, Math.PI * 2);
+      ctx.stroke();
+    }
+    ctx.restore();
+  }
+}
+
+// Punctuation, Music Notes, Thought Bubble "What can I do?", Idea 💡, Evil Laugh HA HA!
+function drawAnnotations(t, s) {
+  // 1) Whistling musical notes (1.25 - 4.20s)
+  if (t >= 1.25 && t <= 4.20 && s.px > -40) {
+    const fade = seg(t, 1.25, 1.55) * (1 - seg(t, 3.90, 4.20));
+    ctx.save();
+    ctx.globalAlpha = fade;
+    ctx.font = '900 38px -apple-system, BlinkMacSystemFont, sans-serif';
+    ctx.fillStyle = COL.yellow;
+    ctx.strokeStyle = COL.ink;
+    ctx.lineWidth = 4;
+    for (let i = 0; i < 3; i++) {
+      const p = ((t * 0.85 + i * 0.33) % 1);
+      const nx = s.px + 34 + p * 68;
+      const ny = s.py - 195 - p * 85 + Math.sin(p * 8) * 12;
+      const note = i % 2 === 0 ? '♪' : '♫';
+      ctx.strokeText(note, nx, ny);
+      ctx.fillText(note, nx, ny);
+    }
+    ctx.restore();
+  }
+
+  // 2) Wide-eyed shock marks during vertical scan (6.40 - 7.35s)
+  if (t >= 6.40 && t <= 7.35) {
+    const pop = easeOutBack(seg(t, 6.40, 6.65)) * (1 - seg(t, 7.15, 7.35));
+    ctx.save();
+    ctx.translate(s.px - 68, s.py - 235);
+    ctx.scale(pop, pop);
+    ctx.font = '900 54px -apple-system, BlinkMacSystemFont, sans-serif';
+    ctx.textAlign = 'center';
+    ctx.fillStyle = COL.red;
+    ctx.strokeStyle = COL.ink;
+    ctx.lineWidth = 6;
+    ctx.strokeText('!?', 0, 0);
+    ctx.fillText('!?', 0, 0);
+    ctx.restore();
+  }
+
+  // 3) Thought Bubble: "What can I do?" cleanly above T1 in open sky (zero overlap on Vacuum Tube!)
+  if (t >= 11.05 && t <= 13.40) {
+    const pop = easeOutBack(seg(t, 11.05, 11.35)) * (1 - seg(t, 13.15, 13.40));
+    ctx.save();
+    ctx.translate(s.px - 48, s.py - 420);
+    ctx.scale(pop, pop);
+
+    // Thought dots trailing from T1's silver tab up to main bubble
+    ctx.fillStyle = COL.white;
+    ctx.strokeStyle = COL.ink;
+    ctx.lineWidth = 4;
+    ctx.beginPath(); ctx.arc(36, 146, 8, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+    ctx.beginPath(); ctx.arc(24, 108, 13, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+
+    // Rounded cloud-pill bubble
+    ctx.beginPath(); ctx.roundRect(-170, -45, 340, 88, 34); ctx.fill(); ctx.stroke();
+
+    ctx.fillStyle = COL.ink;
+    ctx.font = '900 38px -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif';
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+    ctx.fillText('What can I do?', 0, 0);
+    ctx.restore();
+  }
+
+  // 4) IDEA Lightbulb flash (13.45 - 14.30s)
+  if (t >= 13.45 && t <= 14.30) {
+    const pop = easeOutBack(seg(t, 13.45, 13.70)) * (1 - seg(t, 14.10, 14.30));
+    ctx.save();
+    ctx.translate(s.px, s.py - 265);
+    ctx.scale(pop, pop);
+
+    // Sunburst comic rays
+    ctx.strokeStyle = COL.yellow;
+    ctx.lineWidth = 5;
+    ctx.lineCap = 'round';
+    for (let i = 0; i < 8; i++) {
+      const a = (i * Math.PI) / 4;
+      ctx.beginPath();
+      ctx.moveTo(Math.cos(a) * 34, Math.sin(a) * 34);
+      ctx.lineTo(Math.cos(a) * 52, Math.sin(a) * 52);
+      ctx.stroke();
+    }
+    // Crisp vector lightbulb
+    ctx.fillStyle = COL.yellow;
+    ctx.strokeStyle = COL.ink;
+    ctx.lineWidth = 4.2;
+    ctx.beginPath(); ctx.arc(0, -4, 24, Math.PI * 0.72, Math.PI * 0.28, false);
+    ctx.lineTo(10, 22); ctx.lineTo(-10, 22); ctx.closePath();
+    ctx.fill(); ctx.stroke();
+    ctx.fillStyle = '#B8C2D1';
+    ctx.beginPath(); ctx.roundRect(-9, 21, 18, 10, 4); ctx.fill(); ctx.stroke();
+    ctx.restore();
+  }
+
+  // 5) Cocky Evil Laugh "HA HA HA!" comic bursts at 80% (21.65 - 23.40s)
+  if (t >= 21.65 && t <= 23.40) {
+    const vis = seg(t, 21.65, 21.85) * (1 - seg(t, 23.15, 23.40));
+    ctx.save();
+    ctx.globalAlpha = vis;
+    ctx.font = '900 46px -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif';
+    ctx.textAlign = 'center';
+    ctx.lineJoin = 'round';
+    const words = [
+      { txt: 'HA!', dx: -135, dy: -225, rot: -0.22, ph: 0 },
+      { txt: 'HA!', dx: -20, dy: -295, rot: 0.08, ph: 1.5 },
+      { txt: 'HA!', dx: 78, dy: -235, rot: 0.22, ph: 3.0 },
+    ];
+    for (const w of words) {
+      const bounce = Math.sin(t * 22 + w.ph) * 8;
+      ctx.save();
+      ctx.translate(s.px + w.dx, s.py + w.dy + bounce);
+      ctx.rotate(w.rot);
+      ctx.strokeStyle = COL.ink; ctx.lineWidth = 8;
+      ctx.strokeText(w.txt, 0, 0);
+      ctx.fillStyle = COL.yellow;
+      ctx.fillText(w.txt, 0, 0);
+      ctx.restore();
+    }
+    ctx.restore();
+  }
+}
+
+function computeCamera(t, s) {
+  let zoom = 1.0, tx = 540, ty = 1120;
+  if (t < 4.30) {
+    zoom = lerp(1.00, 1.06, seg(t, 1.2, 4.2));
+    tx = lerp(520, 400, seg(t, 1.2, 4.2));
+  } else if (t < 7.30) {
+    zoom = lerp(1.06, 1.22, seg(t, 4.4, 6.2));
+    tx = 370;
+    ty = lerp(1120, 1040, seg(t, 5.2, 6.4)); // pans up with T1's eyes!
+  } else if (t < 10.60) {
+    zoom = lerp(1.22, 1.26, seg(t, 7.4, 9.5));
+    tx = 370; ty = 1070;
+  } else if (t < 14.30) {
+    zoom = lerp(1.26, 1.34, seg(t, 10.6, 12.2));
+    tx = lerp(370, 290, seg(t, 10.6, 12.0));
+    ty = 1140;
+  } else if (t < 17.85) {
+    zoom = lerp(1.34, 1.14, seg(t, 14.3, 15.6));
+    tx = lerp(290, 500, seg(t, 14.3, 15.6));
+    ty = 1150;
+  } else if (t < 20.45) {
+    zoom = lerp(1.14, 1.02, seg(t, 17.9, 19.6));
+    tx = lerp(500, 560, seg(t, 18.0, 20.0));
+    ty = lerp(1150, 980, Math.sin(seg(t, 18.18, 19.72) * Math.PI));
+  } else if (t < 23.45) {
+    zoom = lerp(1.02, 1.15, seg(t, 21.4, 22.3));
+    tx = lerp(560, 720, seg(t, 20.5, 22.0));
+    ty = 1140;
+  } else {
+    zoom = lerp(1.15, 1.00, seg(t, 23.5, 24.8));
+    tx = lerp(720, 560, seg(t, 23.5, 24.8));
+    ty = 1120;
+  }
+  return { zoom, tx, ty };
+}
+
+window.render = function(t) {
+  const s = computeState(t);
+  const cam = computeCamera(t, s);
+
+  // Clean pure white studio screen
+  ctx.fillStyle = COL.white;
+  ctx.fillRect(0, 0, W, H);
+
+  ctx.save();
+  ctx.translate(W / 2, H * 0.56);
+  ctx.scale(cam.zoom, cam.zoom);
+  ctx.translate(-cam.tx, -cam.ty);
+
+  // Single continuous black ink line across the white screen
+  ctx.strokeStyle = COL.ink;
+  ctx.lineWidth = 6;
+  ctx.lineCap = 'round';
+  ctx.beginPath();
+  ctx.moveTo(-400, LINE_Y);
+  ctx.lineTo(1500, LINE_Y);
+  ctx.stroke();
+
+  // Subtle dashed alignment tick under T1/Tube (very clean editorial studio feel)
+  drawVacuumTube(t, s);
+  drawAmplifyWaves(t, s);
+  window.TinyT1Rig.drawT1(ctx, s);
+  drawAnnotations(t, s);
+
+  ctx.restore();
+};
+
+window.render(0);
+</script>
+</body>
+</html>

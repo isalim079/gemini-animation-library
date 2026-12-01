@@ -1,0 +1,266 @@
+[
+  {
+    "t": 0.04,
+    "end": 1.068,
+    "label": "tube_power_on_hum",
+    "gain_db": -3.5,
+    "pan": -0.18,
+    "source": "electric_hum_1.wav"
+  },
+  {
+    "t": 0.38,
+    "end": 1.012,
+    "label": "tube_heat_spark_open",
+    "gain_db": -5.0,
+    "pan": -0.18,
+    "source": "electric_spark_0.wav"
+  },
+  {
+    "t": 0.72,
+    "end": 0.927,
+    "label": "glass_thermal_ping_1",
+    "gain_db": -7.5,
+    "pan": -0.2,
+    "source": "mk-2183_glass-hitting-a-metal.wav"
+  },
+  {
+    "t": 1.02,
+    "end": 1.231,
+    "label": "glass_thermal_ping_2",
+    "gain_db": -9.0,
+    "pan": -0.16,
+    "source": "mk-2183_glass-hitting-a-metal.wav"
+  },
+  {
+    "t": 1.25,
+    "end": 4.247,
+    "label": "t1_whistle_entry",
+    "gain_db": -1.5,
+    "pan": -0.45,
+    "source": "whistle_happy_0.wav"
+  },
+  {
+    "t": 1.4,
+    "end": 1.526,
+    "label": "entry_footstep_0",
+    "gain_db": -2.8,
+    "pan": -0.65,
+    "source": "footsteps_wood_0/1.wav"
+  },
+  {
+    "t": 2.6,
+    "end": 2.748,
+    "label": "entry_footstep_3",
+    "gain_db": -2.8,
+    "pan": -0.48,
+    "source": "footsteps_wood_0/1.wav"
+  },
+  {
+    "t": 3.8,
+    "end": 4.025,
+    "label": "entry_footstep_6",
+    "gain_db": -2.8,
+    "pan": -0.3,
+    "source": "footsteps_wood_0/1.wav"
+  },
+  {
+    "t": 4.3,
+    "end": 4.581,
+    "label": "t1_stop_skid",
+    "gain_db": -3.5,
+    "pan": -0.42,
+    "source": "mk-1489_air-woosh.wav"
+  },
+  {
+    "t": 4.36,
+    "end": 4.585,
+    "label": "t1_brake_step",
+    "gain_db": -4.0,
+    "pan": -0.42,
+    "source": "footsteps_tiles_0.wav"
+  },
+  {
+    "t": 5.25,
+    "end": 5.648,
+    "label": "scan_up_creak",
+    "gain_db": -4.0,
+    "pan": -0.4,
+    "source": "mk-859_mechanical-twist-tool.wav"
+  },
+  {
+    "t": 6.42,
+    "end": 6.997,
+    "label": "t1_obaak_gasp",
+    "gain_db": -0.5,
+    "pan": -0.4,
+    "source": "gasp_0.wav"
+  },
+  {
+    "t": 7.45,
+    "end": 8.65,
+    "label": "tube_bully_spark_1",
+    "gain_db": -2.5,
+    "pan": -0.16,
+    "source": "electric_spark_1.wav"
+  },
+  {
+    "t": 8.35,
+    "end": 10.237,
+    "label": "tube_dushto_hashi",
+    "gain_db": -0.5,
+    "pan": -0.16,
+    "source": "chuckle_0.wav"
+  },
+  {
+    "t": 9.75,
+    "end": 10.794,
+    "label": "tube_bully_spark_2",
+    "gain_db": -4.5,
+    "pan": -0.16,
+    "source": "electric_spark_0.wav"
+  },
+  {
+    "t": 10.6,
+    "end": 10.728,
+    "label": "chin_think_tap",
+    "gain_db": -4.0,
+    "pan": -0.4,
+    "source": "mk-1131_mechanical-tool-click.wav"
+  },
+  {
+    "t": 11.12,
+    "end": 11.225,
+    "label": "thought_bubble_pop",
+    "gain_db": -5.0,
+    "pan": -0.4,
+    "source": "mk-1131_mechanical-tool-click.wav"
+  },
+  {
+    "t": 13.45,
+    "end": 14.545,
+    "label": "idea_lightbulb_ding",
+    "gain_db": 0.5,
+    "pan": -0.4,
+    "source": "idea_ding_0.wav"
+  },
+  {
+    "t": 14.4,
+    "end": 14.536,
+    "label": "weak_signal_pulse",
+    "gain_db": -7.5,
+    "pan": -0.55,
+    "source": "mk-2183_glass-hitting-a-metal.wav"
+  },
+  {
+    "t": 15.1,
+    "end": 17.539,
+    "label": "amplify_power_surge",
+    "gain_db": 0.5,
+    "pan": 0.0,
+    "source": "power_up_0.wav"
+  },
+  {
+    "t": 15.4,
+    "end": 15.65,
+    "label": "tube_shock_blast",
+    "gain_db": -2.5,
+    "pan": -0.16,
+    "source": "mk-2980_factory-metal-hard-hit.wav"
+  },
+  {
+    "t": 16.95,
+    "end": 17.157,
+    "label": "tube_cool_down_ping",
+    "gain_db": -6.5,
+    "pan": -0.16,
+    "source": "mk-2183_glass-hitting-a-metal.wav"
+  },
+  {
+    "t": 17.88,
+    "end": 18.115,
+    "label": "leap_crouch_coil",
+    "gain_db": -5.0,
+    "pan": -0.4,
+    "source": "mk-2895_metallic-boing-hit.wav"
+  },
+  {
+    "t": 18.15,
+    "end": 18.611,
+    "label": "leap_spring_boing",
+    "gain_db": -1.0,
+    "pan": -0.32,
+    "source": "boing_0.wav"
+  },
+  {
+    "t": 18.78,
+    "end": 19.183,
+    "label": "leap_overhead_whoosh",
+    "gain_db": -2.0,
+    "pan": 0.05,
+    "source": "mk-1490_fast-whoosh-transition.wav"
+  },
+  {
+    "t": 19.72,
+    "end": 19.821,
+    "label": "leap_land_thud_L",
+    "gain_db": -1.5,
+    "pan": 0.28,
+    "source": "mk-2177_metal-grill-quick-hit.wav"
+  },
+  {
+    "t": 21.45,
+    "end": 21.731,
+    "label": "turn_back_80pct",
+    "gain_db": -4.5,
+    "pan": 0.55,
+    "source": "mk-1489_air-woosh.wav"
+  },
+  {
+    "t": 21.65,
+    "end": 23.052,
+    "label": "t1_ottro_hashi",
+    "gain_db": 0.5,
+    "pan": 0.55,
+    "source": "evil_laugh_1.wav"
+  },
+  {
+    "t": 23.42,
+    "end": 23.882,
+    "label": "hero_chest_puff",
+    "gain_db": -4.0,
+    "pan": 0.55,
+    "source": "breath_0.wav"
+  },
+  {
+    "t": 23.54,
+    "end": 24.015,
+    "label": "hero_pride_chime",
+    "gain_db": -2.5,
+    "pan": 0.58,
+    "source": "mk-2183_glass-hitting-a-metal.wav"
+  },
+  {
+    "t": 23.62,
+    "end": 23.845,
+    "label": "hero_exit_step_0",
+    "gain_db": -2.8,
+    "pan": 0.6,
+    "source": "footsteps_wood_0/1.wav"
+  },
+  {
+    "t": 24.28,
+    "end": 24.428,
+    "label": "hero_exit_step_2",
+    "gain_db": -5.0,
+    "pan": 0.7,
+    "source": "footsteps_wood_0/1.wav"
+  },
+  {
+    "t": 24.72,
+    "end": 25.123,
+    "label": "exit_right_whoosh",
+    "gain_db": -4.5,
+    "pan": 0.78,
+    "source": "mk-1490_fast-whoosh-transition.wav"
+  }
+]

@@ -1,0 +1,1 @@
+../../../../characters/t1_rig.js
