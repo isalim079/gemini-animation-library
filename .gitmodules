@@ -1,9 +1,6 @@
 [submodule "Qwen3-TTS"]
 	path = Qwen3-TTS
 	url = https://github.com/QwenLM/Qwen3-TTS.git
-[submodule "flow-mcp"]
-	path = flow-mcp
-	url = https://github.com/GTAI-1/flow-mcp
 [submodule "lemo-opuscar"]
 	path = lemo-opuscar
 	url = https://github.com/lemomo-ai/lemo-opuscar.git

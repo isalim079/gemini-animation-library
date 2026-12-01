@@ -23,6 +23,7 @@ voice/
 /[0-3][0-9]-[a-z][a-z][a-z]-[0-9][0-9]/
 
 # Local authentication and service state (keep example configuration)
+/flow-mcp/
 .env
 .env.*
 !.env.example
