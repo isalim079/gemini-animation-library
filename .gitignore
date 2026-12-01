@@ -27,6 +27,7 @@ voice/
 /skills/flow-mcp/
 /flow-mcp/
 /.flow-mcp/
+/mind_fable/research/
 .env
 .env.*
 !.env.example

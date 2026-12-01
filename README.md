@@ -13,11 +13,19 @@ A complete, Antigravity-ready production workspace for creating **9:16 (1080×19
 ├── .agents/skills/                     # Workspace-scoped Antigravity skills (real-sfx, real-sound, earshot, openverse)
 │
 ├── output_video/                       # (Git-ignored) ALL final exported MP4s, SFX stems, covers & credits
+│   ├── mind_fable/                     # Final videos for @mindFable079 (Zico)
 │   ├── tiny_transistor/
 │   │   ├── 01-dec-26_line_short/       # Tiny_Transistor_Line_Short.mp4 (60fps), _sfx.wav, Cover.jpg, CREDITS.md
 │   │   ├── 19-nov-26_the_tiny_transistor/
 │   │   └── 16-nov-26_archive/
 │   └── other_shorts/                   # Standalone Shorts (poor_garifield, why_your_phone_gets_hot, jensen_huang)
+│
+├── mind_fable/                         # Channel root for @mindFable079 (Zico)
+│   ├── characters/                     # Zico_Character_Design_Sheet.jpg
+│   ├── STYLE_GUIDE.md                  # Visual, caption & story formula analyzed from @mindFable079
+│   ├── voice_profile/                  # Qwen3-TTS voice specs, ref_narrator.wav, ref_zico.wav & CLI helper
+│   ├── output_video -> ../output_video/mind_fable
+│   └── stories/                        # <dd-mmm-yy>_<story_slug>/ per video/short
 │
 ├── tiny_transistor/                    # Series root for "The Tiny Transistor"
 │   ├── characters/                     # Character design sheets (T1 MOSFET, C1 Capacitor)
