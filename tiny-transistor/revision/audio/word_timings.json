@@ -1,0 +1,434 @@
+[
+  {
+    "word": "Whoa,",
+    "start": 0.25834,
+    "end": 0.46799,
+    "line_id": "01"
+  },
+  {
+    "word": "whoa,",
+    "start": 0.49796,
+    "end": 0.76755,
+    "line_id": "01"
+  },
+  {
+    "word": "whoa!",
+    "start": 0.79752,
+    "end": 1.12698,
+    "line_id": "01"
+  },
+  {
+    "word": "Watch",
+    "start": 1.36263,
+    "end": 1.64213,
+    "line_id": "02"
+  },
+  {
+    "word": "out!",
+    "start": 1.65961,
+    "end": 1.99154,
+    "line_id": "02"
+  },
+  {
+    "word": "Too",
+    "start": 2.80079,
+    "end": 3.01929,
+    "line_id": "03"
+  },
+  {
+    "word": "late.",
+    "start": 3.03752,
+    "end": 3.43815,
+    "line_id": "03"
+  },
+  {
+    "word": "Oof!",
+    "start": 3.87812,
+    "end": 4.14484,
+    "line_id": "04"
+  },
+  {
+    "word": "That",
+    "start": 4.55701,
+    "end": 4.67823,
+    "line_id": "04"
+  },
+  {
+    "word": "one",
+    "start": 4.69037,
+    "end": 4.82372,
+    "line_id": "04"
+  },
+  {
+    "word": "hurt.",
+    "start": 4.83582,
+    "end": 5.22375,
+    "line_id": "04"
+  },
+  {
+    "word": "You",
+    "start": 5.64377,
+    "end": 5.81963,
+    "line_id": "05"
+  },
+  {
+    "word": "okay,",
+    "start": 5.83911,
+    "end": 6.26895,
+    "line_id": "05"
+  },
+  {
+    "word": "buddy?",
+    "start": 6.30805,
+    "end": 6.75745,
+    "line_id": "05"
+  },
+  {
+    "word": "Apparently",
+    "start": 7.05822,
+    "end": 7.48867,
+    "line_id": "06"
+  },
+  {
+    "word": "not.",
+    "start": 7.50061,
+    "end": 7.82342,
+    "line_id": "06"
+  },
+  {
+    "word": "Wait.",
+    "start": 8.08227,
+    "end": 8.37805,
+    "line_id": "07"
+  },
+  {
+    "word": "Where",
+    "start": 8.82172,
+    "end": 8.91583,
+    "line_id": "07"
+  },
+  {
+    "word": "are",
+    "start": 8.92928,
+    "end": 9.03684,
+    "line_id": "07"
+  },
+  {
+    "word": "we?",
+    "start": 9.05028,
+    "end": 9.27884,
+    "line_id": "07"
+  },
+  {
+    "word": "WHAT",
+    "start": 9.54548,
+    "end": 9.69967,
+    "line_id": "08"
+  },
+  {
+    "word": "was",
+    "start": 9.71892,
+    "end": 9.91161,
+    "line_id": "08"
+  },
+  {
+    "word": "that?!",
+    "start": 9.93095,
+    "end": 10.45126,
+    "line_id": "08"
+  },
+  {
+    "word": "Oh.",
+    "start": 11.58421,
+    "end": 11.87434,
+    "line_id": "09"
+  },
+  {
+    "word": "That's",
+    "start": 12.39356,
+    "end": 12.56152,
+    "line_id": "09"
+  },
+  {
+    "word": "a",
+    "start": 12.57686,
+    "end": 12.63792,
+    "line_id": "09"
+  },
+  {
+    "word": "phone.",
+    "start": 12.6532,
+    "end": 13.14185,
+    "line_id": "09"
+  },
+  {
+    "word": "Let's",
+    "start": 13.69373,
+    "end": 13.88386,
+    "line_id": "10"
+  },
+  {
+    "word": "see",
+    "start": 13.90288,
+    "end": 14.09301,
+    "line_id": "10"
+  },
+  {
+    "word": "what's",
+    "start": 14.11196,
+    "end": 14.3781,
+    "line_id": "10"
+  },
+  {
+    "word": "inside.",
+    "start": 14.39713,
+    "end": 15.15759,
+    "line_id": "10"
+  },
+  {
+    "word": "Ohhh.",
+    "start": 16.3,
+    "end": 16.77367,
+    "line_id": "11"
+  },
+  {
+    "word": "You",
+    "start": 21.38117,
+    "end": 21.46321,
+    "line_id": "12"
+  },
+  {
+    "word": "see",
+    "start": 21.47688,
+    "end": 21.69566,
+    "line_id": "12"
+  },
+  {
+    "word": "that?",
+    "start": 21.70933,
+    "end": 21.98277,
+    "line_id": "12"
+  },
+  {
+    "word": "That's",
+    "start": 22.26701,
+    "end": 22.44872,
+    "line_id": "13"
+  },
+  {
+    "word": "not",
+    "start": 22.46526,
+    "end": 22.6305,
+    "line_id": "13"
+  },
+  {
+    "word": "a",
+    "start": 22.64697,
+    "end": 22.69656,
+    "line_id": "13"
+  },
+  {
+    "word": "crowd.",
+    "start": 22.71309,
+    "end": 23.24177,
+    "line_id": "13"
+  },
+  {
+    "word": "That's",
+    "start": 23.54611,
+    "end": 23.69121,
+    "line_id": "14"
+  },
+  {
+    "word": "a",
+    "start": 23.70728,
+    "end": 23.77174,
+    "line_id": "14"
+  },
+  {
+    "word": "LOT",
+    "start": 23.78793,
+    "end": 24.09421,
+    "line_id": "14"
+  },
+  {
+    "word": "of",
+    "start": 24.11034,
+    "end": 24.19092,
+    "line_id": "14"
+  },
+  {
+    "word": "you.",
+    "start": 24.20705,
+    "end": 24.465,
+    "line_id": "14"
+  },
+  {
+    "word": "Billions?!",
+    "start": 24.76571,
+    "end": 25.42643,
+    "line_id": "15"
+  },
+  {
+    "word": "Hey.",
+    "start": 25.71945,
+    "end": 26.03575,
+    "line_id": "16"
+  },
+  {
+    "word": "You",
+    "start": 26.64982,
+    "end": 26.74286,
+    "line_id": "16"
+  },
+  {
+    "word": "get",
+    "start": 26.76146,
+    "end": 26.94752,
+    "line_id": "16"
+  },
+  {
+    "word": "it",
+    "start": 26.96613,
+    "end": 27.05916,
+    "line_id": "16"
+  },
+  {
+    "word": "now?",
+    "start": 27.07783,
+    "end": 27.54299,
+    "line_id": "16"
+  },
+  {
+    "word": "You're",
+    "start": 28.58936,
+    "end": 28.69871,
+    "line_id": "17"
+  },
+  {
+    "word": "not",
+    "start": 28.71694,
+    "end": 28.97205,
+    "line_id": "17"
+  },
+  {
+    "word": "small.",
+    "start": 28.99022,
+    "end": 29.57331,
+    "line_id": "17"
+  },
+  {
+    "word": "You're",
+    "start": 30.05,
+    "end": 30.212,
+    "line_id": "18"
+  },
+  {
+    "word": "one",
+    "start": 30.23517,
+    "end": 30.42033,
+    "line_id": "18"
+  },
+  {
+    "word": "of",
+    "start": 30.4435,
+    "end": 30.55925,
+    "line_id": "18"
+  },
+  {
+    "word": "many.",
+    "start": 30.58242,
+    "end": 31.11483,
+    "line_id": "18"
+  },
+  {
+    "word": "YES!",
+    "start": 32.47542,
+    "end": 32.78797,
+    "line_id": "19"
+  },
+  {
+    "word": "That's",
+    "start": 33.14221,
+    "end": 33.27766,
+    "line_id": "19"
+  },
+  {
+    "word": "it!",
+    "start": 33.28804,
+    "end": 33.42349,
+    "line_id": "19"
+  },
+  {
+    "word": "Look",
+    "start": 33.85,
+    "end": 34.07542,
+    "line_id": "20"
+  },
+  {
+    "word": "at",
+    "start": 34.09592,
+    "end": 34.21883,
+    "line_id": "20"
+  },
+  {
+    "word": "all",
+    "start": 34.23933,
+    "end": 34.48525,
+    "line_id": "20"
+  },
+  {
+    "word": "of",
+    "start": 34.50575,
+    "end": 34.60825,
+    "line_id": "20"
+  },
+  {
+    "word": "you!",
+    "start": 34.62875,
+    "end": 34.93617,
+    "line_id": "20"
+  },
+  {
+    "word": "So,",
+    "start": 35.76258,
+    "end": 35.99911,
+    "line_id": "21"
+  },
+  {
+    "word": "maybe...",
+    "start": 36.03857,
+    "end": 36.51171,
+    "line_id": "21"
+  },
+  {
+    "word": "You",
+    "start": 36.99561,
+    "end": 37.0974,
+    "line_id": "22"
+  },
+  {
+    "word": "just",
+    "start": 37.11778,
+    "end": 37.44361,
+    "line_id": "22"
+  },
+  {
+    "word": "needed",
+    "start": 37.46398,
+    "end": 37.81018,
+    "line_id": "22"
+  },
+  {
+    "word": "more",
+    "start": 37.83048,
+    "end": 38.07481,
+    "line_id": "22"
+  },
+  {
+    "word": "friends.",
+    "start": 38.09518,
+    "end": 38.97079,
+    "line_id": "22"
+  }
+]

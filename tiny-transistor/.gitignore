@@ -8,3 +8,10 @@ flow-status.png
 __pycache__/
 Cover*.jpg
 revision/reference/
+revision/render/
+revision/audio/assets/
+revision/audio/out/
+revision/audio/work/
+revision/critics/*/
+revision/visual_review/*.jpg
+revision/visual_review/*.png

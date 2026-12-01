@@ -1,0 +1,9 @@
+# Downloaded recordings, local model/dependency caches and rendered stems
+work/
+out/
+assets/music/
+assets/sfx/
+assets/kenney/
+assets/laughter.ogg
+*.wav
+__pycache__/

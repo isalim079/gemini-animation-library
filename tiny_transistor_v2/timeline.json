@@ -1,0 +1,40 @@
+{
+  "title": "The Tiny Transistor (V2)",
+  "fps": 24,
+  "width": 1080,
+  "height": 1920,
+  "duration": 38.0,
+  "silence_windows": [
+    [2.75, 3.15],
+    [17.30, 17.75],
+    [25.60, 28.60],
+    [37.00, 37.45]
+  ],
+  "events": [
+    {"id": "monitor_click", "at": 0.25, "sfx": "click", "desc": "Monitor turns on"},
+    {"id": "push_through", "at": 0.45, "sfx": "whoosh_fast", "desc": "Camera enters monitor"},
+    {"id": "fall_spin", "at": 1.10, "sfx": "whoosh_spin", "desc": "T1 spinning in air"},
+    {"id": "splat", "at": 2.20, "sfx": "splat_thump", "desc": "T1 hits center of motherboard (DHOPASH)"},
+    {"id": "bounce", "at": 2.45, "sfx": "metallic_boing", "desc": "Short metallic vibration"},
+    {"id": "ouch_sit", "at": 3.20, "sfx": "wobble", "desc": "T1 sits up in pain"},
+    {"id": "ouch_rub", "at": 3.70, "sfx": "rub_squeak", "desc": "T1 rubs backside in silent AAAAAH"},
+    {"id": "embarrassed_note", "at": 6.10, "sfx": "comedic_note", "desc": "Deep breath, embarrassed look"},
+    {"id": "where_am_i", "at": 7.20, "sfx": "world_chime", "desc": "360 orbit reveals giant motherboard scale"},
+    {"id": "phone_whoosh", "at": 12.60, "sfx": "whoosh_heavy", "desc": "Shadow & smartphone falling"},
+    {"id": "phone_tash", "at": 13.60, "sfx": "tash_impact", "desc": "Phone crashes onto motherboard"},
+    {"id": "walk_step1", "at": 16.20, "sfx": "step", "desc": "T1 steps toward phone"},
+    {"id": "walk_step2", "at": 16.70, "sfx": "step", "desc": "T1 steps closer"},
+    {"id": "phone_touch", "at": 17.20, "sfx": "click", "desc": "T1 touches phone"},
+    {"id": "phone_split", "at": 17.75, "sfx": "mech_open", "desc": "KRRRRR-CHUNK mechanical shell split"},
+    {"id": "processor_enter", "at": 20.10, "sfx": "whoosh_long", "desc": "Camera enters processor"},
+    {"id": "reveal_boom", "at": 24.50, "sfx": "deep_boom", "desc": "Millions of transistors revealed"},
+    {"id": "pulse_1", "at": 27.00, "sfx": "soft_beep", "desc": "Realization pulse 1"},
+    {"id": "pulse_2", "at": 28.50, "sfx": "soft_beep", "desc": "Realization pulse 2"},
+    {"id": "smirk_rise", "at": 29.50, "sfx": "soft_riser", "desc": "Crooked smile appears"},
+    {"id": "waist_pose", "at": 32.00, "sfx": "hero_swell", "desc": "Hands on waist, proud grin"},
+    {"id": "victory_arms", "at": 33.50, "sfx": "pop_victory", "desc": "Both arms thrown in air"},
+    {"id": "crowd_jump", "at": 34.20, "sfx": "crowd_hop", "desc": "Transistor army jumps in sync"},
+    {"id": "cut_black", "at": 37.00, "sfx": "hard_cut", "desc": "Hard cut to black"},
+    {"id": "final_beep", "at": 37.50, "sfx": "led_beep", "desc": "Single blinking LED BEEP"}
+  ]
+}

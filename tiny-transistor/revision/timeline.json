@@ -1,0 +1,141 @@
+{
+  "fps": 24,
+  "duration": 40.25,
+  "segments": [
+    {
+      "id": "prologue",
+      "at": 0,
+      "duration": 1.25
+    },
+    {
+      "id": "A_fall",
+      "at": 1.25,
+      "duration": 8
+    },
+    {
+      "id": "B_phone",
+      "at": 9.25,
+      "duration": 8
+    },
+    {
+      "id": "C_processor",
+      "at": 17.25,
+      "duration": 8
+    },
+    {
+      "id": "D_realization",
+      "at": 25.25,
+      "duration": 10
+    },
+    {
+      "id": "nested",
+      "at": 35.25,
+      "duration": 1.5
+    },
+    {
+      "id": "holder",
+      "at": 36.75,
+      "duration": 2.75
+    },
+    {
+      "id": "button",
+      "at": 39.5,
+      "duration": 0.75
+    }
+  ],
+  "events": [
+    {
+      "id": "switch",
+      "at": 0.167
+    },
+    {
+      "id": "enter",
+      "at": 0.75
+    },
+    {
+      "id": "fall",
+      "at": 1.25
+    },
+    {
+      "id": "splat",
+      "at": 2.375
+    },
+    {
+      "id": "bounce",
+      "at": 2.5
+    },
+    {
+      "id": "rub",
+      "at": 3.4
+    },
+    {
+      "id": "world",
+      "at": 6.55
+    },
+    {
+      "id": "phone_fall",
+      "at": 9.4
+    },
+    {
+      "id": "phone_impact",
+      "at": 10.666667
+    },
+    {
+      "id": "step1",
+      "at": 12.25
+    },
+    {
+      "id": "step2",
+      "at": 12.65
+    },
+    {
+      "id": "touch",
+      "at": 13.55
+    },
+    {
+      "id": "open",
+      "at": 14.75
+    },
+    {
+      "id": "processor",
+      "at": 19.25
+    },
+    {
+      "id": "reveal",
+      "at": 21
+    },
+    {
+      "id": "pulse1",
+      "at": 26
+    },
+    {
+      "id": "pulse2",
+      "at": 27.5
+    },
+    {
+      "id": "smirk",
+      "at": 28.55
+    },
+    {
+      "id": "grin",
+      "at": 32.2
+    },
+    {
+      "id": "victory",
+      "at": 32.5
+    },
+    {
+      "id": "crowd",
+      "at": 33.5
+    },
+    {
+      "id": "cut",
+      "at": 39.5
+    },
+    {
+      "id": "beep",
+      "at": 39.7
+    }
+  ],
+  "note": "Narrated revision. Landing and phone contacts corrected by frame review to2.375s and10.666667s. Processor/phone/person ending uses shared projective cameras. Word timings live in audio/word_timings.json; complete sounded cues in audio/out/cues.json."
+}

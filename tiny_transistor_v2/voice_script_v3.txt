@@ -1,0 +1,34 @@
+# The Tiny Transistor (V3) — Voice & Caption Script (video-motion-director)
+# Target: 38.0s | 2.4 words/sec (~85 words) | Dramatic pause before payoff
+
+[L01 | 0.0-2.0s | tone: urgent, punchy | pause after: 0.3s]
+"He fell into a world of giants."
+  - stress: "GIANTS" (1.5x, #FFC400 pop)
+
+[L02 | 2.3-4.8s | tone: comedic, wincing | pause after: 0.4s]
+"Flat on his face. Zero clue where he is."
+  - stress: "ZERO"
+
+[L03 | 5.2-11.5s | tone: curious, wide-eyed | pause after: 0.5s]
+"Capacitors like skyscrapers. Copper roads to nowhere."
+  - stress: "SKYSCRAPERS"
+
+[L04 | 12.0-15.8s | tone: sudden alarm | pause after: 0.3s]
+"Then something HUGE dropped from the sky."
+  - stress: "HUGE" (stamp + shake)
+
+[L05 | 16.1-19.8s | tone: hushed, intrigued | pause after: 0.3s]
+"One touch... and the giant split wide open."
+  - stress: "SPLIT"
+
+[L06 | 20.1-25.5s | tone: awe, building | pause after: 1.2s DRAMATIC SILENCE]
+"Inside the chip? Not one. Not a thousand. BILLIONS."
+  - stress: "BILLIONS" (deep BOOM)
+
+[L07 | 26.7-30.2s | tone: quiet, intimate realization | pause after: 0.4s]
+"He wasn't lost. He was home."
+  - stress: "HOME" (crooked smirk beat)
+
+[L08 | 30.6-37.0s | tone: rising, triumphant | pause after: 0.5s]
+"And together? One tiny switch powers the entire world."
+  - stress: "POWERS" (arms up + crowd jump)

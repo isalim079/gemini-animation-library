@@ -1,0 +1,27 @@
+[
+  {
+    "t": 0.25,
+    "type": "click",
+    "label": "monitor_click"
+  },
+  {
+    "t": 17.2,
+    "type": "click",
+    "label": "phone_touch"
+  },
+  {
+    "t": 27.0,
+    "type": "beep",
+    "label": "pulse_1"
+  },
+  {
+    "t": 28.5,
+    "type": "beep",
+    "label": "pulse_2"
+  },
+  {
+    "t": 37.5,
+    "type": "beep",
+    "label": "final_beep"
+  }
+]

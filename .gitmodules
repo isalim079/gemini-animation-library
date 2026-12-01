@@ -13,3 +13,6 @@
 [submodule "youtube-scout"]
 	path = youtube-scout
 	url = https://github.com/AgriciDaniel/youtube-scout
+[submodule "earshot"]
+	path = earshot
+	url = https://github.com/Leonxlnx/earshot.git

@@ -1,0 +1,1303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Tiny Transistor & The Pebble</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1080px; height: 1920px; overflow: hidden; background: #ffffff; }
+  canvas { display: block; width: 1080px; height: 1920px; }
+</style>
+</head>
+<body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<script>
+const W = 1080, H = 1920;
+const LINE_Y = 1344;      // 30% up from bottom (1920 * 0.70)
+const PEBBLE_X = 324;     // 30% from left (1080 * 0.30)
+window.DUR = 23.5;
+
+const canvas = document.getElementById('c');
+const ctx = canvas.getContext('2d');
+
+// Colors from T1 Character Design Sheet
+const COL = {
+  bg: '#FFFFFF',
+  ink: '#151820',
+  body: '#2D3139',
+  bodyHi: '#3C424E',
+  bodyLo: '#20242B',
+  metal: '#C8CCD2',
+  metalLo: '#A3A9B2',
+  yellow: '#FFC400',
+  yellowLo: '#E0A400',
+  white: '#FFFFFF',
+  red: '#E8343F',
+  pink: '#FF6B81',
+  pebble: '#7B828E',
+  pebbleLo: '#565C66',
+  pebbleHi: '#9FA6B2',
+};
+
+// Math & Easing Helpers
+const clamp = (v, lo = 0, hi = 1) => Math.max(lo, Math.min(hi, v));
+const lerp = (a, b, t) => a + (b - a) * t;
+const invLerp = (a, b, v) => clamp((v - a) / (b - a));
+const smooth = t => { t = clamp(t); return t * t * (3 - 2 * t); };
+const smoother = t => { t = clamp(t); return t * t * t * (t * (t * 6 - 15) + 10); };
+const easeOutCubic = t => { t = clamp(t); return 1 - Math.pow(1 - t, 3); };
+const easeInCubic = t => { t = clamp(t); return t * t * t; };
+const easeOutBack = (t, s = 1.70158) => {
+  t = clamp(t) - 1;
+  return 1 + t * t * ((s + 1) * t + s);
+};
+const easeInOutCubic = t => {
+  t = clamp(t);
+  return t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+};
+
+// Piecewise timeline helper: seg(t, t0, t1, fn) -> 0..1 eased
+const seg = (t, t0, t1, ease = smooth) => ease(invLerp(t0, t1, t));
+
+// Deterministic pseudo-random for dust / vibrations
+function hash(n) {
+  const x = Math.sin(n * 127.1 + 311.7) * 43758.5453123;
+  return x - Math.floor(x);
+}
+
+// Draw 2-segment rounded limb with outline
+function drawLimb(x0, y0, xm, ym, x1, y1, thickness, fill, outline) {
+  ctx.save();
+  ctx.lineCap = 'round';
+  ctx.lineJoin = 'round';
+  ctx.beginPath();
+  ctx.moveTo(x0, y0);
+  ctx.quadraticCurveTo(xm, ym, x1, y1);
+  ctx.strokeStyle = outline;
+  ctx.lineWidth = thickness + 8;
+  ctx.stroke();
+  ctx.strokeStyle = fill;
+  ctx.lineWidth = thickness;
+  ctx.stroke();
+  ctx.restore();
+}
+
+function drawRoundedRect(x, y, w, h, r) {
+  ctx.beginPath();
+  ctx.roundRect(x, y, w, h, r);
+}
+
+function drawGlove(x, y, angleDeg, scale, flip = 1) {
+  ctx.save();
+  ctx.translate(x, y);
+  ctx.rotate((angleDeg * Math.PI) / 180);
+  ctx.scale(flip * scale, scale);
+  // Cuff
+  ctx.fillStyle = COL.yellowLo;
+  ctx.strokeStyle = COL.ink;
+  ctx.lineWidth = 4;
+  drawRoundedRect(-12, -8, 24, 10, 4);
+  ctx.fill();
+  ctx.stroke();
+  // Main glove mitts + thumb
+  ctx.fillStyle = COL.yellow;
+  ctx.beginPath();
+  ctx.ellipse(0, 5, 14, 13, 0, 0, Math.PI * 2);
+  ctx.fill();
+  ctx.stroke();
+  // Thumb
+  ctx.beginPath();
+  ctx.ellipse(11, 1, 6, 8, 0.4, 0, Math.PI * 2);
+  ctx.fill();
+  ctx.stroke();
+  ctx.restore();
+}
+
+function drawBoot(x, y, angleDeg, scale, facing = 1, redFlash = 0) {
+  ctx.save();
+  ctx.translate(x, y);
+  ctx.rotate((angleDeg * Math.PI) / 180);
+  ctx.scale(facing * scale, scale);
+
+  const bootFill = redFlash > 0
+    ? `rgb(${Math.round(lerp(255, 238, redFlash))}, ${Math.round(lerp(196, 62, redFlash))}, ${Math.round(lerp(0, 62, redFlash))})`
+    : COL.yellow;
+
+  ctx.strokeStyle = COL.ink;
+  ctx.lineWidth = 4.2;
+  ctx.lineJoin = 'round';
+
+  // Boot shape: ankle + toe box extending forward (+x)
+  ctx.fillStyle = bootFill;
+  ctx.beginPath();
+  ctx.moveTo(-13, -18);
+  ctx.lineTo(10, -18);
+  ctx.lineTo(12, -3);
+  ctx.quadraticCurveTo(28, -2, 28, 9);
+  ctx.lineTo(28, 13);
+  ctx.lineTo(-15, 13);
+  ctx.lineTo(-15, -18);
+  ctx.closePath();
+  ctx.fill();
+  ctx.stroke();
+
+  // Sole stripe
+  ctx.fillStyle = redFlash > 0 ? '#A8222B' : COL.yellowLo;
+  ctx.beginPath();
+  ctx.roundRect(-14, 7, 41, 6, 3);
+  ctx.fill();
+  ctx.stroke();
+
+  ctx.restore();
+}
+
+// Draw T1 Character
+// Anchor (px, py) is bottom-center of boots when standing on ground (LINE_Y)
+function drawT1(state) {
+  const {
+    px, py,
+    scale = 1.0,
+    rot = 0,         // body tilt degrees
+    sx = 1.0, sy = 1.0,
+    chestPuff = 0,   // 0..1 puffing chest outward
+    facing = 1,      // 1 = right, -1 = left
+    headShift = 0,   // -1..1 face look offset / head turn
+    lookX = 0, lookY = 0,
+    expr = 'happy',  // happy, alarmed, dazed, curious, angry, scream, breath, wink, mock, whistle
+    blink = 0,       // 0..1
+    screamOpen = 0,  // 0..1 mouth tremor
+    tongueWiggle = 0,
+    // Limb offsets relative to hip/shoulder in local coords (standing height ~ 162 px)
+    footL = { dx: -22, dy: 0, ang: 0 },
+    footR = { dx: 22, dy: 0, ang: 0 },
+    handL = { dx: -70, dy: -66, ang: 15 },
+    handR = { dx: 70, dy: -66, ang: -15 },
+    bootFlashR = 0,
+    angerGlow = 0,
+    crouch = 0,      // lowers body toward feet
+    tabLag = 0,      // degrees lag on silver tab
+  } = state;
+
+  // Body center height above feet
+  const legLen = lerp(46, 26, crouch);
+  const bodyH = 104 * (1 + chestPuff * 0.11);
+  const bodyW = 102 * (1 + chestPuff * 0.22);
+  const bodyCY = -legLen - bodyH * 0.5;
+
+  ctx.save();
+  ctx.translate(px, py);
+  ctx.scale(scale, scale);
+
+  // Rotate around center of mass or feet pivot
+  const pivotY = state.pivotCenter ? bodyCY : 0;
+  ctx.translate(0, pivotY);
+  ctx.rotate((rot * Math.PI) / 180);
+  ctx.scale(sx, sy);
+  ctx.translate(0, -pivotY);
+
+  // --- Back Arm (drawn behind body) ---
+  const shoulderY = bodyCY - 12;
+  const hipY = bodyCY + bodyH * 0.5 - 8;
+
+  const drawArm = (side, hand) => {
+    const sx0 = side * (bodyW * 0.5 - 4);
+    const sy0 = shoulderY;
+    const ex = (sx0 + hand.dx) * 0.5 + side * 14;
+    const ey = (sy0 + hand.dy) * 0.5 + 14;
+    drawLimb(sx0, sy0, ex, ey, hand.dx, hand.dy, 10, COL.metal, COL.ink);
+    drawGlove(hand.dx, hand.dy, hand.ang, 1.0, side);
+  };
+
+  const drawLeg = (side, foot, isRight) => {
+    const lx0 = side * 23;
+    const ly0 = hipY;
+    const fx = foot.dx;
+    const fy = foot.dy - 12;
+    const kneeBend = clamp(1 - Math.hypot(fx - lx0, fy - ly0) / 56, 0, 1);
+    const kx = (lx0 + fx) * 0.5 + facing * (6 + kneeBend * 22);
+    const ky = (ly0 + fy) * 0.5 - kneeBend * 6;
+    drawLimb(lx0, ly0, kx, ky, fx, fy, 11, COL.metal, COL.ink);
+    drawBoot(fx, fy + 2, foot.ang, 1.0, facing, isRight ? bootFlashR : 0);
+  };
+
+  // Layer ordering: back arm, legs, mounting tab, body, face, front arm
+  if (facing >= 0) {
+    drawArm(-1, handL);
+  } else {
+    drawArm(1, handR);
+  }
+
+  drawLeg(-1, footL, false);
+  drawLeg(1, footR, true);
+
+  // --- Silver Mounting Tab ---
+  ctx.save();
+  ctx.translate(0, bodyCY - bodyH * 0.5 + 4);
+  ctx.rotate((tabLag * Math.PI) / 180);
+  const tabW = 68;
+  const tabH = 38;
+  ctx.fillStyle = COL.metal;
+  ctx.strokeStyle = COL.ink;
+  ctx.lineWidth = 4.5;
+  drawRoundedRect(-tabW / 2, -tabH, tabW, tabH + 8, 11);
+  ctx.fill();
+  ctx.stroke();
+
+  // Inner metallic bevel
+  ctx.fillStyle = COL.metalLo;
+  drawRoundedRect(-tabW / 2 + 5, -tabH + 4, tabW - 10, 6, 3);
+  ctx.fill();
+
+  // Mounting hole (cuts through to white studio look)
+  ctx.fillStyle = COL.white;
+  ctx.beginPath();
+  ctx.ellipse(headShift * 5, -tabH * 0.52, 11, 11, 0, 0, Math.PI * 2);
+  ctx.fill();
+  ctx.stroke();
+  ctx.restore();
+
+  // --- MOSFET Main Body ---
+  ctx.save();
+  ctx.translate(0, bodyCY);
+  const bx = -bodyW / 2, by = -bodyH / 2;
+
+  ctx.fillStyle = COL.body;
+  ctx.strokeStyle = COL.ink;
+  ctx.lineWidth = 5;
+  drawRoundedRect(bx, by, bodyW, bodyH, 16);
+  ctx.fill();
+
+  // Top highlight strip
+  ctx.fillStyle = COL.bodyHi;
+  drawRoundedRect(bx + 7, by + 5, bodyW - 14, 14, 8);
+  ctx.fill();
+
+  // Bottom shadow strip
+  ctx.fillStyle = COL.bodyLo;
+  drawRoundedRect(bx + 6, by + bodyH - 14, bodyW - 12, 9, 5);
+  ctx.fill();
+
+  // Anger tint overlay
+  if (angerGlow > 0) {
+    ctx.fillStyle = `rgba(232, 52, 63, ${0.22 * angerGlow})`;
+    drawRoundedRect(bx, by, bodyW, bodyH, 16);
+    ctx.fill();
+  }
+
+  // Crisp outer body outline
+  ctx.strokeStyle = COL.ink;
+  ctx.lineWidth = 5;
+  drawRoundedRect(bx, by, bodyW, bodyH, 16);
+  ctx.stroke();
+
+  // "T1" chest badge (subtle shift when head/torso turns)
+  ctx.fillStyle = COL.white;
+  ctx.font = '800 22px -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif';
+  ctx.textAlign = 'center';
+  ctx.textBaseline = 'middle';
+  ctx.fillText('T1', headShift * 10, bodyH * 0.30);
+
+  // --- Expressive Face ---
+  const fx = headShift * 16;
+  const fy = -10;
+  ctx.save();
+  ctx.translate(fx, fy);
+
+  const eyeSep = 20;
+  const drawEye = (ex, ey, side) => {
+    ctx.save();
+    ctx.translate(ex, ey);
+
+    if (expr === 'dazed') {
+      // Dizzy spiral / X squint
+      ctx.strokeStyle = COL.white;
+      ctx.lineWidth = 4;
+      ctx.lineCap = 'round';
+      ctx.beginPath();
+      ctx.moveTo(-7, -6); ctx.lineTo(7, 6);
+      ctx.moveTo(7, -6); ctx.lineTo(-7, 6);
+      ctx.stroke();
+      ctx.restore();
+      return;
+    }
+
+    if (expr === 'scream') {
+      // Tightly squeezed > < pain eyes
+      ctx.strokeStyle = COL.white;
+      ctx.lineWidth = 4.5;
+      ctx.lineCap = 'round';
+      ctx.lineJoin = 'round';
+      ctx.beginPath();
+      if (side < 0) {
+        ctx.moveTo(-8, -7); ctx.lineTo(6, 0); ctx.lineTo(-8, 7);
+      } else {
+        ctx.moveTo(8, -7); ctx.lineTo(-6, 0); ctx.lineTo(8, 7);
+      }
+      ctx.stroke();
+      ctx.restore();
+      return;
+    }
+
+    if (expr === 'breath') {
+      // Calm closed arc eyes
+      ctx.strokeStyle = COL.white;
+      ctx.lineWidth = 4;
+      ctx.lineCap = 'round';
+      ctx.beginPath();
+      ctx.arc(0, 2, 8, Math.PI * 0.1, Math.PI * 0.9);
+      ctx.stroke();
+      ctx.restore();
+      return;
+    }
+
+    if (expr === 'wink' && side > 0) {
+      // Happy wink arc
+      ctx.strokeStyle = COL.white;
+      ctx.lineWidth = 4.2;
+      ctx.lineCap = 'round';
+      ctx.beginPath();
+      ctx.arc(0, 3, 8, Math.PI * 1.1, Math.PI * 1.9);
+      ctx.stroke();
+      ctx.restore();
+      return;
+    }
+
+    if (expr === 'mock' && side < 0) {
+      // Teasing squint eye
+      ctx.strokeStyle = COL.white;
+      ctx.lineWidth = 4.2;
+      ctx.lineCap = 'round';
+      ctx.beginPath();
+      ctx.moveTo(-7, -4); ctx.lineTo(7, 0); ctx.lineTo(-7, 4);
+      ctx.stroke();
+      ctx.restore();
+      return;
+    }
+
+    if (expr === 'whistle' || expr === 'joy') {
+      // Happy upturned arcs ^ ^
+      ctx.strokeStyle = COL.white;
+      ctx.lineWidth = 4.2;
+      ctx.lineCap = 'round';
+      ctx.beginPath();
+      ctx.arc(0, 4, 8.5, Math.PI * 1.15, Math.PI * 1.85);
+      ctx.stroke();
+      ctx.restore();
+      return;
+    }
+
+    // Standard white sclera eye
+    let ew = 12, eh = 15;
+    if (expr === 'alarmed') { ew = 14.5; eh = 18; }
+    if (expr === 'curious') { eh = side > 0 ? 15 : 12; }
+    if (expr === 'angry') { eh = 13; }
+    eh *= (1 - blink * 0.88);
+
+    ctx.fillStyle = angerGlow > 0.5 && expr === 'angry' ? '#FFE169' : COL.white;
+    ctx.strokeStyle = COL.ink;
+    ctx.lineWidth = 2.5;
+    ctx.beginPath();
+    ctx.ellipse(0, 0, ew, Math.max(2, eh), 0, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.stroke();
+
+    // Pupil
+    if (blink < 0.7) {
+      const pr = expr === 'alarmed' ? 4.2 : 5.5;
+      const pxOff = clamp(lookX, -1, 1) * 5.2;
+      const pyOff = clamp(lookY, -1, 1) * 4.5;
+      ctx.fillStyle = COL.ink;
+      ctx.beginPath();
+      ctx.ellipse(pxOff, pyOff, pr, pr * (1 - blink * 0.7), 0, 0, Math.PI * 2);
+      ctx.fill();
+      // Tiny eye shine
+      ctx.fillStyle = COL.white;
+      ctx.beginPath();
+      ctx.arc(pxOff - 1.8, pyOff - 1.8, 1.7, 0, Math.PI * 2);
+      ctx.fill();
+    }
+
+    // Eyebrow
+    ctx.strokeStyle = COL.ink;
+    ctx.lineWidth = 4.5;
+    ctx.lineCap = 'round';
+    if (expr === 'angry') {
+      ctx.beginPath();
+      ctx.moveTo(-12, side < 0 ? -14 : -9);
+      ctx.lineTo(12, side < 0 ? -9 : -14);
+      ctx.stroke();
+    } else if (expr === 'curious') {
+      ctx.beginPath();
+      ctx.moveTo(-10, side > 0 ? -19 : -13);
+      ctx.lineTo(10, side > 0 ? -16 : -13);
+      ctx.stroke();
+    } else if (expr === 'alarmed') {
+      ctx.beginPath();
+      ctx.moveTo(-10, -20);
+      ctx.quadraticCurveTo(0, -24, 10, -20);
+      ctx.stroke();
+    }
+    ctx.restore();
+  };
+
+  drawEye(-eyeSep, -6, -1);
+  drawEye(eyeSep, -6, 1);
+
+  // --- Mouth ---
+  ctx.save();
+  ctx.translate(0, 15);
+  ctx.lineCap = 'round';
+  ctx.lineJoin = 'round';
+
+  if (expr === 'happy' || expr === 'wink') {
+    ctx.strokeStyle = COL.white;
+    ctx.lineWidth = 3.8;
+    ctx.beginPath();
+    ctx.arc(0, -4, 11, Math.PI * 0.15, Math.PI * 0.85);
+    ctx.stroke();
+  } else if (expr === 'alarmed') {
+    ctx.fillStyle = COL.ink;
+    ctx.strokeStyle = COL.white;
+    ctx.lineWidth = 2.8;
+    ctx.beginPath();
+    ctx.ellipse(0, 2, 8, 10, 0, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.stroke();
+  } else if (expr === 'dazed') {
+    ctx.strokeStyle = COL.white;
+    ctx.lineWidth = 3.5;
+    ctx.beginPath();
+    ctx.moveTo(-11, 2);
+    ctx.quadraticCurveTo(-5, -4, 0, 2);
+    ctx.quadraticCurveTo(5, 8, 11, 2);
+    ctx.stroke();
+  } else if (expr === 'curious') {
+    ctx.strokeStyle = COL.white;
+    ctx.lineWidth = 3.5;
+    ctx.beginPath();
+    ctx.moveTo(-8, 2);
+    ctx.quadraticCurveTo(0, 0, 8, 3);
+    ctx.stroke();
+  } else if (expr === 'angry') {
+    // Fierce clenched teeth / scowl
+    ctx.fillStyle = COL.white;
+    ctx.strokeStyle = COL.ink;
+    ctx.lineWidth = 2.5;
+    drawRoundedRect(-14, -4, 28, 11, 4);
+    ctx.fill();
+    ctx.stroke();
+    ctx.beginPath();
+    ctx.moveTo(-12, 1.5); ctx.lineTo(12, 1.5);
+    ctx.moveTo(-5, -3); ctx.lineTo(-5, 6);
+    ctx.moveTo(5, -3); ctx.lineTo(5, 6);
+    ctx.stroke();
+  } else if (expr === 'scream') {
+    const mh = 11 + screamOpen * 5;
+    ctx.fillStyle = '#380D12';
+    ctx.strokeStyle = COL.white;
+    ctx.lineWidth = 3;
+    ctx.beginPath();
+    ctx.ellipse(0, 2, 16, mh, 0, 0, Math.PI * 2);
+    ctx.fill();
+    // Tongue inside
+    ctx.fillStyle = COL.pink;
+    ctx.beginPath();
+    ctx.ellipse(0, 6 + screamOpen * 2, 9, 5, 0, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.stroke();
+  } else if (expr === 'breath') {
+    // Puffed cheeks line
+    ctx.strokeStyle = COL.white;
+    ctx.lineWidth = 3.5;
+    ctx.beginPath();
+    ctx.moveTo(-7, 2); ctx.lineTo(7, 2);
+    ctx.stroke();
+    // Rosy puffed cheek arcs
+    ctx.strokeStyle = 'rgba(255,255,255,0.45)';
+    ctx.lineWidth = 2.5;
+    ctx.beginPath();
+    ctx.arc(-14, 1, 5, Math.PI * 0.6, Math.PI * 1.4);
+    ctx.stroke();
+    ctx.beginPath();
+    ctx.arc(14, 1, 5, -Math.PI * 0.4, Math.PI * 0.4);
+    ctx.stroke();
+  } else if (expr === 'mock') {
+    // Goofy mocking mouth + sticking-out pink tongue!
+    ctx.fillStyle = '#380D12';
+    ctx.strokeStyle = COL.white;
+    ctx.lineWidth = 2.8;
+    ctx.beginPath();
+    ctx.arc(0, -2, 14, 0, Math.PI);
+    ctx.closePath();
+    ctx.fill();
+    ctx.stroke();
+    // Wiggling tongue
+    ctx.save();
+    ctx.translate(2, 4);
+    ctx.rotate(tongueWiggle * 0.28);
+    ctx.fillStyle = COL.pink;
+    ctx.strokeStyle = COL.ink;
+    ctx.lineWidth = 2.5;
+    ctx.beginPath();
+    ctx.roundRect(-7, -2, 14, 16, 7);
+    ctx.fill();
+    ctx.stroke();
+    ctx.beginPath();
+    ctx.moveTo(0, 2); ctx.lineTo(0, 10);
+    ctx.stroke();
+    ctx.restore();
+  } else if (expr === 'whistle') {
+    // Cute puckered whistle 'o'
+    ctx.fillStyle = COL.ink;
+    ctx.strokeStyle = COL.white;
+    ctx.lineWidth = 2.6;
+    ctx.beginPath();
+    ctx.arc(4, 1, 4.5, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.stroke();
+  }
+  ctx.restore();
+
+  ctx.restore(); // end face
+  ctx.restore(); // end body
+
+  // --- Front Arm (drawn over body) ---
+  if (facing >= 0) {
+    drawArm(1, handR);
+  } else {
+    drawArm(-1, handL);
+  }
+
+  ctx.restore();
+}
+
+// Draw Tiny Pebble at PEBBLE_X, LINE_Y
+function drawPebble(t) {
+  if (t < 0.38) return;
+  const dropP = seg(t, 0.38, 0.50, easeOutBack);
+  const yOff = (1 - dropP) * -28;
+  const sc = clamp(dropP * 1.0, 0.1, 1.0);
+
+  ctx.save();
+  ctx.translate(PEBBLE_X, LINE_Y + yOff);
+  ctx.scale(sc, sc);
+
+  // Subtle shadow
+  ctx.fillStyle = 'rgba(21,24,32,0.16)';
+  ctx.beginPath();
+  ctx.ellipse(0, 1, 17, 4, 0, 0, Math.PI * 2);
+  ctx.fill();
+
+  // Faceted small stone (looks deceptively innocent & solid)
+  ctx.fillStyle = COL.pebble;
+  ctx.strokeStyle = COL.ink;
+  ctx.lineWidth = 3.5;
+  ctx.lineJoin = 'round';
+  ctx.beginPath();
+  ctx.moveTo(-14, 0);
+  ctx.lineTo(-11, -11);
+  ctx.lineTo(-2, -16);
+  ctx.lineTo(9, -13);
+  ctx.lineTo(15, -4);
+  ctx.lineTo(13, 0);
+  ctx.closePath();
+  ctx.fill();
+  ctx.stroke();
+
+  // Highlight facet
+  ctx.fillStyle = COL.pebbleHi;
+  ctx.beginPath();
+  ctx.moveTo(-9, -9);
+  ctx.lineTo(-2, -13);
+  ctx.lineTo(6, -10);
+  ctx.lineTo(1, -6);
+  ctx.closePath();
+  ctx.fill();
+
+  ctx.restore();
+}
+
+// Draw dust puffs
+function drawPuffs(cx, cy, age, count = 5, spread = 45) {
+  if (age < 0 || age > 0.55) return;
+  const p = age / 0.55;
+  const alpha = 1 - easeInCubic(p);
+  ctx.save();
+  for (let i = 0; i < count; i++) {
+    const ang = -Math.PI * (0.1 + 0.8 * (i / (count - 1)));
+    const dist = easeOutCubic(p) * spread * (0.7 + 0.5 * hash(i + 1));
+    const px = cx + Math.cos(ang) * dist;
+    const py = cy + Math.sin(ang) * dist * 0.55;
+    const r = lerp(12, 3, p) * (0.7 + 0.4 * hash(i + 9));
+    ctx.fillStyle = `rgba(180, 186, 196, ${alpha * 0.7})`;
+    ctx.beginPath();
+    ctx.arc(px, py, r, 0, Math.PI * 2);
+    ctx.fill();
+  }
+  ctx.restore();
+}
+
+// Main Timeline State Evaluator
+function computeState(t) {
+  // Default neutral state
+  let s = {
+    px: -100, py: LINE_Y, scale: 1.0, rot: 0, sx: 1, sy: 1,
+    chestPuff: 0, facing: 1, headShift: 0.15, lookX: 0.4, lookY: 0,
+    expr: 'happy', blink: 0, screamOpen: 0, tongueWiggle: 0,
+    footL: { dx: -22, dy: 0, ang: 0 },
+    footR: { dx: 22, dy: 0, ang: 0 },
+    handL: { dx: -68, dy: -66, ang: 15 },
+    handR: { dx: 68, dy: -66, ang: -15 },
+    bootFlashR: 0, angerGlow: 0, crouch: 0, tabLag: 0, pivotCenter: false,
+  };
+
+  // Natural periodic blinks
+  const blinkPhase = (t * 0.43) % 1;
+  if (blinkPhase > 0.94) {
+    s.blink = Math.sin(((blinkPhase - 0.94) / 0.06) * Math.PI);
+  }
+
+  // Helper: walk cycle along ground
+  const applyWalk = (x0, x1, t0, t1, stepHz = 2.85, bounce = 10) => {
+    const u = invLerp(t0, t1, t);
+    s.px = lerp(x0, x1, u);
+    const phase = (t - t0) * stepHz * Math.PI;
+    const stride = Math.sin(phase);
+    const liftL = Math.max(0, Math.sin(phase));
+    const liftR = Math.max(0, -Math.sin(phase));
+    s.py = LINE_Y - Math.abs(Math.cos(phase)) * bounce;
+    s.footL = { dx: -12 + stride * 24, dy: -liftL * 18, ang: stride * 12 };
+    s.footR = { dx: 12 - stride * 24, dy: -liftR * 18, ang: -stride * 12 };
+    s.handL = { dx: -56 - stride * 22, dy: -70 - Math.abs(stride) * 8, ang: stride * 25 };
+    s.handR = { dx: 56 + stride * 22, dy: -70 - Math.abs(stride) * 8, ang: -stride * 25 };
+    s.rot = Math.cos(phase) * 3.5;
+    s.tabLag = -s.rot * 0.6;
+  };
+
+  if (t < 1.10) {
+    // Waiting offscreen while line draws
+    s.px = -140;
+  } else if (t < 3.40) {
+    // Beat 2: Cheerful walk from left to 30% (x = -90 -> 302)
+    applyWalk(-90, 302, 1.10, 3.40, 2.857, 10);
+    s.expr = 'happy';
+    s.lookX = 0.55;
+    s.lookY = -0.05;
+  } else if (t < 3.92) {
+    // Beat 3a: Trip on pebble at 30%! Stub toe -> feet fly up -> tumble back onto x=272
+    const u = invLerp(3.40, 3.92, t);
+    s.pivotCenter = true;
+    s.px = lerp(302, 272, easeOutCubic(u));
+    const arc = Math.sin(u * Math.PI);
+    s.py = LINE_Y - arc * 95 + (u > 0.85 ? easeInCubic((u - 0.85) / 0.15) * 14 : 0);
+    s.rot = lerp(5, -92, easeInOutCubic(u));
+    s.expr = 'alarmed';
+    s.blink = 0;
+    s.lookX = 0.2;
+    s.lookY = 0.4;
+    const flail = Math.sin(u * 20);
+    s.handL = { dx: -68 - flail * 18, dy: -115 + flail * 22, ang: -40 + flail * 30 };
+    s.handR = { dx: 68 + flail * 18, dy: -115 - flail * 22, ang: 40 - flail * 30 };
+    s.footL = { dx: -18 + u * 26, dy: -12 - arc * 20, ang: -35 };
+    s.footR = { dx: 24 + u * 22, dy: -22 - arc * 26, ang: -50 };
+    s.tabLag = 14;
+  } else if (t < 4.85) {
+    // Beat 3b: Impact squash flat on back/side + dazed hold
+    const age = t - 3.92;
+    s.pivotCenter = true;
+    s.px = 272;
+    s.py = LINE_Y + 34;
+    s.rot = -92;
+    const sq = Math.exp(-age * 11) * Math.cos(age * 28);
+    s.sx = 1 - sq * 0.24;
+    s.sy = 1 + sq * 0.28;
+    s.expr = 'dazed';
+    s.blink = 0;
+    s.handL = { dx: -74, dy: -55, ang: 65 };
+    s.handR = { dx: 70, dy: -48, ang: -75 };
+    s.footL = { dx: -14, dy: -4, ang: -20 };
+    s.footR = { dx: 24, dy: -8, ang: -35 };
+  } else if (t < 5.75) {
+    // Beat 4a: Push up & shake head off
+    const u = invLerp(4.85, 5.40, t);
+    s.pivotCenter = true;
+    s.px = 272;
+    s.py = lerp(LINE_Y + 34, LINE_Y, easeOutBack(u, 1.1));
+    s.rot = lerp(-92, 0, easeInOutCubic(u));
+    s.crouch = lerp(0.5, 0.0, u);
+    if (t >= 5.40) {
+      const sh = (t - 5.40) / 0.35;
+      const damp = Math.exp(-sh * 3.5);
+      s.headShift = Math.sin(sh * 38) * 0.55 * damp;
+      s.rot = Math.sin(sh * 38) * 6 * damp;
+      s.tabLag = -s.rot * 1.4;
+      s.expr = sh < 0.7 ? 'dazed' : 'curious';
+    } else {
+      s.expr = 'dazed';
+    }
+    s.handL = { dx: -66, dy: -66, ang: 20 };
+    s.handR = { dx: 66, dy: -66, ang: -20 };
+  } else if (t < 7.40) {
+    // Beat 4b: Taki tuki — looks left, then right ("what did I trip on?!")
+    s.px = 272;
+    s.py = LINE_Y;
+    s.expr = 'curious';
+    if (t < 6.42) {
+      const p = seg(t, 5.75, 6.08, easeOutBack);
+      s.headShift = lerp(0, -0.75, p);
+      s.lookX = lerp(0, -0.9, p);
+      s.rot = lerp(0, -8, p);
+      s.crouch = 0.14 * p;
+      s.handL = { dx: -72, dy: -82, ang: 35 };
+      s.handR = { dx: 52, dy: -96, ang: -40 }; // hand scratching head/hip
+    } else {
+      const p = seg(t, 6.42, 6.78, easeOutBack);
+      s.headShift = lerp(-0.75, 0.75, p);
+      s.lookX = lerp(-0.9, 0.9, p);
+      s.rot = lerp(-8, 9, p);
+      s.crouch = 0.14;
+      s.handL = { dx: -56, dy: -94, ang: 40 };
+      s.handR = { dx: 74, dy: -78, ang: -35 };
+    }
+  } else if (t < 9.20) {
+    // Beat 5: Looks down -> spots tiny pebble at x=324 -> gets furious!
+    s.px = 272;
+    s.py = LINE_Y;
+    if (t < 8.45) {
+      const p = seg(t, 7.40, 7.85, easeOutCubic);
+      s.headShift = lerp(0.75, 0.45, p);
+      s.lookX = lerp(0.9, 0.65, p);
+      s.lookY = lerp(0, 0.9, p);
+      s.rot = lerp(9, 14, p);
+      s.crouch = lerp(0.14, 0.25, p);
+      s.expr = t < 8.15 ? 'curious' : 'alarmed';
+      s.handL = { dx: -62, dy: -68, ang: 20 };
+      s.handR = { dx: 64, dy: -68, ang: -20 };
+    } else {
+      // Brows slam down! Anger rises!
+      const a = seg(t, 8.45, 8.85, easeOutBack);
+      s.headShift = 0.45;
+      s.lookX = 0.7;
+      s.lookY = 0.75;
+      s.rot = lerp(14, 6, a);
+      s.crouch = lerp(0.25, 0.10, a);
+      s.expr = 'angry';
+      s.blink = 0;
+      s.angerGlow = a;
+      // Clenched fists trembling slightly
+      const shake = Math.sin(t * 50) * 2.5 * a;
+      s.px += shake;
+      s.handL = { dx: -64, dy: -56, ang: 10 };
+      s.handR = { dx: 64, dy: -56, ang: -10 };
+    }
+  } else if (t < 9.85) {
+    // Beat 6a: Angry kick windup & strike toward PEBBLE_X (324)
+    s.expr = 'angry';
+    s.blink = 0;
+    s.angerGlow = 1.0;
+    s.lookX = 0.75;
+    s.lookY = 0.55;
+    s.headShift = 0.45;
+    if (t < 9.65) {
+      const w = seg(t, 9.20, 9.65, easeOutCubic);
+      s.px = lerp(272, 286, w);
+      s.rot = lerp(6, -16, w);
+      s.crouch = 0.08;
+      s.footL = { dx: -16, dy: 0, ang: 0 };
+      s.footR = { dx: lerp(22, -26, w), dy: lerp(0, -24, w), ang: lerp(0, 48, w) };
+      s.handL = { dx: -72, dy: -84, ang: 40 };
+      s.handR = { dx: 70, dy: -74, ang: -30 };
+    } else {
+      // Fast whip kick!
+      const k = seg(t, 9.65, 9.85, easeInCubic);
+      s.px = lerp(286, 294, k);
+      s.rot = lerp(-16, 12, k);
+      s.footL = { dx: -18, dy: 0, ang: 0 };
+      s.footR = { dx: lerp(-26, 30, k), dy: lerp(-24, -8, k), ang: lerp(48, -28, k) };
+      s.handL = { dx: -76, dy: -90, ang: 55 };
+      s.handR = { dx: 74, dy: -62, ang: -40 };
+    }
+  } else if (t < 12.20) {
+    // Beat 6b: Impact recoil -> grabs sore right boot & hops screaming "Aaaaaa..."!
+    const age = t - 9.85;
+    if (age < 0.25) {
+      const r = age / 0.25;
+      s.px = lerp(294, 258, easeOutCubic(r));
+      s.py = LINE_Y - Math.sin(r * Math.PI) * 24;
+      s.rot = lerp(12, -14, r);
+      s.expr = 'alarmed';
+      s.blink = 0;
+      s.bootFlashR = 1.0;
+      s.footL = { dx: -16, dy: 0, ang: 0 };
+      s.footR = { dx: 26, dy: -22, ang: -20 };
+    } else {
+      // Hopping wildly on left foot, clutching right boot, screaming!
+      const hopAge = t - 10.10;
+      const hopPhase = hopAge * 2.0 * Math.PI;
+      const hopH = Math.abs(Math.sin(hopPhase));
+      s.px = 256 + Math.sin(hopAge * 3.1) * 14;
+      s.py = LINE_Y - hopH * 58;
+      s.rot = Math.sin(hopPhase) * 9 - 4;
+      s.sx = 1 - hopH * 0.06;
+      s.sy = 1 + hopH * 0.08;
+      s.expr = 'scream';
+      s.blink = 0;
+      s.screamOpen = 0.5 + 0.5 * Math.sin(t * 36);
+      s.bootFlashR = 0.55 + 0.45 * Math.sin(t * 22);
+      s.footL = { dx: -12, dy: 0, ang: hopH * 14 };
+      s.footR = { dx: 18, dy: -32, ang: -35 };
+      // Both gloves clutching the sore right boot!
+      s.handL = { dx: -2, dy: -36, ang: 30 };
+      s.handR = { dx: 30, dy: -36, ang: -30 };
+    }
+  } else if (t < 13.80) {
+    // Beat 6c: Exhausted crouch hugging sore foot, trembling in pain
+    const u = seg(t, 12.20, 12.60, easeOutCubic);
+    s.px = lerp(256, 252, u) + Math.sin(t * 42) * 1.5;
+    s.py = LINE_Y;
+    s.crouch = lerp(0.15, 0.55, u);
+    s.rot = lerp(-4, 14, u);
+    s.expr = 'scream';
+    s.screamOpen = 0.15;
+    s.bootFlashR = 0.45 * (1 - seg(t, 12.6, 13.8));
+    s.footL = { dx: -18, dy: 0, ang: 0 };
+    s.footR = { dx: 20, dy: -16, ang: -25 };
+    s.handL = { dx: 2, dy: -30, ang: 25 };
+    s.handR = { dx: 28, dy: -30, ang: -25 };
+  } else if (t < 15.85) {
+    // Beat 7: Stands up, puffs chest wide ("buk fuliye nisshash nibe"), exhales firmly!
+    s.px = 252;
+    s.py = LINE_Y;
+    if (t < 14.05) {
+      const u = seg(t, 13.80, 14.05, easeOutCubic);
+      s.crouch = lerp(0.55, 0, u);
+      s.rot = lerp(14, 0, u);
+      s.expr = 'breath';
+      s.handL = { dx: -64, dy: -66, ang: 20 };
+      s.handR = { dx: 64, dy: -66, ang: -20 };
+    } else if (t < 15.20) {
+      const inh = seg(t, 14.05, 15.05, easeInOutCubic);
+      s.chestPuff = inh;
+      s.sx = 1 + inh * 0.10;
+      s.sy = 1 + inh * 0.06;
+      s.rot = -inh * 5; // proud chest tilt back
+      s.expr = 'breath';
+      s.handL = { dx: -66 - inh * 14, dy: -64, ang: 25 };
+      s.handR = { dx: 66 + inh * 14, dy: -64, ang: -25 };
+    } else {
+      const exh = seg(t, 15.20, 15.65, easeOutCubic);
+      s.chestPuff = 1 - exh;
+      s.sx = 1 + (1 - exh) * 0.10;
+      s.sy = 1 + (1 - exh) * 0.06;
+      s.rot = -(1 - exh) * 5;
+      s.expr = exh < 0.45 ? 'breath' : 'happy';
+      s.lookX = 0.6;
+      s.handL = { dx: -66, dy: -64, ang: 20 };
+      s.handR = { dx: 66, dy: -64, ang: -20 };
+    }
+  } else if (t < 17.25) {
+    // Beat 8a: Steps up -> fake-out kick windup -> sly wink & spring crouch!
+    if (t < 16.20) {
+      applyWalk(252, 274, 15.85, 16.20, 2.5, 6);
+      s.expr = 'angry';
+      s.lookX = 0.7;
+      s.lookY = 0.4;
+    } else if (t < 16.88) {
+      // Intense kick windup fake-out!
+      const w = seg(t, 16.20, 16.75, easeOutCubic);
+      s.px = 274;
+      s.py = LINE_Y;
+      s.rot = lerp(0, -18, w);
+      s.expr = 'angry';
+      s.blink = 0;
+      s.lookX = 0.75;
+      s.lookY = 0.55;
+      s.headShift = 0.4;
+      s.footL = { dx: -16, dy: 0, ang: 0 };
+      s.footR = { dx: lerp(20, -28, w), dy: lerp(0, -26, w), ang: lerp(0, 52, w) };
+      s.handL = { dx: -72, dy: -88, ang: 45 };
+      s.handR = { dx: 70, dy: -74, ang: -35 };
+    } else {
+      // Fake-out freeze -> sly wink -> deep crouch coil!
+      const c = seg(t, 16.88, 17.25, easeInOutCubic);
+      s.px = 274;
+      s.py = LINE_Y;
+      s.rot = lerp(-18, 10, c);
+      s.crouch = lerp(0, 0.72, c);
+      s.sx = lerp(1.0, 1.24, c);
+      s.sy = lerp(1.0, 0.78, c);
+      s.expr = 'wink';
+      s.blink = 0;
+      s.lookX = 0.6;
+      s.headShift = 0.25;
+      s.footL = { dx: -20, dy: 0, ang: 0 };
+      s.footR = { dx: 20, dy: 0, ang: 0 };
+      s.handL = { dx: -70, dy: -46, ang: 35 };
+      s.handR = { dx: 70, dy: -46, ang: -35 };
+    }
+  } else if (t < 18.45) {
+    // Beat 8b: Clean joyful leap right over the pebble! (x: 274 -> 456)
+    const u = invLerp(17.25, 18.35, t);
+    if (t < 18.35) {
+      s.px = lerp(274, 456, u);
+      const arc = 4 * u * (1 - u); // 0 -> 1 -> 0 clean parabola
+      s.py = LINE_Y - arc * 260;
+      s.rot = lerp(-10, 12, u);
+      // Launch stretch, apex poise, landing stretch
+      const stretch = Math.sin(u * Math.PI) * 0.12;
+      s.sx = 1 - stretch * 0.6;
+      s.sy = 1 + stretch;
+      s.expr = 'joy';
+      s.blink = 0;
+      s.headShift = 0.35;
+      s.footL = { dx: -18 - arc * 10, dy: -arc * 24, ang: 25 * arc };
+      s.footR = { dx: 22 + arc * 10, dy: -arc * 28, ang: -20 * arc };
+      s.handL = { dx: -72, dy: -115, ang: -50 };
+      s.handR = { dx: 72, dy: -120, ang: 50 };
+      s.tabLag = -arc * 10;
+    } else {
+      // Landing squash-and-stretch!
+      const l = invLerp(18.35, 18.45, t);
+      s.px = 456;
+      s.py = LINE_Y;
+      s.crouch = (1 - l) * 0.45;
+      s.sx = lerp(1.24, 1.0, easeOutCubic(l));
+      s.sy = lerp(0.78, 1.0, easeOutCubic(l));
+      s.expr = 'happy';
+    }
+  } else if (t < 19.30) {
+    // Beat 9a: Struts forward smoothly from x=456 to x=565
+    applyWalk(456, 565, 18.45, 19.30, 2.7, 9);
+    s.expr = 'happy';
+    s.lookX = 0.5;
+  } else if (t < 21.05) {
+    // Beat 9b: Stops at x=565, turns head back toward pebble (left!) & makes funny mocking face :P
+    s.px = 565;
+    s.py = LINE_Y;
+    const turnIn = seg(t, 19.30, 19.62, easeOutBack);
+    const turnOut = seg(t, 20.78, 21.05, easeInOutCubic);
+    const turn = turnIn * (1 - turnOut);
+    s.headShift = lerp(0.15, -0.85, turn);
+    s.lookX = lerp(0.3, -0.85, turn);
+    s.lookY = 0.15 * turn;
+    s.rot = -8 * turn;
+    s.crouch = 0.15 * turn;
+    s.expr = turn > 0.35 ? 'mock' : 'happy';
+    s.blink = 0;
+    s.tongueWiggle = Math.sin(t * 28) * turn;
+    // Wiggling mocking hands near hips/ears!
+    const wig = Math.sin(t * 24) * 14 * turn;
+    s.handL = { dx: -76, dy: -96 + wig, ang: -40 + wig };
+    s.handR = { dx: 74, dy: -96 - wig, ang: 40 - wig };
+    s.tabLag = 8 * turn;
+  } else {
+    // Beat 9c: Whistling happily along the line all the way off-screen right!
+    applyWalk(565, 1185, 21.05, 23.40, 2.6, 11);
+    s.expr = 'whistle';
+    s.blink = 0;
+    s.headShift = 0.25;
+    // Jaunty relaxed whistling posture (hands behind/by hips)
+    const swing = Math.sin((t - 21.05) * 2.6 * Math.PI);
+    s.handL = { dx: -54 - swing * 12, dy: -68, ang: 20 };
+    s.handR = { dx: 54 + swing * 12, dy: -68, ang: -20 };
+  }
+
+  return s;
+}
+
+// Camera State (world coords -> screen coords)
+function computeCamera(t, state) {
+  let cx = 540, cy = 960, zoom = 1.0;
+
+  if (t < 3.40) {
+    zoom = lerp(1.00, 1.05, seg(t, 1.10, 3.40));
+  } else if (t < 4.85) {
+    const p = seg(t, 3.40, 4.10, easeOutCubic);
+    zoom = lerp(1.05, 1.24, p);
+    cx = lerp(540, 340, p);
+    cy = lerp(960, 1120, p);
+  } else if (t < 7.40) {
+    const p = seg(t, 4.85, 5.80, easeInOutCubic);
+    zoom = lerp(1.24, 1.38, p);
+    cx = lerp(340, 305, p);
+    cy = lerp(1120, 1190, p);
+  } else if (t < 9.20) {
+    const p = seg(t, 7.40, 8.60, easeInOutCubic);
+    zoom = lerp(1.38, 1.50, p);
+    cx = lerp(305, 310, p);
+    cy = lerp(1190, 1220, p);
+  } else if (t < 15.85) {
+    zoom = 1.50;
+    cx = 305;
+    cy = 1210;
+  } else if (t < 18.60) {
+    const p = seg(t, 16.80, 18.45, easeInOutCubic);
+    zoom = lerp(1.50, 1.18, p);
+    cx = lerp(305, 440, p);
+    cy = lerp(1210, 1110, p);
+  } else {
+    const p = seg(t, 18.60, 21.10, easeInOutCubic);
+    zoom = lerp(1.18, 1.00, p);
+    cx = lerp(440, 540, p);
+    cy = lerp(1110, 960, p);
+  }
+
+  // Impact camera shakes
+  let shakeX = 0, shakeY = 0;
+  if (t >= 3.92 && t < 4.22) {
+    const decay = Math.exp(-(t - 3.92) * 14);
+    shakeX = Math.sin(t * 140) * 9 * decay;
+    shakeY = Math.cos(t * 160) * 11 * decay;
+  } else if (t >= 9.85 && t < 10.20) {
+    const decay = Math.exp(-(t - 9.85) * 12);
+    shakeX = Math.sin(t * 150) * 13 * decay;
+    shakeY = Math.cos(t * 170) * 10 * decay;
+  }
+
+  return { cx: cx + shakeX, cy: cy + shakeY, zoom };
+}
+
+// Comic Visual Punctuation (non-TTS visual cues)
+function drawAnnotations(t, s) {
+  // 1. "?" popups during look-around (5.85s left, 6.50s right)
+  const drawQ = (start, ox, oy) => {
+    if (t < start || t > start + 0.58) return;
+    const u = (t - start) / 0.58;
+    const pop = easeOutBack(clamp(u * 2.5));
+    const alpha = u > 0.7 ? 1 - (u - 0.7) / 0.3 : 1;
+    ctx.save();
+    ctx.translate(s.px + ox, s.py - 205 + oy - u * 16);
+    ctx.scale(pop, pop);
+    ctx.fillStyle = `rgba(21, 24, 32, ${alpha})`;
+    ctx.font = '900 48px -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif';
+    ctx.textAlign = 'center';
+    ctx.fillText('?', 0, 0);
+    ctx.restore();
+  };
+  drawQ(5.85, -48, 0);
+  drawQ(6.50, 52, -4);
+
+  // 2. Spot pebble "!" + Anger vein (8.45 - 9.85s)
+  if (t >= 8.15 && t < 8.55) {
+    const u = (t - 8.15) / 0.40;
+    const pop = easeOutBack(clamp(u * 3));
+    ctx.save();
+    ctx.translate(s.px + 54, s.py - 200);
+    ctx.scale(pop, pop);
+    ctx.fillStyle = COL.yellow;
+    ctx.strokeStyle = COL.ink;
+    ctx.lineWidth = 5;
+    ctx.font = '900 50px -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif';
+    ctx.textAlign = 'center';
+    ctx.strokeText('!', 0, 0);
+    ctx.fillText('!', 0, 0);
+    ctx.restore();
+  }
+
+  if (t >= 8.50 && t < 9.90) {
+    const pulse = 1 + 0.14 * Math.sin(t * 24);
+    ctx.save();
+    ctx.translate(s.px - 44, s.py - 196);
+    ctx.scale(pulse, pulse);
+    ctx.strokeStyle = COL.red;
+    ctx.lineWidth = 4.5;
+    ctx.lineCap = 'round';
+    // Classic anime/comic anger cross-vein
+    for (let a = 0; a < 4; a++) {
+      ctx.save();
+      ctx.rotate((a * Math.PI) / 2);
+      ctx.beginPath();
+      ctx.moveTo(4, 4);
+      ctx.quadraticCurveTo(10, 10, 14, 4);
+      ctx.stroke();
+      ctx.restore();
+    }
+    ctx.restore();
+  }
+
+  // 3. Kick Impact Starburst at Pebble (9.85 - 10.22s)
+  if (t >= 9.85 && t < 10.22) {
+    const u = (t - 9.85) / 0.37;
+    const sc = easeOutCubic(clamp(u * 2.2));
+    const alpha = 1 - easeInCubic(u);
+    ctx.save();
+    ctx.translate(PEBBLE_X - 4, LINE_Y - 12);
+    ctx.scale(sc, sc);
+    ctx.strokeStyle = `rgba(232, 52, 63, ${alpha})`;
+    ctx.lineWidth = 4;
+    for (let i = 0; i < 8; i++) {
+      const ang = (i / 8) * Math.PI * 2 + 0.2;
+      ctx.beginPath();
+      ctx.moveTo(Math.cos(ang) * 14, Math.sin(ang) * 14);
+      ctx.lineTo(Math.cos(ang) * (32 + (i % 2) * 14), Math.sin(ang) * (32 + (i % 2) * 14));
+      ctx.stroke();
+    }
+    ctx.restore();
+  }
+
+  // 4. "Aaaaaa...." Comic Scream Text + Sweat Drops (9.95 - 12.20s)
+  if (t >= 9.95 && t < 12.20) {
+    const u = (t - 9.95) / 2.25;
+    const pop = easeOutBack(clamp((t - 9.95) / 0.18));
+    const alpha = u > 0.85 ? 1 - (u - 0.85) / 0.15 : 1;
+    const vibX = Math.sin(t * 64) * 4;
+    const vibY = Math.cos(t * 72) * 3;
+    ctx.save();
+    ctx.translate(s.px + 12 + vibX, s.py - 235 + vibY);
+    ctx.scale(pop, pop);
+    ctx.font = '900 44px -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif';
+    ctx.textAlign = 'center';
+    ctx.lineJoin = 'round';
+    ctx.strokeStyle = `rgba(21, 24, 32, ${alpha})`;
+    ctx.lineWidth = 7;
+    ctx.strokeText('Aaaaaa…!', 0, 0);
+    ctx.fillStyle = `rgba(232, 52, 63, ${alpha})`;
+    ctx.fillText('Aaaaaa…!', 0, 0);
+    ctx.restore();
+
+    // Pain sweat drops flying outward
+    ctx.save();
+    for (let i = 0; i < 3; i++) {
+      const cycle = ((t - 10.0 + i * 0.25) % 0.65) / 0.65;
+      const side = i % 2 === 0 ? -1 : 1;
+      const dx = s.px + side * (55 + cycle * 48);
+      const dy = s.py - 165 - Math.sin(cycle * Math.PI) * 35 + cycle * 40;
+      ctx.fillStyle = `rgba(86, 175, 245, ${(1 - cycle) * 0.9})`;
+      ctx.beginPath();
+      ctx.arc(dx, dy, 5, 0, Math.PI * 2);
+      ctx.fill();
+    }
+    ctx.restore();
+  }
+
+  // 5. Breath Inhale Wind Curls (14.05 - 15.15s) & Exhale Puff (15.20 - 15.65s)
+  if (t >= 14.05 && t < 15.15) {
+    const u = (t - 14.05) / 1.10;
+    const alpha = Math.sin(u * Math.PI) * 0.65;
+    ctx.save();
+    ctx.strokeStyle = `rgba(110, 145, 190, ${alpha})`;
+    ctx.lineWidth = 3.2;
+    ctx.lineCap = 'round';
+    for (let i = 0; i < 3; i++) {
+      const side = i === 1 ? -1 : 1;
+      const prog = (u * 1.5 + i * 0.3) % 1;
+      const sx = s.px + side * lerp(130, 56, prog);
+      const sy = s.py - 105 + (i - 1) * 26;
+      ctx.beginPath();
+      ctx.moveTo(sx, sy);
+      ctx.quadraticCurveTo(sx - side * 18, sy - 10, sx - side * 28, sy + 2);
+      ctx.stroke();
+    }
+    ctx.restore();
+  }
+  if (t >= 15.20 && t < 15.65) {
+    const u = (t - 15.20) / 0.45;
+    ctx.save();
+    ctx.strokeStyle = `rgba(130, 145, 165, ${1 - u})`;
+    ctx.lineWidth = 3;
+    ctx.lineCap = 'round';
+    const ex = s.px + 55 + u * 65;
+    const ey = s.py - 92 - u * 10;
+    ctx.beginPath();
+    ctx.arc(ex, ey, 6 + u * 10, -0.7, 0.7);
+    ctx.stroke();
+    ctx.restore();
+  }
+
+  // 6. Floating Whistling Notes ♪ ♫ ♪ (21.05 - 23.45s)
+  if (t >= 21.05 && t < 23.45) {
+    const notes = ['♪', '♫', '♪', '♫'];
+    ctx.save();
+    ctx.font = '800 36px -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif';
+    ctx.textAlign = 'center';
+    for (let i = 0; i < 4; i++) {
+      const start = 21.10 + i * 0.55;
+      if (t < start) continue;
+      const age = (t - start) % 1.4;
+      const p = age / 1.4;
+      const nx = s.px + 28 + Math.sin(p * 6 + i) * 18;
+      const ny = s.py - 175 - p * 95;
+      const alpha = Math.sin(p * Math.PI);
+      if (nx < W + 40) {
+        ctx.fillStyle = `rgba(21, 24, 32, ${alpha * 0.85})`;
+        ctx.fillText(notes[i], nx, ny);
+      }
+    }
+    ctx.restore();
+  }
+}
+
+window.render = function(t) {
+  ctx.save();
+  ctx.fillStyle = COL.bg;
+  ctx.fillRect(0, 0, W, H);
+
+  const state = computeState(t);
+  const cam = computeCamera(t, state);
+
+  // Apply camera transform
+  ctx.translate(W / 2, H / 2);
+  ctx.scale(cam.zoom, cam.zoom);
+  ctx.translate(-cam.cx, -cam.cy);
+
+  // 1. Ground Line at y = 1344 (30% from bottom), drawing left -> right
+  if (t >= 0.05) {
+    const drawP = seg(t, 0.05, 1.05, easeInOutCubic);
+    const endX = drawP * W;
+    ctx.save();
+    ctx.strokeStyle = COL.ink;
+    ctx.lineWidth = 6;
+    ctx.lineCap = 'round';
+    ctx.beginPath();
+    ctx.moveTo(0, LINE_Y);
+    ctx.lineTo(endX, LINE_Y);
+    ctx.stroke();
+
+    // Ink nib tip pulse while drawing
+    if (drawP < 1.0) {
+      ctx.fillStyle = COL.yellow;
+      ctx.beginPath();
+      ctx.arc(endX, LINE_Y, 8, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.strokeStyle = COL.ink;
+      ctx.lineWidth = 3;
+      ctx.stroke();
+    }
+    ctx.restore();
+  }
+
+  // 2. Pebble at x = 324 (30% from left)
+  drawPebble(t);
+
+  // 3. Soft Ground Shadow beneath T1
+  if (state.px > -95 && state.px < W + 95) {
+    const heightAbove = Math.max(0, LINE_Y - state.py);
+    const shScale = clamp(1 - heightAbove / 360, 0.28, 1.0);
+    ctx.save();
+    ctx.fillStyle = `rgba(21, 24, 32, ${0.14 * shScale})`;
+    ctx.beginPath();
+    ctx.ellipse(state.px, LINE_Y + 2, 46 * shScale, 9 * shScale, 0, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.restore();
+  }
+
+  // 4. T1 Character
+  drawT1(state);
+
+  // 5. Impact / Launch / Land Dust Puffs
+  drawPuffs(272, LINE_Y, t - 3.92, 6, 60);
+  drawPuffs(PEBBLE_X, LINE_Y - 6, t - 9.85, 5, 42);
+  drawPuffs(274, LINE_Y, t - 17.25, 5, 46);
+  drawPuffs(456, LINE_Y, t - 18.35, 5, 50);
+
+  // 6. Visual Annotations
+  drawAnnotations(t, state);
+
+  ctx.restore();
+};
+
+window.READY = true;
+window.render(0);
+</script>
+</body>
+</html>

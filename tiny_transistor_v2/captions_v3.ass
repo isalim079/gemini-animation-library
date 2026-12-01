@@ -1,0 +1,30 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Base,Montserrat ExtraBold,76,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,5,2,5,80,80,0,1
+Style: Key,Montserrat ExtraBold,114,&H0000C4FF,&H0000C4FF,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,6,3,5,80,80,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.15,0:00:01.95,Base,,0,0,0,,{\pos(540,780)\fad(50,150)}He fell into a world of
+Dialogue: 0,0:00:01.10,0:00:01.95,Key,,0,0,0,,{\pos(540,900)\fad(40,150)\fscx65\fscy65\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}GIANTS
+Dialogue: 0,0:00:02.30,0:00:04.70,Base,,0,0,0,,{\pos(540,780)\fad(50,150)}Flat on his face.
+Dialogue: 0,0:00:03.40,0:00:04.70,Key,,0,0,0,,{\pos(540,900)\fad(40,150)\fscx70\fscy70\t(0,110,\fscx108\fscy108)\t(110,190,\fscx100\fscy100)}WHERE IS HE?
+Dialogue: 0,0:00:05.20,0:00:08.20,Base,,0,0,0,,{\pos(540,780)\fad(60,150)}Capacitors like
+Dialogue: 0,0:00:06.10,0:00:08.20,Key,,0,0,0,,{\pos(540,900)\fad(40,150)\fscx65\fscy65\t(0,110,\fscx110\fscy110)\t(110,190,\fscx100\fscy100)}SKYSCRAPERS
+Dialogue: 0,0:00:12.00,0:00:15.70,Base,,0,0,0,,{\pos(540,780)\fad(50,150)}Then something
+Dialogue: 0,0:00:13.20,0:00:15.70,Key,,0,0,0,,{\pos(540,900)\fad(30,150)\fscx140\fscy140\t(0,90,\fscx100\fscy100)}HUGE DROPPED
+Dialogue: 0,0:00:16.10,0:00:19.70,Base,,0,0,0,,{\pos(540,780)\fad(60,150)}One touch... it
+Dialogue: 0,0:00:17.50,0:00:19.70,Key,,0,0,0,,{\pos(540,900)\fad(40,150)\fscx65\fscy65\t(0,110,\fscx110\fscy110)\t(110,190,\fscx100\fscy100)}SPLIT OPEN
+Dialogue: 0,0:00:20.10,0:00:25.40,Base,,0,0,0,,{\pos(540,780)\fad(60,150)}Inside the chip?
+Dialogue: 0,0:00:23.80,0:00:25.40,Key,,0,0,0,,{\pos(540,900)\fad(30,150)\fscx60\fscy65\t(0,110,\fscx115\fscy115)\t(110,190,\fscx100\fscy100)}BILLIONS
+Dialogue: 0,0:00:26.70,0:00:30.10,Base,,0,0,0,,{\pos(540,780)\fad(80,150)}He wasn't lost.
+Dialogue: 0,0:00:28.30,0:00:30.10,Key,,0,0,0,,{\pos(540,900)\fad(60,150)}HE WAS HOME
+Dialogue: 0,0:00:30.60,0:00:36.80,Base,,0,0,0,,{\pos(540,780)\fad(60,150)}One tiny switch
+Dialogue: 0,0:00:33.40,0:00:36.80,Key,,0,0,0,,{\pos(540,900)\fad(40,150)\fscx65\fscy65\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}POWERS THE WORLD

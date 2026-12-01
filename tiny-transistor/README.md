@@ -1,6 +1,6 @@
 # The Tiny Transistor
 
-Silent 39-second vertical character short. `TREATMENT.md` records the directing choices. `timeline.json` is the shared picture/sound edit map. `CREDITS.md` identifies the character reference, generated media and production tools.
+Vertical character short. The current narrated revision is 40.25 seconds with word-timed animated captions, recorded sound effects, licensed music, and a continuous final scale reveal. The original silent cut is 39 seconds. `TREATMENT.md` records the directing choices. `timeline.json` is the shared picture/sound edit map. `CREDITS.md` identifies the character reference, generated media and production tools.
 
 ## Files
 
@@ -12,7 +12,20 @@ Silent 39-second vertical character short. `TREATMENT.md` records the directing 
 - `composition.json`: inspected artwork coordinates for the monitor push and nested pullback.
 - `qa/`: contact sheets, frame strips, metadata and final verification.
 
-## Rebuild the edit from existing assets
+## Rebuild the narrated revision
+
+From the workspace root, after the prepared soundtrack and word timings exist:
+
+```sh
+lemo-opuscar/.venv/bin/python tiny-transistor/revision/recreate.py picture
+lemo-opuscar/.venv/bin/python tiny-transistor/revision/recreate.py mux
+lemo-opuscar/.venv/bin/python tiny-transistor/revision/verify_revision.py
+lemo-opuscar/.venv/bin/python tiny-transistor/revision/deliver.py
+```
+
+The finished MP4, cover, subtitles, credits, and verification report go in the local export date folder at the workspace root, e.g. `19-nov-26/`. `revision/BRIEF.md` records the directing choices. Audio stems stay internal to the edit project. Audio source manifests, design and QA live in `revision/audio/`; generated video intermediates and picture QA live in `revision/render/`. No paid generation is used by these commands.
+
+## Original silent edit (39 seconds)
 
 From the workspace root:
 

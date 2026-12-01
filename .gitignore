@@ -24,6 +24,7 @@ voice/
 
 # Local authentication and service state (keep example configuration)
 /flow-mcp/
+/.flow-mcp/
 .env
 .env.*
 !.env.example

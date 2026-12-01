@@ -1,0 +1,38 @@
+{
+  "aspect_ratio": "9:16",
+  "style_lock": "Clean 2D flat-vector cel-shaded cartoon animation, thick dark ink outlines, matching T1 character sheet (#2D3139 body, 'T1' chest label, silver top tab with hole, yellow gloves and boots #FFC400). No 3D, no photorealism, no on-screen text, no narration, no music.",
+  "clips": [
+    {
+      "id": "clip_A_fall_and_ouch",
+      "time": "0.00-7.00s",
+      "tool": "frames_to_video",
+      "start_frame_ref": "keyframe_01_fall.jpg",
+      "duration_s": 8,
+      "prompt": "2D cel-shaded animation, vertical 9:16. Tiny T1 transistor falls spinning rapidly from the top of the frame with flailing arms and terrified wide eyes, slams flat onto the center of the dark-blue motherboard with a cartoon squash bounce, pauses briefly, then sits up squeezing his eyes shut in silent pain while rubbing his backside with both yellow gloves, finally taking a deep breath and standing up. Camera tracks down with the fall then settles into a low-angle medium shot. Keep T1 design and line art locked. Ambience and foley only, no dialogue, no music."
+    },
+    {
+      "id": "clip_B_orbit_and_phone",
+      "time": "7.00-20.00s",
+      "tool": "frames_to_video",
+      "start_frame_ref": "keyframe_03_phone_falls.jpg",
+      "duration_s": 8,
+      "prompt": "2D cel-shaded animation, vertical 9:16. Tiny T1 stands on the vast motherboard looking left and right in amazement at towering capacitors, then a shadow falls over him and a giant modern black smartphone crashes down in front of him, jolting him backward in fear. T1 cautiously walks forward, touches the phone with one yellow-gloved hand, and the phone's outer shell splits open mechanically left and right to reveal a glowing golden-cyan processor inside. Smooth camera shake on impact, then slow push-in toward the glowing opening. Keep T1 design locked. Foley only, no music."
+    },
+    {
+      "id": "clip_C_reveal_and_realization",
+      "time": "20.00-30.00s",
+      "tool": "frames_to_video",
+      "start_frame_ref": "keyframe_05_reveal.jpg",
+      "duration_s": 8,
+      "prompt": "2D cel-shaded animation, vertical 9:16. Camera pushes forward into the glowing smartphone processor, revealing an endless sea of millions of tiny transistors stretching to the horizon. Tiny T1 stands frozen in the foreground with jaw dropped, tiny pupils, and arms limp at his sides. After holding in shock, T1 looks left, right, and down at himself, his eyebrows lower in realization, and one corner of his mouth slowly curls into a subtle crooked smirk. Slow cinematic push-in. Keep T1 design locked. Low electronic hum only."
+    },
+    {
+      "id": "clip_D_victory_and_pullback",
+      "time": "30.00-37.00s",
+      "tool": "frames_to_video",
+      "start_frame_ref": "keyframe_06_victory.jpg",
+      "duration_s": 8,
+      "prompt": "2D cel-shaded animation, vertical 9:16. Tiny T1's crooked smirk grows into an enormous proud grin; he puts both hands on his waist, then throws both arms high into the air bouncing with pure joy. Around him, thousands of tiny transistors begin jumping up and down in synchronization like a cheering crowd. Camera pulls rapidly backward from T1 out through the glowing processor, out of the split smartphone, and high above the giant motherboard. Keep 2D cel-shaded style locked. Foley only."
+    }
+  ]
+}

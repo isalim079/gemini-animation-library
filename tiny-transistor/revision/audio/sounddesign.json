@@ -1,0 +1,1195 @@
+{
+  "duration": 40.25,
+  "cues": "out/cues.json",
+  "samples": {
+    "switch": {
+      "file": "assets/sfx/mk-1131_mechanical-tool-click.wav",
+      "start": 0.095,
+      "norm_peak_db": -21,
+      "pitch": 0,
+      "eq": {
+        "hp": 50,
+        "lp": 6500
+      },
+      "fade_in": 0.003,
+      "fade_out": 0.04,
+      "mono": false,
+      "end": 0.26
+    },
+    "monitor_zoom": {
+      "file": "assets/sfx/mk-1490_fast-whoosh-transition.wav",
+      "start": 0.13,
+      "norm_peak_db": -21,
+      "pitch": 0,
+      "eq": {
+        "hp": 50,
+        "lp": 7000
+      },
+      "fade_in": 0.003,
+      "fade_out": 0.08,
+      "mono": false,
+      "end": 0.83
+    },
+    "fall_air": {
+      "file": "assets/sfx/mk-1489_air-woosh.wav",
+      "start": 0.1,
+      "norm_peak_db": -17,
+      "pitch": 3,
+      "eq": {
+        "hp": 50,
+        "lp": 8500
+      },
+      "fade_in": 0.003,
+      "fade_out": 0.12,
+      "mono": false,
+      "end": 1.35
+    },
+    "body_land": {
+      "file": "assets/sfx/mk-2198_strong-punches-to-the-body.wav",
+      "start": 1.34,
+      "norm_peak_db": -7,
+      "pitch": -1,
+      "eq": {
+        "hp": 50,
+        "lp": 4500
+      },
+      "fade_in": 0.003,
+      "fade_out": 0.13,
+      "mono": false,
+      "end": 1.8
+    },
+    "body_bounce": {
+      "file": "assets/sfx/mk-2198_strong-punches-to-the-body.wav",
+      "start": 0.1,
+      "norm_peak_db": -18,
+      "pitch": 7,
+      "eq": {
+        "hp": 50,
+        "lp": 5500
+      },
+      "fade_in": 0.003,
+      "fade_out": 0.12,
+      "mono": false,
+      "end": 0.48
+    },
+    "leg_ring": {
+      "file": "assets/sfx/mk-3158_thin-metal-plate-drop.wav",
+      "start": 0.15,
+      "norm_peak_db": -18,
+      "pitch": 3,
+      "eq": {
+        "hp": 50,
+        "lp": 7000
+      },
+      "fade_in": 0.003,
+      "fade_out": 0.15,
+      "mono": false,
+      "end": 0.7
+    },
+    "rub": {
+      "file": "assets/sfx/mk-200_industrial-metal-sliding-door.wav",
+      "start": 0.28,
+      "norm_peak_db": -30,
+      "pitch": 6,
+      "eq": {
+        "hp": 600,
+        "lp": 3400
+      },
+      "fade_in": 0.07,
+      "fade_out": 0.1,
+      "mono": false,
+      "end": 0.72
+    },
+    "tiny_foot": {
+      "file": "assets/sfx/mk-1131_mechanical-tool-click.wav",
+      "start": 0.095,
+      "norm_peak_db": -28,
+      "pitch": 5,
+      "eq": {
+        "hp": 50,
+        "lp": 4500
+      },
+      "fade_in": 0.003,
+      "fade_out": 0.04,
+      "mono": false,
+      "end": 0.26
+    },
+    "phone_air": {
+      "file": "assets/sfx/mk-1489_air-woosh.wav",
+      "start": 0.1,
+      "norm_peak_db": -15,
+      "pitch": -4,
+      "eq": {
+        "hp": 90,
+        "lp": 10000
+      },
+      "fade_in": 0.003,
+      "fade_out": 0.1,
+      "mono": false,
+      "end": 1.35
+    },
+    "phone_thump": {
+      "file": "assets/sfx/mk-2198_strong-punches-to-the-body.wav",
+      "start": 1.34,
+      "norm_peak_db": -9,
+      "pitch": -10,
+      "eq": {
+        "hp": 50,
+        "lp": 1800
+      },
+      "fade_in": 0.003,
+      "fade_out": 0.2,
+      "mono": false,
+      "end": 1.83
+    },
+    "phone_metal": {
+      "file": "assets/sfx/mk-2980_factory-metal-hard-hit.wav",
+      "start": 0.065,
+      "norm_peak_db": -7,
+      "pitch": -3,
+      "eq": {
+        "hp": 50,
+        "lp": 8000
+      },
+      "fade_in": 0.003,
+      "fade_out": 0.23,
+      "mono": false,
+      "end": 1.16
+    },
+    "phone_glass": {
+      "file": "assets/sfx/mk-2183_glass-hitting-a-metal.wav",
+      "start": 0.005,
+      "norm_peak_db": -16,
+      "pitch": -3,
+      "eq": {
+        "hp": 50,
+        "lp": 10000
+      },
+      "fade_in": 0.003,
+      "fade_out": 0.12,
+      "mono": false,
+      "end": 0.24
+    },
+    "touch": {
+      "file": "assets/sfx/mk-1131_mechanical-tool-click.wav",
+      "start": 0.89,
+      "norm_peak_db": -19,
+      "pitch": 2,
+      "eq": {
+        "hp": 50,
+        "lp": 6500
+      },
+      "fade_in": 0.003,
+      "fade_out": 0.04,
+      "mono": false,
+      "end": 1.1
+    },
+    "latch": {
+      "file": "assets/sfx/mk-1131_mechanical-tool-click.wav",
+      "start": 0.095,
+      "norm_peak_db": -15,
+      "pitch": -4,
+      "eq": {
+        "hp": 50,
+        "lp": 6500
+      },
+      "fade_in": 0.003,
+      "fade_out": 0.04,
+      "mono": false,
+      "end": 0.26
+    },
+    "shell_slide": {
+      "file": "assets/sfx/mk-200_industrial-metal-sliding-door.wav",
+      "start": 0.001,
+      "norm_peak_db": -18,
+      "pitch": -2,
+      "eq": {
+        "hp": 180,
+        "lp": 6200
+      },
+      "fade_in": 0.006,
+      "fade_out": 0.2,
+      "mono": false,
+      "end": 2.46
+    },
+    "gear": {
+      "file": "assets/sfx/mk-859_mechanical-twist-tool.wav",
+      "start": 0.24,
+      "norm_peak_db": -23,
+      "pitch": -2,
+      "eq": {
+        "hp": 300,
+        "lp": 7000
+      },
+      "fade_in": 0.003,
+      "fade_out": 0.13,
+      "mono": false,
+      "end": 1.12
+    },
+    "lock": {
+      "file": "assets/sfx/mk-1131_mechanical-tool-click.wav",
+      "start": 3.24,
+      "norm_peak_db": -19,
+      "pitch": -1,
+      "eq": {
+        "hp": 50,
+        "lp": 6000
+      },
+      "fade_in": 0.003,
+      "fade_out": 0.04,
+      "mono": false,
+      "end": 3.47
+    },
+    "processor_zoom": {
+      "file": "assets/sfx/mk-1490_fast-whoosh-transition.wav",
+      "start": 0.13,
+      "norm_peak_db": -17,
+      "pitch": -3,
+      "eq": {
+        "hp": 50,
+        "lp": 7000
+      },
+      "fade_in": 0.003,
+      "fade_out": 0.1,
+      "mono": false,
+      "end": 0.83
+    },
+    "reveal_boom": {
+      "file": "assets/sfx/mk-2980_factory-metal-hard-hit.wav",
+      "start": 0.065,
+      "norm_peak_db": -8,
+      "pitch": -12,
+      "eq": {
+        "hp": 50,
+        "lp": 4000
+      },
+      "fade_in": 0.003,
+      "fade_out": 0.4,
+      "mono": false,
+      "end": 1.18
+    },
+    "reveal_tick": {
+      "file": "assets/sfx/mk-2183_glass-hitting-a-metal.wav",
+      "start": 0.005,
+      "norm_peak_db": -23,
+      "pitch": 0,
+      "eq": {
+        "hp": 50,
+        "lp": 7500
+      },
+      "fade_in": 0.003,
+      "fade_out": 0.1,
+      "mono": false,
+      "end": 0.24
+    },
+    "victory_hit": {
+      "file": "assets/sfx/mk-2198_strong-punches-to-the-body.wav",
+      "start": 1.34,
+      "norm_peak_db": -17,
+      "pitch": 3,
+      "eq": {
+        "hp": 50,
+        "lp": 3500
+      },
+      "fade_in": 0.003,
+      "fade_out": 0.15,
+      "mono": false,
+      "end": 1.8
+    },
+    "jump": {
+      "file": "assets/sfx/mk-2198_strong-punches-to-the-body.wav",
+      "start": 0.1,
+      "norm_peak_db": -25,
+      "pitch": 8,
+      "eq": {
+        "hp": 50,
+        "lp": 4000
+      },
+      "fade_in": 0.003,
+      "fade_out": 0.12,
+      "mono": false,
+      "end": 0.48
+    },
+    "crowd_tick": {
+      "file": "assets/sfx/mk-2177_metal-grill-quick-hit.wav",
+      "start": 0.11,
+      "norm_peak_db": -29,
+      "pitch": 3,
+      "eq": {
+        "hp": 50,
+        "lp": 9000
+      },
+      "fade_in": 0.003,
+      "fade_out": 0.15,
+      "mono": false,
+      "end": 0.43
+    },
+    "hero_laugh": {
+      "file": "assets/laughter.ogg",
+      "start": 0.55,
+      "norm_peak_db": -10.5,
+      "pitch": 6,
+      "eq": {
+        "hp": 180,
+        "lp": 10000
+      },
+      "fade_in": 0.06,
+      "fade_out": 0.25,
+      "mono": false,
+      "end": 2.3
+    },
+    "crowd_laugh_1": {
+      "file": "assets/laughter.ogg",
+      "start": 60.1,
+      "norm_peak_db": -16,
+      "pitch": 3,
+      "eq": {
+        "hp": 250,
+        "lp": 8000
+      },
+      "fade_in": 0.22,
+      "fade_out": 0.3,
+      "mono": false,
+      "end": 61.95
+    },
+    "crowd_laugh_2": {
+      "file": "assets/laughter.ogg",
+      "start": 14.95,
+      "norm_peak_db": -18,
+      "pitch": 8,
+      "eq": {
+        "hp": 300,
+        "lp": 7500
+      },
+      "fade_in": 0.2,
+      "fade_out": 0.35,
+      "mono": false,
+      "end": 16.9
+    },
+    "ending_zoom": {
+      "file": "assets/sfx/mk-1490_fast-whoosh-transition.wav",
+      "start": 0.13,
+      "norm_peak_db": -23,
+      "pitch": -4,
+      "eq": {
+        "hp": 300,
+        "lp": 6000
+      },
+      "fade_in": 0.003,
+      "fade_out": 0.15,
+      "mono": false,
+      "end": 0.83
+    },
+    "button": {
+      "file": "assets/kenney/computerNoise_000.ogg",
+      "start": 0,
+      "norm_peak_db": -25,
+      "pitch": 0,
+      "eq": {
+        "hp": 450,
+        "lp": 5000
+      },
+      "fade_in": 0.005,
+      "fade_out": 0.08,
+      "mono": false,
+      "end": 0.45
+    }
+  },
+  "place": [],
+  "buses": {
+    "sfx": {
+      "gain_db": 0
+    },
+    "music": {
+      "gain_db": 0,
+      "auto": [
+        [
+          0,
+          -3
+        ],
+        [
+          1.75,
+          -3
+        ],
+        [
+          2.1,
+          -14
+        ],
+        [
+          2.25,
+          -14
+        ],
+        [
+          2.72,
+          -4
+        ],
+        [
+          6.5,
+          -2
+        ],
+        [
+          9.8,
+          -2
+        ],
+        [
+          10.55,
+          -12
+        ],
+        [
+          10.75,
+          -12
+        ],
+        [
+          11.4,
+          -2
+        ],
+        [
+          14.4,
+          -2
+        ],
+        [
+          14.7,
+          -9
+        ],
+        [
+          17.2,
+          -6
+        ],
+        [
+          18.3,
+          -3
+        ],
+        [
+          20.6,
+          -5
+        ],
+        [
+          20.95,
+          -8
+        ],
+        [
+          21,
+          2
+        ],
+        [
+          21.3,
+          0
+        ],
+        [
+          21.35,
+          -4
+        ],
+        [
+          24.63,
+          -4
+        ],
+        [
+          25.15,
+          -16
+        ],
+        [
+          27.8,
+          -16
+        ],
+        [
+          28.5,
+          -8
+        ],
+        [
+          31.6,
+          -5
+        ],
+        [
+          32.3,
+          2
+        ],
+        [
+          33.5,
+          1
+        ],
+        [
+          35.2,
+          -4
+        ],
+        [
+          35.7,
+          -9
+        ],
+        [
+          39.2,
+          -12
+        ],
+        [
+          39.5,
+          -60
+        ],
+        [
+          40.25,
+          -60
+        ]
+      ]
+    }
+  },
+  "music": {
+    "file": "assets/music/mk-595_secret-garden.mp3",
+    "src_bpm": 120,
+    "target_bpm": 120,
+    "stretch": "none",
+    "gain_db": -13.5,
+    "eq": {
+      "hp": 90,
+      "lp": 11500,
+      "peq": [
+        [
+          2600,
+          1.0,
+          -3
+        ]
+      ]
+    },
+    "segments": [
+      {
+        "src_from": 24.0,
+        "src_to": 63.5,
+        "at": 0,
+        "fade_in": 0.16,
+        "fade_out": 0.05,
+        "tail_fade": 1.0,
+        "label": "Continuous whimsical string cue; the natural stronger phrase at source45s lands on film21s, no splices or harmony jumps."
+      }
+    ]
+  },
+  "master": {
+    "lufs": -14,
+    "ceiling": 0.77,
+    "no_glue": true
+  },
+  "pools": {
+    "switch": [
+      "switch"
+    ],
+    "monitor_zoom": [
+      "monitor_zoom"
+    ],
+    "fall_air": [
+      "fall_air"
+    ],
+    "body_land": [
+      "body_land"
+    ],
+    "body_bounce": [
+      "body_bounce"
+    ],
+    "leg_ring": [
+      "leg_ring"
+    ],
+    "rub": [
+      "rub"
+    ],
+    "tiny_foot": [
+      "tiny_foot"
+    ],
+    "phone_air": [
+      "phone_air"
+    ],
+    "phone_thump": [
+      "phone_thump"
+    ],
+    "phone_metal": [
+      "phone_metal"
+    ],
+    "phone_glass": [
+      "phone_glass"
+    ],
+    "touch": [
+      "touch"
+    ],
+    "latch": [
+      "latch"
+    ],
+    "shell_slide": [
+      "shell_slide"
+    ],
+    "gear": [
+      "gear"
+    ],
+    "lock": [
+      "lock"
+    ],
+    "processor_zoom": [
+      "processor_zoom"
+    ],
+    "reveal_boom": [
+      "reveal_boom"
+    ],
+    "reveal_tick": [
+      "reveal_tick"
+    ],
+    "victory_hit": [
+      "victory_hit"
+    ],
+    "jump": [
+      "jump"
+    ],
+    "crowd_tick": [
+      "crowd_tick"
+    ],
+    "hero_laugh": [
+      "hero_laugh"
+    ],
+    "crowd_laugh_1": [
+      "crowd_laugh_1"
+    ],
+    "crowd_laugh_2": [
+      "crowd_laugh_2"
+    ],
+    "ending_zoom": [
+      "ending_zoom"
+    ],
+    "button": [
+      "button"
+    ]
+  },
+  "rules": [
+    {
+      "name": "cue.00.switch",
+      "match": {
+        "id": "^story:switch:0\\.167$"
+      },
+      "pool": "switch",
+      "mode": "fixed",
+      "gain_db": 0,
+      "pan": 0,
+      "align": "attack",
+      "bus": "sfx"
+    },
+    {
+      "name": "cue.01.monitor_zoom",
+      "match": {
+        "id": "^story:monitor_zoom:0\\.78$"
+      },
+      "pool": "monitor_zoom",
+      "mode": "fixed",
+      "gain_db": 0,
+      "pan": 0,
+      "align": "peak",
+      "bus": "sfx"
+    },
+    {
+      "name": "cue.02.fall_air",
+      "match": {
+        "id": "^story:fall_air:1\\.72$"
+      },
+      "pool": "fall_air",
+      "mode": "fixed",
+      "gain_db": 0,
+      "pan": 0,
+      "align": "peak",
+      "bus": "sfx"
+    },
+    {
+      "name": "cue.03.body_land",
+      "match": {
+        "id": "^story:body_land:2\\.375$"
+      },
+      "pool": "body_land",
+      "mode": "fixed",
+      "gain_db": 0,
+      "pan": 0,
+      "align": "attack",
+      "bus": "sfx"
+    },
+    {
+      "name": "cue.04.body_bounce",
+      "match": {
+        "id": "^story:body_bounce:2\\.5$"
+      },
+      "pool": "body_bounce",
+      "mode": "fixed",
+      "gain_db": 0,
+      "pan": 0,
+      "align": "attack",
+      "bus": "sfx"
+    },
+    {
+      "name": "cue.05.leg_ring",
+      "match": {
+        "id": "^story:leg_ring:2\\.405$"
+      },
+      "pool": "leg_ring",
+      "mode": "fixed",
+      "gain_db": 0,
+      "pan": 0,
+      "align": "attack",
+      "bus": "sfx"
+    },
+    {
+      "name": "cue.06.rub",
+      "match": {
+        "id": "^story:rub:3\\.52$"
+      },
+      "pool": "rub",
+      "mode": "fixed",
+      "gain_db": 0,
+      "pan": 0,
+      "align": "attack",
+      "bus": "sfx"
+    },
+    {
+      "name": "cue.07.rub",
+      "match": {
+        "id": "^story:rub:3\\.86$"
+      },
+      "pool": "rub",
+      "mode": "fixed",
+      "gain_db": -2,
+      "pan": 0,
+      "align": "attack",
+      "bus": "sfx"
+    },
+    {
+      "name": "cue.08.rub",
+      "match": {
+        "id": "^story:rub:4\\.2$"
+      },
+      "pool": "rub",
+      "mode": "fixed",
+      "gain_db": -4,
+      "pan": 0,
+      "align": "attack",
+      "bus": "sfx"
+    },
+    {
+      "name": "cue.09.tiny_foot",
+      "match": {
+        "id": "^story:tiny_foot:6\\.5$"
+      },
+      "pool": "tiny_foot",
+      "mode": "fixed",
+      "gain_db": 0,
+      "pan": 0,
+      "align": "attack",
+      "bus": "sfx"
+    },
+    {
+      "name": "cue.10.tiny_foot",
+      "match": {
+        "id": "^story:tiny_foot:12\\.25$"
+      },
+      "pool": "tiny_foot",
+      "mode": "fixed",
+      "gain_db": 0,
+      "pan": 0,
+      "align": "attack",
+      "bus": "sfx"
+    },
+    {
+      "name": "cue.11.tiny_foot",
+      "match": {
+        "id": "^story:tiny_foot:12\\.65$"
+      },
+      "pool": "tiny_foot",
+      "mode": "fixed",
+      "gain_db": -1,
+      "pan": 0,
+      "align": "attack",
+      "bus": "sfx"
+    },
+    {
+      "name": "cue.12.phone_air",
+      "match": {
+        "id": "^story:phone_air:10\\.3$"
+      },
+      "pool": "phone_air",
+      "mode": "fixed",
+      "gain_db": 0,
+      "pan": 0,
+      "align": "peak",
+      "bus": "sfx"
+    },
+    {
+      "name": "cue.13.phone_thump",
+      "match": {
+        "id": "^story:phone_thump:10\\.666667$"
+      },
+      "pool": "phone_thump",
+      "mode": "fixed",
+      "gain_db": 0,
+      "pan": 0,
+      "align": "attack",
+      "bus": "sfx"
+    },
+    {
+      "name": "cue.14.phone_metal",
+      "match": {
+        "id": "^story:phone_metal:10\\.666667$"
+      },
+      "pool": "phone_metal",
+      "mode": "fixed",
+      "gain_db": 0,
+      "pan": 0,
+      "align": "attack",
+      "bus": "sfx"
+    },
+    {
+      "name": "cue.15.phone_glass",
+      "match": {
+        "id": "^story:phone_glass:10\\.716667$"
+      },
+      "pool": "phone_glass",
+      "mode": "fixed",
+      "gain_db": 0,
+      "pan": 0,
+      "align": "attack",
+      "bus": "sfx"
+    },
+    {
+      "name": "cue.16.touch",
+      "match": {
+        "id": "^story:touch:13\\.55$"
+      },
+      "pool": "touch",
+      "mode": "fixed",
+      "gain_db": 0,
+      "pan": 0,
+      "align": "attack",
+      "bus": "sfx"
+    },
+    {
+      "name": "cue.17.latch",
+      "match": {
+        "id": "^story:latch:14\\.68$"
+      },
+      "pool": "latch",
+      "mode": "fixed",
+      "gain_db": 0,
+      "pan": 0,
+      "align": "attack",
+      "bus": "sfx"
+    },
+    {
+      "name": "cue.18.shell_slide",
+      "match": {
+        "id": "^story:shell_slide:14\\.75$"
+      },
+      "pool": "shell_slide",
+      "mode": "fixed",
+      "gain_db": 0,
+      "pan": 0,
+      "align": "attack",
+      "bus": "sfx"
+    },
+    {
+      "name": "cue.19.gear",
+      "match": {
+        "id": "^story:gear:15\\.0$"
+      },
+      "pool": "gear",
+      "mode": "fixed",
+      "gain_db": 0,
+      "pan": -0.25,
+      "align": "attack",
+      "bus": "sfx"
+    },
+    {
+      "name": "cue.20.gear",
+      "match": {
+        "id": "^story:gear:15\\.54$"
+      },
+      "pool": "gear",
+      "mode": "fixed",
+      "gain_db": -3,
+      "pan": 0.25,
+      "align": "attack",
+      "bus": "sfx"
+    },
+    {
+      "name": "cue.21.lock",
+      "match": {
+        "id": "^story:lock:16\\.96$"
+      },
+      "pool": "lock",
+      "mode": "fixed",
+      "gain_db": 0,
+      "pan": 0,
+      "align": "attack",
+      "bus": "sfx"
+    },
+    {
+      "name": "cue.22.processor_zoom",
+      "match": {
+        "id": "^story:processor_zoom:19\\.25$"
+      },
+      "pool": "processor_zoom",
+      "mode": "fixed",
+      "gain_db": 0,
+      "pan": 0,
+      "align": "peak",
+      "bus": "sfx"
+    },
+    {
+      "name": "cue.23.reveal_boom",
+      "match": {
+        "id": "^story:reveal_boom:21\\.0$"
+      },
+      "pool": "reveal_boom",
+      "mode": "fixed",
+      "gain_db": 0,
+      "pan": 0,
+      "align": "peak",
+      "bus": "sfx"
+    },
+    {
+      "name": "cue.24.reveal_tick",
+      "match": {
+        "id": "^story:reveal_tick:20\\.72$"
+      },
+      "pool": "reveal_tick",
+      "mode": "fixed",
+      "gain_db": 0,
+      "pan": 0,
+      "align": "attack",
+      "bus": "sfx"
+    },
+    {
+      "name": "cue.25.reveal_tick",
+      "match": {
+        "id": "^story:reveal_tick:20\\.84$"
+      },
+      "pool": "reveal_tick",
+      "mode": "fixed",
+      "gain_db": -1,
+      "pan": 0,
+      "align": "attack",
+      "bus": "sfx"
+    },
+    {
+      "name": "cue.26.reveal_tick",
+      "match": {
+        "id": "^story:reveal_tick:20\\.94$"
+      },
+      "pool": "reveal_tick",
+      "mode": "fixed",
+      "gain_db": -3,
+      "pan": 0,
+      "align": "attack",
+      "bus": "sfx"
+    },
+    {
+      "name": "cue.27.victory_hit",
+      "match": {
+        "id": "^story:victory_hit:32\\.5$"
+      },
+      "pool": "victory_hit",
+      "mode": "fixed",
+      "gain_db": 0,
+      "pan": 0,
+      "align": "attack",
+      "bus": "sfx"
+    },
+    {
+      "name": "cue.28.jump",
+      "match": {
+        "id": "^story:jump:33\\.5$"
+      },
+      "pool": "jump",
+      "mode": "fixed",
+      "gain_db": 0,
+      "pan": -0.2,
+      "align": "attack",
+      "bus": "sfx"
+    },
+    {
+      "name": "cue.29.crowd_tick",
+      "match": {
+        "id": "^story:crowd_tick:33\\.55$"
+      },
+      "pool": "crowd_tick",
+      "mode": "fixed",
+      "gain_db": 0.0,
+      "pan": 0.3,
+      "align": "attack",
+      "bus": "sfx"
+    },
+    {
+      "name": "cue.30.jump",
+      "match": {
+        "id": "^story:jump:34\\.0$"
+      },
+      "pool": "jump",
+      "mode": "fixed",
+      "gain_db": -2,
+      "pan": 0.15,
+      "align": "attack",
+      "bus": "sfx"
+    },
+    {
+      "name": "cue.31.crowd_tick",
+      "match": {
+        "id": "^story:crowd_tick:34\\.05$"
+      },
+      "pool": "crowd_tick",
+      "mode": "fixed",
+      "gain_db": -0.6,
+      "pan": -0.3,
+      "align": "attack",
+      "bus": "sfx"
+    },
+    {
+      "name": "cue.32.jump",
+      "match": {
+        "id": "^story:jump:34\\.5$"
+      },
+      "pool": "jump",
+      "mode": "fixed",
+      "gain_db": -1,
+      "pan": -0.15,
+      "align": "attack",
+      "bus": "sfx"
+    },
+    {
+      "name": "cue.33.crowd_tick",
+      "match": {
+        "id": "^story:crowd_tick:34\\.55$"
+      },
+      "pool": "crowd_tick",
+      "mode": "fixed",
+      "gain_db": -1.2,
+      "pan": 0.2,
+      "align": "attack",
+      "bus": "sfx"
+    },
+    {
+      "name": "cue.34.jump",
+      "match": {
+        "id": "^story:jump:35\\.0$"
+      },
+      "pool": "jump",
+      "mode": "fixed",
+      "gain_db": -3,
+      "pan": 0.2,
+      "align": "attack",
+      "bus": "sfx"
+    },
+    {
+      "name": "cue.35.crowd_tick",
+      "match": {
+        "id": "^story:crowd_tick:35\\.05$"
+      },
+      "pool": "crowd_tick",
+      "mode": "fixed",
+      "gain_db": -1.7999999999999998,
+      "pan": -0.2,
+      "align": "attack",
+      "bus": "sfx"
+    },
+    {
+      "name": "cue.36.jump",
+      "match": {
+        "id": "^story:jump:35\\.5$"
+      },
+      "pool": "jump",
+      "mode": "fixed",
+      "gain_db": -4,
+      "pan": -0.1,
+      "align": "attack",
+      "bus": "sfx"
+    },
+    {
+      "name": "cue.37.crowd_tick",
+      "match": {
+        "id": "^story:crowd_tick:35\\.55$"
+      },
+      "pool": "crowd_tick",
+      "mode": "fixed",
+      "gain_db": -2.4,
+      "pan": 0.4,
+      "align": "attack",
+      "bus": "sfx"
+    },
+    {
+      "name": "cue.38.jump",
+      "match": {
+        "id": "^story:jump:36\\.0$"
+      },
+      "pool": "jump",
+      "mode": "fixed",
+      "gain_db": -6,
+      "pan": 0.1,
+      "align": "attack",
+      "bus": "sfx"
+    },
+    {
+      "name": "cue.39.crowd_tick",
+      "match": {
+        "id": "^story:crowd_tick:36\\.05$"
+      },
+      "pool": "crowd_tick",
+      "mode": "fixed",
+      "gain_db": -3.0,
+      "pan": -0.4,
+      "align": "attack",
+      "bus": "sfx"
+    },
+    {
+      "name": "cue.40.hero_laugh",
+      "match": {
+        "id": "^story:hero_laugh:33\\.17$"
+      },
+      "pool": "hero_laugh",
+      "mode": "fixed",
+      "gain_db": 0,
+      "pan": 0,
+      "align": "attack",
+      "bus": "sfx"
+    },
+    {
+      "name": "cue.41.crowd_laugh_1",
+      "match": {
+        "id": "^story:crowd_laugh_1:33\\.38$"
+      },
+      "pool": "crowd_laugh_1",
+      "mode": "fixed",
+      "gain_db": 0,
+      "pan": -0.35,
+      "align": "attack",
+      "bus": "sfx"
+    },
+    {
+      "name": "cue.42.crowd_laugh_2",
+      "match": {
+        "id": "^story:crowd_laugh_2:34\\.04$"
+      },
+      "pool": "crowd_laugh_2",
+      "mode": "fixed",
+      "gain_db": 0,
+      "pan": 0.35,
+      "align": "attack",
+      "bus": "sfx"
+    },
+    {
+      "name": "cue.43.ending_zoom",
+      "match": {
+        "id": "^story:ending_zoom:36\\.36$"
+      },
+      "pool": "ending_zoom",
+      "mode": "fixed",
+      "gain_db": 0,
+      "pan": 0,
+      "align": "peak",
+      "bus": "sfx"
+    },
+    {
+      "name": "cue.44.button",
+      "match": {
+        "id": "^story:button:39\\.7$"
+      },
+      "pool": "button",
+      "mode": "fixed",
+      "gain_db": 0,
+      "pan": 0,
+      "align": "attack",
+      "bus": "sfx"
+    }
+  ]
+}
