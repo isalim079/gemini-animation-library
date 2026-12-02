@@ -12,9 +12,10 @@
 2. **Audio & Pure SFX Direction (Zero Unfitted Background Music):**
    - **Tiny Transistor Shorts use pure real SFX + Foley + spatial ambience only — NO background music**, unless explicitly requested.
    - Layer decorrelated L/R real room tone & diegetic ambience (e.g., 60Hz transformer hum + high-voltage thermal sizzle shaped to heat states), non-repetitive alternating footsteps (`footsteps_wood_0/1`, `footsteps_tiles_0`) panning with T1's screen X, real whistling, stop-down tension dips before big ideas (`💡`), and `earshot`-audited CC0/CC-BY/Mixkit sounds (`p_real >= 0.77`, `-14.0 LUFS`, `-1.5 dBTP`).
-3. **Standard Export (`output_video/tiny_transistor/<dd-mmm-yy>_<story_slug>/`):**
+3. **Standard Export (`output_video/tiny_transistor/<rev>_<dd-mmm-yy>_<story_slug>/`):**
+   - Always name new story/output folders with a reverse countdown prefix (`<rev> = current_min_prefix - 1`, counting down from `999`: e.g. `994_04-dec-26_1947_origin`, next `993_05-dec-26_...`) so the newest story always sorts at the top across VS Code, Finder, and GitHub.
    - Final `.mp4` (`60 fps`, `-14.0 LUFS`), `_sfx.wav` stem, **matching-ratio thumbnail `Cover.jpg`** (`1080×1920` `9:16` for Shorts — do NOT generate mismatched `16:9` thumbnails for Shorts), `CREDITS.md`, concise+thorough `publish_guide.md` (A/B titles, thumbnail strategy, copy-paste SEO description with CC-BY URLs, backend tags `< 500` chars, pinned comment, Studio checklist), and `cues_report.json`.
-   - Also symlink the `.mp4` and `Cover.jpg` directly inside `tiny_transistor/stories/<dd-mmm-yy>_<story_slug>/` (relative links to `../../../output_video/...`) for quick browsing.
+   - Also symlink the `.mp4` and `Cover.jpg` directly inside `tiny_transistor/stories/<rev>_<dd-mmm-yy>_<story_slug>/` (relative links to `../../../output_video/...`) for quick browsing.
 
 ## Painterly & Krita Hybrid Direction (Future Evolution)
 

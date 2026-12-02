@@ -76,15 +76,15 @@ mind_fable/
 ├── research/                     # Git-ignored channel downloads & transcripts
 ├── output_video -> ../output_video/mind_fable
 └── stories/
-    └── <dd-mmm-yy>_<story_slug>/
+    └── <rev>_<dd-mmm-yy>_<story_slug>/   # Reverse countdown prefix (999, 998, ...) so newest sorts on top
 ```
 
 ---
 
 ## 5. Standard Export & Thumbnail Package
 
-For every completed MindFable episode, export into `output_video/mind_fable/<dd-mmm-yy>_<story_slug>/` (and visually inspect the cover/thumbnail before delivering):
-1. `<Story_Title>.mp4` (`1080×1920`, `60 fps`, `-14.0 LUFS`, true peak `<= -1.0 dBTP`, symlinked inside `stories/<dd-mmm-yy>_<story_slug>/`).
+For every completed MindFable episode, export into `output_video/mind_fable/<rev>_<dd-mmm-yy>_<story_slug>/` (decrementing `<rev>` from the lowest existing prefix so the newest story stays on top, and visually inspect the cover/thumbnail before delivering):
+1. `<Story_Title>.mp4` (`1080×1920`, `60 fps`, `-14.0 LUFS`, true peak `<= -1.0 dBTP`, symlinked inside `stories/<rev>_<dd-mmm-yy>_<story_slug>/`).
 2. `Cover.jpg` (`1080×1920` `9:16` Shorts thumbnail matching the Shorts video ratio — keep hook text `<= 3` words + Zico + focal visual centered inside `y = 480..1460` safe band; only create a `16:9` `1280×720` thumbnail when producing a `16:9` long-form video).
 3. `publish_guide.md` (primary + A/B titles, engagement pinned comment question, SEO description, hashtags, Studio backend tags, upload checklist).
 4. `CREDITS.md` & `cues_report.json` (`earshot` audited: `p_real >= 0.77`, `launch-grade`, zero critical/major issues).
