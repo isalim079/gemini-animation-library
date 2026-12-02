@@ -1,0 +1,98 @@
+[
+  {
+    "t": 3.82,
+    "end": 4.22,
+    "label": "Lunchbox clasp open",
+    "gain_db": -8.0,
+    "pan": -0.18,
+    "source": "Openverse Freesound #522721 (CC0)"
+  },
+  {
+    "t": 9.42,
+    "end": 10.0,
+    "label": "Cut to Big Brother across room",
+    "gain_db": -12.0,
+    "pan": 0.22,
+    "source": "Mixkit mk-1489"
+  },
+  {
+    "t": 12.6,
+    "end": 13.18,
+    "label": "Cut to walking across cafeteria",
+    "gain_db": -13.0,
+    "pan": -0.2,
+    "source": "Mixkit mk-1489"
+  },
+  {
+    "t": 12.78,
+    "end": 13.099,
+    "label": "Footstep 1 walking over",
+    "gain_db": -13.0,
+    "pan": -0.15,
+    "source": "Openverse CC0 footstep"
+  },
+  {
+    "t": 13.22,
+    "end": 13.43,
+    "label": "Footstep 2 walking over",
+    "gain_db": -12.5,
+    "pan": -0.05,
+    "source": "Openverse CC0 footstep"
+  },
+  {
+    "t": 13.68,
+    "end": 14.54,
+    "label": "He sat down (wooden chair)",
+    "gain_db": -8.5,
+    "pan": 0.2,
+    "source": "Openverse Freesound #538961 (CC0)"
+  },
+  {
+    "t": 18.12,
+    "end": 18.728,
+    "label": "The boy looked up & smiled",
+    "gain_db": -14.0,
+    "pan": -0.15,
+    "source": "Mixkit mk-2183"
+  },
+  {
+    "t": 22.42,
+    "end": 22.81,
+    "label": "Talking over lunch (speech icons)",
+    "gain_db": -13.0,
+    "pan": 0.18,
+    "source": "Openverse Freesound #188381 (CC0)"
+  },
+  {
+    "t": 28.38,
+    "end": 28.9,
+    "label": "The next day golden wipe",
+    "gain_db": -9.5,
+    "pan": 0.0,
+    "source": "Mixkit mk-1490"
+  },
+  {
+    "t": 32.68,
+    "end": 33.34,
+    "label": "Three other kids pull up chairs",
+    "gain_db": -8.5,
+    "pan": 0.35,
+    "source": "Openverse Freesound #399574 (CC0)"
+  },
+  {
+    "t": 33.15,
+    "end": 33.54,
+    "label": "Friends seated laugh pop",
+    "gain_db": -12.5,
+    "pan": -0.3,
+    "source": "Openverse Freesound #188381 (CC0)"
+  },
+  {
+    "t": 37.3,
+    "end": 37.88,
+    "label": "Push-in warm portrait ending",
+    "gain_db": -12.5,
+    "pan": 0.0,
+    "source": "Mixkit mk-1489"
+  }
+]

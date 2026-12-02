@@ -1,0 +1,1 @@
+../../characters/big_brother_rig.js

@@ -1,0 +1,120 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8" />
+<style>
+  html, body { margin: 0; padding: 0; background: #14100E; }
+  canvas { display: block; width: 1080px; height: 1920px; }
+</style>
+</head>
+<body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<script src="../../big_brother_rig.js"></script>
+<script>
+const ctx = document.getElementById('c').getContext('2d');
+const COL = { ink: '#120906', yellow: '#FBD941', cream: '#FCF5EE', wood: '#9B653B', woodDark: '#5A3418' };
+
+function rr(x, y, w, h, r) { ctx.beginPath(); ctx.roundRect(x, y, w, h, r); }
+function sf(fill, lw = 4, stroke = COL.ink) {
+  if (fill) { ctx.fillStyle = fill; ctx.fill(); }
+  if (lw > 0) { ctx.strokeStyle = stroke; ctx.lineWidth = lw; ctx.lineJoin = 'round'; ctx.stroke(); }
+}
+
+// Warm dramatic vignette split backdrop (lonely cool top-left -> sunlit golden warmth center-right)
+const bg = ctx.createLinearGradient(0, 320, 1080, 1560);
+bg.addColorStop(0, '#D7DFE7');
+bg.addColorStop(0.55, '#F5E7CE');
+bg.addColorStop(1, '#F6C67C');
+ctx.fillStyle = bg;
+ctx.fillRect(0, 0, 1080, 1920);
+
+// Subtle warm radial burst inside Shorts safe band y=480..1460
+ctx.save();
+ctx.translate(540, 960);
+for (let i = 0; i < 16; i++) {
+  ctx.rotate((Math.PI * 2) / 16);
+  ctx.fillStyle = 'rgba(255, 248, 224, 0.24)';
+  ctx.beginPath();
+  ctx.moveTo(0, 0); ctx.lineTo(-95, -1100); ctx.lineTo(95, -1100); ctx.closePath();
+  ctx.fill();
+}
+ctx.restore();
+
+// Headline centered comfortably inside y=490..660 (strictly inside y=480..1460 safe band!)
+ctx.save();
+ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+ctx.font = '900 94px -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif';
+ctx.strokeStyle = COL.ink; ctx.lineWidth = 14; ctx.lineJoin = 'round';
+ctx.strokeText('ALONE AT', 540, 560);
+ctx.fillStyle = '#FFFFFF';
+ctx.fillText('ALONE AT', 540, 560);
+ctx.strokeText('LUNCH...', 540, 662);
+ctx.fillStyle = COL.yellow;
+ctx.fillText('LUNCH...', 540, 662);
+ctx.restore();
+
+// Focal visual card centered at y=740..1240
+ctx.save();
+rr(96, 735, 888, 520, 34);
+ctx.fillStyle = 'rgba(18,9,6,0.16)';
+rr(104, 745, 888, 520, 34); ctx.fill();
+rr(96, 735, 888, 520, 34); sf('#FAF0DD', 6);
+ctx.save(); ctx.clip();
+
+// Cafeteria arched window + floor behind boy & Big Brother
+ctx.fillStyle = '#E6D6C2'; ctx.fillRect(96, 1070, 888, 200);
+rr(170, 775, 160, 260, [80, 80, 10, 10]); sf('#FDF3D7', 3.5);
+rr(420, 775, 160, 260, [80, 80, 10, 10]); sf('#FDF3D7', 3.5);
+ctx.strokeStyle = COL.ink; ctx.lineWidth = 4;
+ctx.beginPath(); ctx.moveTo(96, 1070); ctx.lineTo(984, 1070); ctx.stroke();
+
+// New boy seated shy on left (with arms & hands resting shyly!)
+ctx.save();
+ctx.translate(310, 1185); ctx.scale(1.12, 1.12);
+// Back arm
+ctx.save(); ctx.translate(22, -152); ctx.rotate(-0.35); rr(-7,-3,14,44,6); sf('#2B3E5E', 3.6);
+ctx.beginPath(); ctx.ellipse(0,44,7,8,0,0,Math.PI*2); sf('#F4C79B', 3.2); ctx.restore();
+// Kid torso + head + closed lunchbox
+rr(-28, -162, 56, 82, 16); sf('#2B3E5E', 4);
+ctx.beginPath(); ctx.moveTo(-11, -162); ctx.lineTo(0, -148); ctx.lineTo(11, -162); ctx.closePath(); sf('#FAF8F2', 3);
+// Front arm
+ctx.save(); ctx.translate(-22, -152); ctx.rotate(-0.25); rr(-7,-3,14,44,6); sf('#2B3E5E', 3.6);
+ctx.beginPath(); ctx.ellipse(0,44,7,8,0,0,Math.PI*2); sf('#F4C79B', 3.2); ctx.restore();
+ctx.beginPath(); ctx.arc(0, -196, 33, 0, Math.PI * 2); sf('#F4C79B', 4);
+ctx.beginPath(); ctx.arc(0, -206, 34, Math.PI, 0); sf('#4A3121', 4);
+for (const ex of [-9, 13]) {
+  ctx.beginPath(); ctx.ellipse(ex, -196, 6.5, 8, 0, 0, Math.PI * 2); sf('#FFF', 2.4);
+  ctx.beginPath(); ctx.arc(ex, -195, 3.2, 0, Math.PI * 2); ctx.fillStyle = COL.ink; ctx.fill();
+}
+ctx.beginPath(); ctx.moveTo(-6, -177); ctx.quadraticCurveTo(2, -182, 10, -177); sf(null, 3);
+ctx.restore();
+
+// Table in front of boy
+rr(170, 1110, 340, 26, 9); sf(COL.wood, 4);
+rr(200, 1136, 20, 95, 4); sf(COL.woodDark, 4);
+rr(460, 1136, 20, 95, 4); sf(COL.woodDark, 4);
+// Lunchbox
+rr(320, 1084, 86, 28, 7); sf('#3B8C88', 3.6);
+ctx.fillStyle = COL.yellow; ctx.fillRect(323, 1094, 80, 7);
+
+// Canonical Big Brother standing warm & welcoming on right!
+window.BigBrotherRig.drawBigBrother(ctx, {
+  x: 735, y: 1265, scale: 1.38, facing: -1,
+  view: 'threeQuarter', expr: 'warmSmile',
+  armL: -0.25, elbowL: -0.45, lookX: -0.5,
+});
+
+ctx.restore();
+ctx.restore();
+
+// Bottom dark navy/brown CTA pill inside safe band y=1305..1400
+ctx.save();
+rr(210, 1300, 660, 86, 43); sf('#211611', 5);
+ctx.fillStyle = COL.yellow;
+ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+ctx.font = '900 38px -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif';
+ctx.fillText('WHO SAT ALONE AT LUNCH?', 540, 1344);
+ctx.restore();
+</script>
+</body>
+</html>
