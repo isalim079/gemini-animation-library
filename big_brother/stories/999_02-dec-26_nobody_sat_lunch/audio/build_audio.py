@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build 48kHz stereo soundtrack for Big Brother Ep. 1 (Nobody Sat With the New Boy at Lunch)."""
+"""Build settled, warm 48kHz stereo soundtrack for Big Brother Ep. 1."""
 import json
 from pathlib import Path
 import numpy as np
@@ -103,7 +103,7 @@ def put_mono(buf: np.ndarray, x: np.ndarray, at: float, gain_db: float = 0.0, pa
         })
 
 
-# 1. Narration + Dialogue Voice Track
+# 1. Voice track (clean warm lead)
 vo_mono, _ = sf.read(str(PROJ / "voice/narration.wav"))
 vo_mono = vo_mono[:N]
 if len(vo_mono) < N:
@@ -111,62 +111,46 @@ if len(vo_mono) < N:
 voice = np.column_stack([vo_mono, vo_mono]).astype(np.float64)
 
 env = np.abs(vo_mono)
-win = round(0.20 * SR)
+win = round(0.24 * SR)
 smooth_env = np.convolve(env, np.ones(win) / win, mode="same")
-speech_mask = np.clip(smooth_env / (np.percentile(smooth_env, 95) * 0.25 + 1e-9), 0.0, 1.0)
+speech_mask = np.clip(smooth_env / (np.percentile(smooth_env, 95) * 0.20 + 1e-9), 0.0, 1.0)
 
-# 2. Continuous Warm Stereo Music Bed:
-# Felt piano ('Drops', 25.0s..65.4s) all the way + warm 12-string acoustic guitar lift on Day 2 (28.5s..40.36s)
-mus_piano = load_stereo(RAW / "02_Drops_48k.wav", start=25.0, end=25.0 + DUR, fade_in=0.05, fade_out=0.60, lp_hz=7200)
-if len(mus_piano) < N:
-    mus_piano = np.pad(mus_piano, ((0, N - len(mus_piano)), (0, 0)))
-mus_piano = mus_piano[:N]
-# Add gentle stereo Haas/width spread so stereo side stays spacious without collapsing mono
-mus_piano[:, 1] = np.roll(mus_piano[:, 1], round(0.014 * SR)) * 0.96
+# 2. Settled, soft, warm solo felt piano bed ('Drops', gentle 4.2kHz warmth roll-off, NO busy guitar!)
+mus = load_stereo(RAW / "02_Drops_48k.wav", start=25.0, end=25.0 + DUR,
+                  fade_in=0.10, fade_out=0.80, hp_hz=45, lp_hz=3800)
+if len(mus) < N:
+    mus = np.pad(mus, ((0, N - len(mus)), (0, 0)))
+mus = mus[:N]
+mus[:, 1] = np.roll(mus[:, 1], round(0.014 * SR)) * 0.96
 
-mus_guitar = load_stereo(RAW / "01_12-string-135bpm.wav_48k.wav", start=0.2, end=14.0, fade_in=1.2, fade_out=0.70, hp_hz=90, lp_hz=7500)
-mus_guitar[:, 1] = np.roll(mus_guitar[:, 1], -round(0.011 * SR))
-
-mus = mus_piano.copy()
 mus_rms = np.sqrt(np.mean(mus ** 2)) + 1e-9
-mus *= (10 ** (-20.0 / 20.0)) / mus_rms
-
-# Gentle emotional lift from t=28.5s (Day 2 sunlit cafeteria) using warm 12-string guitar
-g_start = round(28.3 * SR)
-g_n = min(len(mus_guitar), N - g_start)
-if g_n > 0:
-    g_rms = np.sqrt(np.mean(mus_guitar[:g_n] ** 2)) + 1e-9
-    g_scaled = mus_guitar[:g_n] * ((10 ** (-22.5 / 20.0)) / g_rms)
-    mus[g_start:g_start + g_n] += g_scaled
-
-# Smoothly duck music under narration while keeping continuous musical warmth (never cut to zero!)
-mus *= (1.0 - 0.45 * speech_mask)[:, None]
-fi, fo = round(0.06 * SR), round(0.65 * SR)
+# Much softer baseline (-27.0 dBFS) + deep smooth vocal duck (-62%) so voice leads effortlessly
+mus *= (10 ** (-27.0 / 20.0)) / mus_rms
+mus *= (1.0 - 0.62 * speech_mask)[:, None]
+fi, fo = round(0.10 * SR), round(0.85 * SR)
 mus[:fi] *= np.linspace(0.35, 1.0, fi)[:, None]
 mus[-fo:] *= np.linspace(1.0, 0.0, fo)[:, None]
 
-# 3. Authentic Stereo School Cafeteria Room Ambience (tucked softly in distance)
+# 3. Soft stereo cafeteria room tone tucked cleanly behind speech
 amb_src = load_stereo(RAW / "05_School_Cafeteria_Ambience_48k.wav", start=12.0, end=12.0 + DUR,
-                      fade_in=0.15, fade_out=0.70, hp_hz=180, lp_hz=4200)
+                      fade_in=0.20, fade_out=0.80, hp_hz=220, lp_hz=3200)
 if len(amb_src) < N:
     amb_src = np.pad(amb_src, ((0, N - len(amb_src)), (0, 0)))
 amb_src = amb_src[:N]
 amb_rms = np.sqrt(np.mean(amb_src ** 2)) + 1e-9
-amb = amb_src * ((10 ** (-32.0 / 20.0)) / amb_rms)
-# Thin ambience during intimate dialogue (14.5-28.2s) & final whisper beat (37.2-40.36s), swell warmly at Day 2 kids (32.6-37.0s)
+amb = amb_src * ((10 ** (-37.0 / 20.0)) / amb_rms)
 t_ax = np.arange(N) / SR
-amb_env = np.where((t_ax >= 14.5) & (t_ax <= 28.2), 0.35, 1.0)
-amb_env = np.where((t_ax >= 32.5) & (t_ax <= 37.0), 1.35, amb_env)
-amb_env = np.where(t_ax >= 37.2, 0.28, amb_env)
-amb_env_smooth = np.convolve(amb_env, np.ones(round(0.35 * SR)) / round(0.35 * SR), mode="same")
-amb *= amb_env_smooth[:, None] * (1.0 - 0.30 * speech_mask)[:, None]
+amb_env = np.where((t_ax >= 15.0) & (t_ax <= 29.4), 0.30, 1.0)
+amb_env = np.where((t_ax >= 34.5) & (t_ax <= 40.0), 1.20, amb_env)
+amb_env = np.where(t_ax >= 40.25, 0.20, amb_env)
+amb_env_smooth = np.convolve(amb_env, np.ones(round(0.40 * SR)) / round(0.40 * SR), mode="same")
+amb *= amb_env_smooth[:, None] * (1.0 - 0.35 * speech_mask)[:, None]
 
-# 4. Crisp Scene-Synced Real Foley & Transition Accents (matching exact picture cut frames!)
+# 4. Crisp subtle Foley accents synced to visual story cuts
 sfx = np.zeros((N, 2), dtype=np.float64)
 cues = []
 
-# Preload clean Foley trims
-box_open = norm_peak(load_mono_sfx(RAW / "02_opening_plastic_container2.mp3_48k.wav", start=1.12, end=1.68, hp_hz=180, snap_onset=True), -4.0)
+box_open = norm_peak(load_mono_sfx(RAW / "lunchbox_open_composite.wav", start=0.0, end=0.58, hp_hz=150, snap_onset=True), -1.5)
 whoosh_soft = norm_peak(load_mono_sfx(REV_SFX / "mk-1489_air-woosh.wav", start=0.0, end=0.58, hp_hz=220), -5.0)
 whoosh_fast = norm_peak(load_mono_sfx(REV_SFX / "mk-1490_fast-whoosh-transition.wav", start=0.0, end=0.52, hp_hz=200), -4.5)
 chair_pull = norm_peak(load_mono_sfx(RAW / "04_Wooden_Chair_-_pull_up_a_chair_fx__lift__scoot__placement__48k.wav", start=4.22, end=5.08, hp_hz=110), -4.0)
@@ -176,19 +160,18 @@ step2 = norm_peak(load_mono_sfx(TT_RAW / "footsteps_wood_1.wav", start=0.48, end
 pop_soft = norm_peak(load_mono_sfx(EP1_RAW / "01_3_Popping_Pops_48k.wav", start=0.0, end=0.35, pitch_semitones=-2.0, snap_onset=True), -5.0)
 chime_warm = norm_peak(load_mono_sfx(REV_SFX / "mk-2183_glass-hitting-a-metal.wav", start=0.0, end=0.55, pitch_semitones=-4.0, hp_hz=350, snap_onset=True), -8.0)
 
-# Exact cues synced to picture beats:
-put_mono(sfx, box_open,    at=3.82,  gain_db=-8.0,  pan=-0.18, cues=cues, label="Lunchbox clasp open", source="Openverse Freesound #522721 (CC0)")
-put_mono(sfx, whoosh_soft, at=9.42,  gain_db=-12.0, pan=0.22,  cues=cues, label="Cut to Big Brother across room", source="Mixkit mk-1489")
-put_mono(sfx, whoosh_soft, at=12.60, gain_db=-13.0, pan=-0.20, cues=cues, label="Cut to walking across cafeteria", source="Mixkit mk-1489")
-put_mono(sfx, step1,       at=12.78, gain_db=-13.0, pan=-0.15, cues=cues, label="Footstep 1 walking over", source="Openverse CC0 footstep")
-put_mono(sfx, step2,       at=13.22, gain_db=-12.5, pan=-0.05, cues=cues, label="Footstep 2 walking over", source="Openverse CC0 footstep")
-put_mono(sfx, chair_pull,  at=13.68, gain_db=-8.5,  pan=0.20,  cues=cues, label="He sat down (wooden chair)", source="Openverse Freesound #538961 (CC0)")
-put_mono(sfx, chime_warm,  at=18.12, gain_db=-14.0, pan=-0.15, cues=cues, label="The boy looked up & smiled", source="Mixkit mk-2183")
-put_mono(sfx, pop_soft,    at=22.42, gain_db=-13.0, pan=0.18,  cues=cues, label="Talking over lunch (speech icons)", source="Openverse Freesound #188381 (CC0)")
-put_mono(sfx, whoosh_fast, at=28.38, gain_db=-9.5,  pan=0.0,   cues=cues, label="The next day golden wipe", source="Mixkit mk-1490")
-put_mono(sfx, chair_scoot, at=32.68, gain_db=-8.5,  pan=0.35,  cues=cues, label="Three other kids pull up chairs", source="Openverse Freesound #399574 (CC0)")
-put_mono(sfx, pop_soft,    at=33.15, gain_db=-12.5, pan=-0.30, cues=cues, label="Friends seated laugh pop", source="Openverse Freesound #188381 (CC0)")
-put_mono(sfx, whoosh_soft, at=37.30, gain_db=-12.5, pan=0.0,   cues=cues, label="Push-in warm portrait ending", source="Mixkit mk-1489")
+put_mono(sfx, box_open,    at=3.52,  gain_db=-3.8,  pan=-0.16, cues=cues, label="Lunchbox clasp open & lid pop", source="Openverse CC0 Freesound #522721/#509497/#522722")
+put_mono(sfx, whoosh_soft, at=9.80,  gain_db=-14.0, pan=0.22,  cues=cues, label="Cut to Big Brother across room", source="Mixkit mk-1489")
+put_mono(sfx, whoosh_soft, at=12.96, gain_db=-15.0, pan=-0.20, cues=cues, label="Cut to walking over", source="Mixkit mk-1489")
+put_mono(sfx, step1,       at=13.14, gain_db=-13.5, pan=-0.15, cues=cues, label="Footstep 1 walking over", source="Openverse CC0 footstep")
+put_mono(sfx, step2,       at=13.58, gain_db=-13.0, pan=-0.05, cues=cues, label="Footstep 2 walking over", source="Openverse CC0 footstep")
+put_mono(sfx, chair_pull,  at=14.04, gain_db=-10.0, pan=0.20,  cues=cues, label="He sat down (wooden chair)", source="Openverse Freesound #538961 (CC0)")
+put_mono(sfx, chime_warm,  at=18.46, gain_db=-16.0, pan=-0.15, cues=cues, label="The boy looked up & smiled", source="Mixkit mk-2183")
+put_mono(sfx, pop_soft,    at=22.52, gain_db=-15.0, pan=0.18,  cues=cues, label="Talking over lunch", source="Openverse Freesound #188381 (CC0)")
+put_mono(sfx, whoosh_fast, at=29.50, gain_db=-12.0, pan=0.0,   cues=cues, label="The next day wipe", source="Mixkit mk-1490")
+put_mono(sfx, chair_scoot, at=34.62, gain_db=-10.5, pan=0.35,  cues=cues, label="Three kids pull up chairs", source="Openverse Freesound #399574 (CC0)")
+put_mono(sfx, pop_soft,    at=35.12, gain_db=-14.5, pan=-0.30, cues=cues, label="Friends laugh pop", source="Openverse Freesound #188381 (CC0)")
+put_mono(sfx, whoosh_soft, at=40.35, gain_db=-15.0, pan=0.0,   cues=cues, label="Push-in Big Brother noticed", source="Mixkit mk-1489")
 
 mix = voice + mus + amb + sfx
 pk = np.max(np.abs(mix))
@@ -199,4 +182,4 @@ sf.write(str(ROOT / "mix_raw.wav"), mix, SR, subtype="PCM_24")
 sf.write(str(ROOT / "sfx_only.wav"), sfx + amb, SR, subtype="PCM_24")
 sf.write(str(ROOT / "music_only.wav"), mus, SR, subtype="PCM_24")
 (ROOT / "cues_placed.json").write_text(json.dumps(cues, indent=2))
-print(f"Wrote audio/mix_raw.wav ({DUR:.2f}s) with {len(cues)} synced cues")
+print(f"Wrote settled audio/mix_raw.wav ({DUR:.2f}s) with {len(cues)} cues")

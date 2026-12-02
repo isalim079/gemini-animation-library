@@ -10,39 +10,39 @@
 </head>
 <body>
 <canvas id="stage" width="1080" height="1920"></canvas>
-<script src="./big_brother_rig.js"></script>
 <script>
 const canvas = document.getElementById('stage');
 const ctx = canvas.getContext('2d');
 
 let TIMINGS = null;
-let BG_COOL = null;
-let BG_WARM = null;
+const PLATES = {};
+const PLATE_FILES = {
+  alone: './art/scene_01_alone.jpg',
+  lunchbox: './art/scene_02b_open_lunchbox.jpg',
+  spotted: './art/scene_02_spotted.jpg',
+  sit: './art/scene_03_sit_ask.jpg',
+  boySmiles: './art/scene_04_boy_smiles.jpg',
+  talking: './art/scene_05_talking_lunch.jpg',
+  nextDay: './art/scene_06_next_day_friends.jpg',
+  noticed: './art/scene_07_bb_noticed.jpg',
+};
 
 window.setTimings = (t) => { TIMINGS = t; };
-window.loadAssets = () => Promise.all([
-  new Promise((res) => { const im = new Image(); im.onload = () => { BG_COOL = im; res(); }; im.onerror = res; im.src = './art/cafeteria_bg_cool.png'; }),
-  new Promise((res) => { const im = new Image(); im.onload = () => { BG_WARM = im; res(); }; im.onerror = res; im.src = './art/cafeteria_bg_warm.png'; }),
-]);
+window.loadAssets = () => Promise.all(
+  Object.entries(PLATE_FILES).map(([key, src]) => new Promise((res) => {
+    const im = new Image();
+    im.onload = () => { PLATES[key] = im; res(); };
+    im.onerror = res;
+    im.src = src;
+  }))
+);
 
 const COL = {
   ink: '#120906',
-  cream: '#FCF5EE',
-  woodTop: '#9B653B',
-  woodSide: '#784A27',
-  woodDark: '#5A3418',
-  benchTop: '#B07B4E',
-  windowSky: '#E6F1F7',
-  windowSun: '#FDF1CC',
-  wallTrim: '#D7C7B2',
-  floorA: '#EAE0D0',
-  floorB: '#DFD2BE',
   yellow: '#FBD941',
-  amber: '#EBAD63',
-  rust: '#BB4F2A',
-  navy: '#2B3E5E',
-  teal: '#3B8C88',
-  slateBlue: '#313036',
+  cream: '#FCF5EE',
+  bark: '#3B2514',
+  amberLight: '#F9E3B0',
 };
 
 const clamp = (v, a = 0, b = 1) => Math.max(a, Math.min(b, v));
@@ -51,346 +51,104 @@ const easeOut = (t) => 1 - Math.pow(1 - clamp(t), 3);
 const easeInOut = (t) => { t = clamp(t); return t < 0.5 ? 2*t*t : 1 - Math.pow(-2*t + 2, 2)/2; };
 const seg = (t, a, b) => easeInOut((t - a) / Math.max(0.001, b - a));
 
-function rr(x, y, w, h, r) { ctx.beginPath(); ctx.roundRect(x, y, w, h, r); }
-function sf(fill, lw = 3.8, stroke = COL.ink) {
-  if (fill) { ctx.fillStyle = fill; ctx.fill(); }
-  if (lw > 0 && stroke) {
-    ctx.strokeStyle = stroke; ctx.lineWidth = lw;
-    ctx.lineJoin = 'round'; ctx.lineCap = 'round'; ctx.stroke();
-  }
-}
+// Precompute warm drifting dust motes (adds organic life over illustrated frames like Zj_KEFZ5WUU)
+const DUST = Array.from({ length: 28 }, (_, i) => ({
+  x0: ((i * 193) % 1040) + 20,
+  y0: ((i * 277) % 1480) + 120,
+  r: 2.2 + (i % 4) * 1.1,
+  vx: (i % 2 === 0 ? 1 : -1) * (5 + (i % 5) * 2.2),
+  vy: -(8 + (i % 6) * 2.5),
+  ph: i * 0.7,
+}));
 
-function getRms(t, targetRole) {
-  if (!TIMINGS || !TIMINGS.rms_60fps) return 0;
-  const f = clamp(Math.floor(t * (TIMINGS.fps || 60)), 0, TIMINGS.rms_60fps.length - 1);
-  if (targetRole) {
-    const active = (TIMINGS.lines || []).find(l => l.role === targetRole && t >= l.start - 0.04 && t <= l.end + 0.06);
-    if (!active) return 0;
-  }
-  return clamp(TIMINGS.rms_60fps[f] * 3.8, 0, 1);
-}
-
-function blinkAt(t, period = 3.6, offset = 0.7) {
-  const m = (t + offset) % period;
-  return (m > period - 0.14) ? 1 : 0;
-}
-
-/**
- * Draw supporting school kid in exact #120906 bold-ink cel style.
- * Anchored at feet center (x, y). Height ~255px at scale=1.0.
- */
-function drawKid(ctx, opts = {}) {
+function drawPlate(key, t, tStart, tEnd, opts = {}) {
+  const im = PLATES[key];
+  if (!im) return;
   const {
-    x = 0, y = 0, scale = 1, facing = 1,
-    seated = true, expr = 'sad', // 'sad' | 'shy' | 'smile' | 'laugh' | 'talk'
-    mouthOpen = 0, blink = 0, headTilt = 0, bob = 0,
-    hairCol = '#4A3121', shirtCol = '#2B3E5E', skinCol = '#F4C79B',
-    lookX = 0, lookY = 0, waveArm = 0,
+    s0 = 1.0, s1 = 1.06,
+    x0 = 0, x1 = 0,
+    y0 = 0, y1 = 0,
+    alpha = 1,
   } = opts;
+  const p = seg(t, tStart, tEnd);
+  const sc = lerp(s0, s1, p);
+  const dx = lerp(x0, x1, p);
+  const dy = lerp(y0, y1, p);
 
   ctx.save();
-  ctx.translate(x, y + bob);
-  ctx.scale(scale * facing, scale);
+  ctx.globalAlpha = clamp(alpha);
+  ctx.translate(540 + dx, 960 + dy);
+  ctx.scale(sc, sc);
+  // Cover-fit 1080x1920 cleanly regardless of exact portrait aspect
+  const iw = im.naturalWidth || 1080;
+  const ih = im.naturalHeight || 1920;
+  const fit = Math.max(1080 / iw, 1920 / ih);
+  ctx.drawImage(im, -iw * fit / 2, -ih * fit / 2, iw * fit, ih * fit);
+  ctx.restore();
+}
 
-  const upperY = seated ? 20 : 0;
-
-  if (seated) {
-    // Seated uniform legs
-    for (const [ox, col] of [[8, '#1E2738'], [0, '#27344A']]) {
-      ctx.beginPath();
-      ctx.moveTo(-18 + ox, -78); ctx.lineTo(24 + ox, -76);
-      ctx.quadraticCurveTo(36 + ox, -74, 36 + ox, -58);
-      ctx.lineTo(35 + ox, -8); ctx.lineTo(17 + ox, -8);
-      ctx.lineTo(16 + ox, -54); ctx.lineTo(-18 + ox, -54);
-      ctx.closePath();
-      sf(col, 3.6);
-      rr(14 + ox, -10, 30, 10, 4);
-      sf('#2B2422', 3.4);
-    }
-  } else {
-    for (const [lx, col] of [[-12, '#1E2738'], [10, '#27344A']]) {
-      rr(lx - 9, -86, 18, 76, 4); sf(col, 3.6);
-      rr(lx - 10, -12, 26, 12, 4); sf('#2B2422', 3.4);
-    }
-  }
-
+function drawDust(t, intensity = 1) {
   ctx.save();
-  ctx.translate(0, upperY);
-
-  // Torso (school sweater/hoodie)
-  ctx.beginPath();
-  ctx.moveTo(-27, -162);
-  ctx.quadraticCurveTo(-32, -125, -26, -86);
-  ctx.quadraticCurveTo(0, -80, 26, -86);
-  ctx.quadraticCurveTo(32, -125, 27, -162);
-  ctx.quadraticCurveTo(0, -171, -27, -162);
-  ctx.closePath();
-  sf(shirtCol, 3.8);
-
-  // White collar V
-  ctx.beginPath();
-  ctx.moveTo(-11, -165); ctx.lineTo(0, -151); ctx.lineTo(11, -165);
-  ctx.closePath();
-  sf('#FAF8F2', 3.0);
-
-  // Arms
-  const drawKidArm = (side, ang) => {
-    ctx.save();
-    ctx.translate(side * 25, -154);
-    ctx.rotate(ang);
-    rr(-7, -3, 14, 48, 6); sf(shirtCol, 3.4);
-    ctx.beginPath(); ctx.ellipse(0, 48, 7.5, 8.5, 0, 0, Math.PI * 2); sf(skinCol, 3.2);
-    ctx.restore();
-  };
-  drawKidArm(-1, seated ? -0.45 : 0.12);
-  drawKidArm(1, seated ? -0.55 - waveArm : -0.15 - waveArm);
-
-  // Head
-  ctx.save();
-  ctx.translate(2, -172);
-  ctx.rotate(headTilt);
-
-  rr(-10, -14, 20, 18, 6); sf('#D6A178', 3.4);
-  ctx.beginPath(); ctx.ellipse(-30, -28, 7, 10, 0, 0, Math.PI * 2); sf(skinCol, 3.4);
-
-  // Face oval
-  ctx.beginPath();
-  ctx.ellipse(0, -34, 30, 32, 0, 0, Math.PI * 2);
-  sf(skinCol, 3.8);
-
-  // Shy cheeks
-  ctx.fillStyle = 'rgba(230, 130, 108, 0.32)';
-  ctx.beginPath(); ctx.ellipse(-15, -24, 6, 3.5, 0, 0, Math.PI * 2); ctx.fill();
-  ctx.beginPath(); ctx.ellipse(18, -24, 6, 3.5, 0, 0, Math.PI * 2); ctx.fill();
-
-  // Eyes
-  for (const ex of [-7, 15]) {
-    if (blink > 0.5 || expr === 'laugh') {
-      ctx.beginPath(); ctx.arc(ex, -35, 5.5, Math.PI * 1.05, Math.PI * 1.95); sf(null, 3.4);
-    } else {
-      ctx.beginPath(); ctx.ellipse(ex, -35, 6.2, 7.6, 0, 0, Math.PI * 2); sf('#FFFFFF', 2.4);
-      ctx.beginPath(); ctx.ellipse(ex + lookX * 2.2, -35 + lookY * 2, 3.1, 3.9, 0, 0, Math.PI * 2);
-      ctx.fillStyle = COL.ink; ctx.fill();
-      ctx.fillStyle = '#FFFFFF';
-      ctx.beginPath(); ctx.arc(ex + lookX * 2.2 - 1, -36.5 + lookY * 2, 1.3, 0, Math.PI * 2); ctx.fill();
-    }
-  }
-
-  // Brows
-  const bs = expr === 'sad' ? -2.8 : 0.8;
-  ctx.beginPath();
-  ctx.moveTo(-13, -47 - bs); ctx.quadraticCurveTo(-7, -50, -1, -47 + bs * 0.4);
-  ctx.moveTo(9, -47 + bs * 0.4); ctx.quadraticCurveTo(15, -50, 21, -47 - bs);
-  sf(null, 3.2, hairCol);
-
-  // Mouth
-  const openAmt = Math.max(mouthOpen, expr === 'laugh' ? 0.8 : 0);
-  if (openAmt > 0.08) {
+  for (const d of DUST) {
+    const px = ((d.x0 + d.vx * t) % 1080 + 1080) % 1080;
+    const py = ((d.y0 + d.vy * t) % 1600 + 1600) % 1600;
+    const pulse = 0.35 + 0.65 * Math.abs(Math.sin(t * 1.4 + d.ph));
+    ctx.fillStyle = `rgba(255, 242, 196, ${0.42 * pulse * intensity})`;
     ctx.beginPath();
-    ctx.ellipse(4, -17, 9, 4 + openAmt * 6.5, 0, 0, Math.PI * 2);
-    sf('#6B191C', 2.8);
-  } else if (expr === 'sad') {
-    ctx.beginPath(); ctx.moveTo(-4, -15); ctx.quadraticCurveTo(4, -19, 12, -15); sf(null, 3.0);
-  } else if (expr === 'shy' || expr === 'smile') {
-    ctx.beginPath(); ctx.moveTo(-5, -18); ctx.quadraticCurveTo(4, -11, 13, -18); sf(null, 3.0);
-  } else {
-    ctx.beginPath(); ctx.moveTo(-4, -17); ctx.lineTo(10, -17); sf(null, 3.0);
+    ctx.arc(px, py, d.r, 0, Math.PI * 2);
+    ctx.fill();
   }
-
-  // Hair cap
-  ctx.beginPath();
-  ctx.moveTo(-30, -34);
-  ctx.quadraticCurveTo(-36, -62, -10, -68);
-  ctx.quadraticCurveTo(8, -74, 24, -64);
-  ctx.quadraticCurveTo(36, -54, 30, -34);
-  ctx.quadraticCurveTo(18, -52, 2, -52);
-  ctx.quadraticCurveTo(-14, -50, -24, -38);
-  ctx.closePath();
-  sf(hairCol, 3.8);
-
-  ctx.restore();
-  ctx.restore();
   ctx.restore();
 }
 
-function drawLunchbox(x, y, openAmt) {
-  ctx.save();
-  ctx.translate(x, y);
-  // Base box
-  rr(-44, -22, 88, 36, 8); sf(COL.teal, 3.6);
-  // Yellow stripe
-  ctx.fillStyle = COL.yellow;
-  ctx.fillRect(-41, -8, 82, 8);
-  ctx.strokeStyle = COL.ink; ctx.lineWidth = 2.5;
-  ctx.strokeRect(-41, -8, 82, 8);
-
-  if (openAmt > 0.1) {
-    // Sandwich & apple peeking inside
-    ctx.beginPath(); ctx.moveTo(-26, -22); ctx.lineTo(-4, -36); ctx.lineTo(14, -22); ctx.closePath(); sf('#E8BD7C', 3.0);
-    ctx.beginPath(); ctx.arc(22, -26, 10, 0, Math.PI * 2); sf('#D9584B', 3.0);
-  }
-
-  // Hinged Lid opening neatly RIGHTWARD onto table away from the boy's face
-  ctx.save();
-  ctx.translate(44, -22);
-  ctx.rotate(openAmt * 1.25);
-  rr(-88, -14, 88, 16, 7); sf('#4BA8A3', 3.6);
-  // Handle arch
-  ctx.beginPath(); ctx.arc(-44, -14, 14, Math.PI, 0); sf(null, 3.6);
-  ctx.restore();
-  ctx.restore();
-}
-
-function drawSpeechBubble(x, y, text, scale = 1, tailDir = 'left') {
+function drawSpeechBubble(x, y, text, scale = 1, tailDir = 'right') {
+  if (scale <= 0.02) return;
   ctx.save();
   ctx.translate(x, y);
   ctx.scale(scale, scale);
-  ctx.font = '800 30px -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif';
+  ctx.font = '800 31px -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif';
   const tw = ctx.measureText(text).width;
-  const bw = tw + 56, bh = 68;
-  // Shadow
-  ctx.fillStyle = 'rgba(18,9,6,0.16)';
-  rr(-bw/2 + 4, -bh/2 + 5, bw, bh, 22); ctx.fill();
-  // Bubble + tail
-  ctx.beginPath();
-  ctx.roundRect(-bw/2, -bh/2, bw, bh, 22);
-  sf('#FFFFFF', 3.8);
+  const bw = tw + 54, bh = 68;
+  ctx.fillStyle = 'rgba(18, 9, 6, 0.22)';
+  ctx.beginPath(); ctx.roundRect(-bw/2 + 4, -bh/2 + 5, bw, bh, 22); ctx.fill();
+
+  ctx.beginPath(); ctx.roundRect(-bw/2, -bh/2, bw, bh, 22);
+  ctx.fillStyle = '#FFFFFF'; ctx.fill();
+  ctx.strokeStyle = COL.ink; ctx.lineWidth = 4; ctx.stroke();
+
   ctx.beginPath();
   if (tailDir === 'left') {
-    ctx.moveTo(-bw/2 + 44, bh/2 - 2); ctx.lineTo(-bw/2 + 24, bh/2 + 22); ctx.lineTo(-bw/2 + 68, bh/2 - 2);
+    ctx.moveTo(-bw/2 + 44, bh/2 - 2); ctx.lineTo(-bw/2 + 22, bh/2 + 24); ctx.lineTo(-bw/2 + 70, bh/2 - 2);
   } else {
-    ctx.moveTo(bw/2 - 68, bh/2 - 2); ctx.lineTo(bw/2 - 24, bh/2 + 22); ctx.lineTo(bw/2 - 44, bh/2 - 2);
+    ctx.moveTo(bw/2 - 70, bh/2 - 2); ctx.lineTo(bw/2 - 22, bh/2 + 24); ctx.lineTo(bw/2 - 44, bh/2 - 2);
   }
   ctx.closePath();
-  sf('#FFFFFF', 3.8);
-  // Cover inner stroke join cleanly
+  ctx.fillStyle = '#FFFFFF'; ctx.fill();
+  ctx.strokeStyle = COL.ink; ctx.lineWidth = 4; ctx.stroke();
   ctx.fillStyle = '#FFFFFF';
   ctx.fillRect(-bw/2 + 18, bh/2 - 6, bw - 36, 8);
 
   ctx.fillStyle = COL.ink;
   ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
-  ctx.fillText(text, 0, 2);
+  ctx.fillText(text, 0, 1);
   ctx.restore();
 }
 
-function drawCafeteriaBackdrop(t, warmth = 0, showLeftTable = true, showRightTable = true) {
-  // Base Krita painted wash softened smoothly
-  ctx.fillStyle = warmth > 0.5 ? '#FAF0DE' : '#EAE3D8';
+function drawMemorySlate(t, a, b, text) {
+  const p = clamp((t - a) / (b - a));
+  const alpha = p < 0.22 ? p / 0.22 : p > 0.78 ? (1 - p) / 0.22 : 1;
+  ctx.save();
+  ctx.globalAlpha = clamp(alpha);
+  const g = ctx.createRadialGradient(540, 960, 80, 540, 960, 920);
+  g.addColorStop(0, '#59391F');
+  g.addColorStop(1, '#2B190C');
+  ctx.fillStyle = g;
   ctx.fillRect(0, 0, 1080, 1920);
-  if (BG_COOL && BG_WARM) {
-    ctx.save();
-    ctx.globalAlpha = 0.45;
-    ctx.drawImage(BG_COOL, 0, 0, 1080, 1920);
-    if (warmth > 0.01) {
-      ctx.globalAlpha = 0.55 * clamp(warmth);
-      ctx.drawImage(BG_WARM, 0, 0, 1080, 1920);
-    }
-    ctx.restore();
-  }
 
-  // Back wall wainscot band
-  ctx.fillStyle = warmth > 0.5 ? 'rgba(235, 218, 192, 0.85)' : 'rgba(220, 212, 200, 0.85)';
-  ctx.fillRect(0, 880, 1080, 190);
-  ctx.strokeStyle = COL.ink; ctx.lineWidth = 4;
-  ctx.beginPath(); ctx.moveTo(0, 880); ctx.lineTo(1080, 880); ctx.stroke();
-
-  // Floor perspective tiles
-  ctx.fillStyle = warmth > 0.6 ? '#E8D9C1' : '#DDD3C4';
-  ctx.fillRect(0, 1070, 1080, 850);
-  ctx.beginPath(); ctx.moveTo(0, 1070); ctx.lineTo(1080, 1070); ctx.stroke();
-  ctx.strokeStyle = 'rgba(18, 9, 6, 0.14)'; ctx.lineWidth = 2.5;
-  for (let gx = -240; gx <= 1320; gx += 180) {
-    ctx.beginPath(); ctx.moveTo(540 + (gx - 540) * 0.45, 1070); ctx.lineTo(gx, 1920); ctx.stroke();
-  }
-
-  // Sunlit School Windows (3 tall arched panes)
-  for (const wx of [150, 540, 930]) {
-    ctx.save();
-    rr(wx - 115, 310, 230, 440, [115, 115, 12, 12]);
-    sf(warmth > 0.5 ? '#FFF3C9' : '#EBF4F8', 4);
-    ctx.save(); ctx.clip();
-    ctx.strokeStyle = COL.ink; ctx.lineWidth = 3.2;
-    ctx.beginPath(); ctx.moveTo(wx, 310); ctx.lineTo(wx, 750);
-    ctx.moveTo(wx - 115, 530); ctx.lineTo(wx + 115, 530);
-    ctx.stroke();
-    ctx.fillStyle = `rgba(251, 217, 65, ${0.14 + warmth * 0.24})`;
-    ctx.fillRect(wx - 115, 310, 230, 440);
-    ctx.restore();
-    ctx.restore();
-  }
-
-  // Wall clock
-  ctx.save();
-  ctx.translate(345, 480);
-  ctx.beginPath(); ctx.arc(0, 0, 38, 0, Math.PI * 2); sf('#FFFDF8', 3.6);
-  ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(0, -22); ctx.moveTo(0, 0); ctx.lineTo(14, 8); sf(null, 3.2);
-  ctx.restore();
-
-  // Diagonal sunlight beams from right-top windows
-  ctx.save();
-  ctx.fillStyle = `rgba(255, 240, 190, ${0.10 + warmth * 0.18})`;
-  ctx.beginPath();
-  ctx.moveTo(800, 320); ctx.lineTo(1060, 320); ctx.lineTo(520, 1520); ctx.lineTo(140, 1520);
-  ctx.closePath(); ctx.fill();
-  ctx.restore();
-
-  // Distant Background Happy Tables (hidden selectively to prevent any double-table overlap!)
-  const bgTables = [];
-  if (showLeftTable) bgTables.push([210, 1080, [{ s: '#D95F59', h: '#332219' }, { s: '#4B8BBE', h: '#6B4226' }]]);
-  if (showRightTable) bgTables.push([875, 1075, [{ s: '#E28743', h: '#2A1D17' }, { s: '#4C9A70', h: '#4E3422' }]]);
-
-  for (const [tx, ty, kids] of bgTables) {
-    ctx.save();
-    ctx.translate(tx, ty);
-    ctx.scale(0.55, 0.55);
-    drawKid(ctx, { x: -75, y: 12, seated: true, facing: 1, expr: 'laugh', shirtCol: kids[0].s, hairCol: kids[0].h, bob: Math.sin(t * 5.2 + tx) * 2.5 });
-    drawKid(ctx, { x: 75, y: 12, seated: true, facing: -1, expr: 'smile', shirtCol: kids[1].s, hairCol: kids[1].h, bob: Math.cos(t * 4.8 + tx) * 2.0 });
-    rr(-120, -68, 240, 20, 7); sf(COL.woodTop, 3.6);
-    rr(-105, -48, 16, 62, 4); sf(COL.woodDark, 3.2);
-    rr(89, -48, 16, 62, 4); sf(COL.woodDark, 3.2);
-    ctx.restore();
-  }
-}
-
-function drawHeroTable(x, y, w = 520) {
-  ctx.save();
-  ctx.translate(x, y);
-  // Table legs
-  rr(-w/2 + 38, 18, 22, 132, 5); sf(COL.woodDark, 4);
-  rr(w/2 - 60, 18, 22, 132, 5); sf(COL.woodDark, 4);
-  // Front bench
-  rr(-w/2 + 22, 72, w - 44, 22, 7); sf(COL.benchTop, 3.8);
-  // Table apron & main tabletop
-  rr(-w/2 + 18, 16, w - 36, 16, 4); sf(COL.woodSide, 3.6);
-  rr(-w/2, -10, w, 28, 10); sf(COL.woodTop, 4.2);
-  // Highlight edge
-  ctx.fillStyle = 'rgba(255, 245, 220, 0.25)';
-  ctx.fillRect(-w/2 + 12, -6, w - 24, 6);
-  ctx.restore();
-}
-
-function drawTopBanner(t) {
-  let label = null, bg = COL.yellow, fg = COL.ink;
-  if (t >= 28.40 && t < 32.65) {
-    label = 'THE NEXT DAY';
-    bg = COL.yellow; fg = COL.ink;
-  } else if (t >= 34.85 && t < 37.25) {
-    label = 'HE WAS NOT NEW ANYMORE';
-    bg = '#211611'; fg = COL.yellow;
-  }
-  if (!label) return;
-  const a = t < 32.65 ? seg(t, 28.40, 28.75) * (1 - seg(t, 32.25, 32.65))
-                      : seg(t, 34.85, 35.15) * (1 - seg(t, 36.95, 37.25));
-  ctx.save();
-  ctx.globalAlpha = clamp(a);
-  ctx.translate(540, 275);
-  ctx.font = '900 32px -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif';
-  const pw = ctx.measureText(label).width + 64;
-  ctx.fillStyle = 'rgba(18,9,6,0.16)';
-  rr(-pw/2 + 4, -27, pw, 62, 22); ctx.fill();
-  rr(-pw/2, -31, pw, 62, 22); sf(bg, 4);
-  ctx.fillStyle = fg; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
-  ctx.fillText(label, 0, 1);
+  ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+  ctx.font = 'italic 700 66px "Georgia", "Times New Roman", serif';
+  ctx.fillStyle = COL.amberLight;
+  ctx.fillText(text, 540, 940);
   ctx.restore();
 }
 
@@ -401,17 +159,25 @@ const KEY_WORDS = new Set([
 ]);
 
 function drawCaptions(t) {
-  // Frame 0 full opening hook right on screen (0.00 - 3.60s) so mute viewers read immediately!
+  // Subtle bottom readability gradient scrim strictly beneath lower captions
+  const scrim = ctx.createLinearGradient(0, 1340, 0, 1920);
+  scrim.addColorStop(0, 'rgba(18, 9, 6, 0)');
+  scrim.addColorStop(0.35, 'rgba(18, 9, 6, 0.34)');
+  scrim.addColorStop(1, 'rgba(18, 9, 6, 0.52)');
+  ctx.fillStyle = scrim;
+  ctx.fillRect(0, 1340, 1080, 580);
+
+  // Frame 0 full opening hook right on screen (0.00 - 3.60s)
   if (t < 3.65) {
     const a = 1 - seg(t, 3.35, 3.65);
     ctx.save();
     ctx.globalAlpha = clamp(a);
     ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
     ctx.font = '900 54px -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif';
-    ctx.strokeStyle = COL.ink; ctx.lineWidth = 10; ctx.lineJoin = 'round';
+    ctx.strokeStyle = COL.ink; ctx.lineWidth = 11; ctx.lineJoin = 'round';
     const lines = ['"It was his first day.', 'He ate lunch alone. Again."'];
     lines.forEach((ln, i) => {
-      const yy = 1388 + i * 68;
+      const yy = 1445 + i * 68;
       ctx.strokeText(ln, 540, yy);
       ctx.fillStyle = i === 1 ? COL.yellow : '#FFFFFF';
       ctx.fillText(ln, 540, yy);
@@ -449,10 +215,10 @@ function drawCaptions(t) {
     const isKey = KEY_WORDS.has(wc);
     const wx = cx + widths[i] / 2;
     ctx.save();
-    ctx.translate(wx, 1405);
+    ctx.translate(wx, 1488);
     const sc = isNow ? 1.09 : 1.0;
     ctx.scale(sc, sc);
-    ctx.strokeStyle = COL.ink; ctx.lineWidth = 9; ctx.lineJoin = 'round';
+    ctx.strokeStyle = COL.ink; ctx.lineWidth = 10; ctx.lineJoin = 'round';
     ctx.strokeText(w.word, 0, 0);
     ctx.fillStyle = (isNow || isKey) ? COL.yellow : '#FFFFFF';
     ctx.fillText(w.word, 0, 0);
@@ -464,249 +230,57 @@ function drawCaptions(t) {
 
 window.renderAtTime = (t) => {
   ctx.clearRect(0, 0, 1080, 1920);
+  ctx.fillStyle = '#14100E';
+  ctx.fillRect(0, 0, 1080, 1920);
 
-  // Smooth narrative warmth progression: lonely shadow -> warm empathy -> bright Day 2 gold
-  let warmth = 0.08;
-  if (t >= 12.6 && t < 28.4) warmth = lerp(0.15, 0.72, seg(t, 12.6, 24.5));
-  else if (t >= 28.4) warmth = lerp(0.85, 1.0, seg(t, 28.4, 33.5));
-
-  // Cut 0: Lonely table (0 - 9.42)
-  // Cut 1: Big Brother across cafeteria (9.42 - 12.60)
-  // Cut 2: Walks over & sits (12.60 - 18.12)
-  // Cut 3: Close reaction on boy + dialogue (18.12 - 22.42)
-  // Cut 4: Whole lunch chatting warmly (22.42 - 28.38)
-  // Cut 5 & 6: Next Day + 3 friends sit (28.38 - 37.30)
-  // Cut 7: Big Brother noticed close portrait (37.30 - 40.36)
-
-  ctx.save();
-  // Subtle cinematic camera framing per cut
-  let camX = 540, camY = 960, camScale = 1.0;
-  if (t < 9.42) {
-    camScale = lerp(1.0, 1.05, seg(t, 0, 9.4));
-    camY = 960;
-  } else if (t < 12.60) {
-    camX = 540; camY = 950; camScale = lerp(1.02, 1.07, seg(t, 9.42, 12.6));
-  } else if (t < 18.12) {
-    camScale = 1.02;
-  } else if (t < 22.42) {
-    camX = 485; camY = 1005; camScale = lerp(1.16, 1.22, seg(t, 18.12, 22.42));
-  } else if (t < 28.38) {
-    camScale = lerp(1.04, 1.08, seg(t, 22.42, 28.38));
-  } else if (t < 37.30) {
-    camScale = lerp(1.0, 1.04, seg(t, 28.38, 37.30));
-  } else {
-    camX = 540; camY = 980; camScale = lerp(1.0, 1.06, seg(t, 37.30, 40.36));
-  }
-
-  ctx.translate(540, 960);
-  ctx.scale(camScale, camScale);
-  ctx.translate(-camX, -camY);
-
-  drawCafeteriaBackdrop(t, warmth, t >= 12.60 && t < 37.30, t < 9.42 || t >= 12.60);
-
-  // Lonely vignette shadow over foreground table ONLY during lonely opening (0 - 12.6s)
-  if (t < 13.5) {
-    const lonA = (1 - seg(t, 12.2, 13.5)) * 0.24;
-    const g = ctx.createRadialGradient(440, 1180, 90, 440, 1180, 520);
-    g.addColorStop(0, `rgba(49, 48, 54, ${lonA * 0.3})`);
-    g.addColorStop(1, `rgba(28, 34, 48, ${lonA})`);
-    ctx.fillStyle = g;
-    ctx.fillRect(0, 0, 1080, 1920);
-  }
-
-  const bbRMS = getRms(t, 'big_brother');
-  const boyRMS = getRms(t, 'boy');
-  const bbBlink = blinkAt(t, 3.8, 0.9);
-  const boyBlink = blinkAt(t, 3.2, 1.7);
-
-  if (t < 9.42) {
-    // BEAT 1 & 2: Boy alone at big empty table (shifted slightly higher for generous caption gap)
-    const openAmt = seg(t, 3.80, 4.45);
-    const peek = t > 5.4 ? Math.sin((t - 5.4) * 1.4) * 0.7 : 0;
-    drawKid(ctx, {
-      x: 410, y: 1264, scale: 1.05, facing: 1, seated: true,
-      expr: 'sad', headTilt: t < 3.8 ? 0.10 : 0.04,
-      lookX: peek, lookY: t < 3.8 ? 0.8 : 0.1, blink: boyBlink,
-    });
-    drawHeroTable(540, 1192, 560);
-    drawLunchbox(476, 1170, openAmt);
-    rr(338, 1220, 42, 46, 10); sf('#3D5378', 3.4);
-  } else if (t < 12.60) {
-    // BEAT 3: Big Brother sees the boy from across the room (clean unobstructed left background table!)
-    ctx.save();
-    ctx.translate(250, 1165); ctx.scale(0.68, 0.68);
-    drawKid(ctx, { x: -45, y: 74, seated: true, facing: 1, expr: 'sad', headTilt: 0.08 });
-    drawHeroTable(0, 0, 340);
-    drawLunchbox(26, -22, 1);
-    ctx.restore();
-
-    // Big Brother midground right with cafeteria tray looking left toward boy
-    window.BigBrotherRig.drawBigBrother(ctx, {
-      x: 720, y: 1340, scale: 1.16, facing: -1,
-      view: 'threeQuarter', expr: 'empathetic', prop: 'tray',
-      lookX: -0.7, headTilt: -0.05, blink: bbBlink,
-      bob: Math.sin(t * 2.4) * 2,
-    });
-  } else if (t < 28.38) {
-    // BEATS 4, 5, 6: Walks over, sits, talks!
-    const walkT = seg(t, 12.60, 13.70);
-    const sitting = t >= 13.70;
-    const bbX = sitting ? 648 : lerp(840, 648, walkT);
-    const bbY = 1280;
-
-    // Boy expressions & speaking animation
-    let boyExpr = 'sad', boyTilt = 0.08, boyLookX = 0.3, boyLookY = 0.3;
-    if (t >= 18.10 && t < 20.85) {
-      const lookP = seg(t, 18.10, 19.30);
-      boyExpr = lookP > 0.55 ? 'smile' : 'shy';
-      boyTilt = lerp(0.08, -0.04, lookP);
-      boyLookX = 0.7; boyLookY = lerp(0.4, -0.1, lookP);
-    } else if (t >= 20.85 && t < 22.40) {
-      boyExpr = 'smile'; boyTilt = -0.04; boyLookX = 0.7; boyLookY = -0.1;
-    } else if (t >= 22.40) {
-      boyExpr = Math.sin(t * 3.1) > 0.3 ? 'laugh' : 'smile';
-      boyTilt = Math.sin(t * 2.7) * 0.04;
-      boyLookX = 0.65; boyLookY = -0.05;
+  // Smooth cinematic choreography across all 8 cohesive illustrated plates:
+  if (t < 3.55) {
+    // Shot 1: Lonely first day, closed lunchbox
+    drawPlate('alone', t, 0.0, 3.55, { s0: 1.00, s1: 1.045, x0: 0, x1: 8, y0: 0, y1: -6 });
+    drawDust(t, 0.65);
+  } else if (t < 9.80) {
+    // Shot 2: Crisp clasp unclick & lid pop (3.55-4.10s) before narration speaks at 4.16s
+    drawPlate('alone', t, 0.0, 4.12, { s0: 1.045, s1: 1.05, x0: 8, x1: 8, y0: -6, y1: -6 });
+    const fadeOpen = seg(t, 3.55, 4.10);
+    drawPlate('lunchbox', t, 3.55, 9.80, { s0: 1.045, s1: 1.08, x0: 8, x1: -12, y0: -6, y1: -14, alpha: fadeOpen });
+    drawDust(t, 0.70);
+  } else if (t < 12.96) {
+    // Shot 3: Big Brother notices from across the room
+    drawPlate('spotted', t, 9.80, 12.96, { s0: 1.01, s1: 1.07, x0: -10, x1: 8, y0: 6, y1: -10 });
+    drawDust(t, 0.85);
+  } else if (t < 18.46) {
+    // Shot 4: Walks over, sits down, asks "Hey. What game do you play?"
+    drawPlate('sit', t, 12.96, 18.46, { s0: 1.02, s1: 1.07, x0: 14, x1: -6, y0: 8, y1: -8 });
+    drawDust(t, 0.90);
+    if (t >= 15.72 && t <= 18.30) {
+      const bScale = seg(t, 15.72, 15.95) * (1 - seg(t, 18.10, 18.30));
+      drawSpeechBubble(605, 435, 'Hey. What game do you play?', clamp(bScale), 'right');
     }
-
-    drawKid(ctx, {
-      x: 400, y: 1266, scale: 1.06, facing: 1, seated: true,
-      expr: boyExpr, mouthOpen: boyRMS, blink: boyBlink,
-      headTilt: boyTilt, lookX: boyLookX, lookY: boyLookY,
-      waveArm: t >= 22.4 ? Math.sin(t * 4.5) * 0.14 : 0,
-    });
-
-    if (sitting) {
-      window.BigBrotherRig.drawBigBrother(ctx, {
-        x: bbX, y: bbY, scale: 1.05, facing: -1,
-        view: 'seated',
-        expr: t >= 22.4 ? (Math.sin(t * 2.5) > 0.4 ? 'laugh' : 'happy') : 'warmSmile',
-        mouthOpen: bbRMS, blink: bbBlink,
-        armL: t >= 22.4 ? -0.45 + Math.sin(t * 4.2) * 0.16 : -0.35,
-        elbowL: -0.65,
-        headTilt: t >= 22.4 ? Math.sin(t * 2.3) * 0.03 : -0.03,
-        lookX: -0.5,
-      });
-    } else {
-      window.BigBrotherRig.drawBigBrother(ctx, {
-        x: bbX, y: bbY, scale: 1.05, facing: -1,
-        view: 'threeQuarter', expr: 'warmSmile', prop: 'tray',
-        walkPhase: (t - 12.6) * 8.5, blink: bbBlink, lookX: -0.6,
-        bob: Math.abs(Math.sin((t - 12.6) * 8.5)) * -4,
-      });
+  } else if (t < 22.52) {
+    // Shot 5: Close emotional shot on the boy smiling a little -> "You play it too?"
+    drawPlate('boySmiles', t, 18.46, 22.52, { s0: 1.01, s1: 1.08, x0: -8, x1: 6, y0: 10, y1: -8 });
+    drawDust(t, 1.0);
+    if (t >= 21.05 && t <= 22.45) {
+      const bScale = seg(t, 21.05, 21.27) * (1 - seg(t, 22.22, 22.45));
+      drawSpeechBubble(430, 490, 'You play it too?', clamp(bScale), 'left');
     }
-
-    drawHeroTable(540, 1192, 560);
-    drawLunchbox(462, 1170, 1.0);
-    if (sitting) {
-      // Big Brother's blue tray resting cleanly on tabletop!
-      rr(570, 1174, 96, 12, 4); sf('#4C6B8A', 3.2);
-      rr(584, 1159, 36, 15, 4); sf('#E5A95E', 2.8);
-      rr(628, 1154, 20, 20, 3); sf('#D95F59', 2.8);
-    }
-
-    // Speech Bubbles & Story Props inside Beats 4-6
-    if (t >= 15.35 && t <= 17.95) {
-      const bScale = seg(t, 15.35, 15.60) * (1 - seg(t, 17.75, 17.95));
-      drawSpeechBubble(520, 885, 'Hey. What game do you play?', clamp(bScale), 'right');
-    } else if (t >= 20.80 && t <= 22.35) {
-      const bScale = seg(t, 20.80, 21.02) * (1 - seg(t, 22.12, 22.35));
-      drawSpeechBubble(455, 935, 'You play it too?', clamp(bScale), 'left');
-    }
-
-    // Floating warm topic badges ("About games. About school.") during Beat 6
-    if (t >= 23.8 && t <= 28.1) {
-      const fa = seg(t, 23.8, 24.3) * (1 - seg(t, 27.6, 28.1));
-      ctx.save(); ctx.globalAlpha = fa;
-      const fy = Math.sin(t * 2.8) * 6;
-      rr(470, 855 + fy, 140, 50, 14); sf(COL.yellow, 3.4);
-      ctx.fillStyle = COL.ink; ctx.font = '800 22px sans-serif'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
-      ctx.fillText('🎮  📚  💬', 540, 881 + fy);
-      ctx.restore();
-    }
-  } else if (t < 37.30) {
-    // BEATS 7 & 8: THE NEXT DAY — Boy returns, 3 friends join!
-    const kidsJoin = seg(t, 32.55, 33.45);
-    const wave = Math.sin(t * 5.0) * 0.22;
-
-    drawKid(ctx, {
-      x: 416, y: 1266, scale: 1.06, facing: 1, seated: true,
-      expr: t >= 32.7 ? 'laugh' : 'smile', blink: boyBlink,
-      lookX: 0.4, waveArm: kidsJoin * wave * 0.4,
-    });
-
-    if (kidsJoin > 0.02) {
-      ctx.save(); ctx.globalAlpha = kidsJoin;
-      const slide = (1 - kidsJoin) * 120;
-      drawKid(ctx, {
-        x: 645 + slide, y: 1266, scale: 1.04, facing: -1, seated: true,
-        expr: 'laugh', shirtCol: '#E28743', hairCol: '#2A1D17', skinCol: '#ECC096',
-        waveArm: wave, bob: Math.sin(t * 4.4) * 2,
-      });
-      drawKid(ctx, {
-        x: 278 - slide, y: 1258, scale: 0.98, facing: 1, seated: true,
-        expr: 'smile', shirtCol: '#4B8BBE', hairCol: '#6B4226', skinCol: '#F3C89C',
-        bob: Math.cos(t * 4.1) * 2,
-      });
-      drawKid(ctx, {
-        x: 785 + slide, y: 1258, scale: 0.98, facing: -1, seated: true,
-        expr: 'smile', shirtCol: '#D95F59', hairCol: '#38261C', skinCol: '#DEA87C',
-        bob: Math.sin(t * 3.9 + 1) * 2,
-      });
-      ctx.restore();
-    }
-
-    drawHeroTable(540, 1192, 610);
-    drawLunchbox(476, 1170, 1.0);
-    if (kidsJoin > 0.2) {
-      ctx.save(); ctx.globalAlpha = kidsJoin;
-      rr(574, 1170, 76, 14, 5); sf('#4C6B8A', 3);
-      rr(315, 1170, 76, 14, 5); sf('#D98B48', 3);
-      ctx.restore();
+  } else if (t < 29.50) {
+    // Shot 6: Talking the whole lunch happily together
+    drawPlate('talking', t, 22.52, 29.50, { s0: 1.00, s1: 1.065, x0: 10, x1: -10, y0: 4, y1: -8 });
+    drawDust(t, 1.15);
+  } else if (t < 40.35) {
+    // Shot 7: Day 2 sunlit group table + espresso handwritten slate wipe (29.50 - 30.72s)
+    drawPlate('nextDay', t, 29.50, 40.35, { s0: 1.02, s1: 1.075, x0: -12, x1: 10, y0: 12, y1: -8 });
+    drawDust(t, 1.30);
+    if (t < 30.72) {
+      drawMemorySlate(t, 29.50, 30.72, 'The next day...');
     }
   } else {
-    // BEAT 9: Hero warm sunlit close-up — "Big Brother noticed."
-    // Clean opaque happy kids table in left-midground (no double-table ghost overlap!)
-    ctx.save();
-    ctx.translate(250, 1140); ctx.scale(0.66, 0.66);
-    drawKid(ctx, { x: -85, y: 74, seated: true, facing: 1, expr: 'laugh', waveArm: 0.15 });
-    drawKid(ctx, { x: 85, y: 74, seated: true, facing: -1, expr: 'smile', shirtCol: '#E28743' });
-    drawHeroTable(0, 0, 340);
-    ctx.restore();
-
-    // Big Brother in prominent warm sunlit portrait above caption zone (pure Character Sheet likeness!)
-    window.BigBrotherRig.drawBigBrother(ctx, {
-      x: 650, y: 1345, scale: 1.44, facing: -1,
-      view: 'threeQuarter', expr: 'warmSmile',
-      armL: -0.14, elbowL: -0.25, armR: 0.1,
-      blink: bbBlink, lookX: -0.4, headTilt: -0.03,
-      bob: Math.sin(t * 2.0) * 3,
-    });
-
-    // Golden warm sparkle glow around Big Brother
-    const spA = seg(t, 37.5, 38.4);
-    ctx.save(); ctx.globalAlpha = spA * 0.85;
-    for (const [sx, sy, r] of [[390, 740, 14], [750, 790, 18], [430, 650, 10]]) {
-      ctx.fillStyle = COL.yellow;
-      ctx.beginPath();
-      ctx.moveTo(sx, sy - r); ctx.quadraticCurveTo(sx, sy, sx + r, sy);
-      ctx.quadraticCurveTo(sx, sy, sx, sy + r); ctx.quadraticCurveTo(sx, sy, sx - r, sy);
-      ctx.quadraticCurveTo(sx, sy, sx, sy - r);
-      sf(COL.yellow, 2.5);
-    }
-    ctx.restore();
+    // Shot 8: Warm sunlit portrait — "Big Brother noticed."
+    drawPlate('noticed', t, 40.35, 43.48, { s0: 1.00, s1: 1.06, x0: -6, x1: 6, y0: 6, y1: -8 });
+    drawDust(t, 1.25);
   }
 
-  ctx.restore(); // end camera transform
-
-  // Subtle screen-space transition flash on "THE NEXT DAY" (28.35 - 28.85s)
-  if (t >= 28.25 && t <= 28.95) {
-    const fa = Math.sin(clamp((t - 28.25) / 0.70) * Math.PI);
-    ctx.fillStyle = `rgba(255, 245, 215, ${fa * 0.65})`;
-    ctx.fillRect(0, 0, 1080, 1920);
-  }
-
-  drawTopBanner(t);
   drawCaptions(t);
 };
 </script>

@@ -11,11 +11,11 @@ const STORY = path.resolve(path.dirname(new URL(import.meta.url).pathname), '../
 const OUT = path.resolve(STORY, '../../../output_video/big_brother/999_02-dec-26_nobody_sat_lunch/Cover.jpg');
 fs.mkdirSync(path.dirname(OUT), { recursive: true });
 
-const MIME = { '.html': 'text/html; charset=utf-8', '.js': 'application/javascript; charset=utf-8' };
+const MIME = { '.html': 'text/html; charset=utf-8', '.js': 'application/javascript; charset=utf-8', '.jpg': 'image/jpeg', '.png': 'image/png' };
 const server = http.createServer((req, res) => {
   const urlPath = (req.url || '/').split('?')[0];
   let filePath = path.join(STORY, 'qa', 'thumb', urlPath === '/' ? 'index.html' : urlPath);
-  if (urlPath.includes('big_brother_rig.js')) filePath = path.join(STORY, 'big_brother_rig.js');
+  if (urlPath.startsWith('/art/')) filePath = path.join(STORY, urlPath.slice(1));
   if (!fs.existsSync(filePath)) { res.writeHead(404); return res.end(); }
   res.writeHead(200, { 'Content-Type': MIME[path.extname(filePath)] || 'application/octet-stream' });
   fs.createReadStream(filePath).pipe(res);
@@ -29,6 +29,7 @@ const browser = await chromium.launch({
 });
 const page = await browser.newPage({ viewport: { width: 1080, height: 1920, deviceScaleFactor: 1 } });
 await page.goto(`http://127.0.0.1:${server.address().port}/`, { waitUntil: 'networkidle' });
+await page.waitForFunction(() => window.THUMB_READY === true, { timeout: 10000 });
 await page.screenshot({ path: OUT, type: 'jpeg', quality: 92 });
 await browser.close();
 server.close();

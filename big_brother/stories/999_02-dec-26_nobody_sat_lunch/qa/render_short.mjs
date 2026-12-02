@@ -46,7 +46,7 @@ await page.evaluate(async (t) => {
 
 const mode = process.argv[2] || '--stills';
 if (mode === '--stills') {
-  const stamps = [0.00, 4.20, 7.00, 10.50, 13.20, 16.40, 21.20, 25.40, 30.00, 34.50, 38.40];
+  const stamps = [0.00, 6.80, 10.80, 16.80, 21.60, 25.80, 30.00, 36.00, 41.40];
   for (const ts of stamps) {
     await page.evaluate((t) => window.renderAtTime(t), ts);
     const out = path.join(STILLS_DIR, `t_${ts.toFixed(2)}.jpg`);

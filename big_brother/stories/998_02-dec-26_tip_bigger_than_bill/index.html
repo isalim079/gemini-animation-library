@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>He Left a Tip Bigger Than the Bill — Big Brother Ep. 2</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #14100E; overflow: hidden; }
+  canvas { display: block; width: 1080px; height: 1920px; }
+</style>
+</head>
+<body>
+<canvas id="stage" width="1080" height="1920"></canvas>
+<script>
+const canvas = document.getElementById('stage');
+const ctx = canvas.getContext('2d');
+
+let TIMINGS = null;
+const PLATES = {};
+const PLATE_FILES = {
+  tired: './art/scene_01_tired_waitress.jpg',
+  tables: './art/scene_02_table_after_table.jpg',
+  lastTable: './art/scene_03_bb_last_table.jpg',
+  bbThanks: './art/scene_04_bb_says_thanks.jpg',
+  tipPlate: './art/scene_05_tip_under_plate.jpg',
+  noteReveal: './art/scene_06_note_reveal.jpg',
+  smiled: './art/scene_07_waitress_reads_smiles.jpg',
+  noticed: './art/scene_08_bb_noticed.jpg',
+};
+
+window.setTimings = (t) => { TIMINGS = t; };
+window.loadAssets = () => Promise.all(
+  Object.entries(PLATE_FILES).map(([key, src]) => new Promise((res) => {
+    const im = new Image();
+    im.onload = () => { PLATES[key] = im; res(); };
+    im.onerror = res;
+    im.src = src;
+  }))
+);
+
+const COL = {
+  ink: '#120906',
+  yellow: '#FBD941',
+  cream: '#FCF5EE',
+  bark: '#3B2514',
+  amberLight: '#F9E3B0',
+};
+
+const clamp = (v, a = 0, b = 1) => Math.max(a, Math.min(b, v));
+const lerp = (a, b, t) => a + (b - a) * clamp(t);
+const easeInOut = (t) => { t = clamp(t); return t < 0.5 ? 2*t*t : 1 - Math.pow(-2*t + 2, 2)/2; };
+const seg = (t, a, b) => easeInOut((t - a) / Math.max(0.001, b - a));
+
+const DUST = Array.from({ length: 28 }, (_, i) => ({
+  x0: ((i * 193) % 1040) + 20,
+  y0: ((i * 277) % 1480) + 120,
+  r: 2.2 + (i % 4) * 1.1,
+  vx: (i % 2 === 0 ? 1 : -1) * (5 + (i % 5) * 2.2),
+  vy: -(8 + (i % 6) * 2.5),
+  ph: i * 0.7,
+}));
+
+function drawPlate(key, t, tStart, tEnd, opts = {}) {
+  const im = PLATES[key];
+  if (!im) return;
+  const { s0 = 1.0, s1 = 1.06, x0 = 0, x1 = 0, y0 = 0, y1 = 0, alpha = 1 } = opts;
+  const p = seg(t, tStart, tEnd);
+  const sc = lerp(s0, s1, p);
+  const dx = lerp(x0, x1, p);
+  const dy = lerp(y0, y1, p);
+
+  ctx.save();
+  ctx.globalAlpha = clamp(alpha);
+  ctx.translate(540 + dx, 960 + dy);
+  ctx.scale(sc, sc);
+  const iw = im.naturalWidth || 1080;
+  const ih = im.naturalHeight || 1920;
+  const fit = Math.max(1080 / iw, 1920 / ih);
+  ctx.drawImage(im, -iw * fit / 2, -ih * fit / 2, iw * fit, ih * fit);
+  ctx.restore();
+}
+
+function drawDust(t, intensity = 1) {
+  ctx.save();
+  for (const d of DUST) {
+    const px = ((d.x0 + d.vx * t) % 1080 + 1080) % 1080;
+    const py = ((d.y0 + d.vy * t) % 1600 + 1600) % 1600;
+    const pulse = 0.35 + 0.65 * Math.abs(Math.sin(t * 1.4 + d.ph));
+    ctx.fillStyle = `rgba(255, 242, 196, ${0.42 * pulse * intensity})`;
+    ctx.beginPath();
+    ctx.arc(px, py, d.r, 0, Math.PI * 2);
+    ctx.fill();
+  }
+  ctx.restore();
+}
+
+function drawSpeechBubble(x, y, line1, line2 = '', scale = 1, tailDir = 'right') {
+  if (scale <= 0.02) return;
+  ctx.save();
+  ctx.translate(x, y);
+  ctx.scale(scale, scale);
+  ctx.font = '800 30px -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif';
+  const w1 = ctx.measureText(line1).width;
+  const w2 = line2 ? ctx.measureText(line2).width : 0;
+  const bw = Math.max(w1, w2) + 56;
+  const bh = line2 ? 102 : 68;
+
+  ctx.fillStyle = 'rgba(18, 9, 6, 0.24)';
+  ctx.beginPath(); ctx.roundRect(-bw/2 + 4, -bh/2 + 5, bw, bh, 24); ctx.fill();
+
+  ctx.beginPath(); ctx.roundRect(-bw/2, -bh/2, bw, bh, 24);
+  ctx.fillStyle = '#FFFFFF'; ctx.fill();
+  ctx.strokeStyle = COL.ink; ctx.lineWidth = 4; ctx.stroke();
+
+  ctx.beginPath();
+  if (tailDir === 'left') {
+    ctx.moveTo(-bw/2 + 44, bh/2 - 2); ctx.lineTo(-bw/2 + 22, bh/2 + 24); ctx.lineTo(-bw/2 + 70, bh/2 - 2);
+  } else {
+    ctx.moveTo(bw/2 - 70, bh/2 - 2); ctx.lineTo(bw/2 - 22, bh/2 + 24); ctx.lineTo(bw/2 - 44, bh/2 - 2);
+  }
+  ctx.closePath();
+  ctx.fillStyle = '#FFFFFF'; ctx.fill();
+  ctx.strokeStyle = COL.ink; ctx.lineWidth = 4; ctx.stroke();
+  ctx.fillStyle = '#FFFFFF';
+  ctx.fillRect(-bw/2 + 18, bh/2 - 6, bw - 36, 8);
+
+  ctx.fillStyle = COL.ink;
+  ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+  if (line2) {
+    ctx.fillText(line1, 0, -17);
+    ctx.fillText(line2, 0, 19);
+  } else {
+    ctx.fillText(line1, 0, 1);
+  }
+  ctx.restore();
+}
+
+function drawNoteCard(t, a, b) {
+  const p = seg(t, a, a + 0.35) * (1 - seg(t, b - 0.30, b));
+  if (p <= 0.02) return;
+  ctx.save();
+  ctx.translate(540, 445);
+  ctx.scale(lerp(0.92, 1.0, p), lerp(0.92, 1.0, p));
+  ctx.globalAlpha = clamp(p);
+  ctx.rotate(-0.025);
+
+  const bw = 640, bh = 166;
+  ctx.fillStyle = 'rgba(18, 9, 6, 0.28)';
+  ctx.beginPath(); ctx.roundRect(-bw/2 + 6, -bh/2 + 8, bw, bh, 18); ctx.fill();
+
+  ctx.beginPath(); ctx.roundRect(-bw/2, -bh/2, bw, bh, 18);
+  ctx.fillStyle = '#FFF6DF'; ctx.fill();
+  ctx.strokeStyle = '#3B2514'; ctx.lineWidth = 4; ctx.stroke();
+
+  ctx.fillStyle = '#2A180D';
+  ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+  ctx.font = 'italic 700 36px "Georgia", "Times New Roman", serif';
+  ctx.fillText('"You were the best', 0, -24);
+  ctx.fillText('part of my day."', 0, 26);
+  ctx.restore();
+}
+
+const KEY_WORDS = new Set([
+  'twelve', 'hours', 'nobody', 'thank', 'table', 'name',
+  'brother', 'last', 'smiled', 'best', 'day', 'tip',
+  'bigger', 'bill', 'note', 'plate', 'word', 'noticed'
+]);
+
+function drawCaptions(t) {
+  const scrim = ctx.createLinearGradient(0, 1340, 0, 1920);
+  scrim.addColorStop(0, 'rgba(18, 9, 6, 0)');
+  scrim.addColorStop(0.35, 'rgba(18, 9, 6, 0.36)');
+  scrim.addColorStop(1, 'rgba(18, 9, 6, 0.56)');
+  ctx.fillStyle = scrim;
+  ctx.fillRect(0, 1340, 1080, 580);
+
+  if (t < 4.10) {
+    const a = 1 - seg(t, 3.80, 4.10);
+    ctx.save();
+    ctx.globalAlpha = clamp(a);
+    ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+    ctx.font = '900 50px -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif';
+    ctx.strokeStyle = COL.ink; ctx.lineWidth = 11; ctx.lineJoin = 'round';
+    const lines = ['"She had been on her feet for 12 hours.', 'Nobody said thank you."'];
+    lines.forEach((ln, i) => {
+      const yy = 1445 + i * 68;
+      ctx.strokeText(ln, 540, yy);
+      ctx.fillStyle = i === 1 ? COL.yellow : '#FFFFFF';
+      ctx.fillText(ln, 540, yy);
+    });
+    ctx.restore();
+    return;
+  }
+
+  if (!TIMINGS || !TIMINGS.words) return;
+  const line = (TIMINGS.lines || []).find(l => t >= l.start - 0.08 && t <= l.end + 0.14);
+  if (!line || line.id === '01_hook') return;
+
+  const lineWords = TIMINGS.words.filter(w => w.line_id === line.id);
+  const chunks = [];
+  for (let i = 0; i < lineWords.length; i += 3) chunks.push(lineWords.slice(i, i + 3));
+  const activeChunk = chunks.find(c => t >= c[0].start - 0.08 && t <= c[c.length - 1].end + 0.16)
+    || chunks.find(c => t < c[0].start)
+    || chunks[chunks.length - 1];
+  if (!activeChunk) return;
+
+  ctx.save();
+  ctx.font = '900 58px -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif';
+  ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+  const gap = 28;
+  const widths = activeChunk.map(w => ctx.measureText(w.word).width);
+  const totalW = widths.reduce((a, b) => a + b, 0) + gap * (activeChunk.length - 1);
+  let cx = 540 - totalW / 2;
+
+  for (let i = 0; i < activeChunk.length; i++) {
+    const w = activeChunk[i];
+    const wc = w.word.replace(/[^a-zA-Z0-9]/g, '').toLowerCase();
+    const isNow = t >= w.start - 0.02 && t <= w.end + 0.08;
+    const isKey = KEY_WORDS.has(wc);
+    const wx = cx + widths[i] / 2;
+    ctx.save();
+    ctx.translate(wx, 1488);
+    const sc = isNow ? 1.09 : 1.0;
+    ctx.scale(sc, sc);
+    ctx.strokeStyle = COL.ink; ctx.lineWidth = 10; ctx.lineJoin = 'round';
+    ctx.strokeText(w.word, 0, 0);
+    ctx.fillStyle = (isNow || isKey) ? COL.yellow : '#FFFFFF';
+    ctx.fillText(w.word, 0, 0);
+    ctx.restore();
+    cx += widths[i] + gap;
+  }
+  ctx.restore();
+}
+
+window.renderAtTime = (t) => {
+  ctx.clearRect(0, 0, 1080, 1920);
+  ctx.fillStyle = '#14100E';
+  ctx.fillRect(0, 0, 1080, 1920);
+
+  if (t < 4.05) {
+    drawPlate('tired', t, 0.0, 4.05, { s0: 1.00, s1: 1.05, x0: 0, x1: 8, y0: 0, y1: -6 });
+    drawDust(t, 0.55);
+  } else if (t < 8.95) {
+    drawPlate('tables', t, 4.05, 8.95, { s0: 1.01, s1: 1.07, x0: 8, x1: -10, y0: 4, y1: -8 });
+    drawDust(t, 0.65);
+  } else if (t < 11.35) {
+    drawPlate('lastTable', t, 8.95, 11.35, { s0: 1.00, s1: 1.06, x0: -8, x1: 8, y0: 6, y1: -8 });
+    drawDust(t, 0.85);
+  } else if (t < 18.10) {
+    drawPlate('bbThanks', t, 11.35, 18.10, { s0: 1.01, s1: 1.07, x0: 10, x1: -8, y0: 8, y1: -8 });
+    drawDust(t, 0.95);
+    if (t >= 14.55 && t <= 18.02) {
+      const bScale = seg(t, 14.55, 14.80) * (1 - seg(t, 17.80, 18.02));
+      drawSpeechBubble(490, 405, 'Thank you. This was', 'the best part of my day.', clamp(bScale), 'right');
+    }
+  } else if (t < 21.30) {
+    drawPlate('tipPlate', t, 18.10, 21.30, { s0: 1.00, s1: 1.065, x0: -6, x1: 8, y0: 4, y1: -8 });
+    drawDust(t, 1.00);
+  } else if (t < 25.85) {
+    drawPlate('noteReveal', t, 21.30, 25.85, { s0: 1.01, s1: 1.075, x0: 8, x1: -6, y0: 6, y1: -6 });
+    drawDust(t, 1.15);
+    drawNoteCard(t, 23.40, 25.80);
+  } else if (t < 37.40) {
+    drawPlate('smiled', t, 25.85, 37.40, { s0: 1.00, s1: 1.07, x0: -10, x1: 8, y0: 8, y1: -10 });
+    drawDust(t, 1.35);
+  } else {
+    drawPlate('noticed', t, 37.40, 40.15, { s0: 1.00, s1: 1.06, x0: -6, x1: 6, y0: 6, y1: -8 });
+    drawDust(t, 1.25);
+  }
+
+  drawCaptions(t);
+};
+</script>
+</body>
+</html>

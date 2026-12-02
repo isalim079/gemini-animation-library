@@ -17,36 +17,38 @@ FFMPEG = shutil.which("ffmpeg") or "/opt/homebrew/bin/ffmpeg"
 SR = 48000
 FPS = 60
 
-# Calibrated to ~39-40s heartfelt @bigBrother079 pacing with clean story beats
+# Calibrated to ~40-41s heartfelt @bigBrother079 pacing with clean story beats
 SCRIPT = [
-    ("01_hook",     "narrator",    1.15, 0.40, True,  "It was his first day. He ate lunch alone. Again."),
+    ("01_hook",     "narrator",    1.15, 0.78, True,  "It was his first day. He ate lunch alone. Again."),
     ("02a_lunchbox","narrator",    1.10, 0.35, True,  "He opened his lunch box."),
     ("02b_nobody",  "narrator",    1.12, 0.55, True,  "Nobody looked at him. Nobody asked his name."),
     ("03_spotted",  "narrator",    1.10, 0.50, True,  "Big Brother saw him. From across the room."),
     ("04a_walk",    "narrator",    1.08, 0.32, True,  "He walked over. He sat down. He said,"),
     ("04b_bb",      "big_brother", 1.05, 0.45, True,  "Hey. What game do you play?"),
-    ("05a_boy",     "narrator",    1.08, 0.28, True,  "The boy looked up. He smiled a little."),
-    ("05b_boyline", "boy",         1.00, 0.65, False, "You play it too?"),
-    ("06a_talk",    "narrator",    1.08, 0.25, True,  "They talked the whole lunch."),
-    ("06b_topics",  "narrator",    1.10, 0.70, True,  "About games. About school. About nothing."),
-    ("07_next_day", "narrator",    1.10, 0.45, True,  "The next day, the boy came back to the same table."),
-    ("08a_three",   "narrator",    1.10, 0.25, True,  "This time, three other kids sat with them."),
-    ("08b_notnew",  "narrator",    1.06, 0.80, True,  "He was not new anymore."),
-    ("09_ending",   "narrator",    1.00, 0.00, True,  "Big Brother noticed."),
+    ("05a_boy",     "narrator",    1.00, 0.28, False, "The boy looked up. He smiled a little."),
+    ("05b_boyline", "boy",         1.00, 0.55, False, "You play it too?"),
+    ("06a_talk",    "narrator",    1.00, 0.22, False, "They talked the whole lunch."),
+    ("06b_topics",  "narrator",    1.00, 0.45, False, "About games. About school. About nothing."),
+    ("07_next_day", "narrator",    1.00, 0.35, False, "The next day, the boy came back to the same table."),
+    ("08a_three",   "narrator",    1.00, 0.22, False, "This time, three other kids sat with them."),
+    ("08b_notnew",  "narrator",    1.00, 0.55, False, "He was not new anymore."),
+    ("09_ending",   "narrator",    1.00, 0.00, False, "Big Brother noticed."),
 ]
 
 clips = []
 for name, role, tempo, pause_after, compact_gaps, text in SCRIPT:
     src = VDIR / f"{name}.wav"
     dst = TIGHT / f"{name}.wav"
-    af = f"atempo={tempo}"
+    filters = []
     if compact_gaps:
-        af = f"silenceremove=stop_periods=-1:stop_duration=0.14:stop_threshold=-34dB,{af}"
-    subprocess.run(
-        [FFMPEG, "-y", "-loglevel", "error", "-i", str(src),
-         "-af", af, "-ar", str(SR), "-ac", "1", str(dst)],
-        check=True,
-    )
+        filters.append("silenceremove=stop_periods=-1:stop_duration=0.14:stop_threshold=-34dB")
+    if abs(tempo - 1.0) > 1e-3:
+        filters.append(f"atempo={tempo}")
+    cmd = [FFMPEG, "-y", "-loglevel", "error", "-i", str(src)]
+    if filters:
+        cmd += ["-af", ",".join(filters)]
+    cmd += ["-ar", str(SR), "-ac", "1", str(dst)]
+    subprocess.run(cmd, check=True)
     y, _ = sf.read(str(dst))
     y_trim, _ = librosa.effects.trim(y, top_db=34)
     fade = round(0.010 * SR)

@@ -1,0 +1,90 @@
+[
+  {
+    "t": 4.05,
+    "end": 4.493,
+    "label": "Setting plates down (table after table)",
+    "gain_db": -7.5,
+    "pan": -0.22,
+    "source": "Openverse Freesound #382647 (CC0)"
+  },
+  {
+    "t": 6.6,
+    "end": 6.762,
+    "label": "Empty dish clink ignored",
+    "gain_db": -10.0,
+    "pan": 0.25,
+    "source": "Openverse Freesound #382647 (CC0)"
+  },
+  {
+    "t": 8.95,
+    "end": 9.53,
+    "label": "Cut to Big Brother last table",
+    "gain_db": -13.5,
+    "pan": 0.2,
+    "source": "Mixkit mk-1489"
+  },
+  {
+    "t": 9.15,
+    "end": 9.469,
+    "label": "Tired waitress step approaching",
+    "gain_db": -14.0,
+    "pan": -0.18,
+    "source": "Openverse CC0 footstep"
+  },
+  {
+    "t": 11.35,
+    "end": 11.93,
+    "label": "Cut to Big Brother smiling thanks",
+    "gain_db": -14.0,
+    "pan": -0.15,
+    "source": "Mixkit mk-1489"
+  },
+  {
+    "t": 18.06,
+    "end": 18.678,
+    "label": "Crisp folded tip bills placed",
+    "gain_db": -5.5,
+    "pan": 0.18,
+    "source": "Openverse Cash Money CC0"
+  },
+  {
+    "t": 21.2,
+    "end": 21.88,
+    "label": "Plate shifted gently over note",
+    "gain_db": -6.5,
+    "pan": -0.15,
+    "source": "Openverse Freesound #585634 (CC0)"
+  },
+  {
+    "t": 23.45,
+    "end": 24.223,
+    "label": "Note paper lifted / unfolded",
+    "gain_db": -5.5,
+    "pan": 0.12,
+    "source": "Openverse Freesound #68224 (CC0)"
+  },
+  {
+    "t": 25.85,
+    "end": 26.37,
+    "label": "Cut to waitress reading note",
+    "gain_db": -13.0,
+    "pan": 0.0,
+    "source": "Mixkit mk-1490"
+  },
+  {
+    "t": 28.32,
+    "end": 28.944,
+    "label": "She smiled for the first time all day",
+    "gain_db": -14.5,
+    "pan": -0.12,
+    "source": "Mixkit mk-2183"
+  },
+  {
+    "t": 37.4,
+    "end": 37.98,
+    "label": "Cut to Big Brother noticed",
+    "gain_db": -14.5,
+    "pan": 0.0,
+    "source": "Mixkit mk-1489"
+  }
+]

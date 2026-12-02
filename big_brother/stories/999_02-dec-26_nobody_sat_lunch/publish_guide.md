@@ -1,6 +1,6 @@
 # YouTube Publish & SEO Guide — *Nobody Sat With the New Boy at Lunch* (Big Brother Ep. 1)
 
-- **Video File:** [Nobody_Sat_With_the_New_Boy_at_Lunch.mp4](file:///Volumes/Salim_EX/salim/2D_animation_test/output_video/big_brother/999_02-dec-26_nobody_sat_lunch/Nobody_Sat_With_the_New_Boy_at_Lunch.mp4) (`1080×1920`, `9:16`, `60 fps`, `~40 s`, `-14.0 LUFS`)
+- **Video File:** [Nobody_Sat_With_the_New_Boy_at_Lunch.mp4](file:///Volumes/Salim_EX/salim/2D_animation_test/output_video/big_brother/999_02-dec-26_nobody_sat_lunch/Nobody_Sat_With_the_New_Boy_at_Lunch.mp4) (`1080×1920`, `9:16`, `60 fps`, `~43 s`, `-15.4 LUFS`)
 - **Shorts Cover (`9:16`):** [Cover.jpg](file:///Volumes/Salim_EX/salim/2D_animation_test/big_brother/stories/999_02-dec-26_nobody_sat_lunch/Cover.jpg) (`1080×1920`)
 
 ---
@@ -31,7 +31,7 @@ Who sat alone at lunch in your school? Tell me below. 👇
 Subscribe to @bigBrother079 for daily animated stories about quiet kindness.
 
 ---
-Music: Drops (Andrewkn, CC0) & 12-string Acoustic (mlivick, CC0)
+Music: Drops (Andrewkn, CC0)
 SFX & Ambience: Openverse CC0 & Mixkit Free License
 
 #BigBrother #AnimatedShort #KindnessMatters #SchoolStory #EmotionalAnimation #Wholesome #Shorts
