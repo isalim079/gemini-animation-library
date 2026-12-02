@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Which Line Is Longer? — MindFable</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1080px; height: 1920px; overflow: hidden; background: #FAF8F3; }
+  canvas { display: block; width: 1080px; height: 1920px; }
+</style>
+</head>
+<body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<script src="./zico_rig.js"></script>
+<script>
+const W = 1080, H = 1920;
+const canvas = document.getElementById('c');
+const ctx = canvas.getContext('2d');
+
+const COL = {
+  bg: '#FAF8F3',
+  bgWarm: '#EFE9DA',
+  ink: '#2B2B2B',
+  black: '#151820',
+  white: '#FFFFFF',
+  yellow: '#F4B400',
+  yellowBright: '#FFC400',
+  navy: '#2A3F6F',
+  cream: '#F7E8C6',
+  red: '#E8343F',
+  teal: '#2D8A7B',
+  slateMuted: '#636B7A',
+};
+
+let TIMING = null;
+window.DUR = 19.45;
+window.READY = false;
+
+const clamp = (v, lo = 0, hi = 1) => Math.max(lo, Math.min(hi, v));
+const lerp = (a, b, t) => a + (b - a) * t;
+const invLerp = (a, b, v) => clamp((v - a) / (b - a));
+const smooth = t => { t = clamp(t); return t * t * (3 - 2 * t); };
+const easeInOutCubic = t => { t = clamp(t); return t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2; };
+const easeOutCubic = t => { t = clamp(t); return 1 - Math.pow(1 - t, 3); };
+const easeOutBack = (t, s = 1.70158) => { t = clamp(t) - 1; return 1 + t * t * ((s + 1) * t + s); };
+const seg = (t, a, b, fn = smooth) => fn(invLerp(a, b, t));
+
+// Exact Müller-Lyer Illusion Board & Optical Proof
+function drawMullerLyerBoard(t) {
+  // Smooth choreography: Frame 0 close-up -> Zico stage -> Loop reset at ~18.1-19.45s
+  const zicoPhase = seg(t, 2.95, 3.65, easeInOutCubic) * (1 - seg(t, 18.05, 19.15, easeInOutCubic));
+  const cardScale = lerp(1.12, 0.96, zicoPhase);
+  const cardCX = 540;
+  const cardCY = lerp(805, 725, zicoPhase);
+
+  // Fins come off during 8.20 - 9.25s; return smoothly during loop reset (17.90 - 18.85s)
+  const finsOff = seg(t, 8.25, 9.25, easeOutCubic) * (1 - seg(t, 17.95, 18.85, easeInOutCubic));
+  // Perspective brain explanation hint during 12.10 - 14.55s
+  const brainHint = seg(t, 12.10, 12.70, easeInOutCubic) * (1 - seg(t, 14.30, 14.80, easeInOutCubic));
+  // Red ruler alignment proof during 9.65 - 12.15s
+  const equalProof = seg(t, 9.65, 10.20, easeOutCubic) * (1 - seg(t, 12.10, 12.60, easeInOutCubic));
+  // Zico pick TOP highlight during 5.35 - 8.15s
+  const topPick = seg(t, 5.35, 5.75, easeOutCubic) * (1 - seg(t, 8.05, 8.45, easeInOutCubic));
+
+  ctx.save();
+  ctx.translate(cardCX, cardCY);
+  ctx.scale(cardScale, cardScale);
+
+  // Crisp studio illusion card with soft drop shadow
+  const cw = 840, ch = 590;
+  ctx.fillStyle = 'rgba(21, 24, 32, 0.12)';
+  ctx.beginPath(); ctx.roundRect(-cw / 2 + 12, -ch / 2 + 16, cw, ch, 28); ctx.fill();
+
+  ctx.fillStyle = COL.white;
+  ctx.strokeStyle = COL.ink;
+  ctx.lineWidth = 5;
+  ctx.beginPath(); ctx.roundRect(-cw / 2, -ch / 2, cw, ch, 28); ctx.fill(); ctx.stroke();
+
+  // EXACT EQUAL HORIZONTAL SHAFTS (xL = -200, xR = +200 => length = 400px!)
+  const xL = -200, xR = 200;
+  const yTop = -112, yBot = 112;
+  const dx = 68, dy = 66;
+
+  // Optional 3D room corner perspective hints during "Your brain sees the fins" (12.1-14.5s)
+  if (brainHint > 0.02) {
+    ctx.save();
+    ctx.globalAlpha = brainHint * 0.42;
+    ctx.strokeStyle = COL.navy;
+    ctx.lineWidth = 4;
+    ctx.setLineDash([10, 8]);
+    // Top = inside receding corner walls (farther away => brain scales it LARGER!)
+    ctx.beginPath();
+    ctx.moveTo(xL - 82, yTop - 78); ctx.lineTo(xL, yTop); ctx.lineTo(xR, yTop); ctx.lineTo(xR + 82, yTop - 78);
+    ctx.moveTo(xL - 82, yTop + 78); ctx.lineTo(xL, yTop);
+    ctx.moveTo(xR + 82, yTop + 78); ctx.lineTo(xR, yTop);
+    ctx.stroke();
+    // Bottom = outside protruding edge (closer => brain scales it SMALLER!)
+    ctx.beginPath();
+    ctx.moveTo(xL + 82, yBot - 78); ctx.lineTo(xL, yBot); ctx.lineTo(xR, yBot); ctx.lineTo(xR - 82, yBot - 78);
+    ctx.moveTo(xL + 82, yBot + 78); ctx.lineTo(xL, yBot);
+    ctx.moveTo(xR - 82, yBot + 78); ctx.lineTo(xR, yBot);
+    ctx.stroke();
+    ctx.restore();
+  }
+
+  // Zico picks TOP highlight pill behind top shaft
+  if (topPick > 0.02) {
+    ctx.save();
+    ctx.globalAlpha = topPick;
+    ctx.fillStyle = 'rgba(244, 180, 0, 0.22)';
+    ctx.strokeStyle = COL.yellow;
+    ctx.lineWidth = 5;
+    ctx.beginPath();
+    ctx.roundRect(xL - 108, yTop - 88, (xR - xL) + 216, 176, 22);
+    ctx.fill();
+    ctx.stroke();
+    ctx.restore();
+  }
+
+  // Vertical red alignment measurement rails proving xL and xR match pixel-for-pixel!
+  if (equalProof > 0.02) {
+    ctx.save();
+    ctx.globalAlpha = equalProof;
+    const dropTop = yTop - 35;
+    const dropBot = lerp(dropTop, yBot + 45, smooth(equalProof));
+    ctx.strokeStyle = COL.red;
+    ctx.lineWidth = 5;
+    ctx.setLineDash([12, 10]);
+    for (const gx of [xL, xR]) {
+      ctx.beginPath();
+      ctx.moveTo(gx, dropTop);
+      ctx.lineTo(gx, dropBot);
+      ctx.stroke();
+    }
+    ctx.setLineDash([]);
+    // Endpoint anchor dots on both shafts
+    ctx.fillStyle = COL.red;
+    for (const gx of [xL, xR]) {
+      for (const gy of [yTop, yBot]) {
+        ctx.beginPath(); ctx.arc(gx, gy, 10, 0, Math.PI * 2); ctx.fill();
+      }
+    }
+    // Center "= EXACT SAME LENGTH" pill between the two lines
+    ctx.fillStyle = COL.yellow;
+    ctx.strokeStyle = COL.ink;
+    ctx.lineWidth = 4;
+    ctx.beginPath(); ctx.roundRect(-165, -26, 330, 52, 16); ctx.fill(); ctx.stroke();
+    ctx.fillStyle = COL.ink;
+    ctx.font = '900 28px -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif';
+    ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+    ctx.fillText('100% SAME LENGTH', 0, 1);
+    ctx.restore();
+  }
+
+  // Draw the TWO IDENTICAL HORIZONTAL SHAFTS
+  ctx.strokeStyle = COL.black;
+  ctx.lineWidth = 13;
+  ctx.lineCap = 'round';
+  for (const gy of [yTop, yBot]) {
+    ctx.beginPath();
+    ctx.moveTo(xL, gy);
+    ctx.lineTo(xR, gy);
+    ctx.stroke();
+  }
+
+  // Draw Arrow Fins (TOP = outward >──< makes it look LONGER; BOTTOM = inward <──> makes it look SHORTER)
+  // During reveal (finsOff 0 -> 1), fins peel away smoothly outward & fade out!
+  const finAlpha = clamp(1.0 - finsOff);
+  const finGhost = brainHint * 0.45;
+  const totalFinA = Math.max(finAlpha, finGhost);
+
+  if (totalFinA > 0.02) {
+    ctx.save();
+    ctx.globalAlpha = totalFinA;
+    ctx.strokeStyle = finAlpha < 0.05 ? COL.navy : COL.black;
+    ctx.lineWidth = 11;
+    ctx.lineCap = 'round';
+    ctx.lineJoin = 'round';
+    if (finAlpha < 0.05) ctx.setLineDash([10, 8]);
+
+    const drift = (finAlpha < 0.05) ? 0 : (finsOff * 65);
+
+    // TOP fins: flare OUTWARD (>──────<) -> looks LONGER
+    for (const [ex, dir] of [[xL, -1], [xR, 1]]) {
+      const ox = ex + dir * drift;
+      for (const sgn of [-1, 1]) {
+        ctx.beginPath();
+        ctx.moveTo(ox + dir * dx, yTop + sgn * dy);
+        ctx.lineTo(ox, yTop);
+        ctx.stroke();
+      }
+    }
+
+    // BOTTOM fins: fold INWARD (<──────>) -> looks SHORTER
+    for (const [ex, dir] of [[xL, 1], [xR, -1]]) {
+      const ox = ex - dir * drift;
+      for (const sgn of [-1, 1]) {
+        ctx.beginPath();
+        ctx.moveTo(ox + dir * dx, yBot + sgn * dy);
+        ctx.lineTo(ox, yBot);
+        ctx.stroke();
+      }
+    }
+    ctx.restore();
+  }
+
+  // TOP / BOTTOM Tag Badges on left side of card (clean non-overlapping labels)
+  for (const [label, gy, active] of [['TOP', yTop, topPick > 0.3], ['BOTTOM', yBot, false]]) {
+    ctx.save();
+    ctx.translate(-322, gy);
+    ctx.fillStyle = active ? COL.yellow : COL.navy;
+    ctx.strokeStyle = COL.ink;
+    ctx.lineWidth = 3.5;
+    const bw = label === 'TOP' ? 92 : 126;
+    ctx.beginPath(); ctx.roundRect(-bw / 2, -22, bw, 44, 12); ctx.fill(); ctx.stroke();
+    ctx.fillStyle = active ? COL.ink : COL.white;
+    ctx.font = '800 22px -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif';
+    ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+    ctx.fillText(label, 0, 1);
+    ctx.restore();
+  }
+
+  ctx.restore();
+}
+
+// Draw Zico synced to narrative beats (canonical MindFableZico.drawZico!)
+function drawZico(t) {
+  // Enters at ~2.85s ("Pick now") and loops smoothly out cleanly at ~18.15-19.15s so Frame 0 & End match!
+  const vis = seg(t, 2.85, 3.45, easeOutBack) * (1 - seg(t, 18.15, 19.05, easeInOutCubic));
+  if (vis <= 0.01) return;
+
+  const px = lerp(-120, 235, seg(t, 2.85, 3.55, easeOutCubic));
+  const py = 1355;
+  const scale = 1.15 * clamp(vis, 0.2, 1.08);
+  const bob = Math.sin(t * 5.2) * 3.5;
+
+  let expr = 'curious';
+  let badge = null;
+  let headTilt = 0;
+  let lookX = 3, lookY = -2;
+  let armL = { dx: -56, dy: -70 };
+  let armR = { dx: 64, dy: -66 };
+
+  if (t < 5.33) {
+    // 2.85-5.33s: Squinting up between top & bottom
+    expr = 'curious';
+    badge = '?';
+    headTilt = Math.sin(t * 4.5) * 0.05;
+    lookY = Math.sin(t * 5.0) * 3 - 2;
+    armR = { dx: 52, dy: -98 };
+  } else if (t < 8.15) {
+    // 5.33-8.15s: Confidently picks TOP line!
+    expr = 'happy';
+    headTilt = -0.05;
+    lookX = 4; lookY = -5;
+    const bounce = Math.sin(t * 9) * 8;
+    armR = { dx: 82, dy: -162 + bounce };
+  } else if (t < 9.80) {
+    // 8.15-9.80s: Watching fins come off!
+    expr = 'surprised';
+    badge = '!';
+    lookY = -4;
+    armR = { dx: 68, dy: -115 };
+  } else if (t < 12.06) {
+    // 9.80-12.06s: Mind blown — "Same length!" (uh-oh wide eyes + sweat)
+    expr = 'uhoh';
+    badge = '!';
+    headTilt = Math.sin(t * 18) * 0.04;
+    armL = { dx: -68, dy: -120 };
+    armR = { dx: 74, dy: -124 };
+  } else if (t < 14.55) {
+    // 12.06-14.55s: "Your brain sees the fins..." -> 💡 insight
+    expr = t < 13.3 ? 'curious' : 'happy';
+    badge = t < 13.3 ? '?' : 'idea';
+    headTilt = 0.04;
+    armR = { dx: 74, dy: -138 };
+  } else if (t < 17.06) {
+    // 14.55-17.06s: "Müller-Lyer showed this in 1889."
+    expr = 'curious';
+    const lean = Math.sin(seg(t, 14.55, 16.95) * Math.PI);
+    headTilt = 0.05 * lean;
+    armR = { dx: 76, dy: lerp(-128, -155, lean) };
+  } else {
+    // 17.06-19.45s: Friendly wave ("Try it on a friend!")
+    expr = 'happy';
+    const wave = Math.sin(t * 14) * 16;
+    armR = { dx: 76 + wave * 0.4, dy: -152 + wave * 0.3 };
+  }
+
+  const bp = (t * 0.48) % 1;
+  const blink = bp > 0.95 ? Math.sin(((bp - 0.95) / 0.05) * Math.PI) : 0;
+
+  ctx.save();
+  ctx.globalAlpha = clamp(vis);
+  window.MindFableZico.drawZico(ctx, {
+    x: px, y: py, scale, expr, mouthOpen: 0,
+    armL, armR, bob, headTilt, blink, badge, lookX, lookY, backpack: true,
+  });
+  ctx.restore();
+}
+
+// Top Pill & Citation Card
+function drawTopUI(t) {
+  let label = 'OPTICAL ILLUSION';
+  let bg = COL.navy, fg = COL.cream;
+  let progress = null;
+  let subCard = null;
+
+  if (t < 3.13 || t >= 18.05) {
+    label = 'OPTICAL ILLUSION';
+  } else if (t < 5.33) {
+    label = 'PICK NOW: TOP OR BOTTOM?';
+    bg = COL.yellow; fg = COL.ink;
+    progress = invLerp(3.13, 5.25, t);
+  } else if (t < 8.14) {
+    label = 'ZICO PICKS: TOP';
+    bg = COL.yellow; fg = COL.ink;
+  } else if (t < 9.84) {
+    label = 'WATCH THE FINS';
+    bg = COL.navy; fg = COL.white;
+  } else if (t < 12.06) {
+    label = 'IDENTICAL LENGTH';
+    bg = COL.ink; fg = COL.yellow;
+  } else if (t < 14.55) {
+    label = 'YOUR BRAIN FIXES IT';
+    bg = COL.navy; fg = COL.cream;
+  } else if (t < 17.06) {
+    label = 'Müller-Lyer, 1889';
+    bg = COL.white; fg = COL.ink;
+    subCard = 'Arrow Illusion · Psychology';
+  } else {
+    label = 'TRY IT ON A FRIEND';
+    bg = COL.navy; fg = COL.cream;
+  }
+
+  ctx.save();
+  ctx.translate(540, 285);
+  ctx.font = '800 32px -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif';
+  const tw = ctx.measureText(label).width;
+  const pw = tw + 68, ph = subCard ? 104 : 62;
+
+  ctx.fillStyle = 'rgba(0,0,0,0.12)';
+  ctx.beginPath(); ctx.roundRect(-pw / 2 + 4, -27, pw, ph, 24); ctx.fill();
+
+  ctx.fillStyle = bg;
+  ctx.strokeStyle = COL.ink;
+  ctx.lineWidth = 4;
+  ctx.beginPath(); ctx.roundRect(-pw / 2, -31, pw, ph, 24); ctx.fill(); ctx.stroke();
+
+  ctx.fillStyle = fg;
+  ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+  ctx.fillText(label, 0, 1);
+
+  if (subCard) {
+    ctx.font = '600 24px -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif';
+    ctx.fillStyle = '#555B66';
+    ctx.fillText(subCard, 0, 44);
+  }
+
+  if (progress !== null) {
+    const bw = 380, bh = 14;
+    ctx.fillStyle = '#E6E2D6';
+    ctx.strokeStyle = COL.ink;
+    ctx.lineWidth = 3;
+    ctx.beginPath(); ctx.roundRect(-bw / 2, 50, bw, bh, 7); ctx.fill(); ctx.stroke();
+    ctx.fillStyle = progress > 0.7 ? COL.red : COL.yellow;
+    ctx.beginPath(); ctx.roundRect(-bw / 2 + 2, 52, Math.max(8, (bw - 4) * progress), bh - 4, 5); ctx.fill();
+  }
+  ctx.restore();
+}
+
+// MindFable Word-Timed Captions + Instant Frame 0 Hook Question
+const KEY_WORDS = new Set(['longer', 'top', 'bottom', 'pick', 'now', 'much', 'watch', 'fins', 'off', 'same', 'length', 'brain', 'fixes', 'müllerlyer', '1889', 'friend']);
+
+function drawCaptions(t) {
+  // Full question visible from Frame 0:00 (0.00 - 3.10s) and seamless loop end (>= 18.85s)
+  if (t < 3.10 || t >= 18.85) {
+    const alpha = t < 3.10 ? (1.0 - seg(t, 2.90, 3.10)) : seg(t, 18.85, 19.25);
+    ctx.save();
+    ctx.globalAlpha = alpha;
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+    ctx.lineJoin = 'round';
+    ctx.font = '900 62px -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif';
+    ctx.strokeStyle = COL.black;
+    ctx.lineWidth = 11;
+    ctx.fillStyle = COL.white;
+    const lines = ['Which line is longer,', 'top or bottom?'];
+    const baseY = 1240;
+    lines.forEach((ln, idx) => {
+      const ly = baseY + idx * 78;
+      ctx.strokeText(ln, 540, ly);
+      ctx.fillText(ln, 540, ly);
+    });
+    ctx.restore();
+    if (t < 3.10) return;
+  }
+
+  if (!TIMING) return;
+  const words = TIMING.words.filter(w => w.line_id !== '01_hook');
+  const phrases = [];
+  let cur = [];
+  for (const w of words) {
+    if (cur.length && (cur.length >= 3 || cur[0].line_id !== w.line_id)) {
+      phrases.push(cur);
+      cur = [];
+    }
+    cur.push(w);
+  }
+  if (cur.length) phrases.push(cur);
+
+  let activePhrase = null;
+  for (const ph of phrases) {
+    if (t >= ph[0].start - 0.04 && t <= ph[ph.length - 1].end + 0.14) {
+      activePhrase = ph;
+      break;
+    }
+  }
+  if (!activePhrase) return;
+
+  const fontSize = 58;
+  ctx.save();
+  ctx.font = `900 ${fontSize}px -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif`;
+  const gap = 30;
+  const widths = activePhrase.map(w => ctx.measureText(w.word).width);
+  const totalW = widths.reduce((a, b) => a + b, 0) + gap * (activePhrase.length - 1);
+  let cx = 540 - totalW / 2;
+  const cy = 1485;
+
+  for (let i = 0; i < activePhrase.length; i++) {
+    const w = activePhrase[i];
+    const ww = widths[i];
+    const wx = cx + ww / 2;
+    const isActive = t >= w.start - 0.03 && t <= w.end + 0.05;
+    const clean = w.word.toLowerCase().replace(/[^a-z0-9ü]/g, '');
+    const isKey = KEY_WORDS.has(clean);
+
+    const pop = isActive ? easeOutBack(clamp((t - w.start + 0.03) / 0.12)) : 1.0;
+    const sc = isActive ? lerp(1.0, 1.10, pop) : 1.0;
+
+    ctx.save();
+    ctx.translate(wx, cy);
+    ctx.scale(sc, sc);
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+    ctx.lineJoin = 'round';
+    ctx.font = `900 ${fontSize}px -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif`;
+    ctx.strokeStyle = COL.black;
+    ctx.lineWidth = 9;
+    ctx.strokeText(w.word, 0, 0);
+    ctx.fillStyle = (isActive || isKey) ? COL.yellow : COL.white;
+    ctx.fillText(w.word, 0, 0);
+    ctx.restore();
+
+    cx += ww + gap;
+  }
+  ctx.restore();
+}
+
+window.render = function(t) {
+  ctx.save();
+  ctx.fillStyle = COL.bg;
+  ctx.fillRect(0, 0, W, H);
+  const bgGrad = ctx.createRadialGradient(540, 820, 80, 540, 820, 900);
+  bgGrad.addColorStop(0, 'rgba(255,255,255,0.90)');
+  bgGrad.addColorStop(1, 'rgba(239,233,218,0.72)');
+  ctx.fillStyle = bgGrad;
+  ctx.fillRect(0, 0, W, H);
+
+  // Smooth zoom-in during 1889 study credit (14.55 -> 16.95s) so no static hold sits > 2s
+  const studyZoom = seg(t, 14.55, 16.65, easeInOutCubic) * (1 - seg(t, 16.85, 18.05, easeInOutCubic));
+  const camScale = lerp(1.0, 1.11, studyZoom);
+
+  ctx.save();
+  ctx.translate(460, 880);
+  ctx.scale(camScale, camScale);
+  ctx.translate(-460, -880);
+  drawMullerLyerBoard(t);
+  drawZico(t);
+  ctx.restore();
+
+  drawTopUI(t);
+  drawCaptions(t);
+
+  ctx.restore();
+};
+
+fetch('./voice_timings.json')
+  .then(r => r.json())
+  .then(data => {
+    TIMING = data;
+    window.DUR = data.duration;
+    window.READY = true;
+    window.render(0);
+  });
+</script>
+</body>
+</html>

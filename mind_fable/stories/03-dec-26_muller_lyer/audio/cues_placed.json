@@ -1,0 +1,98 @@
+[
+  {
+    "t": 0.04,
+    "end": 0.203,
+    "label": "hook_pop_top",
+    "gain_db": -10.0,
+    "pan": -0.2,
+    "source": "01_3_Popping_Pops_48k.wav"
+  },
+  {
+    "t": 2.03,
+    "end": 2.186,
+    "label": "hook_pop_bottom",
+    "gain_db": -11.0,
+    "pan": 0.2,
+    "source": "01_3_Popping_Pops_48k.wav"
+  },
+  {
+    "t": 2.86,
+    "end": 3.023,
+    "label": "zico_enter_pop",
+    "gain_db": -9.5,
+    "pan": -0.35,
+    "source": "01_3_Popping_Pops_48k.wav"
+  },
+  {
+    "t": 3.129,
+    "end": 5.329,
+    "label": "pick_clock_tick",
+    "gain_db": -14.0,
+    "pan": 0.0,
+    "source": "01_Clock_ticking_48k.wav"
+  },
+  {
+    "t": 5.408,
+    "end": 5.532,
+    "label": "zico_pick_top_click",
+    "gain_db": -10.5,
+    "pan": -0.15,
+    "source": "mk-1131_mechanical-tool-click.wav"
+  },
+  {
+    "t": 8.294,
+    "end": 8.584,
+    "label": "fins_peel_off_whoosh",
+    "gain_db": -8.0,
+    "pan": 0.0,
+    "source": "mk-1489_air-woosh.wav"
+  },
+  {
+    "t": 9.739,
+    "end": 10.268,
+    "label": "equal_reveal_chime",
+    "gain_db": -8.0,
+    "pan": 0.0,
+    "source": "mk-2183_glass-hitting-a-metal.wav"
+  },
+  {
+    "t": 9.989,
+    "end": 10.145,
+    "label": "zico_uhoh_pop",
+    "gain_db": -9.5,
+    "pan": -0.3,
+    "source": "01_3_Popping_Pops_48k.wav"
+  },
+  {
+    "t": 12.013,
+    "end": 12.295,
+    "label": "brain_hint_whoosh",
+    "gain_db": -11.0,
+    "pan": 0.0,
+    "source": "mk-1490_fast-whoosh-transition.wav"
+  },
+  {
+    "t": 13.313,
+    "end": 13.842,
+    "label": "zico_idea_ding",
+    "gain_db": -12.0,
+    "pan": -0.25,
+    "source": "mk-2183_glass-hitting-a-metal.wav"
+  },
+  {
+    "t": 14.551,
+    "end": 14.714,
+    "label": "study_card_1889_pop",
+    "gain_db": -10.5,
+    "pan": 0.0,
+    "source": "01_3_Popping_Pops_48k.wav"
+  },
+  {
+    "t": 17.96,
+    "end": 18.25,
+    "label": "loop_reset_whoosh",
+    "gain_db": -11.0,
+    "pan": 0.0,
+    "source": "mk-1489_air-woosh.wav"
+  }
+]

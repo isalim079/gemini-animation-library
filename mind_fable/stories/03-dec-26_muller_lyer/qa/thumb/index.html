@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Cover 9:16 — Which Line Is Longer?</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1080px; height: 1920px; overflow: hidden; background: #FAF8F3; }
+  canvas { display: block; width: 1080px; height: 1920px; }
+</style>
+</head>
+<body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<script src="../../zico_rig.js"></script>
+<script>
+const W = 1080, H = 1920;
+const canvas = document.getElementById('c');
+const ctx = canvas.getContext('2d');
+
+const COL = {
+  bg: '#FAF8F3',
+  ink: '#2B2B2B',
+  black: '#151820',
+  white: '#FFFFFF',
+  yellow: '#F4B400',
+  navy: '#2A3F6F',
+  red: '#E8343F',
+};
+
+function drawCover() {
+  ctx.fillStyle = COL.bg;
+  ctx.fillRect(0, 0, W, H);
+  // Subtle comic sunburst rays centered in safe zone
+  ctx.save();
+  ctx.translate(540, 960);
+  for (let i = 0; i < 18; i++) {
+    ctx.rotate((Math.PI * 2) / 18);
+    ctx.fillStyle = i % 2 === 0 ? 'rgba(244,180,0,0.08)' : 'rgba(255,255,255,0)';
+    ctx.beginPath();
+    ctx.moveTo(0, 0); ctx.lineTo(-140, -1200); ctx.lineTo(140, -1200); ctx.closePath();
+    ctx.fill();
+  }
+  ctx.restore();
+
+  // Safe center band: y = 480..1460
+  // Bold 3-word Hook Headline at top of safe zone (y = 540..660)
+  ctx.save();
+  ctx.textAlign = 'center';
+  ctx.textBaseline = 'middle';
+  ctx.lineJoin = 'round';
+  ctx.font = '900 108px -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif';
+  ctx.lineWidth = 20;
+  ctx.strokeStyle = COL.black;
+  ctx.strokeText('SAME LENGTH?!', 540, 560);
+  ctx.fillStyle = COL.yellow;
+  ctx.fillText('SAME LENGTH?!', 540, 560);
+  ctx.restore();
+
+  // Crisp Müller-Lyer Illusion Card centered inside y = 650..1130
+  ctx.save();
+  ctx.translate(540, 885);
+  const cw = 840, ch = 440;
+  ctx.fillStyle = 'rgba(21,24,32,0.14)';
+  ctx.beginPath(); ctx.roundRect(-cw / 2 + 12, -ch / 2 + 16, cw, ch, 28); ctx.fill();
+  ctx.fillStyle = COL.white;
+  ctx.strokeStyle = COL.ink;
+  ctx.lineWidth = 6;
+  ctx.beginPath(); ctx.roundRect(-cw / 2, -ch / 2, cw, ch, 28); ctx.fill(); ctx.stroke();
+
+  const xL = -185, xR = 185, yTop = -88, yBot = 88, dx = 62, dy = 56;
+  // Soft yellow highlight behind TOP shaft
+  ctx.fillStyle = 'rgba(244, 180, 0, 0.22)';
+  ctx.strokeStyle = COL.yellow;
+  ctx.lineWidth = 4.5;
+  ctx.beginPath(); ctx.roundRect(xL - 95, yTop - 72, (xR - xL) + 190, 144, 20); ctx.fill(); ctx.stroke();
+
+  // Two equal shafts + contrasting fins
+  ctx.strokeStyle = COL.black;
+  ctx.lineWidth = 14;
+  ctx.lineCap = 'round';
+  ctx.lineJoin = 'round';
+  for (const gy of [yTop, yBot]) {
+    ctx.beginPath(); ctx.moveTo(xL, gy); ctx.lineTo(xR, gy); ctx.stroke();
+  }
+  ctx.lineWidth = 12;
+  for (const [ex, dir] of [[xL, -1], [xR, 1]]) {
+    for (const sgn of [-1, 1]) {
+      ctx.beginPath(); ctx.moveTo(ex + dir * dx, yTop + sgn * dy); ctx.lineTo(ex, yTop); ctx.stroke();
+    }
+  }
+  for (const [ex, dir] of [[xL, 1], [xR, -1]]) {
+    for (const sgn of [-1, 1]) {
+      ctx.beginPath(); ctx.moveTo(ex + dir * dx, yBot + sgn * dy); ctx.lineTo(ex, yBot); ctx.stroke();
+    }
+  }
+  // Subtle red alignment dots hint
+  ctx.fillStyle = COL.red;
+  for (const gx of [xL, xR]) {
+    for (const gy of [yTop, yBot]) {
+      ctx.beginPath(); ctx.arc(gx, gy, 9, 0, Math.PI * 2); ctx.fill();
+    }
+  }
+  ctx.restore();
+
+  // Shocked Zico right below card inside safe center (y = 1410)
+  window.MindFableZico.drawZico(ctx, {
+    x: 310, y: 1410, scale: 1.38, expr: 'uhoh', mouthOpen: 0.7,
+    armL: { dx: -72, dy: -120 }, armR: { dx: 76, dy: -130 },
+    bob: 0, headTilt: -0.04, blink: 0, badge: '!', lookX: 3, lookY: -4, backpack: true,
+  });
+
+  // High-contrast bottom-right CTA pill inside safe center
+  ctx.save();
+  ctx.translate(690, 1295);
+  ctx.fillStyle = COL.navy;
+  ctx.strokeStyle = COL.ink;
+  ctx.lineWidth = 5;
+  ctx.beginPath(); ctx.roundRect(-210, -48, 420, 96, 24); ctx.fill(); ctx.stroke();
+  ctx.fillStyle = COL.white;
+  ctx.font = '900 42px -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif';
+  ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+  ctx.fillText('TOP OR BOTTOM?', 0, 2);
+  ctx.restore();
+}
+
+drawCover();
+window.READY = true;
+</script>
+</body>
+</html>
