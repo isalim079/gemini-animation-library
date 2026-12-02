@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Cover — 1947 Origin Short</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1080px; height: 1920px; overflow: hidden; background: #241E1A; }
+  canvas { display: block; width: 1080px; height: 1920px; }
+</style>
+</head>
+<body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<script src="../../t1_rig.js"></script>
+<script>
+const W = 1080, H = 1920;
+const canvas = document.getElementById('c');
+const ctx = canvas.getContext('2d');
+window.READY = false;
+
+const ASSETS = {};
+Promise.all(Object.entries({
+  paper: '../../assets/paper_grain.png',
+  lab: '../../assets/lab_wash.png',
+  gold: '../../assets/gold_wash.png',
+}).map(([k, src]) => new Promise((res, rej) => {
+  const img = new Image();
+  img.onload = () => { ASSETS[k] = img; res(); };
+  img.onerror = rej;
+  img.src = src;
+}))).then(() => {
+  renderCover();
+  window.READY = true;
+});
+
+function renderCover() {
+  if (ASSETS.lab) ctx.drawImage(ASSETS.lab, 0, 0, W, H);
+  if (ASSETS.gold) {
+    ctx.save();
+    ctx.globalAlpha = 0.45;
+    ctx.drawImage(ASSETS.gold, 0, 0, W, H);
+    ctx.restore();
+  }
+
+  // Dramatic lamp light cone centered on 1947 crystal
+  const grad = ctx.createRadialGradient(540, 1020, 40, 540, 1020, 700);
+  grad.addColorStop(0, 'rgba(255, 206, 84, 0.55)');
+  grad.addColorStop(0.6, 'rgba(244, 184, 88, 0.16)');
+  grad.addColorStop(1, 'rgba(36, 30, 26, 0.45)');
+  ctx.fillStyle = grad;
+  ctx.fillRect(0, 0, W, H);
+
+  // Dark wood workbench at bottom third (inside safe view)
+  ctx.fillStyle = '#735339';
+  ctx.strokeStyle = '#241E1A';
+  ctx.lineWidth = 5;
+  ctx.fillRect(0, 1260, W, 700);
+  ctx.strokeRect(-10, 1260, W + 20, 48);
+
+  // Giant glowing amplified golden wave arcing across center focal band
+  ctx.save();
+  ctx.strokeStyle = '#7AA3B5';
+  ctx.lineWidth = 7;
+  ctx.beginPath();
+  for (let i = 0; i <= 30; i++) {
+    const x = 40 + (i / 30) * 420;
+    const y = 1110 + Math.sin(i * 0.7) * 18;
+    if (i === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+  }
+  ctx.stroke();
+
+  ctx.strokeStyle = '#FFC400';
+  ctx.shadowColor = '#FFC400';
+  ctx.shadowBlur = 30;
+  ctx.lineWidth = 14;
+  ctx.beginPath();
+  for (let i = 0; i <= 40; i++) {
+    const x = 570 + (i / 40) * 470;
+    const y = 1090 + Math.sin(i * 0.55) * 115;
+    if (i === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+  }
+  ctx.stroke();
+  ctx.restore();
+
+  // Germanium crystal + split gold foil triangle prototype focal centerpiece
+  ctx.save();
+  ctx.translate(495, 1140);
+  ctx.scale(1.55, 1.55);
+  ctx.fillStyle = '#403630'; ctx.strokeStyle = '#241E1A'; ctx.lineWidth = 4;
+  ctx.beginPath(); ctx.roundRect(-140, 62, 280, 42, 6); ctx.fill(); ctx.stroke();
+  ctx.fillStyle = '#8F969E';
+  ctx.beginPath(); ctx.roundRect(-55, -2, 110, 64, 6); ctx.fill(); ctx.stroke();
+  ctx.fillStyle = 'rgba(240, 206, 138, 0.85)';
+  ctx.beginPath(); ctx.moveTo(-66, -122); ctx.lineTo(66, -122); ctx.lineTo(0, -2); ctx.closePath(); ctx.fill(); ctx.stroke();
+  ctx.fillStyle = '#E7B03A';
+  ctx.beginPath(); ctx.moveTo(-46, -88); ctx.lineTo(-4, -88); ctx.lineTo(-3, -4); ctx.lineTo(-16, -4); ctx.closePath(); ctx.fill(); ctx.stroke();
+  ctx.beginPath(); ctx.moveTo(4, -88); ctx.lineTo(46, -88); ctx.lineTo(16, -4); ctx.lineTo(3, -4); ctx.closePath(); ctx.fill(); ctx.stroke();
+  ctx.restore();
+
+  // T1 glowing boldly inside safe feed center right beside his 1947 origin crystal!
+  window.TinyT1Rig.drawT1(ctx, {
+    px: 830, py: 1255, scale: 1.48, facing: -1, expr: 'happy', onEnergy: 1.0,
+    lookX: -0.4, lookY: -0.1,
+    handL: { dx: -76, dy: -74, ang: 25 },
+    handR: { dx: 72, dy: -66, ang: -15 },
+  });
+
+  // High-contrast 9:16 Safe-Band Hook Text (y = 520..820 — clean 100% inside Shorts feed!)
+  ctx.save();
+  ctx.textAlign = 'center';
+  ctx.textBaseline = 'middle';
+
+  // Vintage Bell Labs Stamp Pill
+  ctx.fillStyle = '#EFE5D1';
+  ctx.strokeStyle = '#241E1A';
+  ctx.lineWidth = 6;
+  ctx.beginPath();
+  ctx.roundRect(245, 495, 590, 96, 14);
+  ctx.fill();
+  ctx.stroke();
+  ctx.fillStyle = '#8F3C2B';
+  ctx.font = '900 44px "Courier New", Courier, monospace';
+  ctx.fillText('DECEMBER 1947', W / 2, 545);
+
+  // Giant bold hook headline (3 words!)
+  ctx.font = '900 132px Georgia, "Times New Roman", serif';
+  ctx.lineWidth = 22;
+  ctx.strokeStyle = '#241E1A';
+  ctx.strokeText('IT WORKS!', W / 2, 700);
+  ctx.fillStyle = '#FFC400';
+  ctx.fillText('IT WORKS!', W / 2, 700);
+
+  ctx.font = '700 46px Georgia, serif';
+  ctx.lineWidth = 12;
+  ctx.strokeStyle = '#241E1A';
+  ctx.strokeText('How Tiny Transistor Was Born', W / 2, 815);
+  ctx.fillStyle = '#FAF1DC';
+  ctx.fillText('How Tiny Transistor Was Born', W / 2, 815);
+  ctx.restore();
+
+  if (ASSETS.paper) {
+    ctx.save();
+    ctx.globalCompositeOperation = 'multiply';
+    ctx.globalAlpha = 0.55;
+    ctx.drawImage(ASSETS.paper, 0, 0, W, H);
+    ctx.restore();
+  }
+}
+</script>
+</body>
+</html>

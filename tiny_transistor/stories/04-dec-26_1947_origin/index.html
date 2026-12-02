@@ -1,0 +1,1152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The 1947 Experiment — Tiny Transistor Origin</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1080px; height: 1920px; overflow: hidden; background: #1D1A18; }
+  canvas { display: block; width: 1080px; height: 1920px; }
+</style>
+</head>
+<body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<script src="./t1_rig.js"></script>
+<script>
+const W = 1080, H = 1920;
+const canvas = document.getElementById('c');
+const ctx = canvas.getContext('2d');
+
+window.DUR = 31.50;
+window.READY = false;
+
+// Preload watercolor paper grain and era washes
+const ASSETS = {};
+const ASSET_FILES = {
+  paper: './assets/paper_grain.png',
+  lab: './assets/lab_wash.png',
+  gold: './assets/gold_wash.png',
+  space: './assets/space_wash.png',
+};
+
+Promise.all(Object.entries(ASSET_FILES).map(([k, src]) => new Promise((res, rej) => {
+  const img = new Image();
+  img.onload = () => { ASSETS[k] = img; res(); };
+  img.onerror = rej;
+  img.src = src;
+}))).then(() => {
+  window.READY = true;
+  if (window.render) window.render(0);
+});
+
+const clamp = (v, lo = 0, hi = 1) => Math.max(lo, Math.min(hi, v));
+const lerp = (a, b, t) => a + (b - a) * t;
+const invLerp = (a, b, v) => clamp((v - a) / (b - a));
+const smooth = t => { t = clamp(t); return t * t * (3 - 2 * t); };
+const easeOutCubic = t => { t = clamp(t); return 1 - Math.pow(1 - t, 3); };
+const easeInOutCubic = t => { t = clamp(t); return t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2; };
+const easeOutBack = (t, s = 1.65) => { t = clamp(t) - 1; return 1 + t * t * ((s + 1) * t + s); };
+const seg = (t, a, b, fn = smooth) => fn(invLerp(a, b, t));
+
+// Stepped 12fps animation clock (on 2s) for tactile hand-drawn motion inside 60fps container
+const stepTime = (t, fps = 12) => Math.floor(t * fps + 1e-4) / fps;
+const hash = (n) => {
+  const x = Math.sin(n * 127.1 + 311.7) * 43758.5453123;
+  return x - Math.floor(x);
+};
+
+// Warm lifted-black painterly palette (inspired by An Object At Rest)
+const PAL = {
+  ink: '#241E1A',
+  inkSoft: '#4A4038',
+  paper: '#EFE5D1',
+  benchWood: '#8A6747',
+  benchDark: '#5E442F',
+  germanium: '#8F969E',
+  germaniumHi: '#BFC5CA',
+  gold: '#E7B03A',
+  goldBright: '#FFC400',
+  amberLight: '#F4B858',
+  copper: '#B86A3C',
+  brass: '#B8974A',
+  crtDark: '#1E3128',
+  crtGreen: '#7DE0A0',
+  crtRed: '#DC5B4D',
+  shirtCream: '#EDE3CD',
+  vestSlate: '#4C535D',
+  vestBrown: '#695747',
+  skinWarm: '#E6C29F',
+  skinShadow: '#C79B74',
+  cyanWeak: '#7AA3B5',
+  coralRadio: '#D8725A',
+  tealPC: '#6BA198',
+  spaceInk: '#1A1E28',
+};
+
+// Organic hand-drawn line (subtle pen wobble seeded per stepped frame)
+function inkLine(x1, y1, x2, y2, lw = 3.5, seed = 1, wob = 1.6, color = PAL.ink) {
+  const mx = (x1 + x2) * 0.5 + (hash(seed * 3.1) - 0.5) * wob * 2.2;
+  const my = (y1 + y2) * 0.5 + (hash(seed * 7.3) - 0.5) * wob * 2.2;
+  ctx.strokeStyle = color;
+  ctx.lineWidth = lw;
+  ctx.lineCap = 'round';
+  ctx.lineJoin = 'round';
+  ctx.beginPath();
+  ctx.moveTo(x1 + (hash(seed + 1) - 0.5) * wob * 0.6, y1 + (hash(seed + 2) - 0.5) * wob * 0.6);
+  ctx.quadraticCurveTo(mx, my, x2 + (hash(seed + 4) - 0.5) * wob * 0.6, y2 + (hash(seed + 5) - 0.5) * wob * 0.6);
+  ctx.stroke();
+}
+
+function inkPath(pts, fillStyle = null, lw = 3.5, seed = 1, wob = 1.4, closed = true, strokeColor = PAL.ink) {
+  if (pts.length < 2) return;
+  ctx.beginPath();
+  ctx.moveTo(pts[0][0], pts[0][1]);
+  for (let i = 1; i < pts.length; i++) {
+    const p0 = pts[i - 1], p1 = pts[i];
+    const mx = (p0[0] + p1[0]) * 0.5 + (hash(seed + i * 5.7) - 0.5) * wob;
+    const my = (p0[1] + p1[1]) * 0.5 + (hash(seed + i * 9.3) - 0.5) * wob;
+    ctx.quadraticCurveTo(mx, my, p1[0], p1[1]);
+  }
+  if (closed) {
+    const p0 = pts[pts.length - 1], p1 = pts[0];
+    const mx = (p0[0] + p1[0]) * 0.5 + (hash(seed + 99) - 0.5) * wob;
+    const my = (p0[1] + p1[1]) * 0.5 + (hash(seed + 101) - 0.5) * wob;
+    ctx.quadraticCurveTo(mx, my, p1[0], p1[1]);
+    ctx.closePath();
+  }
+  if (fillStyle) {
+    ctx.fillStyle = fillStyle;
+    ctx.fill();
+  }
+  ctx.strokeStyle = strokeColor;
+  ctx.lineWidth = lw;
+  ctx.lineCap = 'round';
+  ctx.lineJoin = 'round';
+  ctx.stroke();
+}
+
+function hatchGroup(x, y, w, h, count, angle = -0.5, lw = 1.8, seed = 1, alpha = 0.32) {
+  ctx.save();
+  ctx.globalAlpha *= alpha;
+  ctx.translate(x, y);
+  ctx.rotate(angle);
+  for (let i = 0; i < count; i++) {
+    const lx = (hash(seed + i * 2.1) - 0.5) * w;
+    const ly = (hash(seed + i * 4.3) - 0.5) * h;
+    const len = 10 + hash(seed + i * 6.7) * 16;
+    inkLine(lx, ly, lx + len, ly + (hash(seed + i) - 0.5) * 3, lw, seed + i, 0.7, PAL.ink);
+  }
+  ctx.restore();
+}
+
+function drawRoundedRectInk(x, y, w, h, r, fill, lw = 3.5, seed = 1) {
+  ctx.beginPath();
+  ctx.roundRect(x, y, w, h, r);
+  if (fill) {
+    ctx.fillStyle = fill;
+    ctx.fill();
+  }
+  ctx.strokeStyle = PAL.ink;
+  ctx.lineWidth = lw;
+  ctx.stroke();
+}
+
+// Dust motes lit inside warm lamp beam (smooth 60fps float)
+function drawDustMotes(t, x0, y0, x1, y1, count = 26, alpha = 0.45) {
+  ctx.save();
+  for (let i = 0; i < count; i++) {
+    const phase = hash(i * 19.3) * Math.PI * 2;
+    const frac = (hash(i * 7.1) + t * (0.025 + hash(i * 3.9) * 0.025)) % 1;
+    const px = lerp(x0, x1, hash(i * 11.7)) + Math.sin(t * 1.1 + phase) * 22;
+    const py = lerp(y0, y1, frac);
+    const rad = 1.8 + hash(i * 5.3) * 3.2;
+    ctx.globalAlpha = alpha * (0.35 + 0.65 * Math.sin(t * 2.2 + phase) * 0.5 + 0.5);
+    ctx.fillStyle = '#FFE4A6';
+    ctx.beginPath();
+    ctx.arc(px, py, rad, 0, Math.PI * 2);
+    ctx.fill();
+  }
+  ctx.restore();
+}
+
+// Background 1947 Bell Labs studio wall + shelving + chalkboard (bench drawn separately so scientists stand BEHIND bench!)
+function drawBellLabsRoom(t, st, lampFlicker = 1.0) {
+  if (ASSETS.lab) ctx.drawImage(ASSETS.lab, 0, 0, W, H);
+
+  ctx.save();
+  ctx.globalAlpha = 0.36;
+  inkPath([[40, 220], [340, 214], [344, 650], [36, 654]], '#A8977D', 3, st + 11, 2.2);
+  drawRoundedRectInk(68, 300, 44, 96, 4, '#8A765F', 2.4, st + 12);
+  drawRoundedRectInk(116, 312, 34, 84, 4, '#706354', 2.4, st + 13);
+  drawRoundedRectInk(156, 288, 52, 108, 4, '#9B7F5C', 2.4, st + 14);
+  inkLine(50, 400, 330, 398, 4, st + 15, 1.5);
+  drawRoundedRectInk(92, 495, 42, 80, 18, 'rgba(165,190,185,0.45)', 2.2, st + 16);
+  drawRoundedRectInk(155, 480, 48, 95, 20, 'rgba(165,190,185,0.45)', 2.2, st + 17);
+  inkLine(50, 580, 330, 578, 4, st + 18, 1.5);
+
+  inkPath([[710, 250], [1055, 244], [1062, 660], [716, 664]], '#505B52', 4, st + 20, 2.0);
+  ctx.globalAlpha = 0.25;
+  ctx.strokeStyle = '#EFE5D1';
+  ctx.lineWidth = 2.5;
+  ctx.beginPath();
+  ctx.arc(880, 430, 54, 0, Math.PI * 2);
+  ctx.moveTo(815, 430); ctx.lineTo(945, 430);
+  ctx.moveTo(880, 376); ctx.lineTo(852, 320);
+  ctx.moveTo(880, 376); ctx.lineTo(912, 320);
+  ctx.stroke();
+  ctx.restore();
+
+  // Lamp pole base extending to bench
+  inkPath([[40, 1235], [90, 1235], [115, 760], [140, 520], [210, 445]], null, 11, st + 40, 2.0, false);
+  inkPath([[160, 468], [265, 390], [312, 470], [215, 535]], '#3E463F', 4, st + 41, 1.4);
+}
+
+function drawBellLabsBench(st) {
+  const benchY = 1235;
+  inkPath([[-30, benchY], [1110, benchY - 6], [1110, 1940], [-30, 1940]], PAL.benchWood, 5, st + 30, 2.0);
+  inkPath([[-30, benchY], [1110, benchY - 6], [1110, benchY + 42], [-30, benchY + 46]], '#735339', 4, st + 31, 1.5);
+  hatchGroup(540, benchY + 180, 960, 240, 24, 0.02, 2.0, st + 32, 0.22);
+}
+
+function drawBellLabsLampCone(t, lampFlicker = 1.0) {
+  ctx.save();
+  const grad = ctx.createRadialGradient(255, 495, 20, 520, 1080, 820);
+  grad.addColorStop(0, `rgba(255, 212, 128, ${0.38 * lampFlicker})`);
+  grad.addColorStop(0.55, `rgba(244, 184, 88, ${0.15 * lampFlicker})`);
+  grad.addColorStop(1, 'rgba(244, 184, 88, 0.0)');
+  ctx.fillStyle = grad;
+  ctx.beginPath();
+  ctx.moveTo(215, 525);
+  ctx.lineTo(310, 470);
+  ctx.lineTo(1060, 1340);
+  ctx.lineTo(20, 1340);
+  ctx.closePath();
+  ctx.fill();
+  ctx.restore();
+  drawDustMotes(t, 120, 520, 860, 1250, 24, 0.36 * lampFlicker);
+}
+
+// 1947 Vacuum-Tube CRT Oscilloscope rig
+function drawOscilloscope(x, y, sc, t, st, waveMode, waveAmp = 0.25, glowLevel = 0) {
+  ctx.save();
+  ctx.translate(x, y);
+  ctx.scale(sc, sc);
+
+  // Soft cast shadow on wood bench
+  ctx.fillStyle = 'rgba(36, 30, 26, 0.26)';
+  ctx.beginPath();
+  ctx.ellipse(0, 118, 165, 22, 0, 0, Math.PI * 2);
+  ctx.fill();
+
+  // Steel housing box
+  inkPath([[-150, -112], [150, -115], [154, 110], [-148, 114]], '#585F59', 4, st + 50, 1.5);
+  inkPath([[-132, -96], [132, -98], [135, 95], [-130, 98]], '#454B46', 3, st + 51, 1.2);
+  hatchGroup(-95, 55, 40, 50, 6, -0.3, 1.6, st + 52, 0.35);
+
+  // CRT Screen (round green glass)
+  ctx.save();
+  ctx.beginPath();
+  ctx.arc(-28, -8, 72, 0, Math.PI * 2);
+  ctx.fillStyle = PAL.crtDark;
+  ctx.fill();
+  ctx.strokeStyle = PAL.ink;
+  ctx.lineWidth = 4.5;
+  ctx.stroke();
+
+  // Grid markings inside CRT
+  ctx.clip();
+  ctx.strokeStyle = 'rgba(125, 224, 160, 0.20)';
+  ctx.lineWidth = 1.4;
+  for (let gx = -90; gx <= 40; gx += 22) {
+    ctx.beginPath(); ctx.moveTo(gx, -85); ctx.lineTo(gx, 75); ctx.stroke();
+  }
+  for (let gy = -75; gy <= 65; gy += 22) {
+    ctx.beginPath(); ctx.moveTo(-105, gy); ctx.lineTo(50, gy); ctx.stroke();
+  }
+
+  // Phosphor waveform trace (smooth 60fps!)
+  const isFail = waveMode === 'fail';
+  const isStrong = waveMode === 'strong';
+  const traceCol = isFail ? PAL.crtRed : (isStrong ? PAL.goldBright : PAL.crtGreen);
+  ctx.strokeStyle = traceCol;
+  ctx.lineWidth = isStrong ? 5.2 : 3.2;
+  ctx.shadowColor = traceCol;
+  ctx.shadowBlur = isStrong ? 22 : (6 + glowLevel * 12);
+  ctx.beginPath();
+  for (let i = 0; i <= 48; i++) {
+    const px = lerp(-98, 42, i / 48);
+    let py = -8;
+    if (waveMode === 'flat') {
+      py += Math.sin(i * 0.4 + t * 20) * 1.5;
+    } else if (isFail) {
+      py += (hash(i + Math.floor(t * 24)) - 0.5) * 44 * waveAmp;
+    } else if (waveMode === 'weak') {
+      py += Math.sin(i * 0.48 - t * 13) * 12 * waveAmp;
+    } else if (isStrong) {
+      py += Math.sin(i * 0.45 - t * 15) * 52 * waveAmp + Math.sin(i * 0.9 - t * 24) * 8;
+    }
+    if (i === 0) ctx.moveTo(px, py);
+    else ctx.lineTo(px, py);
+  }
+  ctx.stroke();
+  ctx.restore();
+
+  // Rotary knobs on right panel
+  for (let k = 0; k < 3; k++) {
+    const ky = -52 + k * 44;
+    ctx.beginPath();
+    ctx.arc(88, ky, 15, 0, Math.PI * 2);
+    ctx.fillStyle = '#2A2724';
+    ctx.fill();
+    ctx.strokeStyle = PAL.ink;
+    ctx.lineWidth = 3;
+    ctx.stroke();
+    inkLine(88, ky, 88 + Math.cos(k + 0.5) * 10, ky + Math.sin(k + 0.5) * 10, 2.5, st + k, 0.4, '#E8DFCA');
+  }
+  ctx.restore();
+}
+
+// Historical Dec 1947 Point-Contact Transistor Prototype Rig
+function drawPointContactTransistor(x, y, sc, t, st, opts = {}) {
+  const {
+    wedgeLift = 0,       // 0 = seated cleanly on germanium, >0 = lifted/slipping
+    sparkLevel = 0,      // >0 = failed red/orange spark
+    inputAmp = 0,        // dim left signal entering
+    outputAmp = 0,       // bright amplified right signal exiting
+    t1Awake = 0,         // 0..1 T1's iconic eyes/glow waking inside crystal!
+    pinSlip = 0,         // probe jitter
+  } = opts;
+
+  ctx.save();
+  ctx.translate(x, y);
+  ctx.scale(sc, sc);
+
+  // Soft shadow on wood bench
+  ctx.fillStyle = 'rgba(36, 30, 26, 0.25)';
+  ctx.beginPath();
+  ctx.ellipse(0, 128, 175, 24, 0, 0, Math.PI * 2);
+  ctx.fill();
+
+  // Insulated Bakelite & Brass Base Platform
+  inkPath([[-155, 76], [155, 74], [164, 122], [-164, 124]], '#403630', 4, st + 60, 1.3);
+  inkPath([[-148, 66], [148, 64], [155, 78], [-155, 80]], '#7D6A56', 3.5, st + 61, 1.2);
+
+  // Metal mount plate + Germanium crystal block at center
+  inkPath([[-88, 36], [88, 35], [96, 66], [-96, 67]], '#676E74', 3.5, st + 62, 1.2);
+  // Germanium crystal (faceted metallic grey)
+  inkPath([[-52, -2], [52, -3], [60, 36], [-60, 37]], PAL.germanium, 4, st + 63, 1.2);
+  inkPath([[-46, -2], [18, -3], [10, 20], [-52, 22]], PAL.germaniumHi, 2, st + 64, 0.9, true, 'rgba(36,30,26,0.35)');
+  hatchGroup(24, 18, 40, 22, 5, -0.6, 1.6, st + 65, 0.35);
+
+  // Glow inside Germanium when amplification hits or T1 wakes
+  if (outputAmp > 0.05 || t1Awake > 0.01) {
+    const gA = clamp(Math.max(outputAmp * 0.7, t1Awake));
+    const gRad = ctx.createRadialGradient(0, 14, 5, 0, 14, 110);
+    gRad.addColorStop(0, `rgba(255, 196, 0, ${0.72 * gA})`);
+    gRad.addColorStop(1, 'rgba(255, 196, 0, 0)');
+    ctx.fillStyle = gRad;
+    ctx.beginPath();
+    ctx.arc(0, 14, 110, 0, Math.PI * 2);
+    ctx.fill();
+  }
+
+  // Tiny Transistor T1's signature glowing yellow eyes subtly emerging inside crystal during Zoom-Out!
+  if (t1Awake > 0.05) {
+    ctx.save();
+    ctx.globalAlpha = clamp(t1Awake);
+    ctx.fillStyle = PAL.goldBright;
+    ctx.shadowColor = PAL.goldBright;
+    ctx.shadowBlur = 16;
+    ctx.beginPath();
+    ctx.ellipse(-18, 16, 8, 10, 0, 0, Math.PI * 2);
+    ctx.ellipse(18, 16, 8, 10, 0, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.fillStyle = PAL.ink;
+    ctx.shadowBlur = 0;
+    ctx.beginPath();
+    ctx.arc(-18, 16, 3.2, 0, Math.PI * 2);
+    ctx.arc(18, 16, 3.2, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.restore();
+  }
+
+  // Inverted Plastic Triangle + Split Gold Foil Contacts + Paperclip Spring
+  ctx.save();
+  ctx.translate(pinSlip, -wedgeLift);
+
+  // Clear/amber plastic triangle body
+  inkPath([[-64, -125], [64, -125], [0, -2]], 'rgba(240, 206, 138, 0.72)', 3.5, st + 70, 1.3);
+  // Left & Right Gold Foil Contacts (ultra-close, separated by hairline razor gap at apex!)
+  inkPath([[-46, -90], [-5, -90], [-3, -3], [-16, -3]], PAL.gold, 3.0, st + 71, 0.8);
+  inkPath([[5, -90], [46, -90], [16, -3], [3, -3]], PAL.gold, 3.0, st + 72, 0.8);
+  // Crisp hairline gap indicator between the two gold contacts
+  inkLine(0, -88, 0, -2, 2.2, st + 73, 0.3, '#5C4312');
+
+  // Bent brass paperclip pressure spring above triangle
+  inkPath([[-18, -170], [-42, -148], [-32, -124], [32, -124], [42, -150], [12, -166]], null, 5.5, st + 74, 1.0, false, PAL.brass);
+  ctx.restore();
+
+  // Vertical brass support post on far left/right holding the clip
+  inkPath([[-124, -168], [-108, -168], [-108, 66], [-124, 66]], PAL.brass, 3.5, st + 75, 1.0);
+  inkLine(-116, -158, -18, -170 - wedgeLift * 0.4, 5, st + 76, 1.0, PAL.brass);
+
+  // Left INPUT Wire & Right OUTPUT Wire
+  inkPath([[-420, 48], [-220, 32], [-96, -42], [-22, -46]], null, 5, st + 77, 1.4, false, PAL.copper);
+  inkPath([[22, -46], [105, -40], [225, 34], [420, 42]], null, 5, st + 78, 1.4, false, PAL.copper);
+
+  // Failed short-circuit sparks
+  if (sparkLevel > 0.05) {
+    ctx.save();
+    for (let s = 0; s < 6; s++) {
+      const ang = (s / 6) * Math.PI * 2 + hash(st + s) * 0.8;
+      const d1 = 10, d2 = 28 + sparkLevel * 44;
+      inkLine(
+        Math.cos(ang) * d1, -4 + Math.sin(ang) * d1,
+        Math.cos(ang) * d2, -4 + Math.sin(ang) * d2,
+        4.0, st + s + 80, 2.2, s % 2 === 0 ? '#FF5238' : '#FFC400'
+      );
+    }
+    ctx.restore();
+  }
+
+  // Animated Signal Waves traveling left -> right!
+  if (inputAmp > 0.02) {
+    ctx.save();
+    ctx.strokeStyle = PAL.cyanWeak;
+    ctx.lineWidth = 4.5;
+    ctx.beginPath();
+    for (let i = 0; i <= 32; i++) {
+      const wx = lerp(-380, -35, i / 32);
+      const wy = -28 + Math.sin(i * 0.65 - t * 14) * 14 * inputAmp;
+      if (i === 0) ctx.moveTo(wx, wy);
+      else ctx.lineTo(wx, wy);
+    }
+    ctx.stroke();
+    ctx.restore();
+  }
+  if (outputAmp > 0.02) {
+    ctx.save();
+    ctx.strokeStyle = PAL.goldBright;
+    ctx.shadowColor = PAL.goldBright;
+    ctx.shadowBlur = 22;
+    ctx.lineWidth = 7.5;
+    ctx.beginPath();
+    for (let i = 0; i <= 36; i++) {
+      const wx = lerp(35, 385, i / 36);
+      const env = smooth(invLerp(35, 110, wx));
+      const wy = -28 + Math.sin(i * 0.55 - t * 16) * (64 * outputAmp * (0.25 + 0.75 * env));
+      if (i === 0) ctx.moveTo(wx, wy);
+      else ctx.lineTo(wx, wy);
+    }
+    ctx.stroke();
+    ctx.restore();
+  }
+
+  ctx.restore();
+}
+
+// Expressive 1940s Scientist Rig (rounded CalArts / Boyden ink-wash style, grounded below bench)
+function drawScientist(x, y, sc, st, opts = {}) {
+  const {
+    who = 'brattain',    // 'bardeen' | 'brattain' | 'exec'
+    facing = 1,          // 1 right, -1 left
+    expr = 'focus',      // 'focus' | 'tired' | 'wait' | 'amazed' | 'proud'
+    headTilt = 0,
+    armTarget = null,    // { dx, dy } for tweezer/pen hand
+    glowOnFace = 0,
+  } = opts;
+
+  ctx.save();
+  ctx.translate(x, y);
+  ctx.scale(sc * facing, sc);
+
+  const isBardeen = who === 'bardeen';
+  const isExec = who === 'exec';
+
+  // Curved shoulders & torso extending well behind bench edge (y = 400)
+  const torsoCol = isExec ? '#3D4048' : (isBardeen ? PAL.vestSlate : PAL.vestBrown);
+  const shirtCol = PAL.shirtCream;
+  ctx.save();
+  ctx.beginPath();
+  ctx.moveTo(-102, 405);
+  ctx.lineTo(-92, 102);
+  ctx.quadraticCurveTo(-84, 44, -28, 40);
+  ctx.lineTo(28, 40);
+  ctx.quadraticCurveTo(84, 44, 92, 102);
+  ctx.lineTo(102, 405);
+  ctx.closePath();
+  ctx.fillStyle = torsoCol;
+  ctx.fill();
+  ctx.strokeStyle = PAL.ink;
+  ctx.lineWidth = 4.2;
+  ctx.stroke();
+  ctx.restore();
+
+  // White shirt V-collar & thin 1947 tie
+  inkPath([[-30, 40], [30, 40], [6, 126], [-8, 126]], shirtCol, 3.2, st + 101, 0.9);
+  inkPath([[-7, 54], [7, 54], [11, 150], [0, 165], [-11, 150]], isExec ? '#7D3535' : '#6D4C3D', 2.8, st + 102, 0.8);
+  hatchGroup(-52, 145, 36, 75, 5, -0.4, 1.6, st + 103, 0.28);
+
+  // Head & expressive face (Boyden-style rounded organic contour, big eyelids & brows)
+  ctx.save();
+  ctx.translate(0, 18);
+  ctx.rotate(headTilt);
+
+  // Neck
+  inkPath([[-20, -2], [20, -2], [22, 36], [-22, 36]], PAL.skinShadow, 3.5, st + 105, 0.8);
+
+  // Back ear
+  ctx.beginPath();
+  ctx.ellipse(-52, -26, 10, 15, -0.1, 0, Math.PI * 2);
+  ctx.fillStyle = PAL.skinShadow;
+  ctx.fill();
+  ctx.strokeStyle = PAL.ink;
+  ctx.lineWidth = 3.2;
+  ctx.stroke();
+
+  // Organic rounded cranium & jaw
+  ctx.beginPath();
+  ctx.moveTo(-48, -14);
+  ctx.quadraticCurveTo(-56, -86, 0, -90);
+  ctx.quadraticCurveTo(56, -86, 56, -24);
+  ctx.quadraticCurveTo(56, 14, 14, 24);
+  ctx.quadraticCurveTo(-30, 26, -48, -14);
+  ctx.closePath();
+  ctx.fillStyle = PAL.skinWarm;
+  ctx.fill();
+  ctx.strokeStyle = PAL.ink;
+  ctx.lineWidth = 4.2;
+  ctx.stroke();
+
+  // Warm discovery bounce light on face
+  if (glowOnFace > 0.05) {
+    ctx.fillStyle = `rgba(255, 204, 72, ${0.34 * glowOnFace})`;
+    ctx.beginPath();
+    ctx.ellipse(22, -32, 34, 42, 0, 0, Math.PI * 2);
+    ctx.fill();
+  }
+
+  // Organic rounded 1940s hair / receding hairline
+  ctx.save();
+  ctx.fillStyle = isExec ? '#46464C' : (isBardeen ? '#52453B' : '#42342A');
+  ctx.strokeStyle = PAL.ink;
+  ctx.lineWidth = 3.5;
+  ctx.beginPath();
+  if (isBardeen) {
+    ctx.moveTo(-51, -24);
+    ctx.quadraticCurveTo(-58, -76, -18, -88);
+    ctx.quadraticCurveTo(-12, -72, -30, -64);
+    ctx.quadraticCurveTo(-40, -56, -44, -24);
+  } else {
+    ctx.moveTo(-51, -26);
+    ctx.quadraticCurveTo(-58, -94, 4, -98);
+    ctx.quadraticCurveTo(56, -96, 58, -58);
+    ctx.quadraticCurveTo(22, -72, -24, -64);
+    ctx.quadraticCurveTo(-40, -56, -44, -26);
+  }
+  ctx.closePath();
+  ctx.fill();
+  ctx.stroke();
+  ctx.restore();
+
+  // Eyes & Horn-rimmed Spectacles
+  const eyeY = -36;
+  const wide = expr === 'wait' || expr === 'amazed' ? 1.28 : (expr === 'tired' ? 0.55 : 1.0);
+  for (const ex of [-10, 26]) {
+    ctx.fillStyle = '#FAF3E3';
+    ctx.beginPath();
+    ctx.ellipse(ex, eyeY, 13, 12 * wide, 0, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.strokeStyle = PAL.ink;
+    ctx.lineWidth = 2.8;
+    ctx.stroke();
+
+    // Pupil looking forward/down at apparatus
+    ctx.fillStyle = PAL.ink;
+    ctx.beginPath();
+    ctx.arc(ex + 4, eyeY + (expr === 'wait' ? 1 : 2), 4.8, 0, Math.PI * 2);
+    ctx.fill();
+  }
+
+  // Heavy expressive eyebrows
+  const browLift = expr === 'wait' ? -11 : (expr === 'amazed' ? -13 : (expr === 'tired' ? 4 : -2));
+  const browTilt = expr === 'tired' ? 0.28 : (expr === 'wait' ? -0.18 : 0.05);
+  inkLine(-24, eyeY - 17 + browLift, 2, eyeY - 20 + browLift + browTilt * 18, 5.2, st + 109, 0.7);
+  inkLine(14, eyeY - 20 + browLift - browTilt * 18, 40, eyeY - 17 + browLift, 5.2, st + 110, 0.7);
+
+  // Horn-rimmed glasses (signature Bardeen/1947 scientist silhouette)
+  if (!isExec) {
+    const dip = expr === 'wait' ? 5 : 0;
+    ctx.strokeStyle = '#332922';
+    ctx.lineWidth = 3.8;
+    ctx.beginPath();
+    ctx.roundRect(-27, eyeY - 15 + dip, 33, 28, 7);
+    ctx.roundRect(10, eyeY - 15 + dip, 33, 28, 7);
+    ctx.moveTo(6, eyeY - 4 + dip); ctx.lineTo(10, eyeY - 4 + dip);
+    ctx.moveTo(-50, eyeY - 6 + dip); ctx.lineTo(-27, eyeY - 8 + dip);
+    ctx.stroke();
+  }
+
+  // Prominent curved nose
+  inkPath([[6, -34], [24, -14], [10, -4]], PAL.skinShadow, 3.2, st + 111, 0.8, false);
+
+  // Mouth expression
+  if (expr === 'wait') {
+    inkPath([[0, 6], [16, 4], [18, 12], [2, 13]], '#5C2C26', 2.8, st + 112, 0.5);
+  } else if (expr === 'amazed' || expr === 'proud') {
+    inkPath([[-6, 2], [12, 14], [30, 1]], '#5C2C26', 3.4, st + 113, 0.7, false);
+  } else if (expr === 'tired') {
+    inkLine(-4, 10, 22, 6, 3.2, st + 114, 0.8);
+  } else {
+    inkLine(-2, 7, 20, 7, 3.0, st + 115, 0.6);
+  }
+  ctx.restore();
+
+  // Foreground arm (tweezers / reacting)
+  if (armTarget) {
+    inkPath([[32, 74], [armTarget.dx * 0.55, armTarget.dy + 22], [armTarget.dx, armTarget.dy]], shirtCol, 18, st + 116, 1.3, false, PAL.ink);
+    inkPath([[32, 74], [armTarget.dx * 0.55, armTarget.dy + 22], [armTarget.dx, armTarget.dy]], null, 11, st + 117, 1.0, false, shirtCol);
+    ctx.beginPath();
+    ctx.arc(armTarget.dx, armTarget.dy, 15, 0, Math.PI * 2);
+    ctx.fillStyle = PAL.skinWarm;
+    ctx.fill();
+    ctx.strokeStyle = PAL.ink;
+    ctx.lineWidth = 3.5;
+    ctx.stroke();
+  }
+
+  ctx.restore();
+}
+
+// Painterly archival caption & stamp helper (warm cream badge + crisp lifted-ink serif)
+function drawEditorialCaption(text, y = 1605, alpha = 1.0, darkBg = false) {
+  if (!text || alpha <= 0.01) return;
+  ctx.save();
+  ctx.globalAlpha = clamp(alpha);
+  ctx.font = '700 46px Georgia, "Times New Roman", serif';
+  ctx.textAlign = 'center';
+  ctx.textBaseline = 'middle';
+
+  const lines = text.split('\n');
+  const lineH = 60;
+  const startY = y - ((lines.length - 1) * lineH) * 0.5;
+  for (let i = 0; i < lines.length; i++) {
+    const ly = startY + i * lineH;
+    if (darkBg) {
+      ctx.fillStyle = 'rgba(20, 18, 16, 0.65)';
+      ctx.fillText(lines[i], W / 2 + 2, ly + 3);
+      ctx.fillStyle = '#F5ECD8';
+      ctx.fillText(lines[i], W / 2, ly);
+    } else {
+      ctx.strokeStyle = '#EFE5D1';
+      ctx.lineWidth = 11;
+      ctx.lineJoin = 'round';
+      ctx.strokeText(lines[i], W / 2, ly);
+      ctx.fillStyle = PAL.ink;
+      ctx.fillText(lines[i], W / 2, ly);
+    }
+  }
+  ctx.restore();
+}
+
+function drawDateStamp(topText, subText, y = 215, alpha = 1.0, st = 0) {
+  if (alpha <= 0.01) return;
+  ctx.save();
+  ctx.globalAlpha = clamp(alpha);
+  ctx.translate(W / 2, y);
+  ctx.rotate(-0.018);
+
+  const bw = 540, bh = subText ? 128 : 88;
+  inkPath([[-bw / 2, -bh / 2], [bw / 2, -bh / 2], [bw / 2 + 4, bh / 2], [-bw / 2 + 2, bh / 2]], 'rgba(239, 229, 209, 0.90)', 4, st + 150, 1.6);
+  inkPath([[-bw / 2 + 8, -bh / 2 + 8], [bw / 2 - 8, -bh / 2 + 8], [bw / 2 - 6, bh / 2 - 8], [-bw / 2 + 8, bh / 2 - 8]], null, 2, st + 151, 1.0, true, PAL.inkSoft);
+
+  ctx.textAlign = 'center';
+  ctx.textBaseline = 'middle';
+  ctx.fillStyle = PAL.ink;
+  ctx.font = '800 42px "Courier New", Courier, monospace';
+  ctx.fillText(topText, 0, subText ? -18 : 0);
+  if (subText) {
+    ctx.fillStyle = '#8F3C2B';
+    ctx.font = '700 28px "Courier New", Courier, monospace';
+    ctx.fillText(subText, 0, 26);
+  }
+  ctx.restore();
+}
+
+function drawSpeechCallout(text, x, y, alpha = 1.0, st = 0) {
+  if (alpha <= 0.01) return;
+  ctx.save();
+  ctx.globalAlpha = clamp(alpha);
+  ctx.translate(x, y);
+  inkPath([[-120, -44], [120, -48], [126, 36], [24, 38], [0, 62], [-8, 38], [-122, 36]], '#FAF1DC', 4, st + 170, 1.5);
+  ctx.font = 'italic 700 48px Georgia, serif';
+  ctx.fillStyle = PAL.ink;
+  ctx.textAlign = 'center';
+  ctx.textBaseline = 'middle';
+  ctx.fillText(text, 0, -4);
+  ctx.restore();
+}
+
+// Era silhouettes for Beat 6 Grand Camera Zoom-Out (21.6s -> 27.8s)
+function drawEraHousing(eraIdx, scale, alpha, t, st) {
+  if (alpha <= 0.01) return;
+  ctx.save();
+  ctx.globalAlpha = clamp(alpha);
+  ctx.translate(W / 2, H * 0.49);
+  ctx.scale(scale, scale);
+
+  if (eraIdx === 1) {
+    // 1954 Regency-style Pocket Transistor Radio
+    inkPath([[-230, -320], [230, -320], [242, 315], [-238, 320]], PAL.coralRadio, 6, st + 201, 2.2);
+    inkPath([[-195, -275], [195, -275], [200, 65], [-198, 65]], '#EFE2C8', 4, st + 202, 1.5);
+    // Concentric speaker grille holes
+    ctx.fillStyle = PAL.ink;
+    for (let r = 24; r <= 120; r += 26) {
+      const n = Math.max(6, Math.round(r * 0.25));
+      for (let k = 0; k < n; k++) {
+        const a = (k / n) * Math.PI * 2;
+        ctx.beginPath();
+        ctx.arc(Math.cos(a) * r, -105 + Math.sin(a) * r, 4.5, 0, Math.PI * 2);
+        ctx.fill();
+      }
+    }
+    // Tuning dial
+    ctx.beginPath(); ctx.arc(0, 195, 58, 0, Math.PI * 2);
+    ctx.fillStyle = '#EFE2C8'; ctx.fill(); ctx.lineWidth = 4.5; ctx.strokeStyle = PAL.ink; ctx.stroke();
+    // Sound ripple rings
+    for (let w = 0; w < 2; w++) {
+      const rp = (t * 2.2 + w * 0.5) % 1;
+      ctx.strokeStyle = `rgba(255, 196, 0, ${(1 - rp) * 0.8})`;
+      ctx.lineWidth = 5;
+      ctx.beginPath();
+      ctx.arc(0, -105, 160 + rp * 120, -0.7, 0.7);
+      ctx.stroke();
+    }
+  } else if (eraIdx === 2) {
+    // Classic Bell Rotary Desk Telephone
+    inkPath([[-230, -60], [230, -60], [275, 220], [-275, 220]], '#3E464D', 6, st + 210, 2.0);
+    // Handset resting across top cradle
+    inkPath([[-260, -165], [-160, -195], [160, -195], [260, -165], [275, -80], [180, -70], [140, -130], [-140, -130], [-180, -70], [-275, -80]], '#2F353B', 6, st + 211, 2.2);
+    // Rotary dial wheel
+    ctx.beginPath(); ctx.arc(0, 92, 92, 0, Math.PI * 2);
+    ctx.fillStyle = '#E8DCC2'; ctx.fill(); ctx.strokeStyle = PAL.ink; ctx.lineWidth = 4.5; ctx.stroke();
+    ctx.fillStyle = PAL.ink;
+    for (let k = 0; k < 10; k++) {
+      const a = -0.3 + k * 0.52;
+      ctx.beginPath();
+      ctx.arc(Math.cos(a) * 64, 92 + Math.sin(a) * 64, 10, 0, Math.PI * 2);
+      ctx.fill();
+    }
+  } else if (eraIdx === 3) {
+    // Vintage Mainframe / Desktop CRT Computer
+    inkPath([[-270, -240], [270, -240], [278, 175], [-278, 175]], '#D6CCB6', 6, st + 220, 2.0);
+    inkPath([[-220, -195], [220, -195], [222, 115], [-222, 115]], '#213B32', 5, st + 221, 1.5);
+    // Blinking terminal prompt & bars
+    ctx.fillStyle = '#85E8B3';
+    ctx.font = '700 32px "Courier New", monospace';
+    ctx.textAlign = 'left';
+    ctx.fillText('> TRANSISTOR_OK', -185, -100);
+    ctx.fillText('> LOGIC_GATE: 1', -185, -45);
+    if (Math.floor(t * 6) % 2 === 0) ctx.fillRect(-185, -5, 22, 36);
+    // Keyboard tray base
+    inkPath([[-305, 190], [305, 190], [340, 275], [-340, 275]], '#BFB49D', 5.5, st + 222, 2.0);
+  } else if (eraIdx === 4) {
+    // Sleek Modern Smartphone glowing in dark palm silhouette
+    inkPath([[-175, -330], [175, -330], [178, 330], [-178, 330]], '#262B35', 6, st + 230, 1.8);
+    inkPath([[-152, -296], [152, -296], [154, 296], [-154, 296]], '#2B3A4C', 3.5, st + 231, 1.2);
+    // Glowing silicon chip & signal wave inside phone screen
+    const gP = ctx.createRadialGradient(0, -10, 10, 0, -10, 170);
+    gP.addColorStop(0, 'rgba(255, 196, 0, 0.72)');
+    gP.addColorStop(1, 'rgba(255, 196, 0, 0)');
+    ctx.fillStyle = gP;
+    ctx.beginPath(); ctx.arc(0, -10, 170, 0, Math.PI * 2); ctx.fill();
+    // Little T1 emblem glowing inside phone! (Note TinyT1Rig uses px, py!)
+    window.TinyT1Rig.drawT1(ctx, {
+      px: 0, py: 72, scale: 0.85, facing: 1, expr: 'happy', onEnergy: 1.0,
+      lookX: 0, lookY: -0.2, handL: { dx: -56, dy: -55, ang: 20 }, handR: { dx: 56, dy: -55, ang: -20 }
+    });
+  } else if (eraIdx === 5) {
+    // Deep Space Orbiting Satellite above full closed watercolor Earth horizon (homage to An Object At Rest!)
+    ctx.save();
+    // Subtle atmosphere halo
+    ctx.beginPath();
+    ctx.arc(0, 960, 795, 0, Math.PI * 2);
+    ctx.fillStyle = 'rgba(130, 195, 232, 0.16)';
+    ctx.fill();
+    // Closed Earth globe so bottom never clips into a flat chord
+    ctx.beginPath();
+    ctx.arc(0, 960, 770, 0, Math.PI * 2);
+    ctx.fillStyle = '#4B7B9E';
+    ctx.fill();
+    ctx.strokeStyle = '#9ED0EC';
+    ctx.lineWidth = 8;
+    ctx.stroke();
+    // Organic hand-drawn watercolor continents clipped inside Earth globe
+    ctx.clip();
+    inkPath([[-380, 350], [-250, 290], [-110, 320], [-65, 395], [-145, 455], [-290, 460]], 'rgba(134, 168, 118, 0.72)', 3.2, st + 236, 4.0, true, 'rgba(36,30,26,0.35)');
+    inkPath([[110, 410], [240, 360], [375, 415], [395, 515], [245, 555], [130, 495]], 'rgba(134, 168, 118, 0.72)', 3.2, st + 237, 4.0, true, 'rgba(36,30,26,0.35)');
+    ctx.restore();
+
+    // Solar Wing Panels + Yellow Satellite Cylinder (echoing NBVCIgfyciA kf_295s!)
+    ctx.save();
+    ctx.rotate(-0.24 + Math.sin(t * 1.4) * 0.04);
+    inkPath([[-46, -240], [46, -240], [46, -90], [-46, -90]], '#394158', 4.5, st + 240, 1.5);
+    inkPath([[-46, 90], [46, 90], [46, 240], [-46, 240]], '#394158', 4.5, st + 241, 1.5);
+    // Solar grid lines
+    ctx.strokeStyle = 'rgba(200, 215, 240, 0.4)';
+    ctx.lineWidth = 2;
+    for (let y = -205; y <= -120; y += 35) { ctx.beginPath(); ctx.moveTo(-42, y); ctx.lineTo(42, y); ctx.stroke(); }
+    for (let y = 125; y <= 210; y += 35) { ctx.beginPath(); ctx.moveTo(-42, y); ctx.lineTo(42, y); ctx.stroke(); }
+    inkPath([[-95, -62], [95, -68], [105, 68], [-95, 62]], '#F2D06B', 5, st + 242, 1.6);
+    // Tiny T1 face / badge glowing on satellite nose
+    ctx.beginPath(); ctx.ellipse(98, 0, 26, 62, 0, 0, Math.PI * 2);
+    ctx.fillStyle = '#D9D5C9'; ctx.fill(); ctx.strokeStyle = PAL.ink; ctx.lineWidth = 4.5; ctx.stroke();
+    ctx.fillStyle = PAL.ink;
+    ctx.beginPath(); ctx.arc(93, -18, 6, 0, Math.PI * 2); ctx.arc(93, 18, 6, 0, Math.PI * 2); ctx.fill();
+    // Blue thruster plume
+    ctx.fillStyle = 'rgba(130, 218, 255, 0.7)';
+    ctx.beginPath(); ctx.moveTo(-95, -24); ctx.lineTo(-220 - Math.sin(t * 28) * 18, 0); ctx.lineTo(-95, 24); ctx.closePath(); ctx.fill();
+    ctx.restore();
+  }
+  ctx.restore();
+}
+
+// Era label pill during Zoom-Out (high-contrast dark badge + gold serif)
+function drawEraLabel(text, y, alpha) {
+  if (!text || alpha <= 0.01) return;
+  ctx.save();
+  ctx.globalAlpha = clamp(alpha);
+  ctx.font = '800 38px "Courier New", Courier, monospace';
+  const tw = ctx.measureText(text).width + 64;
+  ctx.fillStyle = 'rgba(28, 25, 23, 0.86)';
+  ctx.strokeStyle = '#EFE5D1';
+  ctx.lineWidth = 3;
+  ctx.beginPath();
+  ctx.roundRect(W / 2 - tw / 2, y - 34, tw, 68, 12);
+  ctx.fill();
+  ctx.stroke();
+  ctx.textAlign = 'center';
+  ctx.textBaseline = 'middle';
+  ctx.fillStyle = PAL.goldBright;
+  ctx.fillText(text, W / 2, y + 1);
+  ctx.restore();
+}
+
+window.render = function(t) {
+  if (!window.READY) return;
+  const st = stepTime(t, 12); // Stepped 12fps cel index for acting & ink boil!
+
+  ctx.clearRect(0, 0, W, H);
+
+  // =========================================================================
+  // SCENE ROUTING ACROSS 7 CINEMATIC BEATS (DUR = 31.50 s)
+  // =========================================================================
+  if (t < 3.80) {
+    // BEAT 1: Cold-Open Hook (DECEMBER 1947 · BELL LABS)
+    const camZoom = lerp(1.06, 1.18, seg(t, 0.0, 3.8));
+    const camY = lerp(1030, 995, seg(t, 0.0, 3.8));
+
+    ctx.save();
+    ctx.translate(W / 2, H * 0.52);
+    ctx.scale(camZoom, camZoom);
+    ctx.translate(-W / 2, -camY);
+
+    drawBellLabsRoom(t, st, 1.0);
+    // Bardeen (left) & Brattain (right) standing BEHIND the bench
+    drawScientist(250, 935, 1.35, st, { who: 'bardeen', facing: 1, expr: 'focus', headTilt: 0.08 });
+    drawScientist(835, 925, 1.38, st, { who: 'brattain', facing: -1, expr: 'focus', headTilt: -0.07, armTarget: { dx: 185, dy: 72 } });
+    drawBellLabsBench(st);
+    drawBellLabsLampCone(t, 1.0);
+
+    drawOscilloscope(845, 1135, 0.72, t, st, 'flat', 0.2);
+    drawPointContactTransistor(490, 1140, 1.05, t, st, { wedgeLift: 12 });
+    ctx.restore();
+
+    drawDateStamp('DECEMBER 1947', 'BELL LABS · MURRAY HILL', 210, 1.0, st);
+    drawEditorialCaption('Two gold contacts.\nOne tiny crystal.', 1615, 1.0);
+
+  } else if (t < 8.40) {
+    // BEAT 2: Failed Attempts Montage (#14, #29, #47)
+    const sub = t < 5.30 ? 0 : (t < 6.85 ? 1 : 2);
+    const attemptNum = sub === 0 ? '#14' : (sub === 1 ? '#29' : '#47');
+    const localT = sub === 0 ? seg(t, 3.8, 5.3) : (sub === 1 ? seg(t, 5.3, 6.85) : seg(t, 6.85, 8.4));
+    const lampFlicker = sub === 1 && localT > 0.35 && localT < 0.7 ? 0.55 : 0.92;
+
+    ctx.save();
+    const shakeX = (sub === 0 || sub === 1) && localT > 0.25 && localT < 0.65 ? (hash(st * 19) - 0.5) * 14 : 0;
+    ctx.translate(W / 2 + shakeX, H * 0.52);
+    ctx.scale(1.16, 1.16);
+    ctx.translate(-W / 2, -1010);
+
+    drawBellLabsRoom(t, st, lampFlicker);
+    drawScientist(235, 935, 1.32, st, {
+      who: 'bardeen', facing: 1,
+      expr: sub === 2 ? 'tired' : 'focus',
+      headTilt: sub === 2 ? 0.14 : 0.05,
+    });
+    drawScientist(845, 935, 1.35, st, {
+      who: 'brattain', facing: -1,
+      expr: sub === 1 || sub === 2 ? 'tired' : 'focus',
+      headTilt: sub === 2 ? -0.15 : -0.04,
+    });
+    drawBellLabsBench(st);
+    drawBellLabsLampCone(t, lampFlicker);
+
+    drawOscilloscope(830, 1135, 0.74, t, st, 'fail', sub === 2 ? 0.85 : 0.6);
+    drawPointContactTransistor(490, 1140, 1.05, t, st, {
+      wedgeLift: sub === 0 ? 18 : 6,
+      pinSlip: sub === 0 ? Math.sin(localT * 24) * 10 : 0,
+      sparkLevel: (sub === 0 || sub === 1) && localT > 0.25 && localT < 0.68 ? 1.0 : 0,
+    });
+
+    // Crumpled paper balls accumulating on the bench
+    for (let p = 0; p <= sub; p++) {
+      const px = 210 + p * 68;
+      const py = 1245 + (p % 2) * 12;
+      inkPath([[px - 22, py], [px - 10, py - 20], [px + 18, py - 14], [px + 24, py + 8], [px - 4, py + 18]], '#EFE5C8', 3, st + p + 300, 3.0);
+    }
+    ctx.restore();
+
+    drawDateStamp(`ATTEMPT ${attemptNum}`, 'NO AMPLIFICATION', 210, 1.0, st);
+    drawEditorialCaption('Attempt after attempt failed.', 1615, 1.0);
+
+  } else if (t < 12.80) {
+    // BEAT 3: Quiet Tension — Tweezers Lower Gold Triangle, Signal Enters
+    const push = seg(t, 8.4, 12.8);
+    const zoom = lerp(1.36, 1.56, push);
+    const seatFrac = seg(t, 8.45, 9.35, easeOutCubic);
+    const wedgeLift = lerp(42, 0, seatFrac);
+    const inputAmp = seg(t, 9.75, 10.6, smooth);
+
+    ctx.save();
+    ctx.translate(W / 2, H * 0.53);
+    ctx.scale(zoom, zoom);
+    ctx.translate(-510, -1085);
+
+    drawBellLabsRoom(t, st, 0.86);
+    drawBellLabsBench(st);
+    drawBellLabsLampCone(t, 0.86);
+    drawOscilloscope(825, 1130, 0.68, t, st, inputAmp > 0.1 ? 'weak' : 'flat', inputAmp);
+    drawPointContactTransistor(490, 1140, 1.15, t, st, {
+      wedgeLift,
+      inputAmp,
+      sparkLevel: seatFrac > 0.92 && t < 9.55 ? 0.35 : 0,
+    });
+
+    // Precision steel tweezers withdrawing gracefully once seated
+    const twLift = lerp(0, 260, seg(t, 9.35, 10.4, easeOutCubic));
+    if (twLift < 250) {
+      const ty = 955 - wedgeLift * 1.15 - twLift;
+      inkLine(490, ty - 190, 476, ty, 5.5, st + 310, 0.8, '#959DA4');
+      inkLine(498, ty - 190, 506, ty, 5.5, st + 311, 0.8, '#767E85');
+    }
+    ctx.restore();
+
+    drawEditorialCaption('Then… one weak signal entered.', 1615, seg(t, 8.6, 9.2));
+
+  } else if (t < 17.60) {
+    // BEAT 4: "Wait..." -> Amplified Golden Surge -> "It works."
+    if (t < 14.30) {
+      // Tight two-shot on Bardeen & Brattain freezing mid-breath!
+      const p = seg(t, 12.8, 14.3);
+      ctx.save();
+      ctx.translate(W / 2, H * 0.50);
+      ctx.scale(lerp(1.48, 1.62, p), lerp(1.48, 1.62, p));
+      ctx.translate(-540, -860);
+
+      drawBellLabsRoom(t, st, 0.95);
+      drawScientist(365, 920, 1.48, st, { who: 'bardeen', facing: 1, expr: 'wait', headTilt: -0.05 });
+      drawScientist(715, 910, 1.50, st, { who: 'brattain', facing: -1, expr: 'wait', headTilt: 0.06 });
+      drawBellLabsBench(st);
+      drawBellLabsLampCone(t, 0.95);
+      ctx.restore();
+
+      drawSpeechCallout('“Wait…”', 540, 430, seg(t, 13.0, 13.35), st);
+    } else {
+      // Whip-pan / burst onto amplified golden wave + CRT glowing + stunned scientists!
+      const burst = seg(t, 14.3, 15.1, easeOutCubic);
+      const zoom = lerp(1.52, 1.18, seg(t, 14.3, 16.2, easeOutCubic));
+
+      ctx.save();
+      ctx.translate(W / 2, H * 0.52);
+      ctx.scale(zoom, zoom);
+      ctx.translate(-550, -1045);
+
+      drawBellLabsRoom(t, st, 1.12);
+      if (ASSETS.gold) {
+        ctx.save();
+        ctx.globalAlpha = burst * 0.35;
+        ctx.drawImage(ASSETS.gold, 0, 0, W, H);
+        ctx.restore();
+      }
+      drawScientist(240, 935, 1.35, st, { who: 'bardeen', facing: 1, expr: 'amazed', glowOnFace: burst });
+      drawScientist(850, 925, 1.38, st, { who: 'brattain', facing: -1, expr: 'proud', glowOnFace: burst });
+      drawBellLabsBench(st);
+      drawBellLabsLampCone(t, 1.12);
+
+      drawOscilloscope(800, 1135, 0.78, t, st, 'strong', burst, burst);
+      drawPointContactTransistor(470, 1140, 1.12, t, st, {
+        inputAmp: 0.55,
+        outputAmp: burst,
+      });
+      ctx.restore();
+
+      drawDateStamp('IT WORKS.', 'AMPLIFICATION ACHIEVED', 210, burst, st);
+      drawEditorialCaption('Tiny signal in. Giant signal out.', 1615, seg(t, 14.7, 15.3));
+    }
+
+  } else if (t < 21.60) {
+    // BEAT 5: 23 DECEMBER 1947 — Bell Labs Executive Demonstration
+    const p = seg(t, 17.6, 21.6);
+    const zoom = lerp(1.02, 1.10, p);
+
+    ctx.save();
+    ctx.translate(W / 2, H * 0.52);
+    ctx.scale(zoom, zoom);
+    ctx.translate(-W / 2, -1010);
+
+    drawBellLabsRoom(t, st, 1.05);
+    // Bell Labs executives observing behind the table + Bardeen/Brattain demonstrating
+    drawScientist(160, 865, 1.12, st, { who: 'exec', facing: 1, expr: 'amazed' });
+    drawScientist(330, 845, 1.10, st, { who: 'exec', facing: 1, expr: 'proud' });
+    drawScientist(915, 860, 1.14, st, { who: 'exec', facing: -1, expr: 'proud' });
+
+    drawScientist(470, 925, 1.24, st, { who: 'bardeen', facing: 1, expr: 'proud', glowOnFace: 0.7 });
+    drawScientist(725, 920, 1.26, st, { who: 'brattain', facing: -1, expr: 'proud', glowOnFace: 0.7 });
+    drawBellLabsBench(st);
+    drawBellLabsLampCone(t, 1.05);
+
+    drawOscilloscope(760, 1140, 0.74, t, st, 'strong', 0.95, 0.8);
+    drawPointContactTransistor(460, 1145, 0.98, t, st, { inputAmp: 0.6, outputAmp: 0.95 });
+    ctx.restore();
+
+    drawDateStamp('23 DECEMBER 1947', 'OFFICIAL BELL LABS DEMO', 210, 1.0, st);
+    drawEditorialCaption('Dec 23, 1947 — Bell Labs saw the future.', 1615, seg(t, 18.0, 18.5));
+
+  } else if (t < 27.80) {
+    // BEAT 6: Grand Smooth 60fps Zoom-Out: Crystal -> Radio -> Phone -> Computer -> Smartphone -> Satellite!
+    const zp = seg(t, 21.6, 27.8); // 6.2s smooth sequence (~1.03s per era!)
+    const stageFloat = zp * 5.0;    // 0 -> 5
+
+    // Smooth palette crossfade across eras -> Gold Wash -> Dark Space Wash
+    if (ASSETS.gold) ctx.drawImage(ASSETS.gold, 0, 0, W, H);
+    const spaceFade = seg(zp, 0.62, 0.92, smooth);
+    if (ASSETS.space && spaceFade > 0.01) {
+      ctx.save();
+      ctx.globalAlpha = spaceFade;
+      ctx.drawImage(ASSETS.space, 0, 0, W, H);
+      ctx.restore();
+    }
+
+    // Ink-stippled twinkling stars appear as we leave Earth's atmosphere
+    if (spaceFade > 0.1) {
+      ctx.save();
+      ctx.globalAlpha = spaceFade * 0.85;
+      for (let i = 0; i < 42; i++) {
+        const sx = hash(i * 13.7) * W;
+        const sy = hash(i * 29.3) * H;
+        const sr = 1.5 + hash(i * 5.1) * 3.0;
+        ctx.fillStyle = i % 5 === 0 ? '#FFE4A6' : '#EFE5D1';
+        ctx.beginPath(); ctx.arc(sx, sy, sr, 0, Math.PI * 2); ctx.fill();
+      }
+      ctx.restore();
+    }
+
+    // Stage 0: Crystal + T1 waking inside
+    if (stageFloat < 1.15) {
+      const s0 = lerp(1.55, 0.25, clamp(stageFloat));
+      const a0 = 1.0 - seg(stageFloat, 0.65, 1.1);
+      ctx.save();
+      ctx.globalAlpha = a0;
+      drawPointContactTransistor(W / 2, H * 0.50, s0, t, st, {
+        inputAmp: 0.5, outputAmp: 0.9, t1Awake: smooth(clamp(stageFloat * 1.6)),
+      });
+      ctx.restore();
+    }
+
+    // Eras 1..5 seamlessly zooming outward like nested scale worlds!
+    const ERA_NAMES = ['', 'TRANSISTOR RADIO', 'TELEPHONE', 'COMPUTER', 'SMARTPHONE', 'SATELLITE'];
+    for (let era = 1; era <= 5; era++) {
+      const rel = stageFloat - era; // -1 entering, 0 centered, +1 shrunk away
+      if (rel > -0.85 && rel < 1.15) {
+        let sc = 1.0;
+        let alpha = 1.0;
+        if (rel < 0) {
+          sc = lerp(2.8, 1.05, smooth(1 + rel));
+          alpha = smooth(clamp((rel + 0.85) / 0.45));
+        } else {
+          sc = lerp(1.05, era === 5 ? 0.82 : 0.22, smooth(rel));
+          alpha = era === 5 ? 1.0 : (1.0 - smooth(clamp((rel - 0.5) / 0.55)));
+        }
+        drawEraHousing(era, sc, alpha, t, st);
+
+        const labelAlpha = rel > -0.38 && rel < 0.42
+          ? Math.sin(clamp((rel + 0.38) / 0.8) * Math.PI)
+          : 0;
+        drawEraLabel(ERA_NAMES[era], 1580, labelAlpha);
+      }
+    }
+
+  } else {
+    // BEAT 7: Closing Animated Cinematic Caption
+    if (ASSETS.space) ctx.drawImage(ASSETS.space, 0, 0, W, H);
+    drawDustMotes(t, 40, 80, W - 40, H - 80, 34, 0.55);
+
+    // Gentle ink stars
+    ctx.save();
+    for (let i = 0; i < 42; i++) {
+      const sx = hash(i * 13.7) * W;
+      const sy = hash(i * 29.3) * H;
+      const tw = 0.4 + 0.6 * Math.sin(t * 2.4 + i);
+      ctx.globalAlpha = 0.75 * tw;
+      ctx.fillStyle = i % 5 === 0 ? '#FFE4A6' : '#EFE5D1';
+      ctx.beginPath(); ctx.arc(sx, sy, 1.6 + hash(i * 5.1) * 2.8, 0, Math.PI * 2); ctx.fill();
+    }
+    ctx.restore();
+
+    const line1A = seg(t, 27.95, 28.65);
+    const line2A = seg(t, 29.15, 29.90);
+    const badgeA = seg(t, 30.05, 30.65);
+
+    ctx.save();
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+
+    ctx.globalAlpha = line1A;
+    ctx.fillStyle = '#E8DFCA';
+    ctx.font = 'italic 400 46px Georgia, "Times New Roman", serif';
+    ctx.fillText('They thought they had built a tiny amplifier.', W / 2, 795 - (1 - line1A) * 14);
+
+    ctx.globalAlpha = line2A;
+    ctx.fillStyle = PAL.goldBright;
+    ctx.font = '700 54px Georgia, "Times New Roman", serif';
+    ctx.fillText('They had just changed the world.', W / 2, 895 - (1 - line2A) * 14);
+
+    // Subtle Tiny Transistor origin badge (note TinyT1Rig uses px, py!)
+    if (badgeA > 0.01) {
+      ctx.globalAlpha = badgeA;
+      window.TinyT1Rig.drawT1(ctx, {
+        px: W / 2, py: 1275, scale: 0.72, facing: 1, expr: 'happy', onEnergy: 0.95,
+        lookX: 0, lookY: -0.15,
+        handL: { dx: -52, dy: -46, ang: 16 },
+        handR: { dx: 52, dy: -46, ang: -16 },
+      });
+      ctx.fillStyle = '#EFE5D1';
+      ctx.font = '700 28px "Courier New", Courier, monospace';
+      ctx.fillText('TINY TRANSISTOR · EST. DEC 1947', W / 2, 1345);
+    }
+    ctx.restore();
+  }
+
+  // Final Cold-Press Watercolor Paper Grain Multiply Pass across full 1080x1920 frame!
+  if (ASSETS.paper) {
+    ctx.save();
+    ctx.globalCompositeOperation = 'multiply';
+    ctx.globalAlpha = 0.62;
+    ctx.drawImage(ASSETS.paper, 0, 0, W, H);
+    ctx.restore();
+  }
+};
+</script>
+</body>
+</html>
