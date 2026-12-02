@@ -1,0 +1,74 @@
+[
+  {
+    "t": 0.04,
+    "end": 0.203,
+    "label": "hook_pop_top",
+    "gain_db": -12.0,
+    "pan": -0.18,
+    "source": "01_3_Popping_Pops_48k.wav"
+  },
+  {
+    "t": 2.004,
+    "end": 4.104,
+    "label": "pick_clock_tick",
+    "gain_db": -15.0,
+    "pan": 0.0,
+    "source": "01_Clock_ticking_48k.wav"
+  },
+  {
+    "t": 4.226,
+    "end": 4.35,
+    "label": "zico_pick_top_click",
+    "gain_db": -12.5,
+    "pan": -0.15,
+    "source": "mk-1131_mechanical-tool-click.wav"
+  },
+  {
+    "t": 6.668,
+    "end": 6.975,
+    "label": "tracks_slide_whoosh",
+    "gain_db": -8.5,
+    "pan": 0.0,
+    "source": "mk-1489_air-woosh.wav"
+  },
+  {
+    "t": 8.816,
+    "end": 9.345,
+    "label": "same_length_chime",
+    "gain_db": -8.5,
+    "pan": 0.0,
+    "source": "mk-2183_glass-hitting-a-metal.wav"
+  },
+  {
+    "t": 9.056,
+    "end": 9.212,
+    "label": "zico_uhoh_pop",
+    "gain_db": -11.5,
+    "pan": -0.28,
+    "source": "01_3_Popping_Pops_48k.wav"
+  },
+  {
+    "t": 10.861,
+    "end": 11.143,
+    "label": "brain_tracks_return_whoosh",
+    "gain_db": -12.0,
+    "pan": 0.0,
+    "source": "mk-1490_fast-whoosh-transition.wav"
+  },
+  {
+    "t": 14.853,
+    "end": 15.016,
+    "label": "study_card_1911_pop",
+    "gain_db": -12.0,
+    "pan": 0.0,
+    "source": "01_3_Popping_Pops_48k.wav"
+  },
+  {
+    "t": 19.869,
+    "end": 20.176,
+    "label": "loop_reset_whoosh",
+    "gain_db": -12.5,
+    "pan": 0.0,
+    "source": "mk-1489_air-woosh.wav"
+  }
+]

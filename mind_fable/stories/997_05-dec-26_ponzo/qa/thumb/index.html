@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Cover 9:16 — Which Line Is Longer Here?</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1080px; height: 1920px; overflow: hidden; background: #FAF8F3; }
+  canvas { display: block; width: 1080px; height: 1920px; }
+</style>
+</head>
+<body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<script src="../../zico_rig.js"></script>
+<script>
+const W = 1080, H = 1920;
+const canvas = document.getElementById('c');
+const ctx = canvas.getContext('2d');
+
+const COL = {
+  bg: '#FAF8F3',
+  ink: '#2B2B2B',
+  black: '#151820',
+  white: '#FFFFFF',
+  yellow: '#FFC400',
+  yellowWarm: '#F4B400',
+  navy: '#2A3F6F',
+  red: '#E8343F',
+  gravel: '#E3DDD0',
+  wood: '#825F45',
+  rail: '#474F5E',
+  railHi: '#9CA6B8',
+};
+
+function drawCover() {
+  ctx.fillStyle = COL.bg;
+  ctx.fillRect(0, 0, W, H);
+  ctx.save();
+  ctx.translate(540, 960);
+  for (let i = 0; i < 18; i++) {
+    ctx.rotate((Math.PI * 2) / 18);
+    ctx.fillStyle = i % 2 === 0 ? 'rgba(244,180,0,0.08)' : 'rgba(255,255,255,0)';
+    ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(-140, -1200); ctx.lineTo(140, -1200); ctx.closePath(); ctx.fill();
+  }
+  ctx.restore();
+
+  // Headline inside 9:16 safe band (y = 540)
+  ctx.save();
+  ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round';
+  ctx.font = '900 104px -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif';
+  ctx.lineWidth = 20; ctx.strokeStyle = COL.black;
+  ctx.strokeText('SAME LENGTH?!', 540, 555);
+  ctx.fillStyle = COL.yellow;
+  ctx.fillText('SAME LENGTH?!', 540, 555);
+  ctx.restore();
+
+  // Railway Track Ponzo Board centered at (540, 885)
+  ctx.save();
+  ctx.translate(540, 885);
+  const cw = 840, ch = 460;
+  ctx.fillStyle = 'rgba(21,24,32,0.14)';
+  ctx.beginPath(); ctx.roundRect(-cw / 2 + 12, -ch / 2 + 16, cw, ch, 28); ctx.fill();
+  ctx.fillStyle = COL.white; ctx.strokeStyle = COL.ink; ctx.lineWidth = 6;
+  ctx.beginPath(); ctx.roundRect(-cw / 2, -ch / 2, cw, ch, 28); ctx.fill(); ctx.stroke();
+
+  ctx.save();
+  ctx.beginPath(); ctx.roundRect(-cw / 2 + 4, -ch / 2 + 4, cw - 8, ch - 8, 25); ctx.clip();
+  const railX = y => 62 + ((y + 230) / 460) * 218;
+  ctx.fillStyle = COL.gravel;
+  ctx.beginPath();
+  ctx.moveTo(-railX(-230) - 20, -230); ctx.lineTo(railX(-230) + 20, -230);
+  ctx.lineTo(railX(230) + 52, 230); ctx.lineTo(-railX(230) - 52, 230);
+  ctx.closePath(); ctx.fill();
+
+  for (let i = 0; i < 10; i++) {
+    const u = Math.pow(i / 9, 1.5);
+    const ty = -205 + u * 410;
+    const hw = railX(ty) + 12 + u * 34;
+    const th = 7 + u * 13;
+    ctx.fillStyle = COL.wood; ctx.strokeStyle = COL.ink; ctx.lineWidth = 2.5;
+    ctx.beginPath(); ctx.roundRect(-hw, ty - th / 2, hw * 2, th, 4); ctx.fill(); ctx.stroke();
+  }
+  for (const side of [-1, 1]) {
+    ctx.strokeStyle = COL.ink; ctx.lineWidth = 17; ctx.lineCap = 'round';
+    ctx.beginPath(); ctx.moveTo(side * railX(-230), -235); ctx.lineTo(side * railX(230), 235); ctx.stroke();
+    ctx.strokeStyle = COL.rail; ctx.lineWidth = 10;
+    ctx.beginPath(); ctx.moveTo(side * railX(-230), -235); ctx.lineTo(side * railX(230), 235); ctx.stroke();
+    ctx.strokeStyle = COL.railHi; ctx.lineWidth = 3;
+    ctx.beginPath(); ctx.moveTo(side * railX(-230) - side * 2, -235); ctx.lineTo(side * railX(230) - side * 2, 235); ctx.stroke();
+  }
+
+  for (const gy of [-102, 102]) {
+    ctx.fillStyle = COL.yellow; ctx.strokeStyle = COL.black; ctx.lineWidth = 5;
+    ctx.beginPath(); ctx.roundRect(-125, gy - 11, 250, 22, 9); ctx.fill(); ctx.stroke();
+  }
+  ctx.restore();
+  ctx.strokeStyle = COL.ink; ctx.lineWidth = 6;
+  ctx.beginPath(); ctx.roundRect(-cw / 2, -ch / 2, cw, ch, 28); ctx.stroke();
+  ctx.restore();
+
+  window.MindFableZico.drawZico(ctx, {
+    x: 310, y: 1410, scale: 1.38, expr: 'uhoh', mouthOpen: 0.7,
+    armL: { dx: -72, dy: -120 }, armR: { dx: 76, dy: -130 },
+    bob: 0, headTilt: -0.04, blink: 0, badge: '!', lookX: 3, lookY: -4, backpack: true,
+  });
+
+  ctx.save();
+  ctx.translate(690, 1295);
+  ctx.fillStyle = COL.navy; ctx.strokeStyle = COL.ink; ctx.lineWidth = 5;
+  ctx.beginPath(); ctx.roundRect(-210, -48, 420, 96, 24); ctx.fill(); ctx.stroke();
+  ctx.fillStyle = COL.white;
+  ctx.font = '900 42px -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif';
+  ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+  ctx.fillText('TOP OR BOTTOM?', 0, 2);
+  ctx.restore();
+}
+
+drawCover();
+window.READY = true;
+</script>
+</body>
+</html>
