@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Tiny Transistor — The Transistor That Wasn't Supposed to Work</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #0d0f13; overflow: hidden; }
+  #stage { position: relative; width: 1080px; height: 1920px; overflow: hidden; }
+  #gl { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; display: block; }
+  #caps { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; pointer-events: none; }
+  .cap { position: absolute; left: 60px; width: 960px; text-align: center; }
+  .line { display: block; white-space: nowrap; font-family: "Avenir Next", "Helvetica Neue", Arial, sans-serif;
+          font-weight: 800; font-size: 82px; line-height: 104px; color: #FFF8EC; letter-spacing: -0.5px;
+          text-shadow: 0 0 2px #151820, 0 3px 0 rgba(21,24,32,.85), 0 8px 28px rgba(10,8,6,.65); }
+  .w { display: inline-block; transform-origin: 50% 70%; margin: 0 4px; }
+  .title .k, .gold .k { margin: 0 10px; }
+  .cap:before { content: ""; position: absolute; left: -40px; right: -40px; top: -30px; bottom: -30px; z-index: -1;
+                background: radial-gradient(ellipse at center, rgba(12,9,6,.42) 0%, rgba(12,9,6,.22) 45%, rgba(12,9,6,0) 72%); }
+  .k { color: #FFC400; }
+  .cold .k { color: #9FD8FF; }
+  .gold .line { color: #FFE7A3; }
+  .title .line { font-size: 76px; line-height: 96px; }
+  .title .k { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-weight: 700; font-size: 80px; }
+  .bubble { position: absolute; left: 80px; width: 920px; padding: 34px 20px 38px; border-radius: 64px; background: #FFFDF6;
+            border: 7px solid #151820; box-shadow: 0 14px 0 rgba(21,24,32,.35); text-align: center; box-sizing: border-box; }
+  .bubble .line { color: #151820; text-shadow: none; font-size: 70px; line-height: 88px; }
+  .bubble .k { color: #D99000; }
+  .bubble:after { content: ""; position: absolute; left: 470px; bottom: -46px; width: 56px; height: 56px; background: #FFFDF6;
+                  border-right: 7px solid #151820; border-bottom: 7px solid #151820; transform: rotate(45deg) skew(12deg, 12deg); }
+  .tag { position: absolute; left: 38px; top: -40px; background: #FFC400; color: #151820; border: 6px solid #151820; border-radius: 26px;
+         font: 900 44px/56px "Avenir Next", Arial, sans-serif; padding: 2px 26px; }
+  .badge { position: absolute; left: 0; width: 1080px; text-align: center; font: 800 38px/48px "Avenir Next", Arial, sans-serif;
+           letter-spacing: 10px; color: #151820; }
+  .badge span { background: #FFC400; border: 5px solid #151820; border-radius: 16px; padding: 8px 26px 8px 36px; display: inline-block; }
+</style>
+<script type="importmap">
+{ "imports": { "three": "./three/build/three.module.js", "three/addons/": "./three/examples/jsm/" } }
+</script>
+</head>
+<body>
+<div id="stage"><canvas id="gl" width="1080" height="1920"></canvas><div id="caps"></div></div>
+<script type="module" src="./film.js"></script>
+</body>
+</html>

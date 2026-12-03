@@ -1,0 +1,19 @@
+console.error: Failed to load resource: the server responded with a status of 404 (Not Found)
+frame 0/1980  0s
+frame 120/1980  14s
+frame 240/1980  26s
+frame 360/1980  49s
+frame 480/1980  77s
+frame 600/1980  104s
+frame 720/1980  130s
+frame 840/1980  153s
+frame 960/1980  175s
+frame 1080/1980  199s
+frame 1200/1980  211s
+frame 1320/1980  223s
+frame 1440/1980  243s
+frame 1560/1980  262s
+frame 1680/1980  279s
+frame 1800/1980  296s
+frame 1920/1980  314s
+video done /Volumes/Salim_EX/salim/2D_animation_test/tiny_transistor/stories/993_05-dec-26_wasnt_supposed_to_work/out/picture.mp4

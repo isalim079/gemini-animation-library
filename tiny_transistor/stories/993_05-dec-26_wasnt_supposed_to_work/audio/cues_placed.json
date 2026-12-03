@@ -1,0 +1,370 @@
+[
+  {
+    "t": 0.0,
+    "end": 33.3,
+    "label": "lab_room_tone_hum_bed",
+    "gain_db": -21,
+    "pan": 0,
+    "source": "room_tone_0.wav + oscilloscope_buzz_0.wav"
+  },
+  {
+    "t": 0.0,
+    "end": 1.75,
+    "label": "chalk_write",
+    "gain_db": -6,
+    "pan": -0.25,
+    "source": "chalk_write_2.wav"
+  },
+  {
+    "t": 1.55,
+    "end": 3.3,
+    "label": "chalk_write_b",
+    "gain_db": -8,
+    "pan": -0.05,
+    "source": "chalk_write_2.wav"
+  },
+  {
+    "t": 3.25,
+    "end": 3.437,
+    "label": "chalk_tap",
+    "gain_db": -6,
+    "pan": 0.05,
+    "source": "chalk_write_2.wav"
+  },
+  {
+    "t": 4.05,
+    "end": 4.95,
+    "label": "whoosh_air",
+    "gain_db": -14,
+    "pan": 0.3,
+    "source": "mk-1489_air-woosh.wav"
+  },
+  {
+    "t": 4.45,
+    "end": 4.623,
+    "label": "switch",
+    "gain_db": -7,
+    "pan": -0.35,
+    "source": "switch_click_1.wav"
+  },
+  {
+    "t": 5.25,
+    "end": 5.423,
+    "label": "switch",
+    "gain_db": -8,
+    "pan": 0.0,
+    "source": "switch_click_1.wav"
+  },
+  {
+    "t": 6.05,
+    "end": 6.223,
+    "label": "switch",
+    "gain_db": -7,
+    "pan": 0.35,
+    "source": "switch_click_1.wav"
+  },
+  {
+    "t": 5.0,
+    "end": 8.2,
+    "label": "footsteps_far",
+    "gain_db": -20,
+    "pan": 0.2,
+    "source": "footsteps_wood_1.wav"
+  },
+  {
+    "t": 7.85,
+    "end": 8.75,
+    "label": "whoosh_air",
+    "gain_db": -13,
+    "pan": 0.2,
+    "source": "mk-1489_air-woosh.wav"
+  },
+  {
+    "t": 8.55,
+    "end": 8.998,
+    "label": "relay",
+    "gain_db": -6,
+    "pan": 0.35,
+    "source": "mk-1131_mechanical-tool-click.wav"
+  },
+  {
+    "t": 8.95,
+    "end": 9.45,
+    "label": "needle",
+    "gain_db": -11,
+    "pan": 0.4,
+    "source": "mk-859_mechanical-twist-tool.wav"
+  },
+  {
+    "t": 9.6,
+    "end": 12.2,
+    "label": "crt_hum",
+    "gain_db": -12,
+    "pan": 0.15,
+    "source": "oscilloscope_buzz_0.wav"
+  },
+  {
+    "t": 10.55,
+    "end": 10.744,
+    "label": "lamp_click",
+    "gain_db": -5,
+    "pan": -0.2,
+    "source": "switch_click_1.wav"
+  },
+  {
+    "t": 12.5,
+    "end": 12.716,
+    "label": "probe_tap",
+    "gain_db": -6,
+    "pan": 0.0,
+    "source": "switch_click_0.wav"
+  },
+  {
+    "t": 12.7,
+    "end": 13.47,
+    "label": "buzz",
+    "gain_db": -15,
+    "pan": 0.1,
+    "source": "oscilloscope_buzz_0.wav"
+  },
+  {
+    "t": 13.55,
+    "end": 13.766,
+    "label": "probe_tap",
+    "gain_db": -6,
+    "pan": 0.05,
+    "source": "switch_click_0.wav"
+  },
+  {
+    "t": 13.62,
+    "end": 14.381,
+    "label": "spark",
+    "gain_db": -6,
+    "pan": 0.0,
+    "source": "electric_spark_0.wav"
+  },
+  {
+    "t": 14.6,
+    "end": 14.816,
+    "label": "probe_tap",
+    "gain_db": -7,
+    "pan": -0.05,
+    "source": "switch_click_0.wav"
+  },
+  {
+    "t": 14.75,
+    "end": 15.52,
+    "label": "buzz",
+    "gain_db": -13,
+    "pan": 0.1,
+    "source": "oscilloscope_buzz_0.wav"
+  },
+  {
+    "t": 15.05,
+    "end": 16.252,
+    "label": "crumple",
+    "gain_db": -7,
+    "pan": -0.3,
+    "source": "paper_crumple_1.wav"
+  },
+  {
+    "t": 16.95,
+    "end": 17.6,
+    "label": "on_ding",
+    "gain_db": -8,
+    "pan": 0.0,
+    "source": "idea_ding_1.wav"
+  },
+  {
+    "t": 17.55,
+    "end": 17.664,
+    "label": "tiny_step",
+    "gain_db": -10,
+    "pan": -0.1,
+    "source": "footsteps_wood_0.wav"
+  },
+  {
+    "t": 17.8,
+    "end": 17.911,
+    "label": "tiny_step",
+    "gain_db": -11,
+    "pan": -0.05,
+    "source": "footsteps_wood_0.wav"
+  },
+  {
+    "t": 18.05,
+    "end": 18.163,
+    "label": "tiny_step",
+    "gain_db": -10,
+    "pan": 0.0,
+    "source": "footsteps_wood_0.wav"
+  },
+  {
+    "t": 18.3,
+    "end": 18.414,
+    "label": "tiny_step",
+    "gain_db": -11,
+    "pan": 0.05,
+    "source": "footsteps_wood_0.wav"
+  },
+  {
+    "t": 18.6,
+    "end": 18.848,
+    "label": "crystal_tap",
+    "gain_db": -7,
+    "pan": 0.0,
+    "source": "mk-2183_glass-hitting-a-metal.wav"
+  },
+  {
+    "t": 20.45,
+    "end": 21.2,
+    "label": "whoosh_dive",
+    "gain_db": -7,
+    "pan": 0.0,
+    "source": "mk-1490_fast-whoosh-transition.wav"
+  },
+  {
+    "t": 20.9,
+    "end": 25.0,
+    "label": "deep_hum",
+    "gain_db": -9,
+    "pan": 0.0,
+    "source": "space_hum_0.wav"
+  },
+  {
+    "t": 21.6,
+    "end": 24.0,
+    "label": "sizzle",
+    "gain_db": -16,
+    "pan": 0.0,
+    "source": "sizzle_0.wav"
+  },
+  {
+    "t": 24.55,
+    "end": 24.687,
+    "label": "contact",
+    "gain_db": -5,
+    "pan": 0.0,
+    "source": "switch_click_0.wav"
+  },
+  {
+    "t": 24.62,
+    "end": 24.992,
+    "label": "small_spark",
+    "gain_db": -12,
+    "pan": 0.0,
+    "source": "electric_spark_1.wav"
+  },
+  {
+    "t": 25.0,
+    "end": 27.8,
+    "label": "surge",
+    "gain_db": -6,
+    "pan": 0.0,
+    "source": "power_up_0.wav"
+  },
+  {
+    "t": 25.75,
+    "end": 26.592,
+    "label": "whoosh_fast",
+    "gain_db": -12,
+    "pan": 0.25,
+    "source": "mk-1490_fast-whoosh-transition.wav"
+  },
+  {
+    "t": 26.6,
+    "end": 28.135,
+    "label": "ding",
+    "gain_db": -6,
+    "pan": 0.0,
+    "source": "idea_ding_0.wav"
+  },
+  {
+    "t": 26.75,
+    "end": 27.261,
+    "label": "gasp",
+    "gain_db": -7,
+    "pan": -0.35,
+    "source": "gasp_shock_0.wav"
+  },
+  {
+    "t": 28.55,
+    "end": 29.45,
+    "label": "whoosh_air",
+    "gain_db": -11,
+    "pan": -0.2,
+    "source": "mk-1489_air-woosh.wav"
+  },
+  {
+    "t": 29.0,
+    "end": 32.2,
+    "label": "laugh",
+    "gain_db": -16,
+    "pan": 0.4,
+    "source": "crowd_murmur_1.wav"
+  },
+  {
+    "t": 29.2,
+    "end": 30.33,
+    "label": "bells",
+    "gain_db": -9,
+    "pan": 0.0,
+    "source": "little_bells_48k.wav"
+  },
+  {
+    "t": 29.1,
+    "end": 29.227,
+    "label": "hop_land",
+    "gain_db": -16.5,
+    "pan": -0.05,
+    "source": "mk-2183_glass-hitting-a-metal.wav"
+  },
+  {
+    "t": 29.725,
+    "end": 29.852,
+    "label": "hop_land",
+    "gain_db": -15,
+    "pan": 0.05,
+    "source": "mk-2183_glass-hitting-a-metal.wav"
+  },
+  {
+    "t": 30.35,
+    "end": 30.477,
+    "label": "hop_land",
+    "gain_db": -16.5,
+    "pan": -0.05,
+    "source": "mk-2183_glass-hitting-a-metal.wav"
+  },
+  {
+    "t": 30.975,
+    "end": 31.102,
+    "label": "hop_land",
+    "gain_db": -15,
+    "pan": 0.05,
+    "source": "mk-2183_glass-hitting-a-metal.wav"
+  },
+  {
+    "t": 31.6,
+    "end": 31.727,
+    "label": "hop_land",
+    "gain_db": -16.5,
+    "pan": -0.05,
+    "source": "mk-2183_glass-hitting-a-metal.wav"
+  },
+  {
+    "t": 32.225,
+    "end": 32.352,
+    "label": "hop_land",
+    "gain_db": -15,
+    "pan": 0.05,
+    "source": "mk-2183_glass-hitting-a-metal.wav"
+  },
+  {
+    "t": 32.85,
+    "end": 32.977,
+    "label": "hop_land",
+    "gain_db": -16.5,
+    "pan": -0.05,
+    "source": "mk-2183_glass-hitting-a-metal.wav"
+  }
+]
