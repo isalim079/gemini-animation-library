@@ -1,0 +1,230 @@
+[
+  {
+    "t": 0.0,
+    "end": 25.6,
+    "label": "room_tone_living_room + tv_hum / mind_air",
+    "gain_db": -27,
+    "pan": 0,
+    "source": "room_tone_1.wav, oscilloscope_buzz_1.wav, space_hum_1.wav"
+  },
+  {
+    "t": 0.0,
+    "end": 0.55,
+    "label": "blindfold_yank_cloth",
+    "gain_db": -9,
+    "pan": 0.0,
+    "source": "cloth_whoosh_2.wav",
+    "on": "yank"
+  },
+  {
+    "t": 0.61,
+    "end": 0.89,
+    "label": "blindfold_lands_floor",
+    "gain_db": -17,
+    "pan": 0.45,
+    "source": "fabric_rustle_1.wav",
+    "on": "blindfold_land"
+  },
+  {
+    "t": 5.02,
+    "end": 5.57,
+    "label": "pouf_creak_lean_in",
+    "gain_db": -15,
+    "pan": -0.1,
+    "source": "cushion_sit_1.wav",
+    "on": "lean"
+  },
+  {
+    "t": 6.82,
+    "end": 7.29,
+    "label": "lunge_hoodie_whoosh",
+    "gain_db": -13,
+    "pan": 0,
+    "source": "cloth_whoosh_1.wav",
+    "on": "lunge"
+  },
+  {
+    "t": 7.16,
+    "end": 7.656,
+    "label": "hand_slap_screen_L",
+    "gain_db": -4,
+    "pan": -0.18,
+    "source": "hand_slap_0.wav",
+    "on": "slap"
+  },
+  {
+    "t": 7.16,
+    "end": 7.526,
+    "label": "screen_body_thump",
+    "gain_db": -12,
+    "pan": 0,
+    "source": "wood_knock_1.wav",
+    "on": "slap"
+  },
+  {
+    "t": 7.16,
+    "end": 8.06,
+    "label": "slap_sub",
+    "gain_db": -14,
+    "pan": 0,
+    "source": "synth sine 58\u219242 Hz",
+    "on": "slap"
+  },
+  {
+    "t": 7.172,
+    "end": 7.461,
+    "label": "hand_slap_screen_R",
+    "gain_db": -6,
+    "pan": 0.18,
+    "source": "hand_slap_1.wav",
+    "on": "slap"
+  },
+  {
+    "t": 8.3,
+    "end": 8.77,
+    "label": "arms_spread_cloth",
+    "gain_db": -20,
+    "pan": 0,
+    "source": "fabric_rustle_0.wav"
+  },
+  {
+    "t": 13.32,
+    "end": 14.07,
+    "label": "ear_mouth_fly_whoosh",
+    "gain_db": -12,
+    "pan": 0,
+    "source": "mk-1489_air-woosh.wav"
+  },
+  {
+    "t": 14.02,
+    "end": 14.184,
+    "label": "smash_paper_crush",
+    "gain_db": -7,
+    "pan": 0,
+    "source": "paper_crumple_0.wav",
+    "on": "smash"
+  },
+  {
+    "t": 14.02,
+    "end": 14.407,
+    "label": "smash_body_thump",
+    "gain_db": -9,
+    "pan": 0,
+    "source": "wood_knock_2.wav",
+    "on": "smash"
+  },
+  {
+    "t": 14.02,
+    "end": 14.92,
+    "label": "smash_sub_drop",
+    "gain_db": -8,
+    "pan": 0,
+    "source": "synth sine 58\u219242 Hz (felt low end)",
+    "on": "smash"
+  },
+  {
+    "t": 14.14,
+    "end": 14.45,
+    "label": "idea_tick",
+    "gain_db": -22,
+    "pan": 0.1,
+    "source": "mk-2183_glass-hitting-a-metal.wav"
+  },
+  {
+    "t": 15.42,
+    "end": 15.534,
+    "label": "head_tap_1",
+    "gain_db": -21,
+    "pan": 0.1,
+    "source": "wood_knock_0.wav",
+    "on": "tap1"
+  },
+  {
+    "t": 15.7,
+    "end": 15.82,
+    "label": "head_tap_2",
+    "gain_db": -21,
+    "pan": 0.1,
+    "source": "wood_knock_0.wav",
+    "on": "tap2"
+  },
+  {
+    "t": 17.02,
+    "end": 17.82,
+    "label": "breath_before_secret",
+    "gain_db": -27,
+    "pan": 0,
+    "source": "breath_0.wav",
+    "on": "look"
+  },
+  {
+    "t": 20.35,
+    "end": 20.8,
+    "label": "BA_card_slide_in",
+    "gain_db": -17,
+    "pan": -0.25,
+    "source": "paper_flip_0.wav",
+    "on": "ba_in"
+  },
+  {
+    "t": 21.0,
+    "end": 21.302,
+    "label": "brain_chew_paper",
+    "gain_db": -21,
+    "pan": 0,
+    "source": "paper_crumple_1.wav"
+  },
+  {
+    "t": 21.55,
+    "end": 21.907,
+    "label": "DA_card_pop_out",
+    "gain_db": -16,
+    "pan": 0.25,
+    "source": "paper_flip_1.wav",
+    "on": "da_out"
+  },
+  {
+    "t": 23.02,
+    "end": 23.67,
+    "label": "blindfold_tie_on",
+    "gain_db": -17,
+    "pan": 0,
+    "source": "fabric_rustle_1.wav",
+    "on": "blind_on0"
+  },
+  {
+    "t": 23.06,
+    "end": 23.225,
+    "label": "fable_knock_1",
+    "gain_db": -11,
+    "pan": -0.05,
+    "source": "wood_knock_1.wav",
+    "on": "knock1"
+  },
+  {
+    "t": 23.3,
+    "end": 23.465,
+    "label": "fable_knock_2",
+    "gain_db": -12,
+    "pan": 0.05,
+    "source": "wood_knock_1.wav",
+    "on": "knock2"
+  },
+  {
+    "t": 23.55,
+    "end": 25.6,
+    "label": "fable_knock_kalimba_A4_F#5",
+    "gain_db": 0,
+    "pan": 0,
+    "source": "pluck.py kalimba (modal synthesis)"
+  },
+  {
+    "t": 24.08,
+    "end": 24.4,
+    "label": "point_arm_cloth",
+    "gain_db": -20,
+    "pan": 0.15,
+    "source": "cloth_whoosh_2.wav",
+    "on": "point"
+  }
+]

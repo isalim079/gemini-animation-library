@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>MindFable — What Sound Did You Hear?</title>
+<link rel="stylesheet" href="./fonts/fonts.css">
+<style>
+  html, body { margin: 0; padding: 0; background: #10141C; overflow: hidden; }
+  #stage { position: relative; width: 1080px; height: 1920px; overflow: hidden; }
+  #gl { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; display: block; }
+  #caps { position: absolute; inset: 0; pointer-events: none; font-family: 'Nunito', sans-serif; }
+  /* hook text: 3–7 words, 72–84 px, y 200–520, fully visible at t = 0 (§13.4) */
+  .hook { position: absolute; left: 0; width: 1080px; top: 236px; text-align: center; }
+  .hook .l { display: block; font-weight: 900; font-size: 84px; line-height: 104px; color: #FFFFFF; letter-spacing: .5px;
+             -webkit-text-stroke: 11px #151820; paint-order: stroke fill; text-shadow: 0 6px 18px rgba(10,12,18,.55); }
+  .k { color: #FFC400; }
+  /* captions: Nunito 900 60 px, white, 9 px #151820 stroke, band y 1340–1480, word gap ≥ 28 px (§13.2) */
+  .cap { position: absolute; left: 60px; width: 960px; top: 1336px; text-align: center; }
+  .cap .line { display: block; white-space: nowrap; font-weight: 900; font-size: 60px; line-height: 74px; color: #FFFFFF; word-spacing: 14px; }
+  .cap .w { display: inline-block; margin: 0 7px; transform-origin: 50% 70%; -webkit-text-stroke: 9px #151820; paint-order: stroke fill;
+            text-shadow: 0 4px 14px rgba(10,12,18,.5); }
+  .cap .w.k { color: #FFC400; }
+  /* top-centre pill badge, 3–4 plain words (§13.5) */
+  .badge { position: absolute; left: 50%; top: 252px; transform: translateX(-50%); white-space: nowrap; background: #EFE9DD; color: #151820;
+           border: 6px solid #151820; border-radius: 40px; padding: 6px 34px 8px; font-weight: 900; font-size: 44px; letter-spacing: 4px;
+           box-shadow: 0 8px 0 rgba(16,20,28,.45); opacity: 0; }
+  .rcard { position: absolute; left: 50%; top: 236px; transform: translateX(-50%); background: #EFE9DD; color: #151820; border: 6px solid #151820;
+           border-radius: 26px; padding: 16px 40px 18px; text-align: center; font-weight: 900; font-size: 46px; line-height: 56px; white-space: nowrap;
+           box-shadow: 0 8px 0 rgba(16,20,28,.45); opacity: 0; }
+  .rcard .tag { display: block; font-size: 26px; letter-spacing: 8px; color: #6E5846; line-height: 34px; }
+  .rcard .sub { font-weight: 800; font-size: 36px; color: #3B4760; }
+</style>
+<script type="importmap">
+{ "imports": { "three": "./three/build/three.module.js", "three/addons/": "./three/examples/jsm/" } }
+</script>
+<script src="./zico_rig.js"></script>
+</head>
+<body>
+<div id="stage"><canvas id="gl" width="1080" height="1920"></canvas><div id="caps"></div></div>
+<script type="module" src="./film.js"></script>
+</body>
+</html>

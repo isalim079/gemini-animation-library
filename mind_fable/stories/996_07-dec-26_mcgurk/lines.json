@@ -1,0 +1,10 @@
+[
+  { "id": "Z1_lying",   "speaker": "zico", "voice": "aiden", "mode": "hook",       "keyword": "lying",  "text": "Your eyes are lying to your ears right now!", "tts": "Your eyes are lying to your ears, right now!" },
+  { "id": "TV_ba",      "speaker": "tv",   "voice": "ryan",  "mode": "normal",                          "text": "Ba.",                                         "tts": "Ba." },
+  { "id": "Z2_da",      "speaker": "zico", "voice": "aiden", "mode": "zico",       "keyword": "DA",     "text": "You heard DA, right?",                        "tts": "You heard... dah, right?", "asr": "You heard da, right?" },
+  { "id": "Z3_again",   "speaker": "zico", "voice": "aiden", "mode": "zico",                            "text": "Listen again.",                               "tts": "Listen again." },
+  { "id": "Z3_ba",      "speaker": "zico", "voice": "aiden", "mode": "revelation", "keyword": "BA",     "text": "The sound was BA the whole time!",            "tts": "The sound was bah, the whole time!", "asr": "The sound was ba the whole time!" },
+  { "id": "Z4_mixed",   "speaker": "zico", "voice": "aiden", "mode": "normal",     "keyword": "mixed",  "text": "Your brain mixed what you saw with what you heard.", "tts": "Your brain mixed what you saw, with what you heard." },
+  { "id": "Z5_secret",  "speaker": "zico", "voice": "aiden", "mode": "ending",     "keyword": "thinks", "text": "So sometimes, you don't hear the sound... you hear what your brain thinks it heard.", "tts": "So sometimes, you don't hear the sound... you hear what your brain thinks it heard." },
+  { "id": "Z6_loop",    "speaker": "zico", "voice": "aiden", "mode": "zico",                            "text": "Now listen again... and—",                    "tts": "Now listen again... and", "asr": "Now listen again and" }
+]
