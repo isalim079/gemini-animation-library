@@ -53,7 +53,9 @@ def load(p):
     return y.astype(np.float64) if y.ndim == 1 else y.mean(1)
 
 clips = {k: load(v) for k, v in PICK.items()}
-DUR = round(PLACE[-1][1] + Z6_CUT + 0.02, 3)
+WORD_END = round(PLACE[-1][1] + Z6_CUT, 3)   # "and—" is cut here
+TAIL = 0.40                                  # loop finish: reach (0.24 s) + exact pre-roll of the frame-0 yank (0.16 s)
+DUR = round(WORD_END + TAIL, 3)
 N = round(DUR * SR)
 zico = np.zeros(N)
 tv = np.zeros(N)
@@ -120,7 +122,7 @@ E = {
     "ba_in": 20.35, "da_out": 21.55,
     "blind_on0": 23.02, "blind_on1": 23.55,
     "knock1": 23.06, "knock2": 23.30,
-    "point": 24.12, "cut": DUR,
+    "point": 24.12, "cut": WORD_END, "reach": WORD_END + 0.02, "preroll": round(DUR - 0.16, 3), "loop": DUR,
 }
 
 # ------------------------------------------------------------------ set marks (world units, 1 = Zico height; feet points)
@@ -203,9 +205,10 @@ SHOTS = [
          keys=[key(0, add(MI, [-0.20, 0.70, 3.36]), add(MI, [0, 0.56, 0]), 28, 46), key(2.93, add(MI, [0.18, 0.68, 3.40]), add(MI, [0, 0.56, 0]), 28, 46)],
          shake=breath(20)),
     dict(id="s11", T0=22.98, T1=DUR, set="tv_den", size="MCU→MWS", move="PULL_OUT", light="MYSTERIOUS", anchor=mid,
-         purpose="Echo: blindfold back on, he points at the viewer and is cut off mid-word; the framing lands on frame 0 for the loop.",
-         timing="easeInOutCubic",
-         keys=[key(0, [-0.06, 0.86, 2.95], [0.0, 0.66, -0.10], 30, 46), key(round(DUR - 22.98, 3), [0.02, 0.96, 3.90], mid, 32, 54)],
+         purpose="Echo: blindfold back on, he points at the viewer and is cut off mid-word; his hand flies back to the blindfold and the last frame is the yank pre-roll of frame 0 (seamless loop).",
+         timing="linear", curve="linear",
+         keys=[key(0, [-0.06, 0.86, 2.95], [0.0, 0.66, -0.10], 30, 46), key(round(WORD_END - 22.98, 3), [0.02, 0.96, 3.90], mid, 32, 54, ease="easeInOutCubic"),
+               key(round(DUR - 22.98, 3), [0.02, 0.96, 3.90], mid, 32, 54)],
          shake=breath(11)),
 ]
 for s in SHOTS:
@@ -234,7 +237,7 @@ for sp in spans:
         ws = W[a:b]
         if not ws:
             continue
-        nxt = W[b]["t0"] if b < len(W) else sp["T1"] + 0.25
+        nxt = W[b]["t0"] if b < len(W) else (min(sp["T1"] + 0.25, WORD_END + 0.10) if sp["id"] == "Z6_loop" else sp["T1"] + 0.25)
         caps.append({"T0": ws[0]["t0"] - 0.04, "T1": round(min(nxt - 0.02, ws[-1]["t1"] + 0.45), 3), "line": sp["id"],
                      "words": [{"w": w["w"], "t": w["t0"], "key": w["w"].strip("!?.,") in ("lying", "DA", "BA", "mixed", "thinks")} for w in ws]})
 # the second TV play is captioned (the truth); the first is not (the test)
@@ -244,6 +247,7 @@ caps.sort(key=lambda c: c["T0"])
 
 UI = [
     {"type": "hook", "text": "What Sound Did You Hear?", "gold": "Hear?", "T0": 0.0, "T1": 2.80},
+    {"type": "hook_return", "text": "What Sound Did You Hear?", "gold": "Hear?", "T0": round(DUR - 0.30, 3), "T1": DUR},
     {"type": "badge", "text": "WATCH THE MOUTH", "T0": 2.86, "T1": 4.96},
     {"type": "badge", "text": "NOW JUST LISTEN", "T0": 8.36, "T1": 10.94},
     {"type": "badge", "text": "EYES + EARS MIX", "T0": 13.36, "T1": 14.98},

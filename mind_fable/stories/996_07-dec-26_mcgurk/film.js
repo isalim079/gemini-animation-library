@@ -437,7 +437,7 @@ function applyCamera(shot, T) {
   const u = easeFn(c.timing)(clamp(t / shot.dur)) * shot.dur;
   const k = evalKeys(c.keys, u, c.curve);
   camera.position.set(...k.pos); camera.up.set(0, 1, 0); camera.lookAt(V(k.target));
-  const sh = shake(c.shake, t), d2r = Math.PI / 180;
+  const sh = shake(c.shake, shot.id === 's11' ? t - shot.dur : t), d2r = Math.PI / 180;
   camera.rotateY(sh[0] * d2r); camera.rotateX(sh[1] * d2r); camera.rotateZ((k.roll + sh[2]) * d2r);
   camera.fov = k.fov;
   const d = V(k.pos).distanceTo(V(k.target));
@@ -457,7 +457,8 @@ const mixArm = (a, b, k) => arm(lerp(a.dx, b.dx, k), lerp(a.dy, b.dy, k));
 const REST_L = arm(-56, -66), REST_R = arm(60, -70);
 
 function zicoState(T) {
-  const Tq = step12(T); const s = shotAt(T).id;
+  if (T >= EV.preroll) return zicoState(T - DUR);   // last 0.16 s = frame-0 yank pre-roll (T in [-0.16, 0))
+  const Tq = step12(T); const s = T < 0 ? 's01' : shotAt(T).id;
   const st = { at: MARK.pouf, seated: true, expr: 'curious', mouth: lipsync(Tq), armL: REST_L, armR: REST_R, bob: 0, tilt: 0, blink: blinkAt(Tq), badge: null,
     lookX: 4, lookY: 0, bf: null, handOnBf: false, sx: 1, sy: 1, dz: 0, visible: true };
   if (s === 's01') {
@@ -503,6 +504,11 @@ function zicoState(T) {
     st.armL = mixArm(mixArm(arm(-72, -228), arm(-74, -184), on), arm(-60, -78), seg(Tq, EV.blind_on1, EV.blind_on1 + .2));
     st.armR = Tq < EV.point ? mixArm(mixArm(arm(72, -228), arm(74, -184), on), arm(66, -80), seg(Tq, EV.blind_on1, EV.blind_on1 + .2)) : mixArm(arm(66, -80), arm(104, -150), E('easeOutBack', seg(Tq, EV.point, EV.point + .25)));
     st.handOnBf = Tq < EV.blind_on1; st.tilt = Tq > EV.point ? -.05 : 0; st.bob = Tq > EV.point ? -2 : 0;
+    if (Tq >= EV.reach) {                                           // cut on "and—": hand flies back up to grip the band
+      const r = E('easeOutCubic', seg(Tq, EV.reach, EV.preroll));
+      st.armR = mixArm(arm(104, -150), arm(46, -150), r); st.handOnBf = r > .6; st.mouth = 0; st.tilt = lerp(-.05, 0, r); st.bob = lerp(-2, 0, r);
+      st.expr = r > .5 ? 'surprised' : 'confident';
+    }
   } else { st.visible = false; }
   if (st.bf != null && !st.handOnBf) st.blink = 0;
   return st;
@@ -614,8 +620,8 @@ function popScale(a) { if (a < 0) return 0; if (a < .07) return lerp(.86, 1.06, 
 function ui(T) {
   const vis = [];
   // hook (fully visible at frame 0; exits with a short fade at its end)
-  const hook = TL.ui.find(u => u.type === 'hook');
-  if (T >= hook.T0 && T < hook.T1) { const fade = 1 - seg(T, hook.T1 - .18, hook.T1);
+  const hook = TL.ui.find(u => u.type === 'hook'), back = TL.ui.find(u => u.type === 'hook_return');
+  if ((T >= hook.T0 && T < hook.T1) || T >= back.T0) { const fade = T >= back.T0 ? E('easeOutCubic', seg(T, back.T0, back.T1 - .04)) : 1 - seg(T, hook.T1 - .18, hook.T1);
     hookEl.style.opacity = fade; hookEl.innerHTML = `<span class="l">What Sound</span><span class="l">Did You <span class="k">Hear?</span></span>`; vis.push({ id: 'hook', text: hook.text, x0: 90, y0: 230, x1: 990, y1: 500 }); } else hookEl.style.opacity = 0;
   const b = TL.ui.find(u => u.type === 'badge' && T >= u.T0 && T < u.T1);
   if (b) { const k = E('easeOutBack', seg(T, b.T0, b.T0 + .22)), out = 1 - seg(T, b.T1 - .15, b.T1); badgeEl.style.opacity = out; badgeEl.style.transform = `translateX(-50%) scale(${.8 + .2 * k})`; badgeEl.textContent = b.text; vis.push({ id: 'badge', text: b.text, x0: 300, y0: 250, x1: 780, y1: 330 }); }

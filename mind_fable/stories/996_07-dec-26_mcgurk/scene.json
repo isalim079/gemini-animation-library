@@ -19,7 +19,7 @@
   "width": 1080,
   "height": 1920,
   "fps": 60,
-  "duration": 25.6
+  "duration": 25.98
  },
  "engine": "story-film.js (pre-engine, \u00a715.1 status note)",
  "sets": [
@@ -1262,8 +1262,8 @@
   },
   {
    "id": "s11",
-   "purpose": "Echo: blindfold back on, he points at the viewer and is cut off mid-word; the framing lands on frame 0 for the loop.",
-   "dur": 2.62,
+   "purpose": "Echo: blindfold back on, he points at the viewer and is cut off mid-word; his hand flies back to the blindfold and the last frame is the yank pre-roll of frame 0 (seamless loop).",
+   "dur": 3.0,
    "set": "tv_den",
    "light": {
     "preset": "MYSTERIOUS"
@@ -1297,7 +1297,25 @@
       "aper": 46
      },
      {
-      "t": 2.62,
+      "t": 2.6,
+      "pos": [
+       0.02,
+       0.96,
+       3.9
+      ],
+      "target": [
+       0.13,
+       0.7,
+       -0.5
+      ],
+      "fov": 32,
+      "roll": 0.0,
+      "focus": "anchor",
+      "aper": 54,
+      "ease": "easeInOutCubic"
+     },
+     {
+      "t": 3.0,
       "pos": [
        0.02,
        0.96,
@@ -1314,8 +1332,8 @@
       "aper": 54
      }
     ],
-    "curve": "hermite",
-    "timing": "easeInOutCubic",
+    "curve": "linear",
+    "timing": "linear",
     "shake": {
      "type": "breath",
      "amp": 0.07,

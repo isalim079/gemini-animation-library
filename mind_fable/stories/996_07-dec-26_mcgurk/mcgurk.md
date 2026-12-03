@@ -1,7 +1,7 @@
 # Test Your Brain Ep. 4 — The McGurk Effect
 
 - **Channel:** MindFable (`@mindFable079`) · **Slug:** `996_07-dec-26_mcgurk` (Dec 7 production)
-- **Format:** 1080×1920, 60 fps, 25.60 s, three.js Lit Paper Diorama, 11 shots, numeric 1:1 camera (`scene.json`)
+- **Format:** 1080×1920, 60 fps, 25.98 s, three.js Lit Paper Diorama, 11 shots, numeric 1:1 camera (`scene.json`)
 - **Title:** What Sound Did You Hear? · **Tone:** curious · **Hook type:** H14 direct challenge (+ H4 illusion)
 - **Frame 0:** Zico mid-yank of a blindfold, wide-eyed, a giant mouth on the TV already moving; full hook text on screen.
 
@@ -19,7 +19,8 @@
 | 17.12 / 17.50 | **Zico Look** (67 %), warm push-in | "So sometimes, you don't hear the sound… you hear what your brain thinks it heard." |
 | 20.35 → 21.55 | BA card goes into the brain on the Gold Thread, DA card comes out | |
 | 23.06 / 23.30 | Blindfold back on, Fable Knock | |
-| 23.72 → 25.60 | Points at the viewer, hard cut → loops to frame 0 | "Now listen again… and—" |
+| 23.72 → 25.58 | Points at the viewer, voice cut on "and—" | "Now listen again… and—" |
+| 25.58 → 25.98 | Loop finish: hand flies back to the blindfold, last 0.16 s = the frame-0 yank pre-roll, hook text fades back in → frame 0 | — |
 
 ## Source
 McGurk, H. & MacDonald, J. (1976). *Hearing lips and seeing voices.* Nature 264, 746–748. https://doi.org/10.1038/264746a0

@@ -1,6 +1,6 @@
 # Publish Guide — What Sound Did You Hear?
 
-**File:** `What_Sound_Did_You_Hear.mp4` (1080×1920, 60 fps, 25.6 s, −14 LUFS) · **Cover:** `Cover.jpg` (9:16, "BA or DA?")
+**File:** `What_Sound_Did_You_Hear.mp4` (1080×1920, 60 fps, 25.98 s seamless loop, −14 LUFS) · **Cover:** `Cover.jpg` (9:16, "BA or DA?")
 
 ## Titles
 - **Primary:** What Sound Did You Hear? 👂
