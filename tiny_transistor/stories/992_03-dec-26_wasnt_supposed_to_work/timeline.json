@@ -1,0 +1,142 @@
+{
+  "fps": 60,
+  "duration": 34.0,
+  "beats": [
+    { "id": "idea", "t0": 0.0, "t1": 3.4 },
+    { "id": "scientists", "t0": 3.4, "t1": 6.8 },
+    { "id": "equipment", "t0": 6.8, "t1": 10.0 },
+    { "id": "refused", "t0": 10.0, "t1": 15.2 },
+    { "id": "t1_line", "t0": 15.2, "t1": 20.0 },
+    { "id": "surface", "t0": 20.0, "t1": 25.0 },
+    { "id": "breakthrough", "t0": 25.0, "t1": 29.5 },
+    { "id": "finale", "t0": 29.5, "t1": 34.0 }
+  ],
+  "events": {
+    "chalk_start": 0.0,
+    "chalk_end": 2.8,
+    "door_lights": [3.65, 4.45, 5.25],
+    "psu_on": 7.25,
+    "needle_kick": 7.65,
+    "crt_on": 8.25,
+    "lamp_on": 9.10,
+    "probe_taps": [10.60, 11.75, 12.90],
+    "spark_fail": 11.82,
+    "crumple": 13.45,
+    "hush": [14.15, 15.20],
+    "t1_on": 15.40,
+    "t1_steps": [16.05, 16.30, 16.55, 16.80],
+    "t1_taps": [17.15, 17.50],
+    "dive": 19.85,
+    "contact": 25.25,
+    "surge": 25.75,
+    "scope_boom": 27.35,
+    "finale_pull": 29.50,
+    "title_hit": 30.10
+  },
+  "captions": [
+    {
+      "t0": -0.20,
+      "t1": 3.25,
+      "pos": "lower",
+      "lines": ["They had", "the *idea.*"]
+    },
+    {
+      "t0": 3.4,
+      "t1": 6.65,
+      "pos": "lower",
+      "lines": ["They had", "the *scientists.*"]
+    },
+    {
+      "t0": 6.8,
+      "t1": 9.85,
+      "pos": "lower",
+      "lines": ["They had", "the *equipment.*"]
+    },
+    {
+      "t0": 10.0,
+      "t1": 14.15,
+      "pos": "lower",
+      "mood": "cold",
+      "lines": ["But it still", "*refused* to work."]
+    },
+    {
+      "t0": 15.70,
+      "t1": 19.75,
+      "pos": "top",
+      "speaker": "T1",
+      "lines": ["Maybe you're looking", "in the *wrong place.*"]
+    },
+    {
+      "t0": 20.30,
+      "t1": 24.80,
+      "pos": "lower",
+      "mood": "alert",
+      "lines": ["Electrons were", "*stuck* at the surface."]
+    },
+    {
+      "t0": 25.25,
+      "t1": 27.25,
+      "pos": "lower",
+      "lines": ["So Brattain", "*touched* it."]
+    },
+    {
+      "t0": 27.35,
+      "t1": 29.40,
+      "pos": "lower",
+      "mood": "gold",
+      "lines": ["DEC 1947", "*IT WORKED.*"]
+    },
+    {
+      "t0": 30.00,
+      "t1": 34.00,
+      "pos": "top_mid",
+      "mood": "title",
+      "lines": ["The transistor that", "*wasn't supposed*", "*to work.*"]
+    }
+  ],
+  "sfx": [
+    { "t": 0.0,   "clip": "chalk_write",   "gain": -6.0,  "pan": -0.20 },
+    { "t": 1.35,  "clip": "chalk_write_b", "gain": -7.5,  "pan": 0.05 },
+    { "t": 2.75,  "clip": "chalk_tap",     "gain": -6.5,  "pan": 0.15 },
+    { "t": 3.30,  "clip": "whoosh_air",    "gain": -13.0, "pan": 0.25 },
+    { "t": 3.65,  "clip": "switch",        "gain": -7.0,  "pan": -0.35 },
+    { "t": 4.45,  "clip": "switch",        "gain": -7.5,  "pan": 0.00 },
+    { "t": 5.25,  "clip": "switch",        "gain": -7.0,  "pan": 0.35 },
+    { "t": 4.20,  "clip": "footsteps_far", "gain": -19.0, "pan": 0.20 },
+    { "t": 6.70,  "clip": "whoosh_air",    "gain": -12.5, "pan": -0.20 },
+    { "t": 7.25,  "clip": "relay",         "gain": -5.5,  "pan": 0.30 },
+    { "t": 7.65,  "clip": "needle",        "gain": -10.5, "pan": 0.35 },
+    { "t": 8.25,  "clip": "crt_hum",       "gain": -11.0, "pan": 0.10 },
+    { "t": 9.10,  "clip": "lamp_click",    "gain": -5.5,  "pan": -0.25 },
+    { "t": 10.60, "clip": "probe_tap",     "gain": -6.0,  "pan": 0.00 },
+    { "t": 10.80, "clip": "buzz",          "gain": -15.0, "pan": 0.10 },
+    { "t": 11.75, "clip": "probe_tap",     "gain": -6.0,  "pan": 0.05 },
+    { "t": 11.82, "clip": "spark",         "gain": -5.5,  "pan": 0.00 },
+    { "t": 12.90, "clip": "probe_tap",     "gain": -7.0,  "pan": -0.05 },
+    { "t": 13.05, "clip": "buzz",          "gain": -13.0, "pan": 0.10 },
+    { "t": 13.45, "clip": "crumple",       "gain": -6.5,  "pan": -0.25 },
+    { "t": 15.40, "clip": "on_ding",       "gain": -7.0,  "pan": 0.00 },
+    { "t": 16.05, "clip": "tiny_step",     "gain": -10.0, "pan": -0.10 },
+    { "t": 16.30, "clip": "tiny_step",     "gain": -10.5, "pan": -0.05 },
+    { "t": 16.55, "clip": "tiny_step",     "gain": -10.0, "pan": 0.00 },
+    { "t": 16.80, "clip": "tiny_step",     "gain": -10.5, "pan": 0.05 },
+    { "t": 17.15, "clip": "crystal_tap",   "gain": -6.5,  "pan": 0.00 },
+    { "t": 17.50, "clip": "crystal_tap",   "gain": -7.5,  "pan": 0.05 },
+    { "t": 19.85, "clip": "whoosh_dive",   "gain": -6.5,  "pan": 0.00 },
+    { "t": 20.30, "clip": "deep_hum",      "gain": -8.5,  "pan": 0.00 },
+    { "t": 21.10, "clip": "sizzle",        "gain": -14.5, "pan": 0.00 },
+    { "t": 25.25, "clip": "contact",       "gain": -5.0,  "pan": 0.00 },
+    { "t": 25.33, "clip": "small_spark",   "gain": -11.0, "pan": 0.00 },
+    { "t": 25.75, "clip": "surge",         "gain": -5.5,  "pan": 0.00 },
+    { "t": 26.55, "clip": "whoosh_fast",   "gain": -11.5, "pan": 0.20 },
+    { "t": 27.35, "clip": "ding",          "gain": -5.5,  "pan": 0.00 },
+    { "t": 27.52, "clip": "gasp",          "gain": -6.5,  "pan": -0.30 },
+    { "t": 29.45, "clip": "whoosh_air",    "gain": -10.5, "pan": -0.15 },
+    { "t": 29.95, "clip": "murmur",        "gain": -15.5, "pan": 0.35 },
+    { "t": 30.10, "clip": "bells",         "gain": -8.5,  "pan": 0.00 },
+    { "t": 30.25, "clip": "hop_land",      "gain": -15.5, "pan": -0.05 },
+    { "t": 31.05, "clip": "hop_land",      "gain": -15.0, "pan": 0.05 },
+    { "t": 31.85, "clip": "hop_land",      "gain": -15.5, "pan": -0.05 },
+    { "t": 32.65, "clip": "hop_land",      "gain": -15.0, "pan": 0.05 }
+  ]
+}
