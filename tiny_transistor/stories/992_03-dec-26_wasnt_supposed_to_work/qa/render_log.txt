@@ -10,3 +10,10 @@ frame 840/2040  59s
 frame 960/2040  67s
 frame 1080/2040  76s
 frame 1200/2040  84s
+frame 1320/2040  92s
+frame 1440/2040  101s
+frame 1560/2040  109s
+frame 1680/2040  117s
+frame 1800/2040  126s
+frame 1920/2040  134s
+video done /Volumes/Salim_EX/salim/2D_animation_test/tiny_transistor/stories/992_03-dec-26_wasnt_supposed_to_work/out/picture.mp4

@@ -1,5 +1,7 @@
 # MindFable (`@mindFable079`) — Channel Style & Production Guide
 
+> **Canon moved:** [`MINDFABLE_MASTER_STYLE_GUIDE.md`](MINDFABLE_MASTER_STYLE_GUIDE.md) (v1.0, 2026-12-03) is the master spec. It covers the three.js Lit Paper Diorama, the numeric 1:1 camera, lighting presets, sound, voice, captions and the scene schema; [`MINDFABLE_REFERENCE_CARD.md`](MINDFABLE_REFERENCE_CARD.md) is its compact system prompt. This file keeps the original measured channel notes; where they disagree, the master guide wins.
+
 - **YouTube Channel:** [`@mindFable079`](https://www.youtube.com/@mindFable079)
 - **Niche:** Psychology storytelling, cognitive biases, behavioral studies, everyday habits, and relatable human moments.
 - **Formats:**
