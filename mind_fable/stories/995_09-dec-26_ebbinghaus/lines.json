@@ -1,0 +1,60 @@
+[
+  {
+    "id": "Z1_bigger",
+    "speaker": "zico",
+    "voice": "aiden",
+    "mode": "hook",
+    "keyword": "bigger",
+    "text": "Which pizza is bigger?",
+    "tts": "Which pizza is bigger?"
+  },
+  {
+    "id": "Z2_choice",
+    "speaker": "zico",
+    "voice": "aiden",
+    "mode": "zico",
+    "keyword": "right",
+    "text": "Left... or right?",
+    "tts": "Left... or right?",
+    "asr": "Left or right?"
+  },
+  {
+    "id": "Z3_wait",
+    "speaker": "zico",
+    "voice": "aiden",
+    "mode": "zico",
+    "keyword": "what",
+    "text": "Wait... what?",
+    "tts": "Wait... what?",
+    "asr": "Wait what?"
+  },
+  {
+    "id": "Z4_same",
+    "speaker": "zico",
+    "voice": "aiden",
+    "mode": "revelation",
+    "keyword": "same",
+    "text": "They're the same!",
+    "tts": "They're the same!",
+    "asr": "They're the same!"
+  },
+  {
+    "id": "Z5_explain",
+    "speaker": "zico",
+    "voice": "aiden",
+    "mode": "explain",
+    "keyword": "around",
+    "text": "Your brain doesn't measure size. It measures what's around it.",
+    "tts": "Your brain doesn't measure size. It measures what's around it."
+  },
+  {
+    "id": "Z6_loop",
+    "speaker": "zico",
+    "voice": "aiden",
+    "mode": "ending",
+    "keyword": "looks",
+    "text": "So... which one looks bigger?",
+    "tts": "So... which one looks bigger?",
+    "asr": "So which one looks bigger?"
+  }
+]

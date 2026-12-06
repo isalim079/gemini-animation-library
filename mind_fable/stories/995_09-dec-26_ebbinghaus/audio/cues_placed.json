@@ -1,0 +1,179 @@
+[
+  {
+    "t": 0.0,
+    "end": 18.0,
+    "label": "cafe_room_tone",
+    "gain_db": -28,
+    "pan": 0,
+    "source": "room_tone_1.wav"
+  },
+  {
+    "t": 0.0,
+    "end": 0.086,
+    "label": "zico_pop_in",
+    "gain_db": -14,
+    "pan": 0.0,
+    "source": "wood_knock_0.wav",
+    "on": "hook_pop"
+  },
+  {
+    "t": 0.05,
+    "end": 0.45,
+    "label": "hook_push_whoosh",
+    "gain_db": -16,
+    "pan": 0.0,
+    "source": "cloth_whoosh_2.wav"
+  },
+  {
+    "t": 0.1,
+    "end": 2.2,
+    "label": "countdown_tick_tock",
+    "gain_db": -16,
+    "pan": 0.12,
+    "source": "01_Clock_ticking_48k.wav",
+    "on": "countdown_start"
+  },
+  {
+    "t": 2.25,
+    "end": 2.345,
+    "label": "boop_left",
+    "gain_db": -13,
+    "pan": -0.45,
+    "source": "wood_knock_0.wav",
+    "on": "pulse_left"
+  },
+  {
+    "t": 2.9,
+    "end": 2.985,
+    "label": "boop_right",
+    "gain_db": -13,
+    "pan": 0.45,
+    "source": "wood_knock_0.wav",
+    "on": "pulse_right"
+  },
+  {
+    "t": 4.1,
+    "end": 4.44,
+    "label": "ruler_snap_in",
+    "gain_db": -15,
+    "pan": -0.25,
+    "source": "paper_flip_0.wav",
+    "on": "ruler_in"
+  },
+  {
+    "t": 4.3,
+    "end": 6.25,
+    "label": "ruler_fast_ticking",
+    "gain_db": -15,
+    "pan": 0.0,
+    "source": "10_clock_ticking_fast_48k.wav",
+    "on": "measure_left"
+  },
+  {
+    "t": 5.3,
+    "end": 5.39,
+    "label": "ruler_swap_right",
+    "gain_db": -15,
+    "pan": 0.25,
+    "source": "wood_knock_0.wav",
+    "on": "measure_right"
+  },
+  {
+    "t": 6.05,
+    "end": 6.935,
+    "label": "measurement_match_ding",
+    "gain_db": -10,
+    "pan": 0.0,
+    "source": "idea_ding_0.wav",
+    "on": "match_ding"
+  },
+  {
+    "t": 6.55,
+    "end": 7.1,
+    "label": "plates_slide_away",
+    "gain_db": -13,
+    "pan": -0.2,
+    "source": "01_Ceramic_Plate_Sounds.wav_48k.wav",
+    "on": "plates_out"
+  },
+  {
+    "t": 7.35,
+    "end": 7.483,
+    "label": "pizza_align_click",
+    "gain_db": -5,
+    "pan": 0.0,
+    "source": "switch_click_0.wav",
+    "on": "overlap_click"
+  },
+  {
+    "t": 7.43,
+    "end": 8.091,
+    "label": "overlap_confirm_ding",
+    "gain_db": -11,
+    "pan": 0.0,
+    "source": "idea_ding_1.wav",
+    "on": "overlap_click"
+  },
+  {
+    "t": 9.15,
+    "end": 9.65,
+    "label": "plate_return_L",
+    "gain_db": -14,
+    "pan": -0.25,
+    "source": "cloth_whoosh_1.wav",
+    "on": "plates_return"
+  },
+  {
+    "t": 9.37,
+    "end": 9.82,
+    "label": "plate_set_R",
+    "gain_db": -16,
+    "pan": 0.25,
+    "source": "01_Ceramic_Plate_Sounds.wav_48k.wav",
+    "on": "plates_return"
+  },
+  {
+    "t": 13.55,
+    "end": 14.3,
+    "label": "pullback_whoosh",
+    "gain_db": -12,
+    "pan": 0.0,
+    "source": "mk-1489_air-woosh.wav",
+    "on": "sweep_away"
+  },
+  {
+    "t": 16.25,
+    "end": 16.415,
+    "label": "fable_knock_1",
+    "gain_db": -10,
+    "pan": -0.05,
+    "source": "wood_knock_1.wav",
+    "on": "knock1"
+  },
+  {
+    "t": 16.43,
+    "end": 16.595,
+    "label": "fable_knock_2",
+    "gain_db": -11,
+    "pan": 0.05,
+    "source": "wood_knock_1.wav",
+    "on": "knock2"
+  },
+  {
+    "t": 17.6,
+    "end": 17.95,
+    "label": "loop_point_cloth",
+    "gain_db": -16,
+    "pan": 0.0,
+    "source": "cloth_whoosh_2.wav",
+    "on": "loop_point"
+  },
+  {
+    "t": 16.67,
+    "end": 18.23,
+    "label": "fable_knock_kalimba_A4_F#5",
+    "gain_db": 0,
+    "pan": 0,
+    "source": "pluck.py kalimba"
+  }
+]
