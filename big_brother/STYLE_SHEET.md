@@ -1,6 +1,6 @@
 # BIG BROTHER (`@bigBrother079`) — Style Sheet (MEDIUM: 2D CHARACTER IN A DRAWN 3D ROOM)
 
-> **READ-ONLY CANON.** Locked by the owner. Never edit, move or delete. Suggest changes in `docs/canon_change_requests.md`.
+> **PROTECTED: ask before editing.** Every agent follows this file. Before changing, moving, renaming or deleting it, ask the owner and wait for a clear yes. Ideas for changes go in `docs/canon_change_requests.md`.
 >
 > **Medium: 2D characters in a "drawn" 3D room.** All people and everything they hold are bold-ink, cel-shaded **2D drawings** (cards). The room is real three.js 3D for depth, parallax and practical light, but it is **toon-shaded and ink-outlined** so it looks painted by the same hand as the characters. The rule: a viewer should see one cel-shaded cartoon world, not "a drawing pasted into a 3D game". §14 holds the production rules.
 > Precedence: the user's message in chat → **this sheet** → `docs/canon/DIRECTOR_BIBLE.md` → `big_brother/STYLE_GUIDE.md` and `big_brother/voice_profile/VOICE_PROFILE.md` (measured channel data).

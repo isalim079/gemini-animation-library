@@ -1,3 +1,3 @@
 @AGENTS.md
 
-Read `AGENTS.md` above first; it is the rulebook for this repository. The studio canon in `docs/canon/` and every path in `docs/canon/LOCKED_FILES.txt` is read-only: never edit it, never unlock it. Put proposed changes in `docs/canon_change_requests.md`.
+Read `AGENTS.md` above first; it is the rulebook for this repository. Files in `docs/canon/PROTECTED_FILES.txt` (the canon, channel style sheets and guides, character sheets, agent rule files) are protected: **ask the owner and wait for a clear yes before editing, moving or deleting any of them.**

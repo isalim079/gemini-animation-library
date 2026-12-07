@@ -1,0 +1,28 @@
+# Protected files: agents must ask the owner and get a clear yes before editing, moving,
+# renaming or deleting any path below (relative to the repo root). One path or glob per line.
+
+# Studio canon
+docs/canon/
+
+# Agent entry points and permission rules
+AGENTS.md
+CLAUDE.md
+GEMINI.md
+.claude/settings.json
+
+# Channel style sheets and guides, voice profiles
+tiny_transistor/STYLE_SHEET.md
+mind_fable/STYLE_SHEET.md
+big_brother/STYLE_SHEET.md
+mind_fable/MINDFABLE_MASTER_STYLE_GUIDE.md
+mind_fable/MINDFABLE_REFERENCE_CARD.md
+mind_fable/STYLE_GUIDE.md
+mind_fable/voice_profile/VOICE_PROFILE.md
+tiny_transistor/STYLE_GUIDE.md
+big_brother/STYLE_GUIDE.md
+big_brother/voice_profile/VOICE_PROFILE.md
+
+# Character design sheets and canonical rigs
+mind_fable/characters/*
+tiny_transistor/characters/*
+big_brother/characters/*

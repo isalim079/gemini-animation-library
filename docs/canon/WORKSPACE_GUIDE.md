@@ -1,6 +1,6 @@
 # WORKSPACE GUIDE — Where Everything Lives
 
-> **READ-ONLY CANON.** Locked by the owner. Agents read it; they never edit, move or delete it.
+> **PROTECTED: ask before editing.** Every agent follows this file. Before changing, moving, renaming or deleting it, ask the owner and wait for a clear yes. Ideas for changes go in `docs/canon_change_requests.md`.
 
 Root: `/Volumes/Salim_EX/salim/2D_animation_test` (APFS external drive).
 
@@ -8,22 +8,21 @@ Root: `/Volumes/Salim_EX/salim/2D_animation_test` (APFS external drive).
 
 ```text
 2D_animation_test/
-├── AGENTS.md  CLAUDE.md  GEMINI.md     ← agent entry points (locked)
+├── AGENTS.md  CLAUDE.md  GEMINI.md     ← agent entry points (protected)
 ├── README.md                           ← setup and CLI
 ├── docs/
-│   ├── canon/                          ← LOCKED canon: start here
+│   ├── canon/                          ← protected canon: start here
 │   │   ├── README.md                   ← index and reading order
 │   │   ├── MASTER_PROMPT.md            ← copy-paste prompt for any agent
 │   │   ├── DIRECTOR_BIBLE.md           ← shared three.js film craft
 │   │   ├── WORKSPACE_GUIDE.md          ← this file
-│   │   ├── LOCKED_FILES.txt            ← what the lock protects
-│   │   └── channels/                   ← one style sheet per channel
-│   ├── canon_change_requests.md        ← agents write proposals here (NOT locked)
+│   │   └── PROTECTED_FILES.txt         ← ask the owner before editing these
+│   ├── canon_change_requests.md        ← agents write proposals here
 │   ├── DOCUMENTATION.md  TOOLS_AND_SKILLS_GUIDE.md
 │   └── master_prompt.md                ← legacy Timber prompt (superseded)
-├── mind_fable/        (@mindFable079)  characters/ stories/ voice_profile/ research/ output_video→
-├── tiny_transistor/                    characters/ stories/ output_video→
-├── big_brother/       (@bigBrother079) characters/ stories/ voice_profile/ research/ output_video→
+├── mind_fable/        (@mindFable079)  STYLE_SHEET.md (2D)  characters/ stories/ voice_profile/ research/ output_video→
+├── tiny_transistor/                    STYLE_SHEET.md (3D)  characters/ stories/ output_video→
+├── big_brother/       (@bigBrother079) STYLE_SHEET.md (2D in a drawn 3D room)  characters/ stories/ voice_profile/ research/ output_video→
 ├── other_projects/                     standalone projects, references, archive
 ├── output_video/<channel>/<rev>_<dd-mmm-yy>_<slug>/   ← final deliverables (git-ignored)
 └── skills/
@@ -33,7 +32,7 @@ Root: `/Volumes/Salim_EX/salim/2D_animation_test` (APFS external drive).
     ├── librosa/           audio analysis (timing, RMS)
     ├── rea-video/         benchmark video breakdowns
     ├── sfx_library/       local real SFX
-    └── tools/             openverse.py (CC0/CC BY sound search), canon_lock.sh
+    └── tools/             openverse.py (CC0/CC BY sound search)
 ```
 
 ## 2. Naming
@@ -91,8 +90,8 @@ On Apple `mps`: `dtype=torch.float32`, `language="english"`, lower-case speaker 
 - `output_video/`, `out/`, `voice/`, media files, `research/`, `.venv/`, `node_modules/` are git-ignored.
 - Commit only when the user asks. Never commit secrets (`.env`, credentials).
 
-## 6. The canon lock
+## 6. Protected files
 
-- Files listed in `docs/canon/LOCKED_FILES.txt` carry the macOS **system-immutable** flag (`schg`). Nobody can change, rename or delete them, not even the owner, until the owner runs `sudo skills/tools/canon_lock.sh unlock` and types the Mac password.
-- **Agents never try to unlock, copy-over, rename around, or work around the lock.** If an agent believes canon should change, it appends an entry to `docs/canon_change_requests.md` and tells the user.
-- `skills/tools/canon_lock.sh status` and `verify` are read-only and safe for anyone to run.
+- The paths in `docs/canon/PROTECTED_FILES.txt` are protected by rule: **agents ask the owner and wait for a clear yes before editing, moving, renaming or deleting them.** A yes covers only the change asked about.
+- Claude Code also asks for confirmation on these paths (`ask` rules in `.claude/settings.json`).
+- Proposals that can't be answered right away go in `docs/canon_change_requests.md`.

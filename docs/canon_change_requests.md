@@ -1,11 +1,10 @@
 # Canon Change Requests (agents write here; the owner decides)
 
-The canon (`docs/canon/`, channel guides, character sheets, `AGENTS.md`) is locked. Agents cannot change it.
-When an agent finds a rule that is wrong, missing or causing failures, it **appends** an entry below and tells the user.
+Protected files (`docs/canon/PROTECTED_FILES.txt`) are edited only after the owner says yes.
+When an agent finds a rule that is wrong, missing or causing failures, it asks the owner. If the owner can't answer right away, it **appends** an entry below.
 Agents never delete or rewrite earlier entries.
 
-The owner applies an accepted request with:
-`sudo skills/tools/canon_lock.sh unlock` → edit (or ask an agent to apply request #N) → `sudo skills/tools/canon_lock.sh lock`.
+To apply an accepted request, the owner edits the file or tells an agent: "yes, apply request #N".
 
 ## Template
 

@@ -1,6 +1,6 @@
 # MASTER PROMPT — Make a Channel Short (any agent, any model)
 
-> **READ-ONLY CANON.** Locked by the owner.
+> **PROTECTED: ask before editing.** Every agent follows this file. Before changing, moving, renaming or deleting it, ask the owner and wait for a clear yes. Ideas for changes go in `docs/canon_change_requests.md`.
 > **How to use:** copy the block below into Gemini, Claude, Codex or any agent working in this folder. Fill in the three `{{…}}` lines. Nothing else needs changing.
 
 ---
@@ -17,14 +17,15 @@ PUBLISH DATE: {{dd-mmm-yy, e.g. 10-dec-26}}
 
 === HARD RULES (breaking one = failed job) ===
 1. READ FIRST, in this order, fully, before writing any file:
-   a. docs/canon/channels/<CHANNEL>.md      (your channel's style sheet: it wins on every number)
+   a. <CHANNEL>/STYLE_SHEET.md              (your channel's style sheet: it wins on every number, and it says
+                                            whether the channel is 3D or 2D. Follow its medium rules exactly.)
    b. docs/canon/DIRECTOR_BIBLE.md          (camera, light, sets, animation, sound, QA craft)
    c. docs/canon/WORKSPACE_GUIDE.md         (folders, naming, commands)
    d. the long guide and voice profile your channel sheet names
-2. CANON IS READ-ONLY. Never edit, move, rename, delete, chmod, chflags or overwrite anything in docs/canon/,
-   AGENTS.md, CLAUDE.md, GEMINI.md, the channel guides or the character sheets and rigs. Never run
-   canon_lock.sh unlock or sudo. If you think a rule is wrong, add a dated entry to
-   docs/canon_change_requests.md and tell me. Then keep following the current rule.
+2. PROTECTED FILES: ASK FIRST. Before you edit, move, rename or delete anything listed in
+   docs/canon/PROTECTED_FILES.txt (docs/canon/, the channel STYLE_SHEET.md files, AGENTS.md, CLAUDE.md,
+   GEMINI.md, channel guides, character sheets and rigs), ask me and wait for a clear yes. If you think a
+   rule is wrong, propose the exact new text and ask; until I agree, keep following the current rule.
 3. COPY THE TEMPLATE, CHANGE ONLY THE STORY. Your channel sheet names the template build. Copy it into a new
    story folder. Keep its renderer, post-processing, camera spline, character rig, caption system, render and
    mix scripts. Change story data: script, timeline.json, lines.json, scene/set/props, shots, sounds.
@@ -99,8 +100,8 @@ Then report: what you made, the output path, the numbers, and anything you could
 
 ```text
 Make a {{channel}} Short about {{topic}} for {{date}} in /Volumes/Salim_EX/salim/2D_animation_test.
-First read docs/canon/channels/{{CHANNEL}}.md, docs/canon/DIRECTOR_BIBLE.md and docs/canon/WORKSPACE_GUIDE.md.
-Never edit anything under docs/canon/ or any locked file; put suggestions in docs/canon_change_requests.md.
+First read {{channel}}/STYLE_SHEET.md (it says if the channel is 3D or 2D), docs/canon/DIRECTOR_BIBLE.md and docs/canon/WORKSPACE_GUIDE.md.
+Ask me before editing any file in docs/canon/PROTECTED_FILES.txt; wait for a clear yes.
 Copy the template build the channel sheet names; change only the story. Follow the phases in
 docs/canon/MASTER_PROMPT.md: story → shot list → build → stills QA (look at every still) → render + sound →
 final QA with measured numbers. 1080x1920, 60 fps, -14 LUFS, real SFX on every event, frame 0 mid-action.

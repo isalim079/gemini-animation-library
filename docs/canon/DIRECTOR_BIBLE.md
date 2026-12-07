@@ -1,11 +1,10 @@
 # DIRECTOR BIBLE — three.js Film Craft for All Channels
 
-> **READ-ONLY CANON.** Locked by the owner. Agents read this file; they never edit, move or delete it.
-> To suggest a change, add an entry to `docs/canon_change_requests.md` and tell the user.
+> **PROTECTED: ask before editing.** Every agent follows this file. Before changing, moving, renaming or deleting it, ask the owner and wait for a clear yes. Ideas for changes go in `docs/canon_change_requests.md`.
 
 This file is the shared craft for **MindFable**, **Tiny Transistor** and **Big Brother**.
 It tells you *how a professional director and animator thinks*, in numbers you can copy.
-Each channel sheet in `docs/canon/channels/` sets the channel's own values. **When the two differ, the channel sheet wins.**
+Each channel's `STYLE_SHEET.md` (in `tiny_transistor/`, `mind_fable/`, `big_brother/`) sets the channel's own values and its **medium**: Tiny Transistor is full 3D, MindFable is 2D on a multiplane camera, Big Brother is 2D characters in a toon-shaded 3D room. **When the two differ, the channel sheet wins.**
 
 ---
 

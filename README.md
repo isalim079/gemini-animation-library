@@ -2,7 +2,7 @@
 
 A complete, Antigravity-ready production workspace for creating **9:16 (1080×1920)** YouTube Shorts and 2D animated stories—combining **60 fps HTML5 Canvas/SVG vector animation** (rendered via headless Chrome), **Python/Pillow & Krita workflows**, **real recorded SFX** (Openverse CC0/CC-BY + `real-sfx` + `earshot` QA), **neural voiceovers** (`Qwen3-TTS` / `edge-tts` + `librosa`), and YouTube-ready **`-14.0 LUFS`** FFmpeg mastering.
 
-> **Agents start at [`docs/canon/README.md`](docs/canon/README.md).** It holds the master prompt ([`docs/canon/MASTER_PROMPT.md`](docs/canon/MASTER_PROMPT.md)) and the shared three.js [`DIRECTOR_BIBLE.md`](docs/canon/DIRECTOR_BIBLE.md). Each channel folder has its own `STYLE_SHEET.md`: [`tiny_transistor/`](tiny_transistor/STYLE_SHEET.md) (full 3D), [`mind_fable/`](mind_fable/STYLE_SHEET.md) (2D on a multiplane camera), [`big_brother/`](big_brother/STYLE_SHEET.md) (2D characters in a drawn 3D room). The canon is **locked read-only** with `skills/tools/canon_lock.sh`; see §3.
+> **Agents start at [`docs/canon/README.md`](docs/canon/README.md).** It holds the master prompt ([`docs/canon/MASTER_PROMPT.md`](docs/canon/MASTER_PROMPT.md)) and the shared three.js [`DIRECTOR_BIBLE.md`](docs/canon/DIRECTOR_BIBLE.md). Each channel folder has its own `STYLE_SHEET.md`: [`tiny_transistor/`](tiny_transistor/STYLE_SHEET.md) (full 3D), [`mind_fable/`](mind_fable/STYLE_SHEET.md) (2D on a multiplane camera), [`big_brother/`](big_brother/STYLE_SHEET.md) (2D characters in a drawn 3D room). These files are **protected**: agents ask the owner before editing them (list in [`docs/canon/PROTECTED_FILES.txt`](docs/canon/PROTECTED_FILES.txt)).
 
 ---
 
@@ -153,7 +153,7 @@ Give Antigravity a script or beat-by-beat idea and specify the **target channel/
    - **Big Brother (`@bigBrother079`):** Follows [`big_brother/STYLE_SHEET.md`](big_brother/STYLE_SHEET.md) (2D characters in a drawn 3D room) and [`big_brother/STYLE_GUIDE.md`](./big_brother/STYLE_GUIDE.md).
    - For any channel, the fastest route is to paste [`docs/canon/MASTER_PROMPT.md`](docs/canon/MASTER_PROMPT.md) with the channel, topic and date filled in.
 2. **Format & Pacing:** e.g. *9:16 YouTube Short, 60 fps, ~25–35 s*.
-3. **Channel Guideline Updates:** The canon is locked. Agents write proposed rule changes to [`docs/canon_change_requests.md`](docs/canon_change_requests.md). The owner applies them with `sudo skills/tools/canon_lock.sh unlock` → edit → `sudo skills/tools/canon_lock.sh lock`. `skills/tools/canon_lock.sh status` / `verify` show the lock state and whether any locked file changed.
+3. **Channel Guideline Updates:** Style sheets, guides and the canon are protected. Agents propose the exact change and ask you first; they edit only after your yes. Open proposals are kept in [`docs/canon_change_requests.md`](docs/canon_change_requests.md).
 
 Antigravity will automatically:
 - Create `<channel>/stories/<dd-mmm-yy>_<story_slug>/` with script `.md`, audio scripts, QA checks, and `index.html`.

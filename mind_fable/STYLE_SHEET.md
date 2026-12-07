@@ -1,6 +1,6 @@
 # MINDFABLE (`@mindFable079`) — Style Sheet (MEDIUM: 2D)
 
-> **READ-ONLY CANON.** Locked by the owner. Never edit, move or delete. Suggest changes in `docs/canon_change_requests.md`.
+> **PROTECTED: ask before editing.** Every agent follows this file. Before changing, moving, renaming or deleting it, ask the owner and wait for a clear yes. Ideas for changes go in `docs/canon_change_requests.md`.
 >
 > **Medium: 2D.** MindFable is a **2D cartoon film**. Every character, prop, symbol and story object is a flat, ink-outlined **drawing**. three.js is only the **multiplane camera stand**: it holds the 2D drawings on paper layers at different depths and gives them a real lens, real light and real parallax. If the viewer can tell something is a 3D model, it is wrong. §14 holds the 2D production rules.
 > Precedence: the user's message in chat → **this sheet** → `docs/canon/DIRECTOR_BIBLE.md` → `mind_fable/MINDFABLE_MASTER_STYLE_GUIDE.md` (full tables; the § numbers below point into it) → `MINDFABLE_REFERENCE_CARD.md` → `STYLE_GUIDE.md`.

@@ -1,6 +1,6 @@
 # TINY TRANSISTOR — Style Sheet (MEDIUM: FULL 3D)
 
-> **READ-ONLY CANON.** Locked by the owner. Never edit, move or delete. Suggest changes in `docs/canon_change_requests.md`.
+> **PROTECTED: ask before editing.** Every agent follows this file. Before changing, moving, renaming or deleting it, ask the owner and wait for a clear yes. Ideas for changes go in `docs/canon_change_requests.md`.
 > Precedence: the user's message in chat → **this sheet** → `docs/canon/DIRECTOR_BIBLE.md` → `tiny_transistor/STYLE_GUIDE.md` (for details this sheet does not cover).
 >
 > **Medium: full 3D.** T1, the props and the set are real three.js 3D models with physically based materials, real shadows and a real lens. Build like a stop-motion miniature studio: real-world sizes in millimetres, real materials, one camera that never cuts. §12 holds the 3D production rules. **Never** use the 2D card methods from MindFable or Big Brother here.
