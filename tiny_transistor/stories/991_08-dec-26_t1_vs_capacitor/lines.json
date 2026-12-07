@@ -1,0 +1,130 @@
+[
+  {
+    "id": "T1_1_whoa",
+    "speaker": "t1",
+    "voice": "aiden",
+    "tts": "Whoa! You stored my power?!",
+    "instruct": "Speak fast with wide-eyed cartoon shock and urgency as you fly backward from an electric blast.",
+    "target_t": 0.06
+  },
+  {
+    "id": "C1_1_saved",
+    "speaker": "c1",
+    "voice": "ryan",
+    "tts": "I didn't steal it. I saved it.",
+    "instruct": "Speak calm, smooth, theatrical, and slightly smug with crisp delivery.",
+    "target_t": 1.52
+  },
+  {
+    "id": "T1_2_saved",
+    "speaker": "t1",
+    "voice": "aiden",
+    "tts": "You saved all of that?!",
+    "instruct": "Speak fast in disbelief, amazed and flustered.",
+    "target_t": 2.66
+  },
+  {
+    "id": "T1_3_takethis",
+    "speaker": "t1",
+    "voice": "aiden",
+    "tts": "Then take this!",
+    "instruct": "Speak fiercely, confident, and defiant right as you fire a beam.",
+    "target_t": 3.56
+  },
+  {
+    "id": "C1_2_gladly",
+    "speaker": "c1",
+    "voice": "ryan",
+    "tts": "Gladly.",
+    "instruct": "One calm, theatrical, playfully confident word.",
+    "target_t": 5.30
+  },
+  {
+    "id": "T1_4_where",
+    "speaker": "t1",
+    "voice": "aiden",
+    "tts": "Wait... where did it go?",
+    "instruct": "Speak softly, puzzled and hesitant after a sudden silence.",
+    "target_t": 7.34
+  },
+  {
+    "id": "C1_3_myturn",
+    "speaker": "c1",
+    "voice": "ryan",
+    "tts": "My turn.",
+    "instruct": "Low, ominously calm, sharp theatrical smile before unleashing huge power.",
+    "target_t": 8.05
+  },
+  {
+    "id": "T1_5_aaaah",
+    "speaker": "t1",
+    "voice": "aiden",
+    "tts": "Aaaah!",
+    "instruct": "Short sharp terrified cartoon scream as you get launched across the room.",
+    "target_t": 8.76
+  },
+  {
+    "id": "T1_6_make",
+    "speaker": "t1",
+    "voice": "aiden",
+    "tts": "So... you don't make the energy?",
+    "instruct": "Dizzy, curious, slightly wobbly youthful tone while catching your breath.",
+    "target_t": 12.10
+  },
+  {
+    "id": "C1_4_nope",
+    "speaker": "c1",
+    "voice": "ryan",
+    "tts": "Nope.",
+    "instruct": "Quick, casual, deadpan single word.",
+    "target_t": 13.42
+  },
+  {
+    "id": "T1_7_store",
+    "speaker": "t1",
+    "voice": "aiden",
+    "tts": "You store it.",
+    "instruct": "Quick sudden realization, crisp and clear.",
+    "target_t": 13.92
+  },
+  {
+    "id": "C1_5_exactly",
+    "speaker": "c1",
+    "voice": "ryan",
+    "tts": "Exactly.",
+    "instruct": "Crisp, knowing, satisfied confirmation.",
+    "target_t": 14.70
+  },
+  {
+    "id": "T1_8_next",
+    "speaker": "t1",
+    "voice": "aiden",
+    "tts": "Who's next: Resistor or L E D?",
+    "instruct": "Upbeat, direct, energetic YouTube host tone asking the viewer to pick between two options.",
+    "target_t": 15.68
+  },
+  {
+    "id": "C1_6_forgot",
+    "speaker": "c1",
+    "voice": "ryan",
+    "tts": "You forgot something.",
+    "instruct": "Teasing, sly, playful warning.",
+    "target_t": 18.06
+  },
+  {
+    "id": "T1_9_what",
+    "speaker": "t1",
+    "voice": "aiden",
+    "tts": "What?",
+    "instruct": "Quick surprised squeak.",
+    "target_t": 18.96
+  },
+  {
+    "id": "T1_10_notagain",
+    "speaker": "t1",
+    "voice": "aiden",
+    "tts": "Not again!",
+    "instruct": "Fast exasperated panicked yell while getting zapped backward.",
+    "target_t": 19.68
+  }
+]

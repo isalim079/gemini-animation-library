@@ -1,0 +1,194 @@
+[
+  {
+    "t": 0.0,
+    "end": 33.0,
+    "label": "workshop_room_and_hum",
+    "gain_db": -24,
+    "pan": 0,
+    "source": "room_tone_1.wav"
+  },
+  {
+    "t": 0.0,
+    "end": 0.222,
+    "label": "cold_open_zap",
+    "gain_db": -5,
+    "pan": 0.15,
+    "source": "05_Electric_zap.wav_48k.wav",
+    "on": "cold_open_blast"
+  },
+  {
+    "t": 0.0,
+    "end": 1.252,
+    "label": "cold_open_explosion",
+    "gain_db": -7,
+    "pan": 0.0,
+    "source": "01_Huge_Explosion_-_Thunder_-_Exploding_48k.wav",
+    "on": "cold_open_blast"
+  },
+  {
+    "t": 0.08,
+    "end": 0.8,
+    "label": "t1_flyback_whoosh",
+    "gain_db": -11,
+    "pan": -0.35,
+    "source": "mk-1490_fast-whoosh-transition.wav"
+  },
+  {
+    "t": 1.9,
+    "end": 2.019,
+    "label": "t1_skid_land",
+    "gain_db": -13,
+    "pan": -0.35,
+    "source": "mk-2980_factory-metal-hard-hit.wav",
+    "on": "t1_skid_stop"
+  },
+  {
+    "t": 2.4,
+    "end": 4.6,
+    "label": "c1_reveal_power_up",
+    "gain_db": -14,
+    "pan": 0.25,
+    "source": "power_up_0.wav",
+    "on": "c1_reveal_hum"
+  },
+  {
+    "t": 7.86,
+    "end": 8.621,
+    "label": "t1_beam_fire",
+    "gain_db": -9,
+    "pan": -0.2,
+    "source": "electric_spark_0.wav",
+    "on": "beam_start"
+  },
+  {
+    "t": 7.9,
+    "end": 10.35,
+    "label": "beam_charge_surge",
+    "gain_db": -10,
+    "pan": 0.1,
+    "source": "03_Electrical_Shock__Zap_.wav_48k.wav",
+    "on": "beam_start"
+  },
+  {
+    "t": 9.35,
+    "end": 9.964,
+    "label": "c1_overcharge_pitch_rise",
+    "gain_db": -11,
+    "pan": 0.25,
+    "source": "power_up_0.wav",
+    "on": "overcharge_peak"
+  },
+  {
+    "t": 10.5,
+    "end": 10.673,
+    "label": "power_snap_off_click",
+    "gain_db": -4,
+    "pan": 0.2,
+    "source": "switch_click_1.wav",
+    "on": "silence_click"
+  },
+  {
+    "t": 14.68,
+    "end": 14.979,
+    "label": "full_release_lightning",
+    "gain_db": -4,
+    "pan": 0.0,
+    "source": "02_lightning_strike.wav_48k.wav",
+    "on": "full_release"
+  },
+  {
+    "t": 14.68,
+    "end": 16.981,
+    "label": "full_release_thunder",
+    "gain_db": -6,
+    "pan": 0.0,
+    "source": "01_Huge_Explosion_-_Thunder_-_Exploding_48k.wav",
+    "on": "full_release"
+  },
+  {
+    "t": 16.08,
+    "end": 17.71,
+    "label": "wall_bowling_crash",
+    "gain_db": -6,
+    "pan": -0.5,
+    "source": "01_Bowling.wav_48k.wav",
+    "on": "wall_crash"
+  },
+  {
+    "t": 18.1,
+    "end": 19.549,
+    "label": "t1_dizzy_wobble",
+    "gain_db": -11,
+    "pan": -0.35,
+    "source": "01_Cartoon_Wobble_48k.wav",
+    "on": "dizzy_start"
+  },
+  {
+    "t": 18.8,
+    "end": 19.847,
+    "label": "c1_power_down_chime",
+    "gain_db": -14,
+    "pan": 0.25,
+    "source": "idea_ding_0.wav"
+  },
+  {
+    "t": 23.3,
+    "end": 23.516,
+    "label": "exactly_click",
+    "gain_db": -7,
+    "pan": 0.2,
+    "source": "switch_click_0.wav",
+    "on": "exactly_click"
+  },
+  {
+    "t": 24.6,
+    "end": 25.45,
+    "label": "viewer_choice_sting",
+    "gain_db": -10,
+    "pan": 0.0,
+    "source": "hero_fanfare_0.wav",
+    "on": "choice_sting"
+  },
+  {
+    "t": 24.52,
+    "end": 25.02,
+    "label": "step_forward_whoosh",
+    "gain_db": -13,
+    "pan": -0.1,
+    "source": "mk-1489_air-woosh.wav"
+  },
+  {
+    "t": 31.1,
+    "end": 31.191,
+    "label": "c1_side_tap",
+    "gain_db": -9,
+    "pan": 0.3,
+    "source": "wood_knock_0.wav",
+    "on": "c1_tap_side"
+  },
+  {
+    "t": 31.48,
+    "end": 31.813,
+    "label": "leftover_spark_crackle",
+    "gain_db": -12,
+    "pan": 0.25,
+    "source": "electric_spark_1.wav"
+  },
+  {
+    "t": 31.7,
+    "end": 31.921,
+    "label": "leftover_zap_cut",
+    "gain_db": -5,
+    "pan": 0.0,
+    "source": "05_Electric_zap.wav_48k.wav",
+    "on": "leftover_zap"
+  },
+  {
+    "t": 31.8,
+    "end": 32.5,
+    "label": "loop_flyback_whoosh",
+    "gain_db": -11,
+    "pan": -0.25,
+    "source": "mk-1490_fast-whoosh-transition.wav"
+  }
+]
