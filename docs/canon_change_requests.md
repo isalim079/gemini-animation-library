@@ -12,7 +12,7 @@ The owner applies an accepted request with:
 ```markdown
 ### #<n> — <short title>
 - Date / agent: 2026-12-07 / <model name>
-- File and section: docs/canon/channels/<CHANNEL>.md §<n>
+- File and section: <channel>/STYLE_SHEET.md §<n>
 - Current rule: "<exact quote>"
 - Proposed rule: "<exact new text>"
 - Why (evidence): <the still, render log, QA number or user feedback that proves it>

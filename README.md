@@ -2,7 +2,7 @@
 
 A complete, Antigravity-ready production workspace for creating **9:16 (1080×1920)** YouTube Shorts and 2D animated stories—combining **60 fps HTML5 Canvas/SVG vector animation** (rendered via headless Chrome), **Python/Pillow & Krita workflows**, **real recorded SFX** (Openverse CC0/CC-BY + `real-sfx` + `earshot` QA), **neural voiceovers** (`Qwen3-TTS` / `edge-tts` + `librosa`), and YouTube-ready **`-14.0 LUFS`** FFmpeg mastering.
 
-> **Agents start at [`docs/canon/README.md`](docs/canon/README.md).** It holds the master prompt ([`docs/canon/MASTER_PROMPT.md`](docs/canon/MASTER_PROMPT.md)), the shared three.js [`DIRECTOR_BIBLE.md`](docs/canon/DIRECTOR_BIBLE.md), and one style sheet per channel (MindFable, Tiny Transistor, Big Brother). The canon is **locked read-only** with `skills/tools/canon_lock.sh`; see §3.
+> **Agents start at [`docs/canon/README.md`](docs/canon/README.md).** It holds the master prompt ([`docs/canon/MASTER_PROMPT.md`](docs/canon/MASTER_PROMPT.md)) and the shared three.js [`DIRECTOR_BIBLE.md`](docs/canon/DIRECTOR_BIBLE.md). Each channel folder has its own `STYLE_SHEET.md`: [`tiny_transistor/`](tiny_transistor/STYLE_SHEET.md) (full 3D), [`mind_fable/`](mind_fable/STYLE_SHEET.md) (2D on a multiplane camera), [`big_brother/`](big_brother/STYLE_SHEET.md) (2D characters in a drawn 3D room). The canon is **locked read-only** with `skills/tools/canon_lock.sh`; see §3.
 
 ---
 
@@ -150,7 +150,7 @@ Give Antigravity a script or beat-by-beat idea and specify the **target channel/
 1. **Channel / Character:**
    - **MindFable (`@mindFable079`):** Follows [`mind_fable/STYLE_GUIDE.md`](./mind_fable/STYLE_GUIDE.md) and [`mind_fable/voice_profile/VOICE_PROFILE.md`](./mind_fable/voice_profile/VOICE_PROFILE.md) (Zico character sheet, dual Narrator `ryan` + Zico `aiden` voices, `>= 28 px` word-pop captions, seamless loop).
    - **Tiny Transistor (`T1`):** Uses [`tiny_transistor/characters/T1 Transistor Character Design Sheet.png`](./tiny_transistor/characters/T1%20Transistor%20Character%20Design%20Sheet.png) (non-narrated physical comedy + SFX).
-   - **Big Brother (`@bigBrother079`):** Follows [`docs/canon/channels/BIG_BROTHER.md`](docs/canon/channels/BIG_BROTHER.md) and [`big_brother/STYLE_GUIDE.md`](./big_brother/STYLE_GUIDE.md).
+   - **Big Brother (`@bigBrother079`):** Follows [`big_brother/STYLE_SHEET.md`](big_brother/STYLE_SHEET.md) (2D characters in a drawn 3D room) and [`big_brother/STYLE_GUIDE.md`](./big_brother/STYLE_GUIDE.md).
    - For any channel, the fastest route is to paste [`docs/canon/MASTER_PROMPT.md`](docs/canon/MASTER_PROMPT.md) with the channel, topic and date filled in.
 2. **Format & Pacing:** e.g. *9:16 YouTube Short, 60 fps, ~25–35 s*.
 3. **Channel Guideline Updates:** The canon is locked. Agents write proposed rule changes to [`docs/canon_change_requests.md`](docs/canon_change_requests.md). The owner applies them with `sudo skills/tools/canon_lock.sh unlock` → edit → `sudo skills/tools/canon_lock.sh lock`. `skills/tools/canon_lock.sh status` / `verify` show the lock state and whether any locked file changed.
