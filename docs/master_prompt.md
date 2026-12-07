@@ -1,5 +1,7 @@
 # Master Prompt — Eye-Soothing 2D Animated YouTube Short Generator
 
+> **Superseded (legacy Timber-style prompt).** For MindFable, Tiny Transistor and Big Brother, use [`docs/canon/MASTER_PROMPT.md`](canon/MASTER_PROMPT.md). Keep this file only for standalone Timber-style projects.
+
 Copy and paste this prompt whenever you want to turn a new story into a 40-second YouTube Short in the exact *Timber*-inspired style:
 
 ---

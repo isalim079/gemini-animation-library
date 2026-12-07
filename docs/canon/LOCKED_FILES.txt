@@ -1,0 +1,28 @@
+# Paths protected by skills/tools/canon_lock.sh (relative to the repo root).
+# One path or glob per line. A line ending in "/" locks the folder itself (no files can be added,
+# renamed or removed inside it) and every file inside it.
+# Edit this list only while unlocked: sudo skills/tools/canon_lock.sh unlock
+
+# Studio canon
+docs/canon/
+
+# Agent entry points and their permission rules
+AGENTS.md
+CLAUDE.md
+GEMINI.md
+.claude/settings.json
+skills/tools/canon_lock.sh
+
+# Channel guides and voice profiles
+mind_fable/MINDFABLE_MASTER_STYLE_GUIDE.md
+mind_fable/MINDFABLE_REFERENCE_CARD.md
+mind_fable/STYLE_GUIDE.md
+mind_fable/voice_profile/VOICE_PROFILE.md
+tiny_transistor/STYLE_GUIDE.md
+big_brother/STYLE_GUIDE.md
+big_brother/voice_profile/VOICE_PROFILE.md
+
+# Character design sheets and canonical rigs (files only; new cast can still be added)
+mind_fable/characters/*
+tiny_transistor/characters/*
+big_brother/characters/*

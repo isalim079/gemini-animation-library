@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "deny": [
+      "Edit(//Volumes/Salim_EX/salim/2D_animation_test/docs/canon/**)",
+      "Write(//Volumes/Salim_EX/salim/2D_animation_test/docs/canon/**)",
+      "Edit(//Volumes/Salim_EX/salim/2D_animation_test/AGENTS.md)",
+      "Write(//Volumes/Salim_EX/salim/2D_animation_test/AGENTS.md)",
+      "Edit(//Volumes/Salim_EX/salim/2D_animation_test/CLAUDE.md)",
+      "Write(//Volumes/Salim_EX/salim/2D_animation_test/CLAUDE.md)",
+      "Edit(//Volumes/Salim_EX/salim/2D_animation_test/GEMINI.md)",
+      "Write(//Volumes/Salim_EX/salim/2D_animation_test/GEMINI.md)",
+      "Edit(//Volumes/Salim_EX/salim/2D_animation_test/.claude/settings.json)",
+      "Write(//Volumes/Salim_EX/salim/2D_animation_test/.claude/settings.json)",
+      "Edit(//Volumes/Salim_EX/salim/2D_animation_test/skills/tools/canon_lock.sh)",
+      "Write(//Volumes/Salim_EX/salim/2D_animation_test/skills/tools/canon_lock.sh)",
+      "Edit(//Volumes/Salim_EX/salim/2D_animation_test/*/STYLE_GUIDE.md)",
+      "Write(//Volumes/Salim_EX/salim/2D_animation_test/*/STYLE_GUIDE.md)",
+      "Edit(//Volumes/Salim_EX/salim/2D_animation_test/mind_fable/MINDFABLE_*.md)",
+      "Write(//Volumes/Salim_EX/salim/2D_animation_test/mind_fable/MINDFABLE_*.md)",
+      "Edit(//Volumes/Salim_EX/salim/2D_animation_test/*/voice_profile/VOICE_PROFILE.md)",
+      "Write(//Volumes/Salim_EX/salim/2D_animation_test/*/voice_profile/VOICE_PROFILE.md)",
+      "Edit(//Volumes/Salim_EX/salim/2D_animation_test/*/characters/**)",
+      "Write(//Volumes/Salim_EX/salim/2D_animation_test/*/characters/**)",
+      "Bash(sudo:*)",
+      "Bash(chflags:*)",
+      "Bash(*canon_lock.sh unlock*)"
+    ]
+  }
+}
