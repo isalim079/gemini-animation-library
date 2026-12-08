@@ -1,0 +1,127 @@
+[
+  {
+    "t": 0.0,
+    "end": 22.0,
+    "label": "outdoor_air_bed",
+    "gain_db": -28,
+    "pan": 0,
+    "source": "room_tone_1.wav"
+  },
+  {
+    "t": 0.0,
+    "end": 0.785,
+    "label": "hook_bright_chime",
+    "gain_db": -10,
+    "pan": 0.0,
+    "source": "idea_ding_0.wav",
+    "on": "hook_chime"
+  },
+  {
+    "t": 1.6,
+    "end": 1.92,
+    "label": "countdown_tick_1",
+    "gain_db": -17,
+    "pan": -0.15,
+    "source": "01_Clock_ticking_48k.wav",
+    "on": "tick_1"
+  },
+  {
+    "t": 1.65,
+    "end": 1.726,
+    "label": "point_a_tap",
+    "gain_db": -15,
+    "pan": 0.25,
+    "source": "wood_knock_0.wav",
+    "on": "point_a"
+  },
+  {
+    "t": 2.35,
+    "end": 2.415,
+    "label": "point_b_tap",
+    "gain_db": -15,
+    "pan": 0.3,
+    "source": "wood_knock_0.wav",
+    "on": "point_b"
+  },
+  {
+    "t": 2.6,
+    "end": 2.92,
+    "label": "countdown_tick_2",
+    "gain_db": -17,
+    "pan": 0.0,
+    "source": "01_Clock_ticking_48k.wav",
+    "on": "tick_2"
+  },
+  {
+    "t": 3.6,
+    "end": 3.92,
+    "label": "countdown_tick_3",
+    "gain_db": -17,
+    "pan": 0.15,
+    "source": "01_Clock_ticking_48k.wav",
+    "on": "tick_3"
+  },
+  {
+    "t": 4.85,
+    "end": 5.551,
+    "label": "pick_b_confident_ding",
+    "gain_db": -9,
+    "pan": 0.15,
+    "source": "idea_ding_1.wav",
+    "on": "pick_b_ding"
+  },
+  {
+    "t": 7.7,
+    "end": 8.05,
+    "label": "fence_lift_pop",
+    "gain_db": -7,
+    "pan": 0.0,
+    "source": "01_3_Popping_Pops_48k.wav",
+    "on": "reveal_pop"
+  },
+  {
+    "t": 12.1,
+    "end": 12.67,
+    "label": "gold_road_whoosh",
+    "gain_db": -13,
+    "pan": 0.0,
+    "source": "cloth_whoosh_1.wav",
+    "on": "road_glow"
+  },
+  {
+    "t": 12.5,
+    "end": 12.665,
+    "label": "fence_tap",
+    "gain_db": -14,
+    "pan": 0.0,
+    "source": "wood_knock_1.wav",
+    "on": "tap_fence"
+  },
+  {
+    "t": 13.45,
+    "end": 13.501,
+    "label": "eye_tap",
+    "gain_db": -17,
+    "pan": 0.0,
+    "source": "wood_knock_0.wav",
+    "on": "tap_eyes"
+  },
+  {
+    "t": 20.65,
+    "end": 21.75,
+    "label": "walk_back_footsteps",
+    "gain_db": -16,
+    "pan": 0.0,
+    "source": "01_Footsteps_Gravel_Running-Stop_48k.wav",
+    "on": "walk_back"
+  },
+  {
+    "t": 7.7,
+    "end": 9.7,
+    "label": "reveal_chord_sting",
+    "gain_db": 0,
+    "pan": 0,
+    "source": "pluck.py harp+bass",
+    "on": "fence_lift"
+  }
+]

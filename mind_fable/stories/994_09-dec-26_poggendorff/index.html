@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>MindFable — Which Road Is Straight? (Poggendorff Illusion)</title>
+<link rel="stylesheet" href="./fonts/fonts.css">
+<style>
+  html, body { margin: 0; padding: 0; background: #10141C; overflow: hidden; }
+  #stage { position: relative; width: 1080px; height: 1920px; overflow: hidden; }
+  #gl { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; display: block; }
+  #caps { position: absolute; inset: 0; pointer-events: none; font-family: 'Nunito', sans-serif; }
+
+  /* Shot 1 Hook text: fully visible at t = 0 in safe top sky band y 110-320 */
+  .hook { position: absolute; left: 40px; width: 1000px; top: 112px; text-align: center; }
+  .hook .l {
+    display: block; font-weight: 900; font-size: 72px; line-height: 84px; color: #FFFFFF;
+    -webkit-text-stroke: 10px #151820; paint-order: stroke fill;
+    text-shadow: 0 6px 18px rgba(10,12,18,.55);
+  }
+  .hook .sub {
+    display: block; margin-top: 6px; font-weight: 900; font-size: 42px; line-height: 48px; color: #EFE9DD;
+    -webkit-text-stroke: 7px #151820; paint-order: stroke fill;
+  }
+  .k { color: #FFC400; }
+
+  /* Shot 2 thin countdown bar + PICK ONE! across lower band */
+  .cbar-wrap {
+    position: absolute; left: 190px; width: 700px; top: 1522px; text-align: center; display: none;
+  }
+  .cbar {
+    width: 100%; height: 22px;
+    background: rgba(16, 20, 28, 0.78); border: 4px solid #151820; border-radius: 14px;
+    overflow: hidden; box-shadow: 0 6px 0 rgba(16, 20, 28, 0.35);
+  }
+  .cbar-fill {
+    width: 100%; height: 100%; background: linear-gradient(90deg, #FFC400, #FF9900);
+    transform-origin: left center;
+  }
+  .cbar-lbl {
+    margin-top: 8px; font-weight: 900; font-size: 34px; letter-spacing: 3px; color: #FFC400;
+    -webkit-text-stroke: 6px #151820; paint-order: stroke fill;
+  }
+
+  /* Big Callouts (Shot 3 "B!", Shot 4 "IT WAS A!", Shot 7 "ANOTHER BRAIN TEST TOMORROW") */
+  .callout {
+    position: absolute; left: 40px; width: 1000px; top: 230px; text-align: center;
+    font-weight: 900; font-size: 96px; line-height: 104px; color: #FFC400;
+    -webkit-text-stroke: 12px #151820; paint-order: stroke fill;
+    text-shadow: 0 8px 22px rgba(10,12,18,.6); display: none; transform-origin: 50% 50%;
+  }
+  .callout.huge { font-size: 136px; top: 210px; }
+  .callout.end { font-size: 66px; line-height: 80px; top: 220px; color: #FFFFFF; -webkit-text-stroke: 10px #151820; }
+
+  /* Small informational pill (Shot 5 "The fence tricks your eyes.", Shot 6 "Look again...") */
+  .pill {
+    position: absolute; left: 50%; top: 236px; transform: translateX(-50%); white-space: nowrap;
+    background: #EFE9DD; color: #151820; border: 6px solid #151820; border-radius: 40px;
+    padding: 8px 34px 10px; font-weight: 900; font-size: 38px; letter-spacing: 1px;
+    box-shadow: 0 8px 0 rgba(16,20,28,.40); display: none;
+  }
+
+  /* Lower-center captions: Nunito 900 60 px, white, 9 px #151820 stroke */
+  .cap { position: absolute; left: 50px; width: 980px; top: 1388px; text-align: center; }
+  .cap .line {
+    display: block; white-space: nowrap; font-weight: 900; font-size: 60px; line-height: 76px;
+    color: #FFFFFF; word-spacing: 14px;
+  }
+  .cap .w {
+    display: inline-block; margin: 0 9px; transform-origin: 50% 70%;
+    -webkit-text-stroke: 9px #151820; paint-order: stroke fill;
+    text-shadow: 0 4px 14px rgba(10,12,18,.5);
+  }
+  .cap .w.k { color: #FFC400; }
+</style>
+<script type="importmap">
+{ "imports": { "three": "./three/build/three.module.js", "three/addons/": "./three/examples/jsm/" } }
+</script>
+<script src="./zico_rig.js"></script>
+</head>
+<body>
+<div id="stage"><canvas id="gl" width="1080" height="1920"></canvas><div id="caps"></div></div>
+<script type="module" src="./film.js"></script>
+</body>
+</html>
