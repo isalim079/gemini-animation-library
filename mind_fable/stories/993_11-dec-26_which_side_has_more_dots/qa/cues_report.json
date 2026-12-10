@@ -1,0 +1,224 @@
+{
+  "duration_s": 11.0,
+  "sample_rate": 48000,
+  "samples": 528000,
+  "cues": [
+    {
+      "cue": "soft_bell_chime",
+      "bus": "sfx",
+      "frame": 0,
+      "time_s": 0.0,
+      "note": "Shot 1 open"
+    },
+    {
+      "cue": "clock_tick_1",
+      "bus": "sfx",
+      "frame": 0,
+      "time_s": 0.0,
+      "note": "-24 dB under music"
+    },
+    {
+      "cue": "clock_tick_2",
+      "bus": "sfx",
+      "frame": 15,
+      "time_s": 0.5,
+      "note": "-24 dB under music"
+    },
+    {
+      "cue": "clock_tick_3",
+      "bus": "sfx",
+      "frame": 30,
+      "time_s": 1.0,
+      "note": "-24 dB under music"
+    },
+    {
+      "cue": "clock_tick_4",
+      "bus": "sfx",
+      "frame": 45,
+      "time_s": 1.5,
+      "note": "-24 dB under music"
+    },
+    {
+      "cue": "clock_tick_5",
+      "bus": "sfx",
+      "frame": 60,
+      "time_s": 2.0,
+      "note": "-24 dB under music"
+    },
+    {
+      "cue": "clock_tick_6",
+      "bus": "sfx",
+      "frame": 75,
+      "time_s": 2.5,
+      "note": "-24 dB under music"
+    },
+    {
+      "cue": "marimba_first_pluck",
+      "bus": "music",
+      "frame": 0,
+      "time_s": 0.0,
+      "note": "100 BPM curious plucks start at f0"
+    },
+    {
+      "cue": "countdown_pop_3",
+      "bus": "sfx",
+      "frame": 90,
+      "time_s": 3.0,
+      "note": "261.6 Hz (+4 st step)"
+    },
+    {
+      "cue": "countdown_pop_2",
+      "bus": "sfx",
+      "frame": 120,
+      "time_s": 4.0,
+      "note": "329.6 Hz (+4 st step)"
+    },
+    {
+      "cue": "countdown_pop_1",
+      "bus": "sfx",
+      "frame": 150,
+      "time_s": 5.0,
+      "note": "415.3 Hz (+4 st step)"
+    },
+    {
+      "cue": "marimba_countdown_plucks",
+      "bus": "music",
+      "frame": 90,
+      "time_s": 3.0,
+      "note": "Plucks locked on f90, f120, f150"
+    },
+    {
+      "cue": "stick_snap_P1",
+      "bus": "sfx",
+      "frame": 180,
+      "time_s": 6.0,
+      "note": "Dry snap"
+    },
+    {
+      "cue": "stick_snap_P2",
+      "bus": "sfx",
+      "frame": 183,
+      "time_s": 6.1,
+      "note": "Dry snap"
+    },
+    {
+      "cue": "stick_snap_P3",
+      "bus": "sfx",
+      "frame": 186,
+      "time_s": 6.2,
+      "note": "Dry snap"
+    },
+    {
+      "cue": "stick_snap_P4",
+      "bus": "sfx",
+      "frame": 189,
+      "time_s": 6.3,
+      "note": "Dry snap"
+    },
+    {
+      "cue": "stick_snap_P5",
+      "bus": "sfx",
+      "frame": 192,
+      "time_s": 6.4,
+      "note": "Dry snap"
+    },
+    {
+      "cue": "stick_snap_P6",
+      "bus": "sfx",
+      "frame": 195,
+      "time_s": 6.5,
+      "note": "Dry snap"
+    },
+    {
+      "cue": "stick_snap_P7",
+      "bus": "sfx",
+      "frame": 198,
+      "time_s": 6.6,
+      "note": "Dry snap"
+    },
+    {
+      "cue": "stick_snap_P8",
+      "bus": "sfx",
+      "frame": 201,
+      "time_s": 6.7,
+      "note": "Dry snap"
+    },
+    {
+      "cue": "stick_snap_P9",
+      "bus": "sfx",
+      "frame": 204,
+      "time_s": 6.8,
+      "note": "Dry snap"
+    },
+    {
+      "cue": "stick_snap_P10",
+      "bus": "sfx",
+      "frame": 207,
+      "time_s": 6.9,
+      "note": "Dry snap"
+    },
+    {
+      "cue": "stick_snap_P11",
+      "bus": "sfx",
+      "frame": 210,
+      "time_s": 7.0,
+      "note": "Dry snap"
+    },
+    {
+      "cue": "soft_cartoon_boing",
+      "bus": "sfx",
+      "frame": 212,
+      "time_s": 7.0667,
+      "note": "Dots released"
+    },
+    {
+      "cue": "music_tense_hold",
+      "bus": "music",
+      "frame": 180,
+      "time_s": 6.0,
+      "note": "Held tense note through Shot 3 into Shot 4"
+    },
+    {
+      "cue": "grid_slide_whoosh",
+      "bus": "sfx",
+      "frame": 225,
+      "time_s": 7.5,
+      "note": "f225-f255 dot slide"
+    },
+    {
+      "cue": "count_22_bright_ding",
+      "bus": "sfx",
+      "frame": 264,
+      "time_s": 8.8,
+      "note": "Left count 22"
+    },
+    {
+      "cue": "count_20_lower_thunk",
+      "bus": "sfx",
+      "frame": 276,
+      "time_s": 9.2,
+      "note": "Right count 20"
+    },
+    {
+      "cue": "music_warm_chord_resolve",
+      "bus": "music",
+      "frame": 264,
+      "time_s": 8.8,
+      "note": "Resolves at 8.8s, decays to silence by 10.95s"
+    },
+    {
+      "cue": "reveal_huh_blip",
+      "bus": "sfx",
+      "frame": 285,
+      "time_s": 9.5,
+      "note": "LEFT HAD MORE."
+    },
+    {
+      "cue": "paper_rewind_whoosh",
+      "bus": "sfx",
+      "frame": 324,
+      "time_s": 10.8,
+      "note": "f324-f329 linear rewind to silence"
+    }
+  ]
+}
