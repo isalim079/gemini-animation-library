@@ -1,0 +1,16 @@
+# LICENSES — Why Your Wrapped Feels Like It Knows You (Barnum Effect)
+
+All audio assets in this production are 100% original procedural creations synthesized in-house (`audio/build_audio.py`) or locally generated dialogue (`generate_voices.py`), with zero external Mixkit, uisfx, or third-party copyrighted samples used:
+
+- `lo_fi_night_bed` (original 90 BPM 12-bar chord progression + Rhodes pluck + soft drums + vintage low-pass/vinyl crackle): Original / Owned (MindFable)
+- `S1_sparkle_chime`, `S3_aww_chime`, `S13_loop_chime`: Original procedural synthesis (NumPy/SciPy)
+- `S1_heartbeat_1`, `S1_heartbeat_2`, `S12_heartbeat`: Original procedural synthesis (NumPy/SciPy)
+- `S2_scroll_flick`, `S2_glow_hum`: Original procedural synthesis (NumPy/SciPy)
+- `S4_cricket_chirp`, `S5_bed_creak`, `S5_zoom_whoosh`: Original procedural synthesis (NumPy/SciPy)
+- `S6_pencil_1..4`, `S6_clock_1..5`: Original procedural synthesis (NumPy/SciPy)
+- `S7_paper_slide_1..3`, `S7_envelope_tear`: Original procedural synthesis (NumPy/SciPy)
+- `S8_meter_tick_1..14`, `S8_meter_ding`: Original procedural synthesis (NumPy/SciPy)
+- `S9_paper_flutter`, `S9_stamp_thud`: Original procedural synthesis (NumPy/SciPy)
+- `S10_reverse_whoosh`, `S10_eye_boing`, `S10_blanket_rustle`: Original procedural synthesis (NumPy/SciPy)
+- `S13_whip_whoosh`: Original procedural synthesis (NumPy/SciPy)
+- Font: Nunito (`fonts/OFL-Nunito.txt`) — SIL Open Font License 1.1

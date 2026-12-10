@@ -1,0 +1,333 @@
+{
+  "duration_s": 32.0,
+  "sample_rate": 48000,
+  "samples": 1536000,
+  "median_voice_over_bg_db": 21.97,
+  "p10_voice_over_bg_db": 4.85,
+  "cues": [
+    {
+      "cue": "D1_Zico",
+      "bus": "voice",
+      "time_s": 0.15,
+      "end_s": 1.485
+    },
+    {
+      "cue": "D2_Zico",
+      "bus": "voice",
+      "time_s": 2.75,
+      "end_s": 4.686
+    },
+    {
+      "cue": "D3_Zico",
+      "bus": "voice",
+      "time_s": 5.25,
+      "end_s": 6.447
+    },
+    {
+      "cue": "D4_Leo",
+      "bus": "voice",
+      "time_s": 7.2,
+      "end_s": 9.537
+    },
+    {
+      "cue": "D5_Leo",
+      "bus": "voice",
+      "time_s": 9.66,
+      "end_s": 12.054
+    },
+    {
+      "cue": "D6_Zico",
+      "bus": "voice",
+      "time_s": 22.2,
+      "end_s": 23.594
+    },
+    {
+      "cue": "D7_Leo",
+      "bus": "voice",
+      "time_s": 23.75,
+      "end_s": 27.017
+    },
+    {
+      "cue": "D8_Leo",
+      "bus": "voice",
+      "time_s": 27.14,
+      "end_s": 29.749
+    },
+    {
+      "cue": "D9_Leo",
+      "bus": "voice",
+      "time_s": 29.87,
+      "end_s": 31.199
+    },
+    {
+      "cue": "S1_sparkle_chime",
+      "bus": "sfx",
+      "time_s": 0.0,
+      "gain": 0.14
+    },
+    {
+      "cue": "S1_heartbeat_1",
+      "bus": "sfx",
+      "time_s": 0.45,
+      "gain": 0.1
+    },
+    {
+      "cue": "S1_heartbeat_2",
+      "bus": "sfx",
+      "time_s": 0.95,
+      "gain": 0.1
+    },
+    {
+      "cue": "S2_scroll_flick",
+      "bus": "sfx",
+      "time_s": 2.65,
+      "gain": 0.14
+    },
+    {
+      "cue": "S2_glow_hum",
+      "bus": "sfx",
+      "time_s": 3.0,
+      "gain": 0.032
+    },
+    {
+      "cue": "S3_aww_chime",
+      "bus": "sfx",
+      "time_s": 5.2,
+      "gain": 0.11
+    },
+    {
+      "cue": "S4_cricket_chirp",
+      "bus": "sfx",
+      "time_s": 7.12,
+      "gain": 0.055
+    },
+    {
+      "cue": "S5_bed_creak",
+      "bus": "sfx",
+      "time_s": 9.25,
+      "gain": 0.12
+    },
+    {
+      "cue": "S5_zoom_whoosh",
+      "bus": "sfx",
+      "time_s": 10.4,
+      "gain": 0.22
+    },
+    {
+      "cue": "S6_pencil_1",
+      "bus": "sfx",
+      "time_s": 11.25,
+      "gain": 0.12
+    },
+    {
+      "cue": "S6_pencil_2",
+      "bus": "sfx",
+      "time_s": 11.95,
+      "gain": 0.12
+    },
+    {
+      "cue": "S6_pencil_3",
+      "bus": "sfx",
+      "time_s": 12.65,
+      "gain": 0.12
+    },
+    {
+      "cue": "S6_pencil_4",
+      "bus": "sfx",
+      "time_s": 13.25,
+      "gain": 0.12
+    },
+    {
+      "cue": "S6_clock_1",
+      "bus": "sfx",
+      "time_s": 11.5,
+      "gain": 0.09
+    },
+    {
+      "cue": "S6_clock_2",
+      "bus": "sfx",
+      "time_s": 12.0,
+      "gain": 0.09
+    },
+    {
+      "cue": "S6_clock_3",
+      "bus": "sfx",
+      "time_s": 12.5,
+      "gain": 0.09
+    },
+    {
+      "cue": "S6_clock_4",
+      "bus": "sfx",
+      "time_s": 13.0,
+      "gain": 0.09
+    },
+    {
+      "cue": "S6_clock_5",
+      "bus": "sfx",
+      "time_s": 13.5,
+      "gain": 0.09
+    },
+    {
+      "cue": "S7_paper_slide_1",
+      "bus": "sfx",
+      "time_s": 14.0,
+      "gain": 0.18
+    },
+    {
+      "cue": "S7_paper_slide_2",
+      "bus": "sfx",
+      "time_s": 14.6,
+      "gain": 0.18
+    },
+    {
+      "cue": "S7_paper_slide_3",
+      "bus": "sfx",
+      "time_s": 15.2,
+      "gain": 0.18
+    },
+    {
+      "cue": "S7_envelope_tear",
+      "bus": "sfx",
+      "time_s": 15.6,
+      "gain": 0.2
+    },
+    {
+      "cue": "S8_meter_tick_1",
+      "bus": "sfx",
+      "time_s": 17.4,
+      "gain": 0.14
+    },
+    {
+      "cue": "S8_meter_tick_2",
+      "bus": "sfx",
+      "time_s": 17.482,
+      "gain": 0.14
+    },
+    {
+      "cue": "S8_meter_tick_3",
+      "bus": "sfx",
+      "time_s": 17.564,
+      "gain": 0.14
+    },
+    {
+      "cue": "S8_meter_tick_4",
+      "bus": "sfx",
+      "time_s": 17.646,
+      "gain": 0.14
+    },
+    {
+      "cue": "S8_meter_tick_5",
+      "bus": "sfx",
+      "time_s": 17.729,
+      "gain": 0.14
+    },
+    {
+      "cue": "S8_meter_tick_6",
+      "bus": "sfx",
+      "time_s": 17.811,
+      "gain": 0.14
+    },
+    {
+      "cue": "S8_meter_tick_7",
+      "bus": "sfx",
+      "time_s": 17.893,
+      "gain": 0.14
+    },
+    {
+      "cue": "S8_meter_tick_8",
+      "bus": "sfx",
+      "time_s": 17.975,
+      "gain": 0.14
+    },
+    {
+      "cue": "S8_meter_tick_9",
+      "bus": "sfx",
+      "time_s": 18.057,
+      "gain": 0.14
+    },
+    {
+      "cue": "S8_meter_tick_10",
+      "bus": "sfx",
+      "time_s": 18.139,
+      "gain": 0.14
+    },
+    {
+      "cue": "S8_meter_tick_11",
+      "bus": "sfx",
+      "time_s": 18.221,
+      "gain": 0.14
+    },
+    {
+      "cue": "S8_meter_tick_12",
+      "bus": "sfx",
+      "time_s": 18.304,
+      "gain": 0.14
+    },
+    {
+      "cue": "S8_meter_tick_13",
+      "bus": "sfx",
+      "time_s": 18.386,
+      "gain": 0.14
+    },
+    {
+      "cue": "S8_meter_tick_14",
+      "bus": "sfx",
+      "time_s": 18.468,
+      "gain": 0.14
+    },
+    {
+      "cue": "S8_meter_ding",
+      "bus": "sfx",
+      "time_s": 18.6,
+      "gain": 0.24
+    },
+    {
+      "cue": "S9_paper_flutter",
+      "bus": "sfx",
+      "time_s": 19.3,
+      "gain": 0.24
+    },
+    {
+      "cue": "S9_stamp_thud",
+      "bus": "sfx",
+      "time_s": 20.6,
+      "gain": 0.36
+    },
+    {
+      "cue": "S10_reverse_whoosh",
+      "bus": "sfx",
+      "time_s": 21.6,
+      "gain": 0.22
+    },
+    {
+      "cue": "S10_eye_boing",
+      "bus": "sfx",
+      "time_s": 22.2,
+      "gain": 0.11
+    },
+    {
+      "cue": "S10_blanket_rustle",
+      "bus": "sfx",
+      "time_s": 22.4,
+      "gain": 0.08
+    },
+    {
+      "cue": "S12_heartbeat",
+      "bus": "sfx",
+      "time_s": 29.1,
+      "gain": 0.14
+    },
+    {
+      "cue": "S13_whip_whoosh",
+      "bus": "sfx",
+      "time_s": 31.1,
+      "gain": 0.22
+    },
+    {
+      "cue": "S13_loop_chime",
+      "bus": "sfx",
+      "time_s": 31.9,
+      "gain": 0.12
+    }
+  ]
+}

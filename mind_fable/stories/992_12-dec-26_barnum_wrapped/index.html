@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>MindFable — Why Your Wrapped Feels Like It Knows You (Barnum Effect)</title>
+<link rel="stylesheet" href="./fonts/fonts.css">
+<style>
+  html, body { margin: 0; padding: 0; background: #0C1220; overflow: hidden; }
+  #stage { position: relative; width: 1080px; height: 1920px; overflow: hidden; }
+  #cv { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; display: block; }
+  #ui { position: absolute; inset: 0; pointer-events: none; font-family: 'Nunito', sans-serif; }
+
+  .top-text {
+    position: absolute; left: 60px; width: 960px; top: 120px; text-align: center;
+    font-weight: 900; font-size: 74px; line-height: 86px; color: #FFFFFF;
+    -webkit-text-stroke: 10px #151820; paint-order: stroke fill;
+    text-shadow: 0 6px 18px rgba(8,10,16,.6); display: none;
+  }
+  .top-text.cream { color: #F7E8C6; }
+  .top-text.med { font-size: 62px; line-height: 74px; -webkit-text-stroke: 9px #151820; }
+  .top-text.honesty {
+    top: 136px; left: 72px; width: 936px;
+    background: rgba(16, 22, 36, 0.86); border: 4px solid #F7E8C6; border-radius: 24px;
+    padding: 20px 28px; box-sizing: border-box;
+    font-size: 38px; line-height: 50px; color: #F7E8C6;
+    -webkit-text-stroke: 0px transparent; text-shadow: none;
+    box-shadow: 0 10px 28px rgba(0,0,0,0.45);
+  }
+  .y { color: #F4B400; }
+
+  .source-card {
+    position: absolute; left: 60px; top: 296px;
+    background: rgba(36, 26, 18, 0.84); border: 3px solid #E8D5B0; border-radius: 14px;
+    padding: 10px 22px; font-weight: 900; font-size: 28px; color: #F7E8C6;
+    letter-spacing: 0.5px; display: none;
+  }
+
+  .sub-badge {
+    position: absolute; left: 90px; width: 900px; top: 1420px; text-align: center;
+    background: rgba(20, 26, 40, 0.90); border: 4px solid #F4B400; border-radius: 22px;
+    padding: 16px 26px; box-sizing: border-box;
+    font-weight: 900; font-size: 38px; line-height: 46px; color: #F7E8C6; display: none;
+  }
+
+  /* Dialogue captions: centre-low, strictly above bottom 20% (y < 1536) */
+  .cap {
+    position: absolute; left: 60px; width: 960px; top: 1370px; text-align: center;
+    display: none;
+  }
+  .cap .w {
+    display: inline-block; margin: 0 10px;
+    font-weight: 900; font-size: 64px; line-height: 76px; color: #FFFFFF;
+    -webkit-text-stroke: 10px #151820; paint-order: stroke fill;
+    text-shadow: 0 5px 16px rgba(8,10,16,.65);
+  }
+  .cap .w.y { color: #F4B400; }
+
+  .cta-box {
+    position: absolute; left: 80px; width: 920px; top: 1365px; text-align: center;
+    background: rgba(16, 24, 42, 0.90); border: 5px solid #F4B400; border-radius: 28px;
+    padding: 22px 28px; box-sizing: border-box;
+    font-weight: 900; font-size: 56px; line-height: 68px; color: #FFFFFF;
+    -webkit-text-stroke: 7px #151820; paint-order: stroke fill;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5); display: none;
+  }
+</style>
+<script src="./zico_rig.js"></script>
+<script src="./leo_rig.js"></script>
+</head>
+<body>
+<div id="stage">
+  <canvas id="cv" width="1080" height="1920"></canvas>
+  <div id="ui">
+    <div id="topText" class="top-text"></div>
+    <div id="sourceCard" class="source-card">Bertram Forer &middot; published 1949</div>
+    <div id="subBadge" class="sub-badge">Scientists call it the <span class="y">BARNUM EFFECT.</span></div>
+    <div id="cap" class="cap"></div>
+    <div id="ctaBox" class="cta-box">Comment the label <span class="y">YOU</span> got.</div>
+  </div>
+</div>
+<script type="module" src="./film.js"></script>
+</body>
+</html>

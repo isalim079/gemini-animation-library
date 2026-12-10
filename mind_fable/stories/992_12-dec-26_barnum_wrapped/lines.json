@@ -1,0 +1,192 @@
+[
+  {
+    "id": "D1",
+    "speaker": "Zico",
+    "voice": "aiden",
+    "tts": "It... knows me.",
+    "target_start": 0.15,
+    "target_end": 1.45,
+    "chunks": [
+      {
+        "text": "IT...",
+        "key": ""
+      },
+      {
+        "text": "KNOWS ME.",
+        "key": "KNOWS"
+      }
+    ]
+  },
+  {
+    "id": "D2",
+    "speaker": "Zico",
+    "voice": "aiden",
+    "tts": "Deep down... nobody really gets you.",
+    "target_start": 2.75,
+    "target_end": 4.95,
+    "chunks": [
+      {
+        "text": "DEEP DOWN...",
+        "key": ""
+      },
+      {
+        "text": "NOBODY REALLY",
+        "key": "NOBODY"
+      },
+      {
+        "text": "GETS YOU.",
+        "key": "YOU."
+      }
+    ]
+  },
+  {
+    "id": "D3",
+    "speaker": "Zico",
+    "voice": "aiden",
+    "tts": "That's so me.",
+    "target_start": 5.25,
+    "target_end": 6.45,
+    "chunks": [
+      {
+        "text": "THAT'S",
+        "key": ""
+      },
+      {
+        "text": "SO ME.",
+        "key": "SO"
+      }
+    ]
+  },
+  {
+    "id": "D4",
+    "speaker": "Leo",
+    "voice": "ryan",
+    "tts": "Bro. Everyone feels that.",
+    "target_start": 7.2,
+    "target_end": 8.95,
+    "chunks": [
+      {
+        "text": "BRO.",
+        "key": ""
+      },
+      {
+        "text": "EVERYONE",
+        "key": "EVERYONE"
+      },
+      {
+        "text": "FEELS THAT.",
+        "key": ""
+      }
+    ]
+  },
+  {
+    "id": "D5",
+    "speaker": "Leo",
+    "voice": "ryan",
+    "tts": "Look. Somebody tested this.",
+    "target_start": 9.66,
+    "target_end": 10.6,
+    "chunks": [
+      {
+        "text": "LOOK.",
+        "key": ""
+      },
+      {
+        "text": "SOMEBODY",
+        "key": ""
+      },
+      {
+        "text": "TESTED THIS.",
+        "key": "TESTED"
+      }
+    ]
+  },
+  {
+    "id": "D6",
+    "speaker": "Zico",
+    "voice": "aiden",
+    "tts": "The same one?!",
+    "target_start": 22.2,
+    "target_end": 23.45,
+    "chunks": [
+      {
+        "text": "THE SAME",
+        "key": "SAME"
+      },
+      {
+        "text": "ONE?!",
+        "key": ""
+      }
+    ]
+  },
+  {
+    "id": "D7",
+    "speaker": "Leo",
+    "voice": "ryan",
+    "tts": "It fits everyone. Your brain makes it feel like you.",
+    "target_start": 23.75,
+    "target_end": 26.65,
+    "chunks": [
+      {
+        "text": "IT FITS",
+        "key": ""
+      },
+      {
+        "text": "EVERYONE.",
+        "key": "EVERYONE."
+      },
+      {
+        "text": "YOUR BRAIN",
+        "key": "BRAIN"
+      },
+      {
+        "text": "MAKES IT",
+        "key": ""
+      },
+      {
+        "text": "FEEL LIKE YOU.",
+        "key": "YOU."
+      }
+    ]
+  },
+  {
+    "id": "D8",
+    "speaker": "Leo",
+    "voice": "ryan",
+    "tts": "Deep down... nobody really gets you.",
+    "target_start": 27.14,
+    "target_end": 28.75,
+    "chunks": [
+      {
+        "text": "'NOBODY",
+        "key": ""
+      },
+      {
+        "text": "REALLY",
+        "key": ""
+      },
+      {
+        "text": "GETS YOU.'",
+        "key": "YOU.'"
+      }
+    ]
+  },
+  {
+    "id": "D9",
+    "speaker": "Leo",
+    "voice": "ryan",
+    "tts": "Wait... that's me.",
+    "target_start": 29.87,
+    "target_end": 30.1,
+    "chunks": [
+      {
+        "text": "...WAIT.",
+        "key": ""
+      },
+      {
+        "text": "THAT'S ME.",
+        "key": "ME."
+      }
+    ]
+  }
+]
