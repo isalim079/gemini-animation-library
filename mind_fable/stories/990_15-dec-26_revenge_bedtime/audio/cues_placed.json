@@ -1,0 +1,206 @@
+[
+  {
+    "t": 0.0,
+    "end": 24.5,
+    "label": "room_fan_and_fridge_hum",
+    "gain_db": -22,
+    "pan": 0,
+    "source": "fridge_hum.mp3"
+  },
+  {
+    "t": 14.2,
+    "end": 16.0,
+    "label": "dawn_birds",
+    "gain_db": -24,
+    "pan": -0.3,
+    "source": "morning_birds.mp3",
+    "on": "alarm_hit"
+  },
+  {
+    "t": 0.45,
+    "end": 0.525,
+    "label": "coin_clink_1",
+    "gain_db": -11,
+    "pan": -0.25,
+    "source": "spoon_bowl.mp3",
+    "on": "grab_1"
+  },
+  {
+    "t": 0.95,
+    "end": 1.021,
+    "label": "coin_clink_2",
+    "gain_db": -11,
+    "pan": 0.25,
+    "source": "spoon_bowl.mp3",
+    "on": "grab_2"
+  },
+  {
+    "t": 1.45,
+    "end": 1.517,
+    "label": "coin_clink_3",
+    "gain_db": -11,
+    "pan": -0.15,
+    "source": "spoon_bowl.mp3",
+    "on": "grab_3"
+  },
+  {
+    "t": 2.0,
+    "end": 2.345,
+    "label": "jar_hand_slam",
+    "gain_db": -8,
+    "pan": 0.0,
+    "source": "hand_slap_0.wav",
+    "on": "jar_slam"
+  },
+  {
+    "t": 2.9,
+    "end": 3.0,
+    "label": "scroll_tap_1",
+    "gain_db": -17,
+    "pan": -0.25,
+    "source": "phone_click.mp3"
+  },
+  {
+    "t": 4.2,
+    "end": 4.504,
+    "label": "bed_creak",
+    "gain_db": -14,
+    "pan": 0.35,
+    "source": "door_creak.mp3",
+    "on": "bed_creak"
+  },
+  {
+    "t": 5.2,
+    "end": 5.65,
+    "label": "smear_1_whoosh",
+    "gain_db": -13,
+    "pan": 0.0,
+    "source": "whoosh_soft.mp3",
+    "on": "smear_1"
+  },
+  {
+    "t": 5.2,
+    "end": 5.68,
+    "label": "smear_1_tick_roll",
+    "gain_db": -15,
+    "pan": 0.15,
+    "source": "10_clock_ticking_fast_48k.wav",
+    "on": "smear_1"
+  },
+  {
+    "t": 6.0,
+    "end": 6.1,
+    "label": "scroll_tap_2",
+    "gain_db": -17,
+    "pan": -0.25,
+    "source": "phone_click.mp3"
+  },
+  {
+    "t": 8.5,
+    "end": 8.878,
+    "label": "smear_2_whoosh",
+    "gain_db": -13,
+    "pan": 0.0,
+    "source": "whoosh_soft.mp3",
+    "on": "smear_2"
+  },
+  {
+    "t": 8.5,
+    "end": 8.98,
+    "label": "smear_2_tick_roll",
+    "gain_db": -15,
+    "pan": 0.15,
+    "source": "10_clock_ticking_fast_48k.wav",
+    "on": "smear_2"
+  },
+  {
+    "t": 8.75,
+    "end": 8.96,
+    "label": "red_snap_warning",
+    "gain_db": -11,
+    "pan": 0.0,
+    "source": "wood_knock_0.wav",
+    "on": "red_snap"
+  },
+  {
+    "t": 10.78,
+    "end": 10.88,
+    "label": "insert_scroll_tap",
+    "gain_db": -14,
+    "pan": 0.0,
+    "source": "phone_click.mp3",
+    "on": "phone_insert_in"
+  },
+  {
+    "t": 13.8,
+    "end": 14.4,
+    "label": "blanket_rustle",
+    "gain_db": -16,
+    "pan": 0.3,
+    "source": "fabric_rustle.mp3",
+    "on": "leo_nod"
+  },
+  {
+    "t": 14.2,
+    "end": 15.0,
+    "label": "alarm_bell_ring",
+    "gain_db": -10,
+    "pan": 0.2,
+    "source": "phone_buzz.mp3",
+    "on": "alarm_hit"
+  },
+  {
+    "t": 15.1,
+    "end": 15.635,
+    "label": "leo_floor_thud",
+    "gain_db": -9,
+    "pan": 0.25,
+    "source": "cushion_sit_0.wav",
+    "on": "leo_thud"
+  },
+  {
+    "t": 16.4,
+    "end": 16.557,
+    "label": "kitchen_spoon_clink",
+    "gain_db": -15,
+    "pan": -0.25,
+    "source": "spoon_bowl.mp3",
+    "on": "kitchen_cut"
+  },
+  {
+    "t": 21.0,
+    "end": 21.238,
+    "label": "stamp_thunk",
+    "gain_db": -9,
+    "pan": 0.0,
+    "source": "wood_knock_0.wav",
+    "on": "stamp_hit"
+  },
+  {
+    "t": 22.8,
+    "end": 23.201,
+    "label": "loop_whip_whoosh",
+    "gain_db": -13,
+    "pan": 0.0,
+    "source": "whoosh_soft.mp3",
+    "on": "loop_whip"
+  },
+  {
+    "t": 23.4,
+    "end": 23.475,
+    "label": "loop_coin_settle",
+    "gain_db": -14,
+    "pan": 0.1,
+    "source": "spoon_bowl.mp3",
+    "on": "loop_whip"
+  },
+  {
+    "t": 24.38,
+    "end": 24.5,
+    "label": "loop_restart_chime",
+    "gain_db": -14,
+    "pan": 0.0,
+    "source": "soft_chime.mp3",
+    "on": "loop_chime"
+  }
+]

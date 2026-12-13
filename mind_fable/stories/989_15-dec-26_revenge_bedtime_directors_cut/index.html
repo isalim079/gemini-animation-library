@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="data:,">
+<title>MindFable — Why You Stay Up Late When You're Tired (Director's Cut)</title>
+<link rel="stylesheet" href="./fonts/fonts.css">
+<style>
+  html, body { margin: 0; padding: 0; background: #0E1626; overflow: hidden; }
+  #stage { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: #0E1626; }
+  #gl { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; display: block; }
+  #caps { position: absolute; inset: 0; pointer-events: none; font-family: 'Nunito', sans-serif; }
+
+  /* Shot 7: understated floating 2:14 AM timestamp, no box */
+  #clockStamp {
+    position: absolute; left: 0; width: 1080px; top: 175px; text-align: center;
+    font-weight: 800; font-size: 54px; letter-spacing: 3px;
+    color: rgba(242, 246, 252, 0.94);
+    text-shadow: 0 3px 16px rgba(6, 10, 20, 0.72);
+    opacity: 0;
+  }
+
+  /* Dawn light-veil dissolve across Shot 7 -> Shot 8 */
+  #dawnVeil {
+    position: absolute; inset: 0; pointer-events: none; opacity: 0;
+    background: radial-gradient(ellipse at 50% 42%, rgba(226, 234, 244, 0.96) 0%, rgba(182, 195, 210, 0.92) 70%, rgba(148, 162, 178, 0.96) 100%);
+  }
+
+  /* Scene 12: smooth 45% dark vignette (no hard freeze cut) */
+  #vignette {
+    position: absolute; inset: 0; pointer-events: none; opacity: 0;
+    background: radial-gradient(ellipse at 50% 45%, rgba(8,12,20,0.40) 15%, rgba(6,10,18,0.72) 100%);
+  }
+
+  /* Scene 12: kinetic centered ending typography, strictly above y = 1536, in open doorway */
+  #endCard {
+    position: absolute; left: 30px; width: 1020px; top: 480px; text-align: center;
+    opacity: 0; will-change: transform, opacity, filter;
+  }
+  .end-title {
+    font-weight: 900; font-size: 42px; line-height: 56px; letter-spacing: 1.5px;
+    color: #FFFFFF; white-space: nowrap;
+    text-shadow: 0 4px 22px rgba(0, 0, 0, 0.85);
+    transform-origin: 50% 50%;
+  }
+  .end-clip {
+    display: inline-block; overflow: hidden; vertical-align: bottom; padding: 2px 6px 8px;
+  }
+  .end-w {
+    display: inline-block; will-change: transform, opacity, filter;
+  }
+  .end-rule {
+    width: 440px; height: 2px; margin: 12px auto 16px;
+    transform-origin: 50% 50%; transform: scaleX(0); opacity: 0;
+    background: linear-gradient(90deg, rgba(244,180,0,0) 0%, rgba(244,180,0,0.85) 28%, rgba(255,255,255,0.95) 50%, rgba(244,180,0,0.85) 72%, rgba(244,180,0,0) 100%);
+  }
+  .end-sub {
+    font-weight: 700; font-size: 35px; line-height: 48px;
+    font-style: italic; color: #D4DBE4;
+    text-shadow: 0 3px 16px rgba(0, 0, 0, 0.85);
+  }
+  .sub-w {
+    display: inline-block; margin: 0 5px; will-change: transform, opacity, filter;
+  }
+
+  /* Final gentle fade to black (51.0 -> 52.0 s) */
+  #fadeBlack {
+    position: absolute; inset: 0; background: #000000; opacity: 0; pointer-events: none;
+  }
+
+  /* Intimate quiet dialogue captions strictly above bottom 20% (y < 1536), cleanly below MCU chin */
+  .cap { position: absolute; left: 60px; width: 960px; top: 1470px; text-align: center; }
+  .cap .line {
+    display: block; white-space: nowrap; font-weight: 800; font-size: 48px; line-height: 62px;
+    color: #F4F7FA; word-spacing: 12px;
+  }
+  .cap .w {
+    display: inline-block; margin: 0 8px; transform-origin: 50% 70%;
+    -webkit-text-stroke: 8px #0D131F; paint-order: stroke fill;
+    text-shadow: 0 4px 14px rgba(6, 10, 18, 0.68);
+  }
+  .cap .w.k { color: #F4B400; }
+</style>
+<script type="importmap">
+{ "imports": { "three": "./three/build/three.module.js", "three/addons/": "./three/examples/jsm/" } }
+</script>
+<script src="./zico_rig.js"></script>
+<script src="./leo_rig.js"></script>
+</head>
+<body>
+<div id="stage">
+  <canvas id="gl" width="1080" height="1920"></canvas>
+  <div id="dawnVeil"></div>
+  <div id="vignette"></div>
+  <div id="caps">
+    <div id="clockStamp">2:14 AM</div>
+    <div id="endCard">
+      <div class="end-title" id="endTitle">
+        <span class="end-clip"><span class="end-w">REVENGE</span></span>
+        <span class="end-clip"><span class="end-w">BEDTIME</span></span>
+        <span class="end-clip"><span class="end-w">PROCRASTINATION</span></span>
+      </div>
+      <div class="end-rule" id="endRule"></div>
+      <div class="end-sub">
+        <span class="sub-w">Staying</span>
+        <span class="sub-w">up</span>
+        <span class="sub-w">late</span>
+        <span class="sub-w">just</span>
+        <span class="sub-w">to</span>
+        <span class="sub-w">feel</span>
+        <span class="sub-w sub-accent">free.</span>
+      </div>
+    </div>
+  </div>
+  <div id="fadeBlack"></div>
+</div>
+<script type="module" src="./film.js"></script>
+</body>
+</html>

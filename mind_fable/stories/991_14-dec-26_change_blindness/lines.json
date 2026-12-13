@@ -1,0 +1,159 @@
+[
+  {
+    "id": "L1_hook",
+    "speaker": "leo",
+    "voice": "ryan",
+    "text": "Three things will change. Bet you miss them all.",
+    "tts": "Three things will change. Bet you miss them all.",
+    "cap": ["*Three* things will change.", "Bet you *miss* them all."],
+    "target_start": 0.08,
+    "target_end": 2.00
+  },
+  {
+    "id": "Z1_hook",
+    "speaker": "zico",
+    "voice": "aiden",
+    "text": "No way. I'm not even blinking.",
+    "tts": "No way. I am not even blinking.",
+    "asr": "No way. I am not even blinking.",
+    "cap": ["No way.", "Not even *blinking*."],
+    "target_start": 2.05,
+    "target_end": 3.05
+  },
+  {
+    "id": "L2_easy",
+    "speaker": "leo",
+    "voice": "ryan",
+    "text": "Easy. A baby could spot it.",
+    "tts": "Easy. A baby could spot it.",
+    "cap": ["Easy.", "A *baby* could spot it."],
+    "target_start": 3.25,
+    "target_end": 4.90
+  },
+  {
+    "id": "Z2_wasthat",
+    "speaker": "zico",
+    "voice": "aiden",
+    "text": "Was that...?",
+    "tts": "Was that?",
+    "asr": "Was that",
+    "cap": ["*Was* that…?"],
+    "target_start": 6.45,
+    "target_end": 7.20
+  },
+  {
+    "id": "L3_sweating",
+    "speaker": "leo",
+    "voice": "ryan",
+    "text": "Nothing. You're sweating.",
+    "tts": "Nothing. You're sweating.",
+    "cap": ["Nothing.", "You're *sweating*."],
+    "target_start": 7.30,
+    "target_end": 8.55
+  },
+  {
+    "id": "Z3_myeyes",
+    "speaker": "zico",
+    "voice": "aiden",
+    "text": "My eyes!!",
+    "tts": "My eyes!",
+    "asr": "My eyes",
+    "cap": ["My *eyes*!!"],
+    "target_start": 8.70,
+    "target_end": 9.55
+  },
+  {
+    "id": "L4_medal",
+    "speaker": "leo",
+    "voice": "ryan",
+    "text": "Wow. Eagle eyes. Want a medal?",
+    "tts": "Wow. Eagle eyes. Want a medal?",
+    "cap": ["Wow. Eagle eyes.", "Want a *medal*?"],
+    "target_start": 9.65,
+    "target_end": 11.55
+  },
+  {
+    "id": "Z4_blinked",
+    "speaker": "zico",
+    "voice": "aiden",
+    "text": "I BLINKED!",
+    "tts": "I blinked!",
+    "asr": "I blinked",
+    "cap": ["I *BLINKED!*"],
+    "target_start": 11.85,
+    "target_end": 12.85
+  },
+  {
+    "id": "L5_sawall",
+    "speaker": "leo",
+    "voice": "ryan",
+    "text": "I saw all three. Obviously.",
+    "tts": "I saw all three. Obviously.",
+    "cap": ["I saw all *three*.", "Obviously."],
+    "target_start": 13.40,
+    "target_end": 15.05
+  },
+  {
+    "id": "Z5_liar",
+    "speaker": "zico",
+    "voice": "aiden",
+    "text": "Liar.",
+    "tts": "Liar.",
+    "cap": ["*Liar.*"],
+    "target_start": 15.20,
+    "target_end": 15.95
+  },
+  {
+    "id": "Z6_yourturn",
+    "speaker": "zico",
+    "voice": "aiden",
+    "text": "Your turn. How many?",
+    "tts": "Your turn. How many?",
+    "cap": ["Your *turn*.", "How many?"],
+    "target_start": 16.30,
+    "target_end": 17.75
+  },
+  {
+    "id": "Z7_what",
+    "speaker": "zico",
+    "voice": "aiden",
+    "text": "WHAT?!",
+    "tts": "What?!",
+    "asr": "What",
+    "cap": ["*WHAT?!*"],
+    "target_start": 19.20,
+    "target_end": 20.00
+  },
+  {
+    "id": "Z8_plant",
+    "speaker": "zico",
+    "voice": "aiden",
+    "text": "The PLANT?!",
+    "tts": "The plant?!",
+    "asr": "The plant",
+    "cap": ["The *PLANT?!*"],
+    "target_start": 20.45,
+    "target_end": 21.30
+  },
+  {
+    "id": "L6_pink",
+    "speaker": "leo",
+    "voice": "ryan",
+    "text": "...Since when is this pink?",
+    "tts": "Since when is this pink?",
+    "asr": "Since when is this pink",
+    "cap": ["Since when is", "this *pink?*"],
+    "target_start": 21.60,
+    "target_end": 22.85
+  },
+  {
+    "id": "L7_again",
+    "speaker": "leo",
+    "voice": "ryan",
+    "text": "Again. Don't blink.",
+    "tts": "Again. Don't blink.",
+    "cap": ["Again.", "Don't *blink*."],
+    "target_start": 23.45,
+    "target_end": 23.98
+  }
+]

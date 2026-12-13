@@ -1,0 +1,23 @@
+# Why You Stay Up Late When You're Tired (Revenge Bedtime Procrastination)
+
+- **Channel:** MindFable (`@mindFable079`)
+- **Slug:** `990_15-dec-26_revenge_bedtime`
+- **Publish Target:** `15-dec-26` (5:00 AM Asia/Dhaka)
+- **Duration:** `24.50 s` exact · `1080×1920` · `60 fps` · seamless loop (`t = 24.50` = Frame 0 jar at 100% scale)
+- **Characters:** Zico (`aiden` / Puck) & Leo (`ryan` / Fenrir) — no narrator
+- **Source Study (description only, NOT on screen):** Kroese, F. M., De Ridder, D. T. D., Evers, C., & Adriaanse, M. A. (2014). *Bedtime procrastination: introducing a new area of procrastination.* Frontiers in Psychology, 5, 611.
+
+## Timed Script & Shot List (24.50 s)
+
+| Shot | t0–t1 | Camera / Move | Light / Palette | Action & Pose | On-Screen Text (y < 1536) | Dialogue (*keyword*) | SFX & Music |
+|---|---|---|---|---|---|---|---|
+| 1. Jar Hook | 0.00–2.40 | CU jar center (`0–0.4s` 100% locked, `0.4–2.0s` push 104%) | Warm gold glow on `#0E1626` dark navy void | Glass jar `YOUR DAY`, 24 gold coins. 3 hands grab (`24→18→12→6`); Zico hand slams lid at `2.0s`, 1 coin spins | Top: `WHERE DID MY DAY GO?` (`MY DAY` gold) | None | Coin clinks ×3 grabs, glass rattle, hand slam `2.0s`, lo-fi in `0.3s` |
+| 2. Room Hook | 2.40–5.20 | Wide floor level (`100%→106%` slow push) | `#0E1626` navy, phone glow Zico, spill both sides Leo | Zico on floor vs made bed, lanyard on, knees up scrolling. Leo far bed staring, eyebrow raise | Chip top-center: `11:47 PM · SLEEP LEFT 6:13` (yellow-green bar) | Zico (`2.60`): `"Work took my day. This night is mine."` · Leo (`4.25`): `"One more video. Great plan."` | Scroll taps, bed creak `4.2s`, fan hum, lo-fi low |
+| 3. Smear 1 | 5.20–5.70 | Same plate + `0.5s` horizontal smear | Same | Chip rolls `11:47 PM → 12:31 AM`, bar `6:13 → 5:29`. Zico transitions flat on back | Chip rolls | None | Whoosh + fast tick roll + soft drain |
+| 4. Escalation 1 | 5.70–8.50 | Wide locked | Phone glow stronger + cat-video color flicker on Zico | Zico flat on back, phone above face, giggling, feet kicking small. Leo propped on elbow | Chip `12:31 AM · SLEEP LEFT 5:29` | Leo (`6.25`): `"Sleep can wait."` · Zico (`7.45`): `"Ten more minutes."` | Cat meow `5.9s`, giggle, lo-fi, fan hum |
+| 5. Smear 2 | 8.50–9.00 | Same smear, faster feel | Same | Chip `12:31 AM → 1:58 AM`, bar `5:29 → 4:02` snaps **RED `#E53935`** at `4:30`. Zico sideways on backpack | Chip snaps RED | None | Whoosh, tick roll, low warning tone at snap |
+| 6. Escalation 2 + Joke | 9.00–14.20 | M2S (`9.0–10.6`), Phone Insert (`10.6–11.2`), M2S (`11.2–12.6`), Hard Cut Leo CU (`12.6–13.6`), M2S (`13.6–14.2`) | Hard phone light + red eye bags Zico; phone spill both sides Leo | Zico sideways on backpack. Insert: `HOW TO SLEEP FAST` scrolled past to cat video. Leo blanket hood, eye bags. `12.6s` CU Leo. `13.8s` Leo head-nods asleep | Chip `1:58 AM · SLEEP LEFT 4:02` (red); Insert `HOW TO SLEEP FAST` | Leo (`9.25`): `"Cool. See you at six."` · Zico (`11.45`): `"Why are you still up?"` · Leo (`12.85`): `"…You're glowing."` | Slow taps, blanket rustle; **music OUT `12.3s`**, `0.6s` silence; soft snore `14.0s` (NO cricket) |
+| 7. Alarm Payoff | 14.20–16.00 | Wide locked | Grey dawn stripes through blinds, 1-frame red flash `14.20s` | Leo jolts out of bed, face-plants floor (`15.1s` thud), blanket over face. Zico motionless zombie stare, flat hair one side, bed STILL made | Chip `6:00 AM · SLEEP LEFT 0:00` | Leo groan `15.4s` | Alarm bell `14.2–15.0s`, thud `15.1s`, faint birds, music still out |
+| 8. Kitchen Truth | 16.00–21.00 | M2S table eye-level (`100%→105%`) | Flat grey `#9AA3AD` morning, window left | Cereal bowls. Leo face-down (`16.0–17.2s`), lifts head slow, milk drips, cornflake stuck. Zico spoon mid-air, slow blink, lanyard on | None | Leo (`17.45`): `"Why did we do that?"` · Zico (`18.65`, ends `≤20.80s`): `"Work took my day. So I took the night."` | Spoon clink, milk drip, fridge hum, lo-fi back very low `16.0s` |
+| 9. Term Stamp + CTA | 21.00–22.80 | Frozen Zico kitchen (`100%→103%` punch + 2px shake) | Darkened 30% | Stamp slams squash `130%→100%` over `0.15s` AFTER Zico finishes | Stamp: `REVENGE BEDTIME / PROCRASTINATION` + `Staying up late just to feel free.` · Banner (`21.9s`): `BEAT 1:58 AM. COMMENT YOUR TIME.` | None | Stamp thunk `21.0s`, **music OUT**, deep tone |
+| 10. Loop | 22.80–24.50 | Whip smear left (`22.8–23.4s`) into Jar Frame 0 (`100%` scale) | Dark navy jar void = Frame 0 | 24 coins restored, hands gone. CTA banner stays till `24.2s`, wipes out. Hook text ONLY on restart Frame 0 | CTA banner until `24.2s` | None | Whoosh, coin settle clink, **ONE chime at `24.4s`** landing on restart |

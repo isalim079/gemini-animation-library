@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="data:,">
+<title>MindFable — Spot the 3 Changes. Don't Blink.</title>
+<link rel="stylesheet" href="./fonts/fonts.css">
+<style>
+  html, body { margin: 0; padding: 0; background: #10141C; overflow: hidden; }
+  #stage { position: relative; width: 1080px; height: 1920px; overflow: hidden; }
+  #gl { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; display: block; }
+  #caps { position: absolute; inset: 0; pointer-events: none; font-family: 'Nunito', sans-serif; }
+
+  /* Hook text: fully visible at t = 0 in safe top band y 110-320 */
+  .hook { position: absolute; left: 40px; width: 1000px; top: 118px; text-align: center; display: none; }
+  .hook .l {
+    display: block; font-weight: 900; font-size: 74px; line-height: 86px; color: #FFFFFF;
+    -webkit-text-stroke: 10px #151820; paint-order: stroke fill;
+    text-shadow: 0 6px 18px rgba(10,12,18,.65);
+  }
+  .hook .sub {
+    display: block; margin-top: 8px; font-weight: 900; font-size: 64px; line-height: 74px; color: #FFC400;
+    -webkit-text-stroke: 9px #151820; paint-order: stroke fill;
+    text-shadow: 0 6px 18px rgba(10,12,18,.65);
+  }
+  .k { color: #FFC400; }
+
+  /* Top-left FOUND 0/3 counter (3.0 - 16.0 s) */
+  .counter {
+    position: absolute; left: 54px; top: 120px;
+    background: rgba(16, 20, 28, 0.86); border: 4px solid #EFE9DD; border-radius: 18px;
+    padding: 10px 26px; font-weight: 900; font-size: 40px; letter-spacing: 1px; color: #FFFFFF;
+    box-shadow: 0 8px 0 rgba(16, 20, 28, 0.45); display: none;
+  }
+  .counter .n { color: #FFC400; margin-left: 6px; }
+
+  /* Comment beat & Loop top callouts */
+  .callout {
+    position: absolute; left: 40px; width: 1000px; top: 146px; text-align: center;
+    font-weight: 900; font-size: 72px; line-height: 84px; color: #FFC400;
+    -webkit-text-stroke: 10px #151820; paint-order: stroke fill;
+    text-shadow: 0 8px 22px rgba(10,12,18,.65); display: none; transform-origin: 50% 50%;
+  }
+  .callout.white { color: #FFFFFF; font-size: 62px; line-height: 74px; }
+
+  /* Reveal stamp badge */
+  .stamp {
+    position: absolute; left: 50%; top: 82px; transform: translateX(-50%) rotate(-2deg);
+    white-space: nowrap; background: #B3262E; color: #FFFFFF; border: 6px solid #151820;
+    border-radius: 14px; padding: 10px 30px; font-weight: 900; font-size: 46px; letter-spacing: 2px;
+    box-shadow: 0 10px 0 rgba(16, 20, 28, 0.45); display: none;
+  }
+  .stamp.gold {
+    background: #151820; color: #FFC400; border: 6px solid #FFC400;
+    transform: translateX(-50%) rotate(0deg); font-size: 54px; top: 150px;
+  }
+
+  /* Change Blindness explanation card */
+  .term-sub {
+    position: absolute; left: 80px; width: 920px; top: 266px; text-align: center;
+    background: rgba(16, 20, 28, 0.90); border: 4px solid #EFE9DD; border-radius: 20px;
+    padding: 16px 28px; box-sizing: border-box;
+    font-weight: 900; font-size: 36px; line-height: 48px; color: #EFE9DD;
+    box-shadow: 0 10px 24px rgba(0,0,0,0.45); display: none;
+  }
+  .term-cite {
+    display: block; margin-top: 6px; font-size: 24px; line-height: 30px; color: #BFA98A; letter-spacing: 0.5px;
+  }
+
+  /* Lower-center dialogue captions: Nunito 900 60 px, strictly above bottom 20% (y < 1536) */
+  .cap { position: absolute; left: 50px; width: 980px; top: 1350px; text-align: center; }
+  .cap .line {
+    display: block; white-space: nowrap; font-weight: 900; font-size: 60px; line-height: 76px;
+    color: #FFFFFF; word-spacing: 14px;
+  }
+  .cap .w {
+    display: inline-block; margin: 0 9px; transform-origin: 50% 70%;
+    -webkit-text-stroke: 9px #151820; paint-order: stroke fill;
+    text-shadow: 0 4px 14px rgba(10,12,18,.55);
+  }
+  .cap .w.k { color: #FFC400; }
+
+  /* During tight CU/MCU reveals (19.0 - 22.7 s), push captions onto tabletop band (still y < 1536) */
+  .low-cap .cap { top: 1450px !important; }
+</style>
+<script type="importmap">
+{ "imports": { "three": "./three/build/three.module.js", "three/addons/": "./three/examples/jsm/" } }
+</script>
+<script src="./zico_rig.js"></script>
+<script src="./leo_rig.js"></script>
+</head>
+<body>
+<div id="stage">
+  <canvas id="gl" width="1080" height="1920"></canvas>
+  <div id="caps">
+    <div id="hook" class="hook">
+      <span class="l"><span class="k">3 THINGS</span> WILL CHANGE.</span>
+      <span class="sub">DON'T BLINK.</span>
+    </div>
+    <div id="counter" class="counter">FOUND <span class="n">0/3</span></div>
+    <div id="callout" class="callout"></div>
+    <div id="stamp" class="stamp"></div>
+    <div id="termSub" class="term-sub">
+      Your brain misses changes when something blinks or distracts you.
+      <span class="term-cite">Simons &amp; Levin, 1997</span>
+    </div>
+    <div id="cap" class="cap"></div>
+  </div>
+</div>
+<script type="module" src="./film.js"></script>
+</body>
+</html>

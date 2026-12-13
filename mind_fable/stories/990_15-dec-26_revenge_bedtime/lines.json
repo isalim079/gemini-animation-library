@@ -1,0 +1,104 @@
+[
+  {
+    "id": "Z1_work",
+    "speaker": "zico",
+    "voice": "aiden",
+    "text": "Work took my day. This night is mine.",
+    "tts": "Work took my day. This night is mine.",
+    "cap": ["*Work* took my day.", "This *night* is mine."],
+    "target_start": 2.60,
+    "target_end": 4.20
+  },
+  {
+    "id": "L1_plan",
+    "speaker": "leo",
+    "voice": "ryan",
+    "text": "One more video. Great plan.",
+    "tts": "One more video. Great plan.",
+    "cap": ["One more video.", "*Great* plan."],
+    "target_start": 4.30,
+    "target_end": 5.20
+  },
+  {
+    "id": "L2_wait",
+    "speaker": "leo",
+    "voice": "ryan",
+    "text": "Sleep can wait.",
+    "tts": "Sleep can wait.",
+    "cap": ["*Sleep* can wait."],
+    "target_start": 6.25,
+    "target_end": 7.35
+  },
+  {
+    "id": "Z2_ten",
+    "speaker": "zico",
+    "voice": "aiden",
+    "text": "Ten more minutes.",
+    "tts": "Ten more minutes.",
+    "cap": ["*Ten* more minutes."],
+    "target_start": 7.45,
+    "target_end": 8.45
+  },
+  {
+    "id": "L3_six",
+    "speaker": "leo",
+    "voice": "ryan",
+    "text": "Cool. See you at six.",
+    "tts": "Cool. See you at six.",
+    "cap": ["Cool. See you", "at *six*."],
+    "target_start": 9.25,
+    "target_end": 10.55
+  },
+  {
+    "id": "Z3_stillup",
+    "speaker": "zico",
+    "voice": "aiden",
+    "text": "Why are you still up?",
+    "tts": "Why are you still up?",
+    "cap": ["Why are you", "*still* up?"],
+    "target_start": 11.45,
+    "target_end": 12.50
+  },
+  {
+    "id": "L4_glowing",
+    "speaker": "leo",
+    "voice": "ryan",
+    "text": "...You're glowing.",
+    "tts": "You're glowing.",
+    "asr": "You're glowing",
+    "cap": ["…You're *glowing*."],
+    "target_start": 12.85,
+    "target_end": 13.60
+  },
+  {
+    "id": "L_groan",
+    "speaker": "leo",
+    "voice": "ryan",
+    "text": "Ugh...",
+    "tts": "Ugh.",
+    "asr": "Ugh",
+    "cap": [],
+    "target_start": 15.35,
+    "target_end": 15.90
+  },
+  {
+    "id": "L5_whydid",
+    "speaker": "leo",
+    "voice": "ryan",
+    "text": "Why did we do that?",
+    "tts": "Why did we do that?",
+    "cap": ["Why did we", "*do* that?"],
+    "target_start": 17.40,
+    "target_end": 18.45
+  },
+  {
+    "id": "Z4_tooknight",
+    "speaker": "zico",
+    "voice": "aiden",
+    "text": "Work took my day. So I took the night.",
+    "tts": "Work took my day. So I took the night.",
+    "cap": ["*Work* took my day.", "So I took the *night*."],
+    "target_start": 18.70,
+    "target_end": 20.80
+  }
+]

@@ -1,0 +1,395 @@
+[
+  {
+    "t": 0.0,
+    "end": 51.8,
+    "label": "quiet_night_room_tone",
+    "gain_db": -32,
+    "pan": 0,
+    "source": "fridge_hum.mp3"
+  },
+  {
+    "t": 22.5,
+    "end": 51.85,
+    "label": "ceiling_fan_whir",
+    "gain_db": -23.5,
+    "pan": 0,
+    "source": "01_Ceiling_Fan_.wav_48k.wav",
+    "on": "fan_bridge"
+  },
+  {
+    "t": 36.0,
+    "end": 51.85,
+    "label": "dawn_birds",
+    "gain_db": -25.5,
+    "pan": -0.25,
+    "source": "morning_birds.mp3",
+    "on": "birds_in"
+  },
+  {
+    "t": 0.5,
+    "end": 0.815,
+    "label": "door_latch_click",
+    "gain_db": -12,
+    "pan": 0.12,
+    "source": "03_door_latch_open_close.wav_48k.wav",
+    "on": "latch_click"
+  },
+  {
+    "t": 1.2,
+    "end": 2.103,
+    "label": "door_hinge_creak",
+    "gain_db": -17,
+    "pan": -0.18,
+    "source": "door_creak.mp3",
+    "on": "hinge_creak"
+  },
+  {
+    "t": 2.6,
+    "end": 2.998,
+    "label": "wood_step_1",
+    "gain_db": -13,
+    "pan": 0.02,
+    "source": "03_footsteps_-_wood___stairs_02.wav_48k.wav",
+    "on": "step_1"
+  },
+  {
+    "t": 3.4,
+    "end": 3.792,
+    "label": "wood_step_2",
+    "gain_db": -13,
+    "pan": 0.06,
+    "source": "03_footsteps_-_wood___stairs_02.wav_48k.wav",
+    "on": "step_2"
+  },
+  {
+    "t": 4.1,
+    "end": 4.387,
+    "label": "wood_step_3",
+    "gain_db": -13,
+    "pan": 0.1,
+    "source": "03_footsteps_-_wood___stairs_02.wav_48k.wav",
+    "on": "step_3"
+  },
+  {
+    "t": 4.8,
+    "end": 5.6,
+    "label": "door_close_thud",
+    "gain_db": -10,
+    "pan": -0.1,
+    "source": "03_door_latch_open_close.wav_48k.wav",
+    "on": "door_thud"
+  },
+  {
+    "t": 5.6,
+    "end": 5.954,
+    "label": "bed_step_1",
+    "gain_db": -16,
+    "pan": -0.25,
+    "source": "03_footsteps_-_wood___stairs_02.wav_48k.wav",
+    "on": "step_bed_1"
+  },
+  {
+    "t": 6.3,
+    "end": 6.707,
+    "label": "bed_step_2",
+    "gain_db": -17,
+    "pan": -0.1,
+    "source": "03_footsteps_-_wood___stairs_02.wav_48k.wav",
+    "on": "step_bed_2"
+  },
+  {
+    "t": 6.8,
+    "end": 7.128,
+    "label": "briefcase_set_thump",
+    "gain_db": -14,
+    "pan": 0.25,
+    "source": "wood_knock_0.wav",
+    "on": "briefcase_set"
+  },
+  {
+    "t": 7.6,
+    "end": 8.176,
+    "label": "mattress_sit_creak",
+    "gain_db": -13,
+    "pan": 0.0,
+    "source": "cushion_sit_0.wav",
+    "on": "mattress_sit"
+  },
+  {
+    "t": 7.68,
+    "end": 8.48,
+    "label": "hoodie_rustle",
+    "gain_db": -19,
+    "pan": 0.0,
+    "source": "fabric_rustle.mp3",
+    "on": "mattress_sit"
+  },
+  {
+    "t": 9.6,
+    "end": 10.8,
+    "label": "tired_exhale_mcu",
+    "gain_db": -13,
+    "pan": 0.0,
+    "source": "04_male_long_sigh-_close_48k.wav",
+    "on": "exhale"
+  },
+  {
+    "t": 15.3,
+    "end": 15.56,
+    "label": "lcut_footstep",
+    "gain_db": -18,
+    "pan": 0.0,
+    "source": "03_footsteps_-_wood___stairs_02.wav_48k.wav",
+    "on": "lcut_steps"
+  },
+  {
+    "t": 15.55,
+    "end": 15.815,
+    "label": "hall_step_wood1",
+    "gain_db": -15,
+    "pan": -0.35,
+    "source": "03_footsteps_-_wood___stairs_02.wav_48k.wav",
+    "on": "walk_1"
+  },
+  {
+    "t": 16.05,
+    "end": 16.184,
+    "label": "hall_step_wood2",
+    "gain_db": -15,
+    "pan": -0.15,
+    "source": "03_footsteps_-_wood___stairs_02.wav_48k.wav",
+    "on": "walk_2"
+  },
+  {
+    "t": 16.55,
+    "end": 16.665,
+    "label": "hall_step_tile1",
+    "gain_db": -14,
+    "pan": 0.15,
+    "source": "01_Footsteps__Tile__Male_Sneakers__Slow_Pace.wav_48k.wav",
+    "on": "walk_3"
+  },
+  {
+    "t": 17.05,
+    "end": 17.38,
+    "label": "hall_step_tile2",
+    "gain_db": -14,
+    "pan": 0.35,
+    "source": "01_Footsteps__Tile__Male_Sneakers__Slow_Pace.wav_48k.wav",
+    "on": "walk_4"
+  },
+  {
+    "t": 17.6,
+    "end": 17.836,
+    "label": "tap_squeak_on",
+    "gain_db": -17,
+    "pan": -0.22,
+    "source": "door_creak.mp3",
+    "on": "tap_squeak"
+  },
+  {
+    "t": 17.9,
+    "end": 21.4,
+    "label": "faucet_running_water",
+    "gain_db": -15,
+    "pan": -0.2,
+    "source": "01_kitchen_water_Faucet_Running_water_48k.wav",
+    "on": "water_on"
+  },
+  {
+    "t": 19.2,
+    "end": 19.784,
+    "label": "face_splash_1",
+    "gain_db": -11,
+    "pan": 0.1,
+    "source": "01_water_splash_48k.wav",
+    "on": "splash_1"
+  },
+  {
+    "t": 20.6,
+    "end": 21.355,
+    "label": "face_splash_2",
+    "gain_db": -11,
+    "pan": 0.12,
+    "source": "04_water_splashing_48k.wav",
+    "on": "splash_2"
+  },
+  {
+    "t": 21.5,
+    "end": 21.576,
+    "label": "tap_shut_off",
+    "gain_db": -16,
+    "pan": -0.22,
+    "source": "03_door_latch_open_close.wav_48k.wav",
+    "on": "tap_close"
+  },
+  {
+    "t": 22.3,
+    "end": 22.778,
+    "label": "porcelain_droplet_plink",
+    "gain_db": -13,
+    "pan": -0.18,
+    "source": "02_water_dripping_2_48k.wav",
+    "on": "droplet_plink"
+  },
+  {
+    "t": 23.05,
+    "end": 24.0,
+    "label": "pillow_sheet_rustle",
+    "gain_db": -17,
+    "pan": 0.0,
+    "source": "fabric_rustle.mp3",
+    "on": "pillow_rustle"
+  },
+  {
+    "t": 31.5,
+    "end": 31.547,
+    "label": "leo_scroll_tap_1",
+    "gain_db": -22,
+    "pan": 0.3,
+    "source": "phone_click.mp3",
+    "on": "scroll_1"
+  },
+  {
+    "t": 32.8,
+    "end": 32.847,
+    "label": "leo_scroll_tap_2",
+    "gain_db": -22,
+    "pan": 0.3,
+    "source": "phone_click.mp3",
+    "on": "scroll_2"
+  },
+  {
+    "t": 33.9,
+    "end": 33.947,
+    "label": "leo_scroll_tap_3",
+    "gain_db": -22,
+    "pan": 0.3,
+    "source": "phone_click.mp3",
+    "on": "scroll_3"
+  },
+  {
+    "t": 36.5,
+    "end": 37.3,
+    "label": "zico_sheet_rustle",
+    "gain_db": -17.5,
+    "pan": -0.25,
+    "source": "fabric_rustle.mp3",
+    "on": "zico_rustle"
+  },
+  {
+    "t": 37.8,
+    "end": 39.035,
+    "label": "leo_blanket_drag",
+    "gain_db": -15.5,
+    "pan": 0.25,
+    "source": "fabric_rustle.mp3",
+    "on": "leo_creak"
+  },
+  {
+    "t": 37.85,
+    "end": 38.533,
+    "label": "leo_mattress_creak",
+    "gain_db": -14.5,
+    "pan": 0.25,
+    "source": "cushion_sit_0.wav",
+    "on": "leo_creak"
+  },
+  {
+    "t": 40.2,
+    "end": 41.05,
+    "label": "zico_calm_inhale",
+    "gain_db": -15.0,
+    "pan": -0.1,
+    "source": "01_Nose_inhale_-_breathe_48k.wav",
+    "on": "zico_inhale"
+  },
+  {
+    "t": 41.8,
+    "end": 42.5,
+    "label": "leo_fabric_shift",
+    "gain_db": -19.5,
+    "pan": 0.2,
+    "source": "fabric_rustle.mp3",
+    "on": "leo_fabric"
+  },
+  {
+    "t": 42.4,
+    "end": 43.703,
+    "label": "leo_tired_exhale",
+    "gain_db": -14.5,
+    "pan": 0.15,
+    "source": "04_male_long_sigh-_close_48k.wav",
+    "on": "leo_exhale"
+  },
+  {
+    "t": 25.5,
+    "end": 29.9,
+    "label": "felt_piano_note_1",
+    "gain_db": -9,
+    "pan": -0.1,
+    "source": "02_A_-_Piano_Chord_48k.wav",
+    "on": "piano_note_1"
+  },
+  {
+    "t": 30.5,
+    "end": 32.7,
+    "label": "felt_piano_phrase_1",
+    "gain_db": -10,
+    "pan": 0.12,
+    "source": "04_piano_chord_48k.wav",
+    "on": "piano_phrase"
+  },
+  {
+    "t": 32.0,
+    "end": 34.357,
+    "label": "felt_piano_phrase_2",
+    "gain_db": -11,
+    "pan": -0.12,
+    "source": "04_piano_chord_48k.wav"
+  },
+  {
+    "t": 33.4,
+    "end": 36.47,
+    "label": "felt_piano_phrase_3",
+    "gain_db": -11,
+    "pan": 0.08,
+    "source": "02_A_-_Piano_Chord_48k.wav"
+  },
+  {
+    "t": 41.5,
+    "end": 45.096,
+    "label": "felt_piano_low_leo",
+    "gain_db": -10,
+    "pan": 0.12,
+    "source": "02_A_-_Piano_Chord_48k.wav",
+    "on": "piano_low_leo"
+  },
+  {
+    "t": 45.0,
+    "end": 46.784,
+    "label": "felt_piano_look_1",
+    "gain_db": -11,
+    "pan": -0.12,
+    "source": "04_piano_chord_48k.wav",
+    "on": "piano_look_1"
+  },
+  {
+    "t": 46.4,
+    "end": 48.269,
+    "label": "felt_piano_look_2",
+    "gain_db": -11,
+    "pan": 0.12,
+    "source": "04_piano_chord_48k.wav",
+    "on": "piano_look_2"
+  },
+  {
+    "t": 47.6,
+    "end": 50.5,
+    "label": "felt_piano_final_chord",
+    "gain_db": -10,
+    "pan": 0.0,
+    "source": "06_Piano_Chord_2.wav_48k.wav",
+    "on": "piano_final_chord"
+  }
+]

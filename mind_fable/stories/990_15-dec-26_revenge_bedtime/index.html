@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="data:,">
+<title>MindFable — Why You Stay Up Late When You're Tired</title>
+<link rel="stylesheet" href="./fonts/fonts.css">
+<style>
+  html, body { margin: 0; padding: 0; background: #0E1626; overflow: hidden; }
+  #stage { position: relative; width: 1080px; height: 1920px; overflow: hidden; }
+  #gl { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; display: block; }
+  #caps { position: absolute; inset: 0; pointer-events: none; font-family: 'Nunito', sans-serif; }
+
+  /* Shot 1 & Loop Frame 0 Hook: single line, bold white, black outline, MY DAY yellow */
+  .hook { position: absolute; left: 40px; width: 1000px; top: 140px; text-align: center; display: none; }
+  .hook .l {
+    display: block; font-weight: 900; font-size: 68px; line-height: 78px; color: #FFFFFF;
+    -webkit-text-stroke: 10px #151820; paint-order: stroke fill;
+    text-shadow: 0 6px 18px rgba(8,10,16,.68);
+  }
+  .k { color: #F4B400; }
+
+  /* Top-center Chip: time + SLEEP LEFT + progress bar in one clean pill */
+  .chip {
+    position: absolute; left: 50%; top: 118px; transform: translateX(-50%);
+    min-width: 610px; padding: 14px 28px 16px; box-sizing: border-box;
+    background: rgba(14, 22, 38, 0.90); border: 4px solid #EFE9DD; border-radius: 28px;
+    box-shadow: 0 8px 0 rgba(8, 12, 20, 0.45); display: none; text-align: center;
+  }
+  .chip-row {
+    font-weight: 900; font-size: 36px; line-height: 44px; color: #FFFFFF; letter-spacing: 0.6px;
+    white-space: nowrap;
+  }
+  .chip-row .sep { color: #9AA3B5; margin: 0 10px; }
+  .chip-bar-bg {
+    margin-top: 10px; width: 100%; height: 14px; border-radius: 8px;
+    background: rgba(255,255,255,0.16); overflow: hidden;
+  }
+  .chip-bar-fill {
+    width: 100%; height: 100%; border-radius: 8px;
+    background: #A8DC5A; transform-origin: left center;
+  }
+  .chip.red { border-color: #E53935; }
+  .chip.red .chip-row { color: #FFCDD2; }
+  .chip.red .chip-bar-fill { background: #E53935; }
+
+  /* Shot 9 Term Stamp + Subtext */
+  .stamp-wrap {
+    position: absolute; left: 40px; width: 1000px; top: 200px; text-align: center;
+    display: none; transform-origin: 50% 50%;
+  }
+  .stamp-box {
+    display: inline-block; background: #10141C; border: 6px solid #F4B400; border-radius: 22px;
+    padding: 20px 36px; box-shadow: 0 12px 0 rgba(8,10,16,0.55);
+  }
+  .stamp-title {
+    font-weight: 900; font-size: 56px; line-height: 66px; color: #F4B400; letter-spacing: 1.5px;
+    -webkit-text-stroke: 4px #151820; paint-order: stroke fill;
+  }
+  .stamp-sub {
+    margin-top: 10px; font-weight: 900; font-size: 36px; line-height: 46px; color: #FFFFFF;
+  }
+
+  /* Shot 9-10 CTA Banner above y = 1536 */
+  .cta {
+    position: absolute; left: 60px; width: 960px; top: 1365px; text-align: center;
+    background: rgba(14, 22, 38, 0.92); border: 5px solid #F4B400; border-radius: 22px;
+    padding: 18px 24px; box-sizing: border-box;
+    font-weight: 900; font-size: 40px; line-height: 50px; color: #FFFFFF;
+    box-shadow: 0 10px 24px rgba(0,0,0,0.55); display: none;
+  }
+
+  /* Horizontal smear blur & 1-frame red flash */
+  .smear-fx {
+    position: absolute; inset: 0; pointer-events: none; display: none;
+    background: repeating-linear-gradient(90deg, rgba(14,22,38,0.18) 0px, rgba(168,220,255,0.10) 24px, rgba(14,22,38,0.22) 48px);
+    backdrop-filter: blur(10px);
+  }
+  .red-flash {
+    position: absolute; inset: 0; pointer-events: none; display: none;
+    background: rgba(229, 57, 53, 0.42);
+  }
+
+  /* Dialogue captions: strictly above bottom 20% (y < 1536) */
+  .cap { position: absolute; left: 50px; width: 980px; top: 1410px; text-align: center; }
+  .cap .line {
+    display: block; white-space: nowrap; font-weight: 900; font-size: 58px; line-height: 74px;
+    color: #FFFFFF; word-spacing: 14px;
+  }
+  .cap .w {
+    display: inline-block; margin: 0 9px; transform-origin: 50% 70%;
+    -webkit-text-stroke: 9px #151820; paint-order: stroke fill;
+    text-shadow: 0 4px 14px rgba(10,12,18,.58);
+  }
+  .cap .w.k { color: #F4B400; }
+</style>
+<script type="importmap">
+{ "imports": { "three": "./three/build/three.module.js", "three/addons/": "./three/examples/jsm/" } }
+</script>
+<script src="./zico_rig.js"></script>
+<script src="./leo_rig.js"></script>
+</head>
+<body>
+<div id="stage">
+  <canvas id="gl" width="1080" height="1920"></canvas>
+  <div id="smearFx" class="smear-fx"></div>
+  <div id="redFlash" class="red-flash"></div>
+  <div id="caps">
+    <div id="hook" class="hook">
+      <span class="l">WHERE DID <span class="k">MY DAY</span> GO?</span>
+    </div>
+    <div id="chip" class="chip">
+      <div class="chip-row"><span id="chipTime">11:47 PM</span><span class="sep">&middot;</span><span id="chipSleep">SLEEP LEFT 6:13</span></div>
+      <div class="chip-bar-bg"><div id="chipFill" class="chip-bar-fill"></div></div>
+    </div>
+    <div id="stampWrap" class="stamp-wrap">
+      <div class="stamp-box">
+        <div class="stamp-title">REVENGE BEDTIME<br>PROCRASTINATION</div>
+        <div class="stamp-sub">Staying up late just to feel free.</div>
+      </div>
+    </div>
+    <div id="ctaBanner" class="cta">BEAT <span class="k">1:58 AM.</span> COMMENT YOUR TIME.</div>
+  </div>
+</div>
+<script type="module" src="./film.js"></script>
+</body>
+</html>

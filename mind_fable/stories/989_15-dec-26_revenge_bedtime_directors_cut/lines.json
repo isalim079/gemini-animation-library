@@ -1,0 +1,24 @@
+[
+  {
+    "id": "Z1_work",
+    "speaker": "zico",
+    "voice": "aiden",
+    "text": "Work took my day.",
+    "tts": "Work took my day.",
+    "asr": "Work took my day",
+    "cap": ["*Work* took my day."],
+    "target_start": 11.00,
+    "target_end": 12.35
+  },
+  {
+    "id": "Z2_night",
+    "speaker": "zico",
+    "voice": "aiden",
+    "text": "But the night is mine.",
+    "tts": "But the night is mine.",
+    "asr": "But the night is mine",
+    "cap": ["But the *night* is mine."],
+    "target_start": 13.60,
+    "target_end": 14.95
+  }
+]
