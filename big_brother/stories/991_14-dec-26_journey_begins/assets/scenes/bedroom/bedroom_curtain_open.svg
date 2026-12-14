@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920" width="1080" height="1920">
+
+  <defs>
+    <filter id="softBlur" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+    <linearGradient id="coolDawnWall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8A97A2"/>
+      <stop offset="55%" stop-color="#9BA5AC"/>
+      <stop offset="100%" stop-color="#707C86"/>
+    </linearGradient>
+    <linearGradient id="mistSky" x1="0.3" y1="0" x2="0.7" y2="1">
+      <stop offset="0%" stop-color="#9EB4C4"/>
+      <stop offset="48%" stop-color="#D4C9B6"/>
+      <stop offset="86%" stop-color="#ECC795"/>
+      <stop offset="100%" stop-color="#B5BFC6"/>
+    </linearGradient>
+    <linearGradient id="bedroomWallUnified" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ABA69B"/>
+      <stop offset="52%" stop-color="#C9BCA4"/>
+      <stop offset="100%" stop-color="#D7C39F"/>
+    </linearGradient>
+    <linearGradient id="streetSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#89A0B0"/>
+      <stop offset="56%" stop-color="#B7C2C7"/>
+      <stop offset="100%" stop-color="#D5C8B2"/>
+    </linearGradient>
+    <linearGradient id="wetRoad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#58646C"/>
+      <stop offset="52%" stop-color="#455058"/>
+      <stop offset="100%" stop-color="#323B42"/>
+    </linearGradient>
+    <radialGradient id="sunMistGlow" cx="50%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#FFF0CE" stop-opacity="0.72"/>
+      <stop offset="45%" stop-color="#F0C68B" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#E5AF75" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+
+  <!-- LAYER 1: Rainy exterior beyond the ground-floor bedroom window -->
+  <g id="01_bg_rainy_exterior" data-layer="01_bg_rainy_exterior">
+    <rect width="1080" height="1920" fill="url(#mistSky)"/>
+    <circle cx="560" cy="520" r="245" fill="url(#sunMistGlow)"/>
+    <path d="M 0 740 L 160 720 L 160 660 L 340 660 L 340 740 L 660 740 L 660 640 L 890 640 L 890 710 L 1080 710 L 1080 1200 L 0 1200 Z"
+          fill="#7D909B" opacity="0.62"/>
+    <path d="M 60 780 Q 120 620 260 640 Q 340 580 430 670 Q 490 740 420 830 L 60 830 Z" fill="#506861" opacity="0.72"/>
+    <path d="M 670 810 Q 750 610 920 630 Q 1040 660 1080 790 L 1080 860 L 670 860 Z" fill="#476058" opacity="0.74"/>
+    <rect x="0" y="990" width="1080" height="320" fill="#586670" opacity="0.82"/>
+    <rect x="0" y="1020" width="1080" height="22" fill="#D5C8AE" opacity="0.28"/>
+    <!-- Concrete sheltered rain overhang above window -->
+    <path d="M 140 245 L 940 245 L 965 308 L 115 308 Z" fill="#505B63" stroke="#242627" stroke-width="3"/>
+    <line x1="115" y1="308" x2="965" y2="308" stroke="#A6B7C2" stroke-width="3" opacity="0.6"/>
+  </g>
+
+  <!-- LAYER 2: Matching bedroom wall, window frame, Bangladeshi iron rain grille & ajar casements -->
+  <g id="02_mid_window_wall" data-layer="02_mid_window_wall">
+    <path d="M 0 0 L 1080 0 L 1080 1920 L 0 1920 Z M 175 255 L 175 1235 L 905 1235 L 905 255 Z"
+          fill="url(#bedroomWallUnified)" fill-rule="evenodd"/>
+
+    <!-- Window recess & deep wooden frame -->
+    <rect x="175" y="255" width="730" height="980" fill="none" stroke="#4B3526" stroke-width="18"/>
+    <rect x="175" y="255" width="730" height="980" fill="none" stroke="#242627" stroke-width="3.2"/>
+    <!-- Wooden window sill -->
+    <path d="M 145 1232 L 935 1232 L 948 1272 L 132 1272 Z" fill="#89664C" stroke="#242627" stroke-width="3.4"/>
+    <path d="M 132 1272 L 948 1272 L 948 1300 L 132 1300 Z" fill="#4B3526" stroke="#242627" stroke-width="3"/>
+
+    <!-- Bangladeshi rain grille -->
+    <g stroke="#2B3136" stroke-width="5.5" opacity="0.88">
+      <line x1="184" y1="450" x2="896" y2="450"/>
+      <line x1="184" y1="680" x2="896" y2="680"/>
+      <line x1="184" y1="910" x2="896" y2="910"/>
+      <line x1="184" y1="1120" x2="896" y2="1120"/>
+      <line x1="355" y1="264" x2="355" y2="1226"/>
+      <line x1="540" y1="264" x2="540" y2="1226"/>
+      <line x1="725" y1="264" x2="725" y2="1226"/>
+    </g>
+
+    <!-- Ajar wooden casement sashes with rain beads -->
+    <path d="M 184 264 L 278 288 L 278 1205 L 184 1226 Z" fill="rgba(182,212,230,0.26)" stroke="#6A4C38" stroke-width="10"/>
+    <path d="M 184 264 L 278 288 L 278 1205 L 184 1226 Z" fill="none" stroke="#242627" stroke-width="2.6"/>
+    <path d="M 896 264 L 800 288 L 800 1205 L 896 1226 Z" fill="rgba(182,212,230,0.26)" stroke="#6A4C38" stroke-width="10"/>
+    <path d="M 896 264 L 800 288 L 800 1205 L 896 1226 Z" fill="none" stroke="#242627" stroke-width="2.6"/>
+    <g fill="#E9F4FA" opacity="0.65">
+      <circle cx="222" cy="420" r="3.5"/><circle cx="248" cy="510" r="2.8"/><circle cx="218" cy="640" r="4"/>
+      <circle cx="254" cy="790" r="3.2"/><circle cx="230" cy="960" r="3.8"/>
+      <circle cx="842" cy="410" r="3.5"/><circle cx="868" cy="530" r="3"/><circle cx="834" cy="710" r="4.2"/>
+      <circle cx="860" cy="880" r="3.2"/><circle cx="846" cy="1030" r="3.6"/>
+    </g>
+
+    <!-- Matching dark-wood curtain rod (identical to Shot 1!) -->
+    <rect x="82" y="184" width="916" height="16" rx="7" fill="#4B3526" stroke="#242627" stroke-width="3"/>
+    <circle cx="82" cy="192" r="15" fill="#6A4C38" stroke="#242627" stroke-width="2.6"/>
+    <circle cx="998" cy="192" r="15" fill="#6A4C38" stroke="#242627" stroke-width="2.6"/>
+  </g>
+
+  <!-- LAYER 3: Big Brother rear 3/4 body & head ONLY (arms & curtain-gripping hands animate in film.js!) -->
+  <g id="03_actor_big_brother_body" data-layer="03_actor_big_brother_body">
+    <g transform="translate(540, 1190)">
+      <!-- Charcoal lounge trousers -->
+      <path d="M -134 220 L -146 760 L -16 760 L 0 430 L 18 430 L 34 760 L 160 760 L 140 220 Z"
+            fill="#333A39" stroke="#242627" stroke-width="3.8" stroke-linejoin="round"/>
+      <path d="M -134 220 L -42 220 L -54 760 L -146 760 Z" fill="#232827" opacity="0.60"/>
+
+      <!-- Short-sleeved sand sleep tee back torso -->
+      <path d="M -130 -302 Q 0 -334 136 -302 L 142 232 Q 0 254 -136 228 Z"
+            fill="#E6D1A9" stroke="#242627" stroke-width="3.8" stroke-linejoin="round"/>
+      <path d="M -130 -278 Q -42 -260 -12 -120 L -20 234 L -136 228 Z" fill="#C4AE84" opacity="0.65"/>
+      <!-- Ribbed back neckline -->
+      <path d="M -42 -316 Q 4 -296 48 -316" fill="none" stroke="#242627" stroke-width="3"/>
+      <path d="M -70 -180 Q -48 -40 -60 175 M 64 -170 Q 48 -20 70 180" fill="none" stroke="#C4AE84" stroke-width="3" opacity="0.65"/>
+
+      <!-- Neck seated cleanly into shoulders -->
+      <path d="M -34 -378 L -36 -306 Q 4 -290 42 -308 L 38 -378 Z" fill="#B77750" stroke="#242627" stroke-width="3.2"/>
+      <path d="M -34 -376 L 38 -376 L 38 -340 Q 4 -328 -34 -342 Z" fill="#8E5737" opacity="0.55"/>
+
+      <!-- Canonical Big Brother Rear 3/4 Head -->
+      <g transform="translate(8, -422)">
+        
+    <g id="big_brother_head_rear3q">
+      <!-- Right cheek & jaw profile peeking past hair -->
+      <path d="M 24 -34 Q 62 -26 65 14 Q 62 50 36 62 L 6 56 L 8 -32 Z"
+            fill="#B77750" stroke="#242627" stroke-width="3"/>
+      <!-- Short dark beard along turned right jaw -->
+      <path d="M 28 32 Q 50 42 61 24 Q 59 50 34 61 L 16 54 Z" fill="#312B27" stroke="#242627" stroke-width="1.8"/>
+      <!-- Amber-brown glasses temple arm & clear rim profile -->
+      <path d="M 18 -4 L 62 -7 Q 70 -7 70 10 Q 68 20 56 18" fill="none" stroke="#242627" stroke-width="7.2" stroke-linecap="round"/>
+      <path d="M 18 -4 L 62 -7 Q 70 -7 70 10 Q 68 20 56 18" fill="none" stroke="#A45D31" stroke-width="4.6" stroke-linecap="round"/>
+      <!-- Left ear -->
+      <path d="M -52 2 Q -68 2 -65 24 Q -62 42 -42 38 Z" fill="#B77750" stroke="#242627" stroke-width="2.8"/>
+      <path d="M -58 14 Q -58 24 -50 28" fill="none" stroke="#8E5737" stroke-width="2.2" stroke-linecap="round"/>
+
+      <!-- Sculpted wavy dark hair with organic crown tufts & tapered nape (matching RAFI_CHARACTER_SHEET BACK) -->
+      <path d="M -58 -6 Q -74 -26 -64 -48 Q -66 -74 -36 -86 Q -10 -104 28 -92 Q 58 -84 66 -54 Q 72 -38 62 -24 Q 46 -18 36 0 Q 32 28 18 48 Q -6 66 -36 56 Q -56 42 -58 -6 Z"
+            fill="#2A2522" stroke="#242627" stroke-width="3.2" stroke-linejoin="round"/>
+      <!-- Organic wavy hair texture lines & clean tapered nape -->
+      <path d="M -44 -54 Q -14 -78 28 -68 M -48 -24 Q -16 -38 22 -24 M -36 22 Q -10 36 12 20 M -24 42 Q -4 50 14 38"
+            fill="none" stroke="#3D3631" stroke-width="2.8" stroke-linecap="round"/>
+      <!-- Subtle warm morning rim highlight crowning the wavy hair -->
+      <path d="M -38 -74 Q 4 -96 48 -68 Q 56 -56 52 -48 Q 22 -80 -28 -64 Z" fill="#D9B689" opacity="0.34"/>
+    </g>
+    
+      </g>
+    </g>
+  </g>
+</svg>

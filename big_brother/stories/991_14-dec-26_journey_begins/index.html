@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Big Brother · Journey Begins</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./fonts/fonts.css">
+<script type="importmap">{"imports":{"three":"./three/build/three.module.js"}}</script>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    width: 1080px;
+    height: 1920px;
+    overflow: hidden;
+    background: #14181d;
+    font-family: 'Nunito', sans-serif;
+  }
+  #stage {
+    position: relative;
+    width: 1080px;
+    height: 1920px;
+    overflow: hidden;
+    background: #14181d;
+  }
+  #gl {
+    display: block;
+    width: 1080px;
+    height: 1920px;
+  }
+  #caption-lower-left {
+    position: absolute;
+    left: 72px;
+    top: 1380px;
+    max-width: 760px;
+    padding: 12px 24px;
+    border-radius: 12px;
+    background: rgba(20, 24, 29, 0.52);
+    color: #F7F2E9;
+    font-size: 58px;
+    font-weight: 800;
+    line-height: 1.15;
+    letter-spacing: 0.4px;
+    text-shadow: 0 3px 10px rgba(0, 0, 0, 0.55);
+    opacity: 0;
+    transform: translateY(18px);
+    pointer-events: none;
+  }
+  #title-end {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #F5EFE4;
+    font-size: 72px;
+    font-weight: 800;
+    letter-spacing: 1.2px;
+    opacity: 0;
+    pointer-events: none;
+  }
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="gl" width="1080" height="1920"></canvas>
+  <div id="caption-lower-left">Rainy day</div>
+  <div id="title-end">Journey begins.</div>
+</div>
+<script type="module" src="./film.js"></script>
+</body>
+</html>
