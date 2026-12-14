@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="data:,">
+<title>MindFable — A Rod Went Through His Head. He Walked Away. (Phineas Gage)</title>
+<link rel="stylesheet" href="./fonts/fonts.css">
+<style>
+  html, body { margin: 0; padding: 0; background: #FFF6E5; overflow: hidden; }
+  #stage { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: #FFF6E5; }
+  #gl { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; display: block; }
+  #ui { position: absolute; inset: 0; pointer-events: none; font-family: 'Nunito', sans-serif; }
+
+  #hookText {
+    position: absolute; left: 40px; width: 1000px; top: 225px; text-align: center;
+    font-weight: 900; font-size: 78px; line-height: 92px; letter-spacing: 1px;
+    color: #FFFFFF; opacity: 0; transform-origin: 50% 50%;
+    -webkit-text-stroke: 12px #1B1E26; paint-order: stroke fill;
+    text-shadow: 0 8px 20px rgba(27, 30, 38, 0.35);
+  }
+  #hookText .hl { color: #F4B400; }
+
+  #dateBadge {
+    position: absolute; left: 68px; top: 1365px; text-align: left; opacity: 0;
+  }
+  #dateBadge .main {
+    display: block; font-weight: 900; font-size: 52px; line-height: 60px; color: #FFFFFF;
+    -webkit-text-stroke: 9px #1B1E26; paint-order: stroke fill;
+    text-shadow: 0 4px 14px rgba(0, 0, 0, 0.45);
+  }
+  #dateBadge .src {
+    display: inline-block; margin-top: 8px; padding: 5px 14px; border-radius: 10px;
+    background: rgba(27, 30, 38, 0.78); color: #F4E8D1;
+    font-weight: 800; font-size: 28px; letter-spacing: 0.5px;
+  }
+
+  #rehookText {
+    position: absolute; left: 40px; width: 1000px; top: 1310px; text-align: center;
+    font-weight: 900; font-size: 98px; line-height: 106px; letter-spacing: 2px;
+    color: #F4B400; opacity: 0; transform-origin: 50% 50%;
+    -webkit-text-stroke: 14px #1B1E26; paint-order: stroke fill;
+    text-shadow: 0 10px 26px rgba(27, 30, 38, 0.42);
+  }
+
+  #talkingBadge {
+    position: absolute; left: 60px; width: 960px; top: 170px; text-align: center;
+    font-weight: 900; font-size: 62px; line-height: 72px; color: #FFFFFF; opacity: 0;
+    -webkit-text-stroke: 10px #1B1E26; paint-order: stroke fill;
+    text-shadow: 0 6px 18px rgba(27, 30, 38, 0.38);
+  }
+
+  /* B5 Right stacked specs: pop per word ("1" "METRE" / "6" "KILOS") */
+  #sizeStack {
+    position: absolute; right: 72px; top: 285px; text-align: right; opacity: 0;
+  }
+  #sizeStack .row {
+    display: block; font-weight: 900; font-size: 74px; line-height: 86px; color: #FFFFFF;
+    -webkit-text-stroke: 11px #1B1E26; paint-order: stroke fill;
+    text-shadow: 0 6px 16px rgba(27, 30, 38, 0.30);
+  }
+  #sizeStack .row.gold { color: #F4B400; }
+  #sizeStack .sw { display: inline-block; margin-left: 12px; transform-origin: 50% 60%; opacity: 0; }
+
+  #changeBadge {
+    position: absolute; left: 60px; width: 960px; top: 1425px; text-align: center;
+    font-weight: 900; font-size: 56px; line-height: 66px; color: #FFFFFF; opacity: 0;
+    -webkit-text-stroke: 10px #1B1E26; paint-order: stroke fill;
+    text-shadow: 0 6px 18px rgba(10, 14, 22, 0.55);
+  }
+
+  #payoffText {
+    position: absolute; left: 50px; width: 980px; top: 245px; text-align: center;
+    font-weight: 900; font-size: 70px; line-height: 82px; color: #FFFFFF; opacity: 0;
+    -webkit-text-stroke: 11px #1B1E26; paint-order: stroke fill;
+    text-shadow: 0 6px 20px rgba(27, 30, 38, 0.32);
+  }
+  #payoffText .hl { color: #F4B400; }
+
+  #shareText {
+    position: absolute; left: 50px; width: 980px; top: 1355px; text-align: center;
+    font-weight: 900; font-size: 62px; line-height: 74px; color: #F4B400; opacity: 0;
+    transform-origin: 50% 50%;
+    -webkit-text-stroke: 10px #1B1E26; paint-order: stroke fill;
+    text-shadow: 0 6px 18px rgba(27, 30, 38, 0.35);
+  }
+
+  #coverTitle {
+    position: absolute; left: 40px; width: 1000px; top: 240px; text-align: center;
+    font-weight: 900; font-size: 104px; line-height: 112px; letter-spacing: 1px;
+    color: #FFFFFF; opacity: 0;
+    -webkit-text-stroke: 16px #1B1E26; paint-order: stroke fill;
+    text-shadow: 0 10px 28px rgba(27, 30, 38, 0.42);
+  }
+  #coverTitle .hl { color: #F4B400; }
+
+  #caps { position: absolute; inset: 0; pointer-events: none; }
+  .cap { position: absolute; left: 60px; width: 960px; top: 1455px; text-align: center; }
+  .cap .line {
+    display: block; white-space: nowrap; font-weight: 900; font-size: 56px; line-height: 68px;
+    color: #FFFFFF; word-spacing: 12px;
+  }
+  .cap .w {
+    display: inline-block; margin: 0 10px; transform-origin: 50% 70%;
+    -webkit-text-stroke: 9px #151820; paint-order: stroke fill;
+    text-shadow: 0 5px 14px rgba(10, 14, 22, 0.45);
+  }
+  .cap .w.k { color: #FFC400; }
+
+  #whiteFlash {
+    position: absolute; inset: 0; background: #FFFDF6; opacity: 0; pointer-events: none;
+  }
+</style>
+<script type="importmap">
+{ "imports": { "three": "./three/build/three.module.js", "three/addons/": "./three/examples/jsm/" } }
+</script>
+<script src="./zico_rig.js"></script>
+<script src="./leo_rig.js"></script>
+<script src="./gage_rig.js"></script>
+</head>
+<body>
+<div id="stage">
+  <canvas id="gl" width="1080" height="1920"></canvas>
+  <div id="ui">
+    <div id="hookText">IT WENT THROUGH<br>HIS <span class="hl">HEAD</span></div>
+    <div id="dateBadge">
+      <span class="main">1848. Phineas Gage, 25.</span>
+      <span class="src">Harlow, 1848 · Vermont</span>
+    </div>
+    <div id="rehookText">HE LIVED.</div>
+    <div id="talkingBadge">Talking. Minutes later.</div>
+    <div id="sizeStack">
+      <span class="row"><span class="sw" id="sw1">1</span><span class="sw" id="sw2">METRE</span></span>
+      <span class="row gold"><span class="sw" id="sw3">6</span><span class="sw" id="sw4">KILOS</span></span>
+    </div>
+    <div id="changeBadge">Doctors wrote: he changed.</div>
+    <div id="payoffText">He lived <span class="hl">12 more years.</span></div>
+    <div id="shareText">Send this to your Leo.</div>
+    <div id="coverTitle">HE WALKED<br><span class="hl">AWAY?!</span></div>
+    <div id="caps"></div>
+  </div>
+  <div id="whiteFlash"></div>
+</div>
+<script type="module" src="./film.js"></script>
+</body>
+</html>

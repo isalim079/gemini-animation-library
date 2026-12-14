@@ -1,0 +1,67 @@
+[
+  {
+    "id": "l01",
+    "speaker": "leo",
+    "voice": "ryan",
+    "text": "Fake.",
+    "tts": "Fake.",
+    "caption": "Fake.",
+    "asr": "Fake",
+    "cap": ["*Fake.*"],
+    "target_start": 1.20,
+    "target_end": 2.20,
+    "instruct": "deadpan, bored, dismissive, slow, low pitch, slight scoff before word"
+  },
+  {
+    "id": "l02",
+    "speaker": "gage",
+    "voice": "ryan",
+    "text": "Doctor, here is business enough for you.",
+    "tts": "Doctor... here is business enough for you.",
+    "caption": "Doctor, here is business enough for you.",
+    "asr": "Doctor here is business enough for you",
+    "cap": ["Doctor, here is", "*business* enough for you."],
+    "target_start": 10.50,
+    "target_end": 13.50,
+    "instruct": "calm, weak but smiling, slow, gentle humor, pause after Doctor"
+  },
+  {
+    "id": "l03",
+    "speaker": "leo",
+    "voice": "ryan",
+    "text": "WHAT?",
+    "tts": "WHAT?!",
+    "caption": "WHAT?",
+    "asr": "What",
+    "cap": ["*WHAT?*"],
+    "target_start": 13.80,
+    "target_end": 14.60,
+    "instruct": "shocked shout, high pitch jump, fast, disbelief"
+  },
+  {
+    "id": "l04",
+    "speaker": "zico",
+    "voice": "aiden",
+    "text": "One metre. Six kilos. Through his brain.",
+    "tts": "One metre... Six kilos... Through his BRAIN.",
+    "caption": "One metre. Six kilos. Through his brain.",
+    "asr": "One meter Six kilos Through his brain",
+    "cap": ["*One* metre. *Six* kilos.", "Through his *BRAIN.*"],
+    "target_start": 15.70,
+    "target_end": 19.85,
+    "instruct": "amazed, rising excitement, pauses between facts, stress BRAIN, breathless"
+  },
+  {
+    "id": "l05",
+    "speaker": "leo",
+    "voice": "ryan",
+    "text": "Wait... did you get hit by a rod too?",
+    "tts": "Wait... did you get hit by a rod too?",
+    "caption": "Wait... did you get hit by a rod too?",
+    "asr": "Wait did you get hit by a rod too",
+    "cap": ["Wait... did you get hit", "by a *rod* too?"],
+    "target_start": 26.50,
+    "target_end": 29.00,
+    "instruct": "defeated, quiet, suspicious side-eye tone, slow, dry comedy"
+  }
+]

@@ -1,0 +1,299 @@
+[
+  {
+    "t": 2.0,
+    "end": 5.5,
+    "label": "s2_morning_birds",
+    "gain_db": -19.0,
+    "pan": -0.15,
+    "source": "skills/sfx_library/ambience/morning_birds.mp3",
+    "on": "shot2"
+  },
+  {
+    "t": 18.3,
+    "end": 20.8,
+    "label": "s6_warm_birds_left",
+    "gain_db": -22.5,
+    "pan": -0.45,
+    "source": "skills/sfx_library/ambience/morning_birds.mp3",
+    "on": "s6_warm_laugh"
+  },
+  {
+    "t": 0.0,
+    "end": 0.188,
+    "label": "s1_hook_boom",
+    "gain_db": -5.5,
+    "pan": 0.0,
+    "source": "01_Booms.wav_48k.wav",
+    "on": "s1_boom"
+  },
+  {
+    "t": 1.0,
+    "end": 1.699,
+    "label": "s1_heartbeat_1",
+    "gain_db": -11.0,
+    "pan": 0.0,
+    "source": "01_Four_Heartbeats_HQ_BeatSmith.wav_48k.wav",
+    "on": "s1_hb1"
+  },
+  {
+    "t": 1.8,
+    "end": 2.499,
+    "label": "s1_heartbeat_2",
+    "gain_db": -10.5,
+    "pan": 0.0,
+    "source": "01_Four_Heartbeats_HQ_BeatSmith.wav_48k.wav",
+    "on": "s1_hb2"
+  },
+  {
+    "t": 2.35,
+    "end": 2.95,
+    "label": "s2_clink_1",
+    "gain_db": -10.5,
+    "pan": 0.12,
+    "source": "01_Metal_clink_48k.wav",
+    "on": "s2_clink1"
+  },
+  {
+    "t": 3.15,
+    "end": 3.653,
+    "label": "s2_clink_2",
+    "gain_db": -10.0,
+    "pan": 0.12,
+    "source": "01_Metal_clink_48k.wav",
+    "on": "s2_clink2"
+  },
+  {
+    "t": 3.95,
+    "end": 4.578,
+    "label": "s2_clink_3",
+    "gain_db": -9.5,
+    "pan": 0.12,
+    "source": "01_Metal_clink_48k.wav",
+    "on": "s2_clink3"
+  },
+  {
+    "t": 5.2,
+    "end": 6.567,
+    "label": "s3_blast_boom",
+    "gain_db": -4.5,
+    "pan": 0.0,
+    "source": "01_Booms.wav_48k.wav",
+    "on": "s3_blast"
+  },
+  {
+    "t": 5.25,
+    "end": 6.618,
+    "label": "s3_rod_whoosh",
+    "gain_db": -10.0,
+    "pan": 0.0,
+    "source": "skills/sfx_library/foley/whoosh_soft.mp3",
+    "on": "s3_rod_start"
+  },
+  {
+    "t": 6.5,
+    "end": 7.199,
+    "label": "s3_heartbeat_loud_1",
+    "gain_db": -7.5,
+    "pan": 0.0,
+    "source": "01_Four_Heartbeats_HQ_BeatSmith.wav_48k.wav",
+    "on": "s3_hb1"
+  },
+  {
+    "t": 7.25,
+    "end": 7.949,
+    "label": "s3_heartbeat_loud_2",
+    "gain_db": -8.0,
+    "pan": 0.0,
+    "source": "01_Four_Heartbeats_HQ_BeatSmith.wav_48k.wav",
+    "on": "s3_hb2"
+  },
+  {
+    "t": 8.05,
+    "end": 9.1,
+    "label": "s4_cart_creak",
+    "gain_db": -13.5,
+    "pan": 0.0,
+    "source": "skills/sfx_library/foley/door_creak.mp3",
+    "on": "s4_cart_creak"
+  },
+  {
+    "t": 8.08,
+    "end": 8.779,
+    "label": "s4_heartbeat_fade",
+    "gain_db": -16.5,
+    "pan": 0.0,
+    "source": "01_Four_Heartbeats_HQ_BeatSmith.wav_48k.wav",
+    "on": "shot4"
+  },
+  {
+    "t": 8.35,
+    "end": 8.695,
+    "label": "s4_worker_gasp_L",
+    "gain_db": -12.5,
+    "pan": -0.35,
+    "source": "01_Nose_inhale_-_breathe_48k.wav",
+    "on": "s4_gasps"
+  },
+  {
+    "t": 8.43,
+    "end": 8.655,
+    "label": "s4_worker_gasp_R",
+    "gain_db": -13.5,
+    "pan": 0.35,
+    "source": "03_Exhale_10115a.wav_48k.wav",
+    "on": "s4_gasps"
+  },
+  {
+    "t": 11.36,
+    "end": 11.6,
+    "label": "s4b_cut_whoosh",
+    "gain_db": -14.0,
+    "pan": 0.0,
+    "source": "cloth_whoosh_1.wav",
+    "on": "s4_leo_insert"
+  },
+  {
+    "t": 14.4,
+    "end": 15.186,
+    "label": "s5_rod_ring",
+    "gain_db": -9.5,
+    "pan": 0.05,
+    "source": "01_Metal_clink_48k.wav",
+    "on": "s5_rod_tap"
+  },
+  {
+    "t": 15.6,
+    "end": 16.287,
+    "label": "s5_arm_stretch_boing",
+    "gain_db": -10.5,
+    "pan": 0.28,
+    "source": "01_Boing_Spring_Mouth_harp_downward_1.wav_48k.wav",
+    "on": "s5_arm_stretch"
+  },
+  {
+    "t": 20.0,
+    "end": 20.833,
+    "label": "s6_door_slam_right",
+    "gain_db": -7.5,
+    "pan": 0.42,
+    "source": "01_Door_Slammed_48k.wav",
+    "on": "s6_door_slam"
+  },
+  {
+    "t": 22.65,
+    "end": 23.1,
+    "label": "s6_calendar_wipe",
+    "gain_db": -11.0,
+    "pan": 0.0,
+    "source": "skills/sfx_library/foley/paper_rustle.mp3",
+    "on": "s6_cal_wipe"
+  },
+  {
+    "t": 23.05,
+    "end": 23.343,
+    "label": "s7_page_flip_1",
+    "gain_db": -11.5,
+    "pan": 0.0,
+    "source": "01_Page_Flip_48k.wav",
+    "on": "s7_cal_start"
+  },
+  {
+    "t": 23.28,
+    "end": 23.562,
+    "label": "s7_page_flip_2",
+    "gain_db": -11.5,
+    "pan": 0.0,
+    "source": "01_Page_Flip_48k.wav",
+    "on": "s7_cal_start"
+  },
+  {
+    "t": 23.5,
+    "end": 23.768,
+    "label": "s7_page_flip_3",
+    "gain_db": -11.5,
+    "pan": 0.0,
+    "source": "01_Page_Flip_48k.wav",
+    "on": "s7_cal_start"
+  },
+  {
+    "t": 23.74,
+    "end": 23.997,
+    "label": "s7_page_flip_4",
+    "gain_db": -11.5,
+    "pan": 0.0,
+    "source": "01_Page_Flip_48k.wav",
+    "on": "s7_cal_start"
+  },
+  {
+    "t": 23.98,
+    "end": 24.227,
+    "label": "s7_page_flip_5",
+    "gain_db": -11.5,
+    "pan": 0.0,
+    "source": "01_Page_Flip_48k.wav",
+    "on": "s7_cal_start"
+  },
+  {
+    "t": 27.55,
+    "end": 27.726,
+    "label": "s7_fable_knock_1",
+    "gain_db": -14.5,
+    "pan": -0.1,
+    "source": "wood_knock_0.wav",
+    "on": "s7_loop_pose"
+  },
+  {
+    "t": 27.7,
+    "end": 27.806,
+    "label": "s7_fable_knock_2",
+    "gain_db": -14.0,
+    "pan": 0.1,
+    "source": "wood_knock_1.wav",
+    "on": "s7_loop_pose"
+  },
+  {
+    "t": 27.8,
+    "end": 27.885,
+    "label": "s7_final_boom_echo",
+    "gain_db": -13.0,
+    "pan": 0.0,
+    "source": "01_Booms.wav_48k.wav",
+    "on": "s7_boom_echo"
+  },
+  {
+    "t": 4.0,
+    "end": 5.25,
+    "label": "s2_tense_strings",
+    "gain_db": -15.5,
+    "pan": 0.0,
+    "source": "01_Mad_Strings_48k.wav",
+    "on": "s2_strings_in"
+  },
+  {
+    "t": 8.2,
+    "end": 12.39,
+    "label": "s4_s5_warm_piano",
+    "gain_db": -16.5,
+    "pan": 0.0,
+    "source": "01_piano_melody_2.mp3_48k.wav",
+    "on": "s4_piano_in"
+  },
+  {
+    "t": 20.0,
+    "end": 24.4,
+    "label": "s6_minor_piano",
+    "gain_db": -15.5,
+    "pan": 0.0,
+    "source": "02_Deep_Piano_Melody_48k.wav",
+    "on": "s6_piano_minor"
+  },
+  {
+    "t": 24.2,
+    "end": 27.85,
+    "label": "s7_piano_resolve",
+    "gain_db": -16.0,
+    "pan": 0.0,
+    "source": "02_A_-_Piano_Chord_48k.wav",
+    "on": "s7_cal_stop"
+  }
+]

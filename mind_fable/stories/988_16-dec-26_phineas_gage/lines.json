@@ -1,0 +1,57 @@
+[
+  {
+    "id": "L1_fake",
+    "speaker": "leo",
+    "voice": "ryan",
+    "text": "Fake.",
+    "tts": "Fake.",
+    "asr": "Fake",
+    "cap": ["*Fake.*"],
+    "target_start": 0.55,
+    "target_end": 1.25
+  },
+  {
+    "id": "G1_doctor",
+    "speaker": "gage",
+    "voice": "ryan",
+    "text": "Doctor, here is business enough for you.",
+    "tts": "Doctor, here is business enough for you.",
+    "asr": "Doctor here is business enough for you",
+    "cap": ["Doctor, here is", "*business* enough for you."],
+    "target_start": 8.25,
+    "target_end": 11.45
+  },
+  {
+    "id": "L2_what",
+    "speaker": "leo",
+    "voice": "ryan",
+    "text": "WHAT?",
+    "tts": "What?!",
+    "asr": "What",
+    "cap": ["*WHAT?*"],
+    "target_start": 11.60,
+    "target_end": 12.45
+  },
+  {
+    "id": "Z1_size",
+    "speaker": "zico",
+    "voice": "aiden",
+    "text": "One metre. Six kilos. Through his brain.",
+    "tts": "One meter. Six kilos. Through his brain.",
+    "asr": "One meter Six kilos Through his brain",
+    "cap": ["*One* metre. *Six* kilos.", "Through his *brain.*"],
+    "target_start": 13.40,
+    "target_end": 17.35
+  },
+  {
+    "id": "L3_rod",
+    "speaker": "leo",
+    "voice": "ryan",
+    "text": "Wait... did you get hit by a rod too?",
+    "tts": "Wait... did you get hit by a rod too?",
+    "asr": "Wait did you get hit by a rod too",
+    "cap": ["Wait... did you get hit", "by a *rod* too?"],
+    "target_start": 24.55,
+    "target_end": 27.40
+  }
+]

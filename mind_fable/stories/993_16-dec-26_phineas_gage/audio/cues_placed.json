@@ -1,0 +1,290 @@
+[
+  {
+    "t": 2.5,
+    "end": 6.0,
+    "label": "b2_morning_birds",
+    "gain_db": -18.5,
+    "pan": 0.0,
+    "source": "morning_birds.mp3",
+    "on": "b2"
+  },
+  {
+    "t": 20.35,
+    "end": 22.85,
+    "label": "b6_warm_birds_left",
+    "gain_db": -20.5,
+    "pan": -0.58,
+    "source": "morning_birds.mp3",
+    "on": "b6_laugh_left"
+  },
+  {
+    "t": 0.0,
+    "end": 0.188,
+    "label": "b1_hook_boom",
+    "gain_db": -5.5,
+    "pan": 0.0,
+    "source": "01_Booms.wav_48k.wav",
+    "on": "b1_boom"
+  },
+  {
+    "t": 0.95,
+    "end": 1.649,
+    "label": "b1_heartbeat_1",
+    "gain_db": -11.0,
+    "pan": 0.0,
+    "source": "01_Four_Heartbeats_HQ_BeatSmith.wav_48k.wav",
+    "on": "b1_hb1"
+  },
+  {
+    "t": 1.9,
+    "end": 2.599,
+    "label": "b1_heartbeat_2",
+    "gain_db": -10.5,
+    "pan": 0.0,
+    "source": "01_Four_Heartbeats_HQ_BeatSmith.wav_48k.wav",
+    "on": "b1_hb2"
+  },
+  {
+    "t": 3.1,
+    "end": 3.7,
+    "label": "b2_clink_1",
+    "gain_db": -10.0,
+    "pan": 0.15,
+    "source": "01_Metal_clink_48k.wav",
+    "on": "b2_clink1"
+  },
+  {
+    "t": 4.1,
+    "end": 4.603,
+    "label": "b2_clink_2",
+    "gain_db": -9.8,
+    "pan": 0.15,
+    "source": "01_Metal_clink_48k.wav",
+    "on": "b2_clink2"
+  },
+  {
+    "t": 5.1,
+    "end": 5.728,
+    "label": "b2_clink_3",
+    "gain_db": -9.2,
+    "pan": 0.15,
+    "source": "01_Metal_clink_48k.wav",
+    "on": "b2_clink3"
+  },
+  {
+    "t": 6.2,
+    "end": 7.567,
+    "label": "b3_blast_boom",
+    "gain_db": -4.5,
+    "pan": 0.0,
+    "source": "01_Booms.wav_48k.wav",
+    "on": "b3_blast"
+  },
+  {
+    "t": 6.32,
+    "end": 7.866,
+    "label": "b3_rod_whoosh",
+    "gain_db": -9.5,
+    "pan": 0.0,
+    "source": "whoosh_soft.mp3",
+    "on": "b3_rod_start"
+  },
+  {
+    "t": 7.7,
+    "end": 8.399,
+    "label": "b3_heartbeat_loud_1",
+    "gain_db": -7.5,
+    "pan": 0.0,
+    "source": "01_Four_Heartbeats_HQ_BeatSmith.wav_48k.wav",
+    "on": "b3_hb1"
+  },
+  {
+    "t": 8.15,
+    "end": 8.849,
+    "label": "b3_heartbeat_loud_2",
+    "gain_db": -8.0,
+    "pan": 0.0,
+    "source": "01_Four_Heartbeats_HQ_BeatSmith.wav_48k.wav",
+    "on": "b3_hb2"
+  },
+  {
+    "t": 9.55,
+    "end": 10.6,
+    "label": "b4_cart_creak",
+    "gain_db": -13.0,
+    "pan": 0.25,
+    "source": "door_creak.mp3",
+    "on": "b4_cart_in"
+  },
+  {
+    "t": 10.05,
+    "end": 10.395,
+    "label": "b4_worker_gasp_L",
+    "gain_db": -12.0,
+    "pan": -0.45,
+    "source": "01_Nose_inhale_-_breathe_48k.wav",
+    "on": "b4_gasps"
+  },
+  {
+    "t": 10.13,
+    "end": 10.355,
+    "label": "b4_worker_gasp_R",
+    "gain_db": -13.0,
+    "pan": 0.45,
+    "source": "03_Exhale_10115a.wav_48k.wav",
+    "on": "b4_gasps"
+  },
+  {
+    "t": 13.46,
+    "end": 13.7,
+    "label": "b4b_cut_whoosh",
+    "gain_db": -13.5,
+    "pan": 0.0,
+    "source": "cloth_whoosh_1.wav",
+    "on": "b4_leo_cu"
+  },
+  {
+    "t": 15.32,
+    "end": 16.106,
+    "label": "b5_rod_drop_clang",
+    "gain_db": -8.0,
+    "pan": 0.0,
+    "source": "01_Metal_clink_48k.wav",
+    "on": "b5_rod_land"
+  },
+  {
+    "t": 17.25,
+    "end": 17.937,
+    "label": "b5_arm_stretch_boing",
+    "gain_db": -10.0,
+    "pan": 0.35,
+    "source": "01_Boing_Spring_Mouth_harp_downward_1.wav_48k.wav",
+    "on": "b5_arm_stretch"
+  },
+  {
+    "t": 22.0,
+    "end": 22.833,
+    "label": "b6_door_slam_right",
+    "gain_db": -7.5,
+    "pan": 0.55,
+    "source": "01_Door_Slammed_48k.wav",
+    "on": "b6_door_slam"
+  },
+  {
+    "t": 24.65,
+    "end": 25.1,
+    "label": "b6_calendar_wipe",
+    "gain_db": -11.0,
+    "pan": 0.0,
+    "source": "paper_rustle.mp3",
+    "on": "b6_cal_wipe"
+  },
+  {
+    "t": 25.05,
+    "end": 25.343,
+    "label": "b7_page_flip_1",
+    "gain_db": -11.0,
+    "pan": -0.24,
+    "source": "01_Page_Flip_48k.wav",
+    "on": "b7_cal_start"
+  },
+  {
+    "t": 25.28,
+    "end": 25.562,
+    "label": "b7_page_flip_2",
+    "gain_db": -11.0,
+    "pan": -0.12,
+    "source": "01_Page_Flip_48k.wav",
+    "on": "b7_cal_start"
+  },
+  {
+    "t": 25.5,
+    "end": 25.768,
+    "label": "b7_page_flip_3",
+    "gain_db": -11.0,
+    "pan": 0.0,
+    "source": "01_Page_Flip_48k.wav",
+    "on": "b7_cal_start"
+  },
+  {
+    "t": 25.74,
+    "end": 25.997,
+    "label": "b7_page_flip_4",
+    "gain_db": -11.0,
+    "pan": 0.12,
+    "source": "01_Page_Flip_48k.wav",
+    "on": "b7_cal_start"
+  },
+  {
+    "t": 25.98,
+    "end": 26.227,
+    "label": "b7_page_flip_5",
+    "gain_db": -11.0,
+    "pan": 0.24,
+    "source": "01_Page_Flip_48k.wav",
+    "on": "b7_cal_start"
+  },
+  {
+    "t": 29.5,
+    "end": 29.676,
+    "label": "b7_fable_knock_1",
+    "gain_db": -14.0,
+    "pan": -0.22,
+    "source": "wood_knock_0.wav",
+    "on": "b7_loop_pose"
+  },
+  {
+    "t": 29.66,
+    "end": 29.766,
+    "label": "b7_fable_knock_2",
+    "gain_db": -13.5,
+    "pan": 0.22,
+    "source": "wood_knock_1.wav",
+    "on": "b7_loop_pose"
+  },
+  {
+    "t": 29.78,
+    "end": 29.865,
+    "label": "b7_final_boom_echo",
+    "gain_db": -13.0,
+    "pan": 0.0,
+    "source": "01_Booms.wav_48k.wav",
+    "on": "b7_boom_echo"
+  },
+  {
+    "t": 4.8,
+    "end": 6.22,
+    "label": "b2_tense_strings",
+    "gain_db": -15.5,
+    "pan": 0.0,
+    "source": "01_Mad_Strings_48k.wav",
+    "on": "b2_strings_in"
+  },
+  {
+    "t": 9.8,
+    "end": 13.99,
+    "label": "b4_b5_warm_piano",
+    "gain_db": -16.0,
+    "pan": 0.0,
+    "source": "01_piano_melody_2.mp3_48k.wav",
+    "on": "b4_piano_in"
+  },
+  {
+    "t": 22.0,
+    "end": 26.2,
+    "label": "b6_minor_piano",
+    "gain_db": -15.0,
+    "pan": 0.0,
+    "source": "02_Deep_Piano_Melody_48k.wav",
+    "on": "b6_piano_minor"
+  },
+  {
+    "t": 26.2,
+    "end": 29.85,
+    "label": "b7_piano_resolve",
+    "gain_db": -15.5,
+    "pan": 0.0,
+    "source": "02_A_-_Piano_Chord_48k.wav",
+    "on": "b7_cal_stop"
+  }
+]
