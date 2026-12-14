@@ -9,8 +9,8 @@
     "on": "b2"
   },
   {
-    "t": 20.35,
-    "end": 22.85,
+    "t": 20.25,
+    "end": 22.75,
     "label": "b6_warm_birds_left",
     "gain_db": -20.5,
     "pan": -0.58,
@@ -54,8 +54,8 @@
     "on": "b2_clink1"
   },
   {
-    "t": 4.1,
-    "end": 4.603,
+    "t": 4.35,
+    "end": 4.853,
     "label": "b2_clink_2",
     "gain_db": -9.8,
     "pan": 0.15,
@@ -63,8 +63,8 @@
     "on": "b2_clink2"
   },
   {
-    "t": 5.1,
-    "end": 5.728,
+    "t": 5.7,
+    "end": 6.328,
     "label": "b2_clink_3",
     "gain_db": -9.2,
     "pan": 0.15,
@@ -162,8 +162,8 @@
     "on": "b5_arm_stretch"
   },
   {
-    "t": 22.0,
-    "end": 22.833,
+    "t": 21.0,
+    "end": 21.833,
     "label": "b6_door_slam_right",
     "gain_db": -7.5,
     "pan": 0.55,
@@ -171,8 +171,8 @@
     "on": "b6_door_slam"
   },
   {
-    "t": 24.65,
-    "end": 25.1,
+    "t": 23.15,
+    "end": 23.6,
     "label": "b6_calendar_wipe",
     "gain_db": -11.0,
     "pan": 0.0,
@@ -180,8 +180,8 @@
     "on": "b6_cal_wipe"
   },
   {
-    "t": 25.05,
-    "end": 25.343,
+    "t": 23.55,
+    "end": 23.843,
     "label": "b7_page_flip_1",
     "gain_db": -11.0,
     "pan": -0.24,
@@ -189,8 +189,8 @@
     "on": "b7_cal_start"
   },
   {
-    "t": 25.28,
-    "end": 25.562,
+    "t": 23.8,
+    "end": 24.082,
     "label": "b7_page_flip_2",
     "gain_db": -11.0,
     "pan": -0.12,
@@ -198,8 +198,8 @@
     "on": "b7_cal_start"
   },
   {
-    "t": 25.5,
-    "end": 25.768,
+    "t": 24.06,
+    "end": 24.328,
     "label": "b7_page_flip_3",
     "gain_db": -11.0,
     "pan": 0.0,
@@ -207,8 +207,8 @@
     "on": "b7_cal_start"
   },
   {
-    "t": 25.74,
-    "end": 25.997,
+    "t": 24.34,
+    "end": 24.597,
     "label": "b7_page_flip_4",
     "gain_db": -11.0,
     "pan": 0.12,
@@ -216,8 +216,8 @@
     "on": "b7_cal_start"
   },
   {
-    "t": 25.98,
-    "end": 26.227,
+    "t": 24.62,
+    "end": 24.867,
     "label": "b7_page_flip_5",
     "gain_db": -11.0,
     "pan": 0.24,
@@ -270,8 +270,8 @@
     "on": "b4_piano_in"
   },
   {
-    "t": 22.0,
-    "end": 26.2,
+    "t": 21.0,
+    "end": 24.9,
     "label": "b6_minor_piano",
     "gain_db": -15.0,
     "pan": 0.0,
@@ -279,7 +279,7 @@
     "on": "b6_piano_minor"
   },
   {
-    "t": 26.2,
+    "t": 24.9,
     "end": 29.85,
     "label": "b7_piano_resolve",
     "gain_db": -15.5,

@@ -1,14 +1,19 @@
-# Publish Guide — Dec 16 Gage (30s Acting Cut, `@mindFable079`)
+# Publish Guide — Dec 16 Gage (Fix Pass v2, `@mindFable079`)
 
 - **Video:** `A_Rod_Went_Through_His_Head_Phineas_Gage.mp4` (1080×1920, 60 fps, 30.00 s)
 - **Thumbnail:** `Cover.jpg` / `dec16-thumbnail.jpg` (`HE WALKED AWAY?!`)
-- **Recommended Publish Slot:** 5:00 AM clean test (srs decision)
 
-## A/B Titles
-- **A (Primary):** A Rod Went Through His Head. He Walked Away. (Phineas Gage)
-- **B (Alt):** A 1-Metre Iron Rod Went Through His Brain… And He Talked
+## YouTube Schedule (After Render Approval)
+- **Schedule Time:** **Dec 16, 2026 — 5:00 AM Asia/Dhaka**
+- **Title:** `A Rod Went Through His Head. He Walked Away. (Phineas Gage)`
+- **Playlist:** `Your Brain Is Lying`
+- **Audience:** Not made for kids
+- **Tags:** `phineas gage, brain, psychology facts, true story, Zico, MindFable`
 
-## Caption / Description
+## Facebook Reel Schedule
+- **Post Time:** **Dec 16, 2026 — 8:00 PM Asia/Dhaka** (live phone post per test)
+
+## Caption / Description (YouTube & Facebook Reel)
 ```text
 A rod went through his head in 1848. He walked away and lived 12 more years. Send this to your Leo. #psychology #brainteaser #mindfable
 
@@ -19,9 +24,6 @@ Audio credits: CC0 1.0 recordings via Freesound / Openverse (see CREDITS.md).
 
 ## Pinned Comment
 > Did you believe Leo at the start? Yes or no 👇
-
-## Tags (< 500 chars)
-`phineas gage, psychology facts, brain facts, true story, neuroscience, mindfable, zico and leo, psychology shorts, historical facts, human brain, 1848, frontal lobe`
 
 ## Upload & Measurement Checklist
 - [ ] Verify `Cover.jpg` / `dec16-thumbnail.jpg` readable at 25% mobile size

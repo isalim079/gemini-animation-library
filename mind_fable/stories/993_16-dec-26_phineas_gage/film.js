@@ -334,24 +334,33 @@ function drawHeadSilhouette2D(ctx, cx, cy, s = 1.0, showLabels = false, pathProg
   }
 
   const pts = [
-    [92, 24, 0.18, 'CHEEK', 124, 38],
-    [64, -40, 0.50, 'BEHIND EYE', 150, -34],
-    [18, -148, 0.85, 'SKULL TOP', 46, -162],
+    [92, 24, 0.18, 'CHEEK', 122, 42],
+    [64, -40, 0.50, 'BEHIND EYE', 132, -32],
+    [18, -148, 0.85, 'SKULL TOP', 48, -162],
   ];
   for (const [px, py, thr, lbl, lx, ly] of pts) {
     if (pp >= thr) {
+      const popK = easeOutBack(clamp((pp - thr) / 0.14));
       ctx.fillStyle = '#F4B400';
       ctx.strokeStyle = '#1B1E26';
-      ctx.lineWidth = 3.5;
+      ctx.lineWidth = 3.8;
       ctx.beginPath();
-      ctx.arc(px, py, 9.5, 0, Math.PI * 2);
+      ctx.arc(px, py, 10.5 * popK, 0, Math.PI * 2);
       ctx.fill();
       ctx.stroke();
       if (showLabels) {
-        ctx.font = '800 26px Nunito, sans-serif';
-        ctx.fillStyle = '#1B1E26';
+        ctx.save();
+        ctx.translate(lx, ly);
+        ctx.scale(popK, popK);
+        ctx.font = '900 42px Nunito, sans-serif';
         ctx.textAlign = 'left';
-        ctx.fillText(lbl, lx, ly);
+        ctx.lineJoin = 'round';
+        ctx.lineWidth = 9;
+        ctx.strokeStyle = '#1B1E26';
+        ctx.strokeText(lbl, 0, 0);
+        ctx.fillStyle = '#FFFDF5';
+        ctx.fillText(lbl, 0, 0);
+        ctx.restore();
       }
     }
   }
@@ -505,40 +514,6 @@ scene.add(gB2);
   ground.receiveShadow = true;
   gB2.add(ground);
 
-  const rock = canvasTex(800, 520);
-  const rc = rock.ctx;
-  rc.fillStyle = '#8C7B6B';
-  rc.strokeStyle = '#2B2B2B';
-  rc.lineWidth = 7;
-  rc.lineJoin = 'round';
-  rc.beginPath();
-  rc.moveTo(50, 490);
-  rc.lineTo(110, 230);
-  rc.lineTo(310, 195);
-  rc.lineTo(540, 220);
-  rc.lineTo(740, 310);
-  rc.lineTo(760, 490);
-  rc.closePath();
-  rc.fill();
-  rc.stroke();
-  rc.fillStyle = '#716254';
-  rc.beginPath();
-  rc.moveTo(420, 208);
-  rc.lineTo(540, 220);
-  rc.lineTo(740, 310);
-  rc.lineTo(760, 490);
-  rc.lineTo(440, 490);
-  rc.closePath();
-  rc.fill();
-  rc.fillStyle = '#2B2B2B';
-  rc.beginPath();
-  rc.ellipse(395, 218, 22, 9, 0, 0, Math.PI * 2);
-  rc.fill();
-  rock.tex.needsUpdate = true;
-  const rockCard = makeCard(2.1, 1.35, rock.tex, { pivotBottom: true, alphaTest: 0.1 });
-  rockCard.position.set(0.32, 0.0, -0.35);
-  gB2.add(rockCard);
-
   const tracks = canvasTex(1200, 560);
   const tc = tracks.ctx;
   tc.save();
@@ -565,6 +540,115 @@ scene.add(gB2);
   const tracksCard = makeCard(4.6, 1.6, tracks.tex, { alphaTest: 0.08, depthWrite: false });
   tracksCard.position.set(0.0, 0.18, 0.95);
   gB2.add(tracksCard);
+}
+
+// Dynamic B2 Rock with growing crack (stages 0 -> 1 -> 2 -> 3 + 5.7s spark tease)
+const b2Rock = canvasTex(800, 520);
+const b2RockCard = makeCard(2.1, 1.35, b2Rock.tex, { pivotBottom: true, alphaTest: 0.1 });
+b2RockCard.position.set(0.32, 0.0, -0.35);
+gB2.add(b2RockCard);
+
+function drawB2Rock(crackStage, sparkTease) {
+  const { ctx, cv, tex } = b2Rock;
+  ctx.clearRect(0, 0, cv.width, cv.height);
+  ctx.fillStyle = '#8C7B6B';
+  ctx.strokeStyle = '#2B2B2B';
+  ctx.lineWidth = 7;
+  ctx.lineJoin = 'round';
+  ctx.beginPath();
+  ctx.moveTo(50, 490);
+  ctx.lineTo(110, 230);
+  ctx.lineTo(310, 195);
+  ctx.lineTo(540, 220);
+  ctx.lineTo(740, 310);
+  ctx.lineTo(760, 490);
+  ctx.closePath();
+  ctx.fill();
+  ctx.stroke();
+
+  ctx.fillStyle = '#716254';
+  ctx.beginPath();
+  ctx.moveTo(420, 208);
+  ctx.lineTo(540, 220);
+  ctx.lineTo(740, 310);
+  ctx.lineTo(760, 490);
+  ctx.lineTo(440, 490);
+  ctx.closePath();
+  ctx.fill();
+
+  // Powder drill hole
+  ctx.fillStyle = '#2B2B2B';
+  ctx.beginPath();
+  ctx.ellipse(395, 218, 22, 9, 0, 0, Math.PI * 2);
+  ctx.fill();
+
+  // Growing crack lines after each strike (stage 1, 2, 3)
+  if (crackStage >= 1) {
+    ctx.strokeStyle = '#1E1A16';
+    ctx.lineCap = 'round';
+    ctx.lineWidth = 5.5;
+    ctx.beginPath();
+    ctx.moveTo(395, 224);
+    ctx.lineTo(372, 268);
+    ctx.lineTo(388, 305);
+    if (crackStage >= 2) {
+      ctx.lineTo(356, 358);
+      ctx.lineTo(375, 405);
+      ctx.moveTo(372, 268);
+      ctx.lineTo(332, 298);
+      ctx.moveTo(395, 224);
+      ctx.lineTo(432, 266);
+      ctx.lineTo(418, 312);
+    }
+    if (crackStage >= 3) {
+      ctx.lineTo(465, 362);
+      ctx.lineTo(448, 430);
+      ctx.moveTo(356, 358);
+      ctx.lineTo(312, 398);
+    }
+    ctx.stroke();
+  }
+
+  // Dramatic 3rd-strike spark tease glow at 5.70s
+  if (sparkTease > 0.02) {
+    drawBurstGlow2D(ctx, 395, 218, 120 * sparkTease + 35, sparkTease);
+  }
+  tex.needsUpdate = true;
+}
+
+// Background 1848 workers reacting to each strike (both fully inside 9:16 frame)
+const b2WorkerL = createCharacterCard(0.72, 0.85, 512);
+b2WorkerL.mesh.position.set(-0.68, 0.02, -0.75);
+gB2.add(b2WorkerL.mesh);
+
+const b2WorkerR = createCharacterCard(0.72, 0.85, 512);
+b2WorkerR.mesh.position.set(0.76, 0.02, -0.82);
+gB2.add(b2WorkerR.mesh);
+
+// Wind-swaying foreground/midground grass tufts
+const b2Grass = canvasTex(1200, 320);
+const b2GrassCard = makeCard(4.2, 1.05, b2Grass.tex, { unlit: true, depthWrite: false });
+b2GrassCard.position.set(0.0, 0.25, 0.55);
+gB2.add(b2GrassCard);
+
+function drawB2Grass(t) {
+  const { ctx, cv, tex } = b2Grass;
+  ctx.clearRect(0, 0, cv.width, cv.height);
+  ctx.strokeStyle = '#566E49';
+  ctx.lineWidth = 7;
+  ctx.lineCap = 'round';
+  const tufts = [140, 290, 470, 760, 920, 1060];
+  for (let i = 0; i < tufts.length; i++) {
+    const bx = tufts[i];
+    const sway = Math.sin(t * 3.8 + i * 1.1) * 16 + Math.sin(t * 7.2 + i) * 5;
+    for (const dx of [-14, 0, 14]) {
+      ctx.beginPath();
+      ctx.moveTo(bx + dx, 290);
+      ctx.quadraticCurveTo(bx + dx + sway * 0.5, 225, bx + dx * 1.6 + sway, 178 + Math.abs(dx));
+      ctx.stroke();
+    }
+  }
+  tex.needsUpdate = true;
 }
 
 const b2Birds = canvasTex(600, 260);
@@ -615,37 +699,45 @@ function drawB3Diagram(t) {
 
   // Progressive dotted trajectory line drawing cheek -> behind eye -> top
   const pathProg = easeOutCubic(seg(t, EV.b3_rod_start, EV.b3_rod_exit - 0.15));
-  drawHeadSilhouette2D(ctx, 375, 740, 1.00, true, pathProg);
+  drawHeadSilhouette2D(ctx, 370, 740, 0.90, true, pathProg);
 
   const travel = easeOutCubic(seg(t, EV.b3_rod_start, EV.b3_rod_exit));
   if (t >= 6.05) {
-    const bx = lerp(525, 380, travel);
-    const by = lerp(910, 570, travel);
-    const tx = bx - 120;
-    const ty = by - 278;
+    const bx = lerp(502, 374, travel);
+    const by = lerp(895, 588, travel);
+    const tx = bx - 108;
+    const ty = by - 252;
 
+    // Thicker yellow rod motion trail (outer warm gold + bright inner core)
     if (travel > 0.02) {
       ctx.save();
-      ctx.strokeStyle = 'rgba(244, 180, 0, 0.38)';
-      ctx.lineWidth = 22;
       ctx.lineCap = 'round';
+      ctx.strokeStyle = 'rgba(244, 180, 0, 0.68)';
+      ctx.lineWidth = 42;
       ctx.beginPath();
-      ctx.moveTo(495, 838);
-      ctx.lineTo(tx + 22, ty + 50);
+      ctx.moveTo(476, 830);
+      ctx.lineTo(tx + 20, ty + 48);
+      ctx.stroke();
+
+      ctx.strokeStyle = 'rgba(255, 232, 130, 0.78)';
+      ctx.lineWidth = 20;
+      ctx.beginPath();
+      ctx.moveTo(476, 830);
+      ctx.lineTo(tx + 20, ty + 48);
       ctx.stroke();
       ctx.restore();
     }
     const motionBlur = t < EV.b3_rod_exit ? 0.65 : 0.0;
-    drawIronRod2D(ctx, bx, by, tx, ty, 19, motionBlur);
+    drawIronRod2D(ctx, bx, by, tx, ty, 20, motionBlur);
   }
 
   if (t >= EV.b3_rod_exit) {
     const k = easeOutCubic(seg(t, EV.b3_rod_exit, EV.b3_rod_exit + 0.55));
     ctx.save();
     ctx.strokeStyle = `rgba(244, 180, 0, ${(1 - k * 0.7).toFixed(3)})`;
-    ctx.lineWidth = 7 * (1 - k * 0.5);
+    ctx.lineWidth = 8 * (1 - k * 0.5);
     ctx.beginPath();
-    ctx.arc(393, 592, 20 + k * 64, 0, Math.PI * 2);
+    ctx.arc(386, 608, 22 + k * 68, 0, Math.PI * 2);
     ctx.stroke();
     ctx.restore();
   }
@@ -959,10 +1051,17 @@ function drawB6Split(t) {
   ctx.fillStyle = '#3F4B5C';
   ctx.fillRect(mid, 1180, mid, Hc - 1180);
 
-  const angerK = smooth(seg(t, EV.b6_fist_shake - 0.15, EV.b6_fist_shake + 0.18));
-  const fistShake = t >= EV.b6_fist_shake ? Math.sin((t - EV.b6_fist_shake) * 36) * 14 : 0;
-  const recoilShift = easeOutCubic(seg(t, EV.b6_door_slam, EV.b6_door_slam + 0.38)) * 32;
-  const tremble = t >= EV.b6_door_slam ? Math.sin(t * 48) * 5.5 : 0;
+  // Gage fist shake x2 (20.95s and 22.05s) + friends step back & tremble
+  const fs1 = t >= EV.b6_fist_shake1 && t < EV.b6_fist_shake1 + 0.65
+    ? Math.sin(seg(t, EV.b6_fist_shake1, EV.b6_fist_shake1 + 0.65) * Math.PI)
+    : 0;
+  const fs2 = t >= EV.b6_fist_shake2 && t < EV.b6_fist_shake2 + 0.75
+    ? Math.sin(seg(t, EV.b6_fist_shake2, EV.b6_fist_shake2 + 0.75) * Math.PI)
+    : 0;
+  const angerK = Math.max(smooth(seg(t, EV.b6_fist_shake1 - 0.15, EV.b6_fist_shake1 + 0.15)), fs1, fs2);
+  const fistShake = (fs1 + fs2) > 0.05 ? Math.sin(t * 42) * 18 * Math.max(fs1, fs2) : 0;
+  const recoilShift = easeOutCubic(seg(t, EV.b6_door_slam, EV.b6_door_slam + 0.35)) * 34 + fs2 * 14;
+  const tremble = t >= EV.b6_door_slam ? Math.sin(t * 50) * 6.5 : 0;
 
   window.MindFableGage.drawWorker(ctx, {
     x: 860 + recoilShift * 0.6 + tremble, y: 1050, scale: 1.06, facing: -1, expr: 'surprised', coat: '#4D5C6E', hat: false, recoil: true,
@@ -972,15 +1071,15 @@ function drawB6Split(t) {
   });
   window.MindFableGage.drawGage(ctx, {
     x: 685,
-    y: 1065,
+    y: 1065 - Math.max(fs1, fs2) * 8,
     scale: 1.32,
     facing: 1,
     expr: 'angry',
     angerCross: true,
-    headTilt: -0.06 - angerK * 0.05,
-    squash: 1 + angerK * 0.04,
+    headTilt: -0.06 - angerK * 0.06,
+    squash: 1 + Math.max(fs1, fs2) * 0.06,
     leftHand: { dx: -54, dy: 44, fist: true },
-    rightHand: { dx: lerp(54, 72, angerK), dy: lerp(22, -28, angerK) + fistShake, fist: true },
+    rightHand: { dx: lerp(54, 76, angerK), dy: lerp(22, -32, angerK) + fistShake, fist: true },
   });
   ctx.restore();
 
@@ -1377,69 +1476,106 @@ window.render = function (rawT) {
     }
     b2Birds.tex.needsUpdate = true;
 
+    // Wind-swaying grass every frame (60 fps)
+    drawB2Grass(T);
+
     if (redraw) {
       const ctx = b2Gage.ctx;
       ctx.clearRect(0, 0, b2Gage.cv.width, b2Gage.cv.height);
 
-      // Body-weight tamping cycle: bend down anticipation -> lift up -> strike down + dust puff!
+      // Rock crack stage grows after each strike + dramatic spark tease on 3rd strike at 5.70s
+      const crackStage = T12 >= EV.b2_clink3 ? 3 : T12 >= EV.b2_clink2 ? 2 : T12 >= EV.b2_clink1 ? 1 : 0;
+      const sparkTease = T12 >= EV.b2_clink3 ? clamp(1 - (T12 - EV.b2_clink3) / 0.28) : 0;
+      drawB2Rock(crackStage, sparkTease);
+
+      // Body-weight tamping cycle: bend down -> lift up -> strike down + dust puff + worker flinch!
       let lift = 0;
       let squash = 1.0;
       let bodyY = 660;
       let spark = 0;
       let dustP = 0;
+      let workerReact = 0;
       for (const ct of [EV.b2_clink1, EV.b2_clink2, EV.b2_clink3]) {
         const dt = T12 - ct;
-        if (dt >= -0.45 && dt < -0.15) {
-          // Lift up anticipation
-          const k = smooth((dt + 0.45) / 0.30);
-          lift = -58 * k;
-          squash = lerp(1.0, 1.08, k);
-          bodyY = lerp(660, 646, k);
+        if (dt >= -0.48 && dt < -0.15) {
+          const k = smooth((dt + 0.48) / 0.33);
+          lift = -62 * k;
+          squash = lerp(1.0, 1.09, k);
+          bodyY = lerp(660, 644, k);
         } else if (dt >= -0.15 && dt < 0) {
-          // Strike down with weight
           const k = easeInCubic((dt + 0.15) / 0.15);
-          lift = lerp(-58, 22, k);
-          squash = lerp(1.08, 0.90, k);
-          bodyY = lerp(646, 674, k);
+          lift = lerp(-62, 24, k);
+          squash = lerp(1.09, 0.89, k);
+          bodyY = lerp(644, 676, k);
         } else if (dt >= 0 && dt < 0.42) {
           const k = easeOutCubic(dt / 0.42);
-          lift = lerp(22, 0, k);
-          squash = lerp(0.90, 1.0, k);
-          bodyY = lerp(674, 660, k);
-          spark = Math.max(spark, clamp(1 - dt / 0.16));
+          lift = lerp(24, 0, k);
+          squash = lerp(0.89, 1.0, k);
+          bodyY = lerp(676, 660, k);
+          spark = Math.max(spark, clamp(1 - dt / 0.20));
           dustP = Math.max(dustP, clamp(dt / 0.42));
+          workerReact = Math.max(workerReact, Math.sin(clamp(dt / 0.32) * Math.PI));
         }
       }
-      if (T12 >= EV.b2_rod_raise - 0.15) {
-        lift = lerp(lift, -72, easeOutCubic(seg(T12, EV.b2_rod_raise - 0.15, EV.b3)));
+      if (T12 >= EV.b2_rod_raise - 0.10) {
+        lift = lerp(lift, -72, easeOutCubic(seg(T12, EV.b2_rod_raise - 0.10, EV.b3)));
       }
+
+      // Background workers physically react/flinch on each strike + idle breath
+      const wBob = Math.sin(T12 * 4.0) * 4;
+      b2WorkerL.ctx.clearRect(0, 0, b2WorkerL.cv.width, b2WorkerL.cv.height);
+      window.MindFableGage.drawWorker(b2WorkerL.ctx, {
+        x: 256 - workerReact * 12,
+        y: 365 - workerReact * 14 + wBob,
+        scale: 1.48,
+        facing: 1,
+        expr: workerReact > 0.25 || sparkTease > 0.1 ? 'surprised' : 'calm',
+        coat: '#566475',
+        hat: true,
+        recoil: workerReact > 0.25 || sparkTease > 0.1,
+      });
+      b2WorkerL.tex.needsUpdate = true;
+
+      b2WorkerR.ctx.clearRect(0, 0, b2WorkerR.cv.width, b2WorkerR.cv.height);
+      window.MindFableGage.drawWorker(b2WorkerR.ctx, {
+        x: 256 + workerReact * 12,
+        y: 365 - workerReact * 12 - wBob,
+        scale: 1.45,
+        facing: -1,
+        expr: workerReact > 0.25 || sparkTease > 0.1 ? 'surprised' : 'calm',
+        coat: '#736052',
+        hat: false,
+        recoil: workerReact > 0.25 || sparkTease > 0.1,
+      });
+      b2WorkerR.tex.needsUpdate = true;
 
       window.MindFableGage.drawGage(ctx, {
         x: 375,
         y: bodyY,
         scale: 2.05,
         facing: 1,
-        expr: 'focused',
+        expr: sparkTease > 0.1 ? 'surprised' : 'focused',
         blink: isBlinking(T12, 4.0, 0.3),
-        headTilt: lift > 0 ? 0.08 : -0.04,
+        headTilt: lift > 0 ? 0.09 : -0.05,
         squash,
         leftHand: { dx: 76, dy: 28 + lift * 0.52 },
         rightHand: { dx: 82, dy: 52 + lift * 0.52 },
       });
 
       drawIronRod2D(ctx, 540, 390 + lift, 540, 815 + lift * 0.65, 18);
-      if (dustP > 0.01) drawDustPuff2D(ctx, 540, 812, dustP, 0.92);
+      if (dustP > 0.01) drawDustPuff2D(ctx, 540, 812, dustP, 0.98);
 
       if (spark > 0.05) {
+        const sparkLen = sparkTease > 0.1 ? 68 : 36;
         ctx.save();
-        ctx.strokeStyle = '#F4B400';
-        ctx.lineWidth = 5;
+        ctx.strokeStyle = sparkTease > 0.1 ? '#FFE46B' : '#F4B400';
+        ctx.lineWidth = sparkTease > 0.1 ? 8 : 5;
         ctx.lineCap = 'round';
-        for (let i = 0; i < 6; i++) {
-          const a = -Math.PI + (i / 5) * Math.PI;
+        for (let i = 0; i < (sparkTease > 0.1 ? 9 : 6); i++) {
+          const a = -Math.PI + (i / (sparkTease > 0.1 ? 8 : 5)) * Math.PI;
           ctx.beginPath();
           ctx.moveTo(540 + Math.cos(a) * 14, 810 + Math.sin(a) * 14);
-          ctx.lineTo(540 + Math.cos(a) * (34 * spark + 16), 810 + Math.sin(a) * (34 * spark + 16));
+          ctx.lineTo(540 + Math.cos(a) * (sparkLen * spark + 16), 810 + Math.sin(a) * (sparkLen * spark + 16));
           ctx.stroke();
         }
         ctx.restore();

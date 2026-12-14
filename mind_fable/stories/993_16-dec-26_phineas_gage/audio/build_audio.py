@@ -206,15 +206,15 @@ cue(sfx, clang, EV["b5_rod_land"], -8.0, 0.0, "b5_rod_drop_clang", "01_Metal_cli
 boing = load(RAW / "01_Boing_Spring_Mouth_harp_downward_1.wav_48k.wav", start=0.0, end=0.72, fi=0.005, fo=0.10, snap=True)
 cue(sfx, boing, EV["b5_arm_stretch"], -10.0, 0.35, "b5_arm_stretch_boing", "01_Boing_Spring_Mouth_harp_downward_1.wav_48k.wav", "b5_arm_stretch")
 
-# B6 Change: door slam right (22.00s) + calendar wipe rustle (24.65s)
+# B6 Change (20.0–23.5s): door slam right (21.00s) + calendar wipe rustle (23.15s)
 slam = load(RAW / "01_Door_Slammed_48k.wav", start=0.0, end=0.95, fi=0.004, fo=0.22, snap=True, snap_thr=0.20)
 cue(sfx, slam, EV["b6_door_slam"], -7.5, 0.55, "b6_door_slam_right", "01_Door_Slammed_48k.wav", "b6_door_slam")
 
 wipe_r = load(SFX_LIB / "foley/paper_rustle.mp3", start=0.0, end=0.45, fi=0.02, fo=0.08, hp=350)
 cue(sfx, wipe_r, EV["b6_cal_wipe"], -11.0, 0.0, "b6_calendar_wipe", "paper_rustle.mp3", "b6_cal_wipe", wide=True)
 
-# B7 Payoff Loop: rapid page flips (25.05 -> 26.15s) + Fable Knock + final boom echo (29.78s)
-for idx, ft in enumerate([25.05, 25.28, 25.50, 25.74, 25.98]):
+# B7 Payoff Loop (23.5–30.0s): rapid page flips (23.55 -> 24.85s) + Fable Knock + final boom echo (29.78s)
+for idx, ft in enumerate([23.55, 23.80, 24.06, 24.34, 24.62]):
     pf = load(RAW / "01_Page_Flip_48k.wav", start=0.0, end=0.30, fi=0.004, fo=0.05, semis=(idx - 2) * 0.7, hp=300, snap=True)
     cue(sfx, pf, ft, -11.0, (idx - 2) * 0.12, f"b7_page_flip_{idx+1}", "01_Page_Flip_48k.wav", "b7_cal_start")
 
@@ -232,13 +232,16 @@ mus = np.zeros((N, 2))
 strings = load(RAW / "01_Mad_Strings_48k.wav", start=0.5, end=1.92, fi=0.25, fo=0.04, lp=4200)
 cue(mus, strings, EV["b2_strings_in"], -15.5, 0.0, "b2_tense_strings", "01_Mad_Strings_48k.wav", "b2_strings_in", wide=True)
 
-piano_warm = load(S989_RAW / "01_piano_melody_2.mp3_48k.wav", start=0.2, end=12.4, fi=0.25, fo=0.40, lp=5200)
+# Warm piano single notes (9.80 -> 21.00 s)
+piano_warm = load(S989_RAW / "01_piano_melody_2.mp3_48k.wav", start=0.2, end=11.4, fi=0.25, fo=0.40, lp=5200)
 cue(mus, piano_warm, EV["b4_piano_in"], -16.0, 0.0, "b4_b5_warm_piano", "01_piano_melody_2.mp3_48k.wav", "b4_piano_in", wide=True)
 
-piano_minor = load(S989_RAW / "02_Deep_Piano_Melody_48k.wav", start=0.2, end=4.4, fi=0.20, fo=0.45, lp=4600)
+# Minor piano turn (21.00 -> 24.90 s)
+piano_minor = load(S989_RAW / "02_Deep_Piano_Melody_48k.wav", start=0.2, end=4.1, fi=0.20, fo=0.45, lp=4600)
 cue(mus, piano_minor, EV["b6_piano_minor"], -15.0, 0.0, "b6_minor_piano", "02_Deep_Piano_Melody_48k.wav", "b6_piano_minor", wide=True)
 
-piano_res = load(S989_RAW / "02_A_-_Piano_Chord_48k.wav", start=0.0, end=3.65, fi=0.15, fo=0.45, lp=4800)
+# Piano resolution (24.90 -> 29.85 s, stops cleanly on loop cut)
+piano_res = load(S989_RAW / "02_A_-_Piano_Chord_48k.wav", start=0.0, end=4.95, fi=0.15, fo=0.45, lp=4800)
 cue(mus, piano_res, EV["b7_cal_stop"], -15.5, 0.0, "b7_piano_resolve", "02_A_-_Piano_Chord_48k.wav", "b7_cal_stop", wide=True)
 
 mus *= duck[:, None]

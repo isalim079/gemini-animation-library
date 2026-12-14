@@ -1,0 +1,12 @@
+{
+ "path": "out/mix.wav",
+ "duration": 5.0,
+ "p_real": 0.758,
+ "verdict": "uncertain",
+ "why": "CLAP head score +1.1 (toward real)",
+ "evidence": [
+  "CLAP head (decides p_real): score +1.1 (toward real); closest reference prompt 'a professionally produced music track' (real side, cos 0.11; best on the other side 'a basic drum machine loop', cos 0.02; prompt cosines are weak context, not the decision)"
+ ],
+ "summary": "mix.wav: uncertain (p_real 0.76; clip thresholds lo 0.17 / hi 0.77): CLAP head score +1.1 (toward real).",
+ "note": "p_real is calibrated on held-out clips (lo 0.17 / hi 0.77 hold ~92% precision there). It hears how a sound sounds, not where it came from: clean professionally synthesized tones (UI sounds, chimes, synth stabs) also read as code-synthesized. Trained on Freesound/Mixkit recordings, pro launch films and music vs numpy-synthesized sounds: see eval/realness/RESULTS.md for accuracy and what fools it"
+}
