@@ -11,6 +11,8 @@ Before any channel video, read **`docs/canon/README.md`** and then, in order:
 
 Then work through the phases in **`docs/canon/MASTER_PROMPT.md`**: story → shot list → build → stills QA → render and sound → final QA with measured numbers.
 
+- **Flow credit cap (83/day):** Before any Google Flow video generation, read `FLOW_CREDIT_RULES.md` and check/update `FLOW_CREDIT_TRACKER.md`. Never exceed 83 credits/day across all agents without owner approval.
+
 ## 2. Protected files: ask permission first (owner's rule)
 - The files in `docs/canon/PROTECTED_FILES.txt` are protected: `docs/canon/`, every channel's `STYLE_SHEET.md`, this file, `CLAUDE.md`, `GEMINI.md`, `.claude/settings.json`, the channel style guides, the voice profiles, and the character sheets and rigs.
 - **Before you edit, overwrite, move, rename or delete any of them, ask the owner.** Say which file, what you want to change and why. Wait for a clear "yes". No answer means no.
