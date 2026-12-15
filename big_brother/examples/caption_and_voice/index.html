@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Big Brother caption and voice audition</title>
+<style>
+  @font-face {
+    font-family: Nunito;
+    src: url(nunito-latin.woff2) format("woff2");
+    font-weight: 200 1000;
+    font-display: block;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 16px;
+    min-height: 100dvh;
+    display: grid;
+    place-items: center;
+    background: #14171d;
+  }
+  main {
+    width: min(390px, calc((100dvh - 82px) * .5625), 100%);
+    display: grid;
+    gap: 12px;
+  }
+  .frame {
+    position: relative;
+    aspect-ratio: 9 / 16;
+    overflow: hidden;
+    background: linear-gradient(160deg, #52637c, #655361 54%, #49363d);
+    border-radius: 10px;
+  }
+  .design-space {
+    position: absolute;
+    width: 1080px;
+    height: 1920px;
+    transform-origin: top left;
+  }
+  #captions {
+    position: absolute;
+    bottom: 486px;
+    left: 90px;
+    width: 810px;
+    margin: 0;
+    text-align: center;
+    font: 800 64px / 1.12 Nunito, sans-serif;
+    color: #fff8ec;
+    -webkit-text-stroke: 5px #241916;
+    paint-order: stroke fill;
+  }
+  .word { display: inline-block; }
+  .emphasis { color: #ffc400; }
+  audio { display: block; width: 100%; }
+</style>
+<main>
+  <div class="frame" aria-label="Vertical caption animation preview">
+    <div class="design-space"><p id="captions"></p></div>
+  </div>
+  <audio controls preload="metadata" src="Big_Brother_Warm_Morning_Audition.wav"
+         aria-label="Big Brother synthetic voice audition"></audio>
+</main>
+<script>
+  const fps = 60;
+  // Times use the checked ASR transcript for this demo. An episode also needs a listen pass.
+  const cues = [
+    { text: "Oh, you're up.", start: 0, end: 1.02, word: "up.", emphasis: .46 },
+    { text: "Did the rain wake you?", start: 1.48, end: 2.86, word: "wake", emphasis: 1.76 },
+    { text: "Come sit a minute.", start: 2.94, end: 4.02, word: "sit", emphasis: 3.22 },
+    { text: "I'll put the kettle on.", start: 4.02, end: 5.44, word: "kettle", emphasis: 4.60 },
+  ];
+  const preview = document.querySelector(".frame");
+  const stage = document.querySelector(".design-space");
+  const captions = document.querySelector("#captions");
+  const audio = document.querySelector("audio");
+  const clamp = (x) => Math.max(0, Math.min(1, x));
+  const easeOut = (x) => 1 - (1 - clamp(x)) ** 3;
+  let displayed;
+  let stressed;
+
+  new ResizeObserver(() => {
+    stage.style.transform = "scale(" + preview.clientWidth / 1080 + ")";
+  }).observe(preview);
+
+  window.render = (seconds) => {
+    const frame = Math.round(seconds * fps);
+    const cue = cues.find(({start, end}) =>
+      frame >= Math.round(start * fps) && frame < Math.round(end * fps));
+    if (cue !== displayed) {
+      captions.replaceChildren();
+      displayed = cue;
+      stressed = undefined;
+      if (cue) {
+        for (const [index, word] of cue.text.split(" ").entries()) {
+          if (index) captions.append(" ");
+          const span = document.createElement("span");
+          span.className = "word";
+          span.textContent = word;
+          captions.append(span);
+          if (word === cue.word) stressed = span;
+        }
+      }
+    }
+    if (!cue) return;
+    const entrance = easeOut((frame - Math.round(cue.start * fps)) / 6);
+    const dy = 10 * (1 - entrance);
+    captions.style.transform = "translateY(" + dy + "px) scale(" + (.98 + .02 * entrance) + ")";
+    const tail = cue === cues.at(-1) ? clamp((Math.round(cue.end * fps) - frame) / 4) : 1;
+    captions.style.opacity = (.80 + .20 * entrance) * tail;
+    const offset = frame - Math.round(cue.emphasis * fps);
+    stressed.classList.toggle("emphasis", offset >= 0);
+    stressed.style.transform = "scale(" + (1 + .04 * clamp(1 - Math.abs(offset - 4) / 4)) + ")";
+  };
+
+  let request = 0;
+  function drawFromAudio() {
+    window.render(audio.currentTime);
+    request = audio.paused ? 0 : requestAnimationFrame(drawFromAudio);
+  }
+  audio.addEventListener("play", () => {
+    if (!request) drawFromAudio();
+  });
+  for (const event of ["seeked", "ended", "pause"]) {
+    audio.addEventListener(event, () => window.render(audio.currentTime));
+  }
+  window.render(0);
+</script>
+</html>
