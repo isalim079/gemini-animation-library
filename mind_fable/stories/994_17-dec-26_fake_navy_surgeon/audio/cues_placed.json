@@ -1,0 +1,338 @@
+{
+  "duration": 36.0,
+  "cues": [
+    {
+      "t": 3.5,
+      "end": 15.0,
+      "label": "b2_b5_tense_strings",
+      "gain_db": -15.5,
+      "pan": 0.0,
+      "source": "01_Mad_Strings_48k.wav",
+      "on": "b2_strings_in"
+    },
+    {
+      "t": 22.05,
+      "end": 24.241,
+      "label": "b8_twist_piano_note",
+      "gain_db": -11.5,
+      "pan": 0.0,
+      "source": "02_A_-_Piano_Chord_48k.wav",
+      "on": "b8_piano"
+    },
+    {
+      "t": 30.25,
+      "end": 32.45,
+      "label": "b11_warm_resolve",
+      "gain_db": -13.0,
+      "pan": 0.0,
+      "source": "01_piano_melody_2.mp3_48k.wav",
+      "on": "b11"
+    },
+    {
+      "t": 0.05,
+      "end": 1.31,
+      "label": "b1_ship_creak",
+      "gain_db": -14.5,
+      "pan": -0.25,
+      "source": "door_creak.mp3",
+      "on": "b1_creak"
+    },
+    {
+      "t": 0.15,
+      "end": 0.668,
+      "label": "b1_page_flip_1",
+      "gain_db": -10.5,
+      "pan": -0.18,
+      "source": "01_Page_Flip_48k.wav",
+      "on": "b1_page1"
+    },
+    {
+      "t": 1.35,
+      "end": 1.95,
+      "label": "b1_page_flip_2",
+      "gain_db": -12.0,
+      "pan": -0.15,
+      "source": "paper_rustle.mp3",
+      "on": "b1_page2"
+    },
+    {
+      "t": 2.15,
+      "end": 2.655,
+      "label": "b1_lamp_squeak",
+      "gain_db": -15.0,
+      "pan": 0.0,
+      "source": "01_Metal_clink_sqeak_rub_Mechanism_Pump_Saw_chop_48k.wav",
+      "on": "b1_lamp_squeak"
+    },
+    {
+      "t": 3.15,
+      "end": 5.086,
+      "label": "b2_distant_ship_horn",
+      "gain_db": -13.0,
+      "pan": -0.35,
+      "source": "01_Booms.wav_48k.wav",
+      "on": "b2_ship_horn"
+    },
+    {
+      "t": 4.0,
+      "end": 4.143,
+      "label": "b2_korea_stamp",
+      "gain_db": -8.5,
+      "pan": -0.1,
+      "source": "wood_knock_0.wav",
+      "on": "b2_stamp"
+    },
+    {
+      "t": 6.3,
+      "end": 7.05,
+      "label": "b3_diploma_rattle",
+      "gain_db": -11.5,
+      "pan": -0.1,
+      "source": "paper_rustle.mp3",
+      "on": "b3_paper_rattle"
+    },
+    {
+      "t": 6.8,
+      "end": 9.1,
+      "label": "b3_heartbeat_dread",
+      "gain_db": -10.0,
+      "pan": 0.0,
+      "source": "01_Four_Heartbeats_HQ_BeatSmith.wav_48k.wav",
+      "on": "b3_hb1"
+    },
+    {
+      "t": 9.55,
+      "end": 9.559,
+      "label": "b4_beep1",
+      "gain_db": -12.0,
+      "pan": -0.3,
+      "source": "soft_chime.mp3",
+      "on": "b4_beep1"
+    },
+    {
+      "t": 10.25,
+      "end": 10.259,
+      "label": "b4_beep2",
+      "gain_db": -12.0,
+      "pan": 0.0,
+      "source": "soft_chime.mp3",
+      "on": "b4_beep2"
+    },
+    {
+      "t": 10.95,
+      "end": 10.958,
+      "label": "b4_beep3",
+      "gain_db": -12.0,
+      "pan": 0.3,
+      "source": "soft_chime.mp3",
+      "on": "b4_beep3"
+    },
+    {
+      "t": 12.0,
+      "end": 12.339,
+      "label": "b5_whip_pan",
+      "gain_db": -9.5,
+      "pan": 0.0,
+      "source": "whoosh_soft.mp3",
+      "on": "b5_whip"
+    },
+    {
+      "t": 12.1,
+      "end": 15.0,
+      "label": "b5_clock_ticks",
+      "gain_db": -14.0,
+      "pan": 0.12,
+      "source": "10_clock_ticking_fast_48k.wav",
+      "on": "b5"
+    },
+    {
+      "t": 12.35,
+      "end": 12.578,
+      "label": "b5_flip1",
+      "gain_db": -11.5,
+      "pan": -0.05,
+      "source": "01_Page_Flip_48k.wav",
+      "on": "b5_flip1"
+    },
+    {
+      "t": 12.85,
+      "end": 13.075,
+      "label": "b5_flip2",
+      "gain_db": -11.5,
+      "pan": -0.05,
+      "source": "01_Page_Flip_48k.wav",
+      "on": "b5_flip2"
+    },
+    {
+      "t": 13.3,
+      "end": 13.519,
+      "label": "b5_flip3",
+      "gain_db": -11.5,
+      "pan": -0.05,
+      "source": "01_Page_Flip_48k.wav",
+      "on": "b5_flip3"
+    },
+    {
+      "t": 13.7,
+      "end": 13.912,
+      "label": "b5_flip4",
+      "gain_db": -11.5,
+      "pan": -0.05,
+      "source": "01_Page_Flip_48k.wav",
+      "on": "b5_flip4"
+    },
+    {
+      "t": 14.05,
+      "end": 14.257,
+      "label": "b5_flip5",
+      "gain_db": -11.5,
+      "pan": -0.05,
+      "source": "01_Page_Flip_48k.wav",
+      "on": "b5_flip5"
+    },
+    {
+      "t": 14.38,
+      "end": 14.581,
+      "label": "b5_flip6",
+      "gain_db": -11.5,
+      "pan": -0.05,
+      "source": "01_Page_Flip_48k.wav",
+      "on": "b5_flip6"
+    },
+    {
+      "t": 14.68,
+      "end": 14.875,
+      "label": "b5_flip7",
+      "gain_db": -11.5,
+      "pan": -0.05,
+      "source": "01_Page_Flip_48k.wav",
+      "on": "b5_flip7"
+    },
+    {
+      "t": 15.0,
+      "end": 16.18,
+      "label": "b6_clock_tick_stop",
+      "gain_db": -13.5,
+      "pan": -0.35,
+      "source": "clock_tick.mp3",
+      "on": "b6"
+    },
+    {
+      "t": 16.2,
+      "end": 16.4,
+      "label": "b6_lamp_click",
+      "gain_db": -7.5,
+      "pan": 0.2,
+      "source": "phone_click.mp3",
+      "on": "b6_lamp_click"
+    },
+    {
+      "t": 18.08,
+      "end": 18.168,
+      "label": "b7_newspaper_flap",
+      "gain_db": -10.0,
+      "pan": 0.0,
+      "source": "cloth_whoosh_0.wav",
+      "on": "b7_paper_flap"
+    },
+    {
+      "t": 19.2,
+      "end": 19.29,
+      "label": "b7_tap1",
+      "gain_db": -10.5,
+      "pan": -0.12,
+      "source": "wood_knock_1.wav",
+      "on": "b7_tap1"
+    },
+    {
+      "t": 19.65,
+      "end": 19.74,
+      "label": "b7_tap2",
+      "gain_db": -10.5,
+      "pan": -0.12,
+      "source": "wood_knock_1.wav",
+      "on": "b7_tap2"
+    },
+    {
+      "t": 21.85,
+      "end": 22.16,
+      "label": "b8_paper_tear",
+      "gain_db": -8.5,
+      "pan": -0.15,
+      "source": "paper_rustle.mp3",
+      "on": "b8_tear"
+    },
+    {
+      "t": 22.2,
+      "end": 22.475,
+      "label": "b8_leo_gasp",
+      "gain_db": -11.0,
+      "pan": 0.25,
+      "source": "01_Nose_inhale_-_breathe_48k.wav",
+      "on": "b8_gasp"
+    },
+    {
+      "t": 24.5,
+      "end": 24.81,
+      "label": "b9_name_stamp",
+      "gain_db": -9.5,
+      "pan": 0.0,
+      "source": "hand_slap_0.wav",
+      "on": "b9_stamp"
+    },
+    {
+      "t": 25.4,
+      "end": 25.662,
+      "label": "b9_tag_clink",
+      "gain_db": -11.5,
+      "pan": 0.0,
+      "source": "01_Metal_clink_sqeak_rub_Mechanism_Pump_Saw_chop_48k.wav",
+      "on": "b9_clink"
+    },
+    {
+      "t": 27.18,
+      "end": 27.834,
+      "label": "b10_bars_clang",
+      "gain_db": -7.5,
+      "pan": 0.0,
+      "source": "01_Door_Slammed_48k.wav",
+      "on": "b10_bars_clang"
+    },
+    {
+      "t": 30.08,
+      "end": 31.03,
+      "label": "b11_door_creak",
+      "gain_db": -11.5,
+      "pan": -0.45,
+      "source": "door_creak.mp3",
+      "on": "b11_door_creak"
+    },
+    {
+      "t": 30.8,
+      "end": 32.35,
+      "label": "b11_footsteps_fade",
+      "gain_db": -12.5,
+      "pan": -0.35,
+      "source": "01_Footsteps__Tile__Male_Sneakers__Slow_Pace.wav_48k.wav",
+      "on": "b11_footsteps"
+    },
+    {
+      "t": 34.4,
+      "end": 34.905,
+      "label": "b12_lamp_squeak_loop",
+      "gain_db": -15.5,
+      "pan": 0.0,
+      "source": "01_Metal_clink_sqeak_rub_Mechanism_Pump_Saw_chop_48k.wav",
+      "on": "b12_lamp_squeak"
+    },
+    {
+      "t": 35.4,
+      "end": 35.918,
+      "label": "b12_page_flip_loop",
+      "gain_db": -11.5,
+      "pan": -0.18,
+      "source": "01_Page_Flip_48k.wav",
+      "on": "b12_page_loop"
+    }
+  ]
+}
