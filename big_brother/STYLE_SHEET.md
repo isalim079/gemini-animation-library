@@ -2,7 +2,7 @@
 
 **Channel** @bigBrother079 · **Medium** Original drawn 2D characters in layered, dimensional environments
 
-**Edition** December 2026 · **Master reference** [Owner-supplied character sheet](<characters/Big Brother Character Sheet(2).png>)
+**Edition** December 2026 (rev. 2) · **Master reference** [Owner-supplied character sheet](<characters/Big Brother Character Sheet(2).png>)
 
 > **Protected. Ask the owner before changing, moving, or deleting this sheet or the canonical character artwork.**
 
@@ -23,6 +23,8 @@ Give a new agent this instruction with the story path:
     captions, cover and QA. Report measured results and any concrete blocker.
 
 **Priority when a shot is hard.** Keep the story meaning, character identity, readable physical contact, intelligible acting, and scene geography. Simplify the camera, background, lighting effects, or visible scope of an action first. Use an insert with bespoke artwork if it makes the action clearer. Keep a failed shot in the animatic and repair it before exporting the episode.
+
+**Drama episodes.** When a story is based on a real person or event, or is a quiet adult drama, also follow Section 12. When a story needs characters beyond Big Brother, follow Section 13. When a story depends on a phone, map, letter or other screen/paper prop, follow Section 14.
 
 ## 2. Style and evidence
 
@@ -52,6 +54,8 @@ REA Video ran locally on the polished test and on about **03:10–03:22** of *Sn
 | Long-form YouTube | 1920×1080, native 24 fps, 16:9, progressive, SDR Rec.709. Start a new production pipeline with a 60–90 second pilot, then a 3–5 minute repeatable episode. Produce a requested 15–30 minute story scene by scene and preserve the intended runtime. |
 | Shorts or Reels | 1080×1920, native 60 fps, 9:16, progressive, SDR Rec.709. Recompose for the vertical frame and preview platform overlays. |
 | Both | Render at delivery resolution. Use one frame rate per master. Export 48 kHz stereo audio. Save clean picture, captioned versions as specified in Section 10, and editable project sources. |
+
+**Format precedence.** Long-form is 1920×1080 at native 24 fps. Shorts and Reels are 1080×1920 at native 60 fps. A story file or director script that asks for another frame rate, true-peak value or lip-sync tolerance is overruled by this sheet unless the owner says otherwise. The three.js 60 fps rule in AGENTS.md applies to vertical Shorts. Rewrite live-action language in a script (lens millimetres, skin gradients, lens reflections of a light source) into this sheet's drawn language: FOV or orthographic scale, cel shadow, small lens highlights.
 
 - Draw character and set layers in **Krita** or **Blender Grease Pencil**. Use **Blender** for the 2D character setup, prop/camera depth, compositing and shot render. Use editable artwork and keyed controls. Use hand-drawn replacement poses when the silhouette turns or a grip changes. Blender MCP can automate scene setup and repetitive operations.
 - For the studio's **three.js** vertical workflow, reuse its renderer and make window.render(t) deterministic. Start only when fonts and assets are ready, set pixel ratio to 1 and fix seeds. Carry per-shot Blender renders or transparent layers into the template when the episode uses Blender for acting. Use a native export cadence.
@@ -124,7 +128,7 @@ Record camera position, target, FOV or orthographic scale at the start and end a
 | Lightweight timing scratch | Qwen3-TTS-12Hz-**0.6B-CustomVoice**. Useful for draft timing. The local wrapper discards instruct for this model. Keep the final voice decision based on the approved sound. |
 | Genuine human recording | Record an actor locally with consent and keep clean WAVs. Clone a real voice only with permission and save the scope of use. Do not imitate voices from a reference film or tutorial. |
 
-Use the local environment **skills/lemo-opuscar/.venv/bin/python**. This workspace has Qwen model snapshots under **.cache/huggingface/hub/**. Load a cached snapshot directory with local_files_only=True for reliable offline use. On Apple Silicon, use PyTorch MPS and float32 if supported. CPU is a local fallback. Write at the rate returned by Qwen, then convert selected takes to 48 kHz mono WAV for edit. Model capability and support vary by checkpoint. [Qwen model and API documentation](https://github.com/QwenLM/Qwen3-TTS#qwen3-tts-models)
+Use the local environment **skills/lemo-opuscar/.venv/bin/python**. This workspace has Qwen model snapshots under **.cache/huggingface/hub/**. Load a cached snapshot directory with local_files_only=True for reliable offline use. Use PyTorch MPS on Apple Silicon or CUDA on an NVIDIA/Linux machine, with float32 if supported. CPU is a local fallback. Write at the rate returned by Qwen, then convert selected takes to 48 kHz mono WAV for edit. Model capability and support vary by checkpoint. [Qwen model and API documentation](https://github.com/QwenLM/Qwen3-TTS#qwen3-tts-models)
 
 ### Run a directed take
 
@@ -140,7 +144,7 @@ Run the workspace Python used above. Set HF_HOME to the repo’s .cache/huggingf
     )
     model = Qwen3TTSModel.from_pretrained(
         model_path,
-        device_map="mps" if torch.backends.mps.is_available() else "cpu",
+        device_map="cuda" if torch.cuda.is_available() else ("mps" if torch.backends.mps.is_available() else "cpu"),
         dtype=torch.float32,
         local_files_only=True,
         attn_implementation="sdpa",
@@ -190,6 +194,7 @@ Keep model ID/revision, speaker or reference authorization, seed when available,
 - **Use silence and music deliberately.** Keep dialogue and the action readable first. Bring in a restrained original or licensed cue when the scene needs a shift. Leave entrances, exits, and reaction space. Duck score gently under speech and use approved stems for revisions. Fit the music around the performance. Keep sound from the reference film out of the production.
 - **Mix in stems.** Save dialogue, Foley, ambience and music WAVs with the same origin, plus a stereo mix. Use clip gain and manual rides before heavy compression. Preserve consonants, breaths and quiet acting. During dialogue start with the bed 8–14 dB below the voice in that scene, then adjust by ear. Avoid hard gating, overdone denoise, one loud sound on every cut, and a music cue louder than a key line.
 - **Master and verify.** Target **−14.0 LUFS integrated ±0.8**, **true peak ≤ −1.5 dBTP**, **zero clipped samples** on the final encoded file. Measure with FFmpeg ebur128 or loudnorm, audit with the workspace earshot tooling, and play the export on headphones and a small speaker. Review any major or critical earshot findings and retest after fixes. Verify individual cue contacts from the picture and waveform, including quiet ones earshot may miss. Report measured results, realness diagnostics if available, sync evidence, and unresolved issues. Never use a score to certify an unheard performance.
+- **Scored silence (drama).** Write silence into the cue sheet as a decision. Keep music out of a reveal, a hard question and a held reaction until a character acts. Bring in a note or phrase after the action, not before it. Duck room tone under lines. Never trim a scripted pause for pace.
 - **Rights and files.** Prefer studio recordings, then verifiable CC0/CC BY or equivalent commercially allowed files. Save source URL, creator, license, version or download date, and alteration notes in CREDITS.md. Confirm source permissions for music and voice. Store no third-party sample whose license is missing in the finished master.
 
 ## 10. Captions and on-screen text
@@ -240,3 +245,26 @@ Defaults for delivery are H.264 MP4, yuv420p, SDR Rec.709, AAC stereo 48 kHz, an
 - cues_report.json and the QA records with shot checks, measured final media results, earshot report, and any limitations. Save proven reusable shots, rigs or set/beat assets when the episode creates them. Keep a preview and minimal instructions to reproduce each asset.
 
 Run the internal gates in order and finish the whole requested story once the owner has asked for production. Keep draft and preview files identifiable. Deliver the master only after the actual export has been checked.
+
+## 12. Drama and true-story episodes
+
+- **Source and facts.** Name the source in publish_guide.md. List which story elements are verified and which are dramatised. Title, description, pinned comment and cover state only the verified core. Dramatised dialogue, messages, letters, jobs and chronology are never described as real events.
+- **Anonymise.** Use new names and an invented face. Show no real employer, address, school, library, licence plate, city skyline or readable sign. End card for true-story episodes: "Inspired by a true story reported by [source]. Names and dialogue changed." Hold it long enough to read, with no logo animation or subscribe prompt.
+- **Dignity.** The lead is competent, observant and loved. No character laughs at them or plays their struggle for comedy. A witness reacts with confusion, then understanding, then tenderness. Pity, miracle endings and "fixed" outcomes are failures. The ending shows continuing effort.
+- **Invented documents.** Letters, forms and private messages that the story invents are not read aloud or shown legibly unless the owner supplies the exact wording. Draw handwriting as shapes, show the folded paper and the reader's face, and let the reaction carry it.
+- **Quiet register.** Use the sheet's neutral, serious, sad and thinking expressions as the base. Keep laugh and surprise for real release. Let hands, breath, eyelids and holds carry feeling. No narrator and no spoken theme statement.
+- **Fail gates.** Any real identifier on screen, a legible invented letter, a mocked lead, or an ending that claims a cure fails the episode regardless of other scores.
+
+## 13. Story cast and ageing
+
+- **Cast sheets.** Every speaking story character needs an approved sheet before the animatic: five views, key expressions, outfit variants, palette, and height relative to the others (for example, head to shoulder). Use the same line weights and palette rules as Big Brother. Character sheets are protected; ask the owner before adding or changing one.
+- **Canon traits.** If a story needs a character whose traits contradict Big Brother's canon notes on the master sheet, make that person a separate character with their own sheet. Do not dress Big Brother as them.
+- **Ageing.** Define the age stages in the story. Each stage gets an approved variant: grey amount in hair and beard as an overlay on the same masses, posture, and clothing tone. Change stage only at a marked time passage. Glasses frame, hair silhouette, watch side and body proportions stay constant. Record the stage per shot in timeline.json.
+- **Wardrobe and props.** Track a per-shot table of wardrobe, hand-held props, and where each prop was last seen.
+
+## 14. Phone, paper and screen props
+
+- **Phone.** One authoritative transform, with face-up/face-down state recorded for every shot. Silent phones vibrate on the table; use a short wooden buzz, not a musical ringtone. Place the buzz on the frame the phone visibly moves, within ±1 delivery frame.
+- **Screen text.** Draw it as a separate layer: white on dark translucent grey, sender bold, message regular. In an insert, the phone occupies at least 45% of frame height and its text stays readable at phone size. Use no brand UI, logos, carrier names, profile photos or emoji. Keep reflections off the text. Store screen text IDs in timeline.json.
+- **Paper, maps and letters.** Record the orientation (degrees rotated) and fold state per shot. A map turn needs the approved hand pose at the grip and a clear before/after, so the audience reads the change with the sound off. Place paper sounds on contact frames.
+- **Hands.** Draw the hand poses a shot needs, from the correct side, with the watch on the anatomical left. Keep anchor drift within 2 px at 1080-line review size, as in Section 6.
