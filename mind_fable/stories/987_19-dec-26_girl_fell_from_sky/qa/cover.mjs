@@ -15,10 +15,13 @@ const { chromium } = require(path.join(WS, 'skills', 'lemo-opuscar', 'node_modul
 
 const MIME = { '.html': 'text/html', '.js': 'application/javascript', '.json': 'application/json', '.css': 'text/css', '.woff2': 'font/woff2' };
 
+const THREE_DIR = path.join(WS, 'skills', 'lemo-opuscar', 'node_modules', 'three');
 const server = http.createServer((q, r) => {
   const cleanUrl = decodeURIComponent((q.url || '/').split('?')[0]);
   const rel = cleanUrl === '/' ? 'index.html' : cleanUrl.replace(/^\/+/, '');
-  const f = path.join(ROOT, rel);
+  const f = rel.startsWith('three/')
+    ? path.join(THREE_DIR, rel.slice('three/'.length))
+    : path.join(ROOT, rel);
   if (!fs.existsSync(f) || fs.statSync(f).isDirectory()) { r.writeHead(404); return r.end(); }
   r.writeHead(200, { 'Content-Type': MIME[path.extname(f)] || 'application/octet-stream' });
   fs.createReadStream(f).pipe(r);

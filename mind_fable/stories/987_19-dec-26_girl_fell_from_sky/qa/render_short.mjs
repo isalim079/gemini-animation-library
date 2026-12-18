@@ -31,10 +31,13 @@ const MIME = {
   '.woff2': 'font/woff2',
 };
 
+const THREE_DIR = path.join(WS, 'skills', 'lemo-opuscar', 'node_modules', 'three');
 const server = http.createServer((req, res) => {
   const urlPath = decodeURIComponent((req.url || '/').split('?')[0]);
   const rel = urlPath === '/' ? 'index.html' : urlPath.replace(/^\/+/, '');
-  const filePath = path.join(ROOT, rel);
+  const filePath = rel.startsWith('three/')
+    ? path.join(THREE_DIR, rel.slice('three/'.length))
+    : path.join(ROOT, rel);
   if (!fs.existsSync(filePath) || fs.statSync(filePath).isDirectory()) {
     console.error('404:', urlPath);
     res.writeHead(404);
