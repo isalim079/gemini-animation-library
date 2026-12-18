@@ -1,0 +1,30 @@
+[
+  {
+    "file": "t_00.00.jpg",
+    "face_luma": 207.7,
+    "bg_luma": 9.2,
+    "contrast": 198.5,
+    "hoodie_hue_deg": 45.8
+  },
+  {
+    "file": "t_33.00.jpg",
+    "face_luma": 34.7,
+    "bg_luma": 32.5,
+    "contrast": 2.2,
+    "hoodie_hue_deg": -1.0
+  },
+  {
+    "file": "t_46.40.jpg",
+    "face_luma": 245.3,
+    "bg_luma": 98.9,
+    "contrast": 146.4,
+    "hoodie_hue_deg": 41.1
+  },
+  {
+    "file": "t_69.00.jpg",
+    "face_luma": 239.1,
+    "bg_luma": 32.9,
+    "contrast": 206.3,
+    "hoodie_hue_deg": 42.4
+  }
+]

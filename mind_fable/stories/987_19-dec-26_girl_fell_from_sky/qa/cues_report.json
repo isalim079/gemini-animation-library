@@ -1,0 +1,440 @@
+{
+  "file": "D:\\Salim\\personal_project\\gemini-animation-library\\mind_fable\\stories\\987_19-dec-26_girl_fell_from_sky\\out\\final_short.mp4",
+  "measure": {
+    "duration": 72.0,
+    "lufs": -14.0,
+    "true_peak_dbtp": -1.1,
+    "lra_lu": 4.1,
+    "centroid_hz": 491,
+    "rolloff95_hz": 1193,
+    "onsets_per_s": 2.56,
+    "clipped_samples": 0
+  },
+  "realness": {
+    "p_real": 0.876,
+    "verdict": "real or pro-produced",
+    "why": "0 of 18 windows lean synthesized (p_real < 0.5); mean CLAP head score +1.8"
+  },
+  "timeline_summary": "final_short.mp4: 0:00.00-1:12.00 (72.0 s). Loudness -14.0 LUFS integrated, true peak -1.1 dBTP, LRA 4.1 LU; loudest 0:30.50-0:33.50 (-12.1 LUFS short-term). 2 stop-down(s)/gap(s): 0:16.65 0.8 s drop, 1:10.20 0.9 s drop. No steady beat grid (pulse clarity 0.05 < 0.15). 5 section(s): 0:00.00-0:06.76 funk music, vocal chop, confident and cool; 0:06.76-0:34.38 funk music?, vocal chop, confident and cool | also: rain on surface, rain (AST) | voice: voice-over narration; 0:34.38-0:50.07 also: bicycle, boat, water vehicle (AST) | voice: voice-over narration; 0:50.07-0:56.18 funk music?, vocal chop, confident and cool; 0:56.18-1:12.00 lo-fi hip hop beat?, acoustic guitar, confident and cool | also: rain on surface (AST) | voice: voice-over narration. 250 events (3.5/s); 20 tagged (11 voice, 3 hit, 2 note, 2 ui, 2 foley; tags are hints). Strongest accents over a running bed: 0:00.17 +50 dB, 0:27.61 +36 dB, 0:30.52 +36 dB (spoken word). Sync to 40 cuts: 25% have an onset within 1 frame (chance 23%), 65% within 100 ms, median |offset| 62 ms; 8% land on a strong accent (>= 17 dB over the bed) within 1 frame (chance 5%); 3 only by a level peak (soft whoosh / swell?); 11 without a hit: 0:04.37, 0:04.57, 0:10.97, 0:12.60, 0:19.20, 0:21.67. Sync to 51 cues: 39% have an onset within 40 ms (chance 27%), 72% within 100 ms, median |offset| 41 ms; 6% land on a strong accent (>= 17 dB over the bed) within 40 ms (chance 5%); 3 met by a whoosh / riser peak; 4 only by a level peak (soft whoosh / swell?); 7 without a hit: 0:12.55, 0:33.70, 0:36.30, 0:38.40, 0:45.60, 1:10.50.",
+  "critique": {
+    "verdict": "launch-grade",
+    "summary": "final_short.mp4 vs 7 reference films (bundled launch films): launch-grade - 22 of 23 scored metrics in range (weighted 97%), 0 critical and 0 major issues. Fix first: thin bottom: add a sub layer (sub drop or kick) under reveals, or pick music with real low end (-23.6 dB share, refs -16.2 dB .. -4.1 dB).",
+    "actions": [
+      {
+        "weight": "minor",
+        "metric": "band_sub",
+        "action": "thin bottom: add a sub layer (sub drop or kick) under reveals, or pick music with real low end (-23.6 dB share, refs -16.2 dB .. -4.1 dB)"
+      }
+    ]
+  },
+  "cues": [
+    {
+      "t": 0.0,
+      "dur": 16.6,
+      "source": "wind_storm",
+      "label": "wind_roar_bed",
+      "gain_db": -14.0,
+      "pan": -0.25
+    },
+    {
+      "t": 0.0,
+      "dur": 8.5,
+      "source": "thunder_distant",
+      "label": "distant_thunder_bed",
+      "gain_db": -13.0,
+      "pan": 0.25
+    },
+    {
+      "t": 8.5,
+      "dur": 8.0,
+      "source": "thunder_distant",
+      "label": "distant_thunder_bed_2",
+      "gain_db": -14.5,
+      "pan": -0.2
+    },
+    {
+      "t": 17.45,
+      "dur": 23.15,
+      "source": "jungle_ambience",
+      "label": "jungle_bed_1",
+      "gain_db": -15.0,
+      "pan": 0.2
+    },
+    {
+      "t": 33.0,
+      "dur": 3.6,
+      "source": "stream_water",
+      "label": "stream_trickle",
+      "gain_db": -17.0,
+      "pan": 0.3
+    },
+    {
+      "t": 36.3,
+      "dur": 8.55,
+      "source": "river_water",
+      "label": "river_widening_jcut",
+      "gain_db": -15.5,
+      "pan": -0.25
+    },
+    {
+      "t": 40.6,
+      "dur": 4.65,
+      "source": "rain_foliage",
+      "label": "rain_on_foliage",
+      "gain_db": -14.5,
+      "pan": 0.25
+    },
+    {
+      "t": 44.85,
+      "dur": 4.5,
+      "source": "river_water",
+      "label": "river_jcut_s23",
+      "gain_db": -14.5,
+      "pan": -0.25
+    },
+    {
+      "t": 45.6,
+      "dur": 4.0,
+      "source": "dawn_birds",
+      "label": "dawn_birds_zico_look",
+      "gain_db": -15.5,
+      "pan": 0.35
+    },
+    {
+      "t": 49.35,
+      "dur": 1.65,
+      "source": "jungle_ambience",
+      "label": "palm_roof_wind",
+      "gain_db": -16.5,
+      "pan": -0.3
+    },
+    {
+      "t": 53.25,
+      "dur": 17.25,
+      "source": "jungle_ambience",
+      "label": "jungle_resolve",
+      "gain_db": -16.5,
+      "pan": 0.25
+    },
+    {
+      "t": 57.5,
+      "dur": 12.8,
+      "source": "river_water",
+      "label": "calm_river",
+      "gain_db": -16.0,
+      "pan": -0.25
+    },
+    {
+      "t": 70.5,
+      "dur": 1.5,
+      "source": "wind_storm",
+      "label": "wind_jcut_loop",
+      "gain_db": -15.0,
+      "pan": -0.2
+    },
+    {
+      "t": 1.0,
+      "dur": 2.2,
+      "source": "thunder_distant",
+      "label": "s01_thunder_roll",
+      "gain_db": -11.5,
+      "pan": 0.0
+    },
+    {
+      "t": 3.37,
+      "dur": 0.55,
+      "source": "sub_thud",
+      "label": "s03_shock_sub_thud",
+      "gain_db": -8.5,
+      "pan": 0.0
+    },
+    {
+      "t": 5.0,
+      "dur": 0.35,
+      "source": "stamp_paper",
+      "label": "s04_stamp",
+      "gain_db": -10.5,
+      "pan": 0.0
+    },
+    {
+      "t": 11.2,
+      "dur": 0.45,
+      "source": "cloth_flap",
+      "label": "s06_cloth_flap",
+      "gain_db": -14.0,
+      "pan": 0.0
+    },
+    {
+      "t": 12.12,
+      "dur": 0.35,
+      "source": "marker_paper",
+      "label": "s06_red_x_marker",
+      "gain_db": -12.5,
+      "pan": 0.0
+    },
+    {
+      "t": 12.55,
+      "dur": 1.85,
+      "source": "thunder_crack",
+      "label": "s07_thunder_crack",
+      "gain_db": -7.5,
+      "pan": 0.0
+    },
+    {
+      "t": 13.3,
+      "dur": 1.15,
+      "source": "metal_creak",
+      "label": "s07_wing_metal_creak",
+      "gain_db": -11.5,
+      "pan": 0.0
+    },
+    {
+      "t": 17.6,
+      "dur": 0.9,
+      "source": "leaf_rustle",
+      "label": "s09_sit_up_leaves",
+      "gain_db": -16.0,
+      "pan": 0.0
+    },
+    {
+      "t": 19.7,
+      "dur": 0.6,
+      "source": "leaf_rustle",
+      "label": "s09_uneven_steps",
+      "gain_db": -15.5,
+      "pan": 0.0
+    },
+    {
+      "t": 22.0,
+      "dur": 0.32,
+      "source": "stamp_paper",
+      "label": "s11_badge_92",
+      "gain_db": -11.5,
+      "pan": 0.0
+    },
+    {
+      "t": 23.3,
+      "dur": 0.4,
+      "source": "sub_thud",
+      "label": "s11_badge_1",
+      "gain_db": -12.0,
+      "pan": 0.0
+    },
+    {
+      "t": 27.3,
+      "dur": 0.85,
+      "source": "leaf_rustle",
+      "label": "s13_canopy_swish",
+      "gain_db": -14.5,
+      "pan": 0.0
+    },
+    {
+      "t": 29.75,
+      "dur": 0.4,
+      "source": "page_flip",
+      "label": "s14_page_flip",
+      "gain_db": -13.0,
+      "pan": 0.0
+    },
+    {
+      "t": 30.6,
+      "dur": 0.65,
+      "source": "frog_call",
+      "label": "s14_frog_call",
+      "gain_db": -16.0,
+      "pan": 0.0
+    },
+    {
+      "t": 34.25,
+      "dur": 2.2,
+      "source": "stream_water",
+      "label": "s16_wading_steps",
+      "gain_db": -15.5,
+      "pan": 0.0
+    },
+    {
+      "t": 38.4,
+      "dur": 0.9,
+      "source": "wood_chime",
+      "label": "s17_people_chime",
+      "gain_db": -11.5,
+      "pan": 0.0
+    },
+    {
+      "t": 38.9,
+      "dur": 0.28,
+      "source": "stamp_paper",
+      "label": "s18_day3_stamp",
+      "gain_db": -12.0,
+      "pan": 0.0
+    },
+    {
+      "t": 39.75,
+      "dur": 0.28,
+      "source": "stamp_paper",
+      "label": "s19_day5_stamp",
+      "gain_db": -12.0,
+      "pan": 0.0
+    },
+    {
+      "t": 40.6,
+      "dur": 0.28,
+      "source": "stamp_paper",
+      "label": "s20_day7_stamp",
+      "gain_db": -12.0,
+      "pan": 0.0
+    },
+    {
+      "t": 45.9,
+      "dur": 0.7,
+      "source": "breath_in",
+      "label": "s23_zico_breath",
+      "gain_db": -14.5,
+      "pan": 0.0
+    },
+    {
+      "t": 46.2,
+      "dur": 0.3,
+      "source": "stamp_paper",
+      "label": "s23_day9_stamp",
+      "gain_db": -12.5,
+      "pan": 0.0
+    },
+    {
+      "t": 48.0,
+      "dur": 1.1,
+      "source": "leaf_rustle",
+      "label": "s24_rush_steps_stop",
+      "gain_db": -13.5,
+      "pan": 0.0
+    },
+    {
+      "t": 53.25,
+      "dur": 0.3,
+      "source": "stamp_paper",
+      "label": "s27_day11_stamp",
+      "gain_db": -12.5,
+      "pan": 0.0
+    },
+    {
+      "t": 53.35,
+      "dur": 3.3,
+      "source": "crowd_murmur",
+      "label": "s27_men_murmur_lcut",
+      "gain_db": -18.5,
+      "pan": 0.0
+    },
+    {
+      "t": 54.6,
+      "dur": 0.95,
+      "source": "water_cup",
+      "label": "s27_cup_water",
+      "gain_db": -14.0,
+      "pan": 0.0
+    },
+    {
+      "t": 58.1,
+      "dur": 0.65,
+      "source": "paddle_water",
+      "label": "s29_paddle_1",
+      "gain_db": -15.0,
+      "pan": 0.0
+    },
+    {
+      "t": 59.3,
+      "dur": 0.65,
+      "source": "paddle_water",
+      "label": "s29_paddle_2",
+      "gain_db": -15.0,
+      "pan": 0.0
+    },
+    {
+      "t": 60.45,
+      "dur": 0.65,
+      "source": "paddle_water",
+      "label": "s29_paddle_3",
+      "gain_db": -15.0,
+      "pan": 0.0
+    },
+    {
+      "t": 71.05,
+      "dur": 0.18,
+      "source": "wood_knock",
+      "label": "fable_knock_1",
+      "gain_db": -9.5,
+      "pan": 0.0
+    },
+    {
+      "t": 71.3,
+      "dur": 0.18,
+      "source": "wood_knock",
+      "label": "fable_knock_2",
+      "gain_db": -9.5,
+      "pan": 0.0
+    },
+    {
+      "t": 71.3,
+      "dur": 0.65,
+      "source": "kalimba",
+      "label": "fable_knock_kalimba",
+      "gain_db": -10.5,
+      "pan": 0.0
+    },
+    {
+      "t": 3.4,
+      "dur": 13.0,
+      "source": "felt_piano",
+      "label": "mus_tension_piano",
+      "gain_db": -12.5,
+      "pan": 0.0
+    },
+    {
+      "t": 17.45,
+      "dur": 6.15,
+      "source": "harp_calm",
+      "label": "mus_aftermath_harp",
+      "gain_db": -13.0,
+      "pan": 0.0
+    },
+    {
+      "t": 23.95,
+      "dur": 0.7,
+      "source": "felt_piano",
+      "label": "mus_92_note",
+      "gain_db": -12.0,
+      "pan": 0.0
+    },
+    {
+      "t": 24.7,
+      "dur": 9.3,
+      "source": "felt_piano",
+      "label": "mus_wrong_answer_2",
+      "gain_db": -13.5,
+      "pan": 0.0
+    },
+    {
+      "t": 33.7,
+      "dur": 0.55,
+      "source": "kalimba",
+      "label": "mus_rule_kalimba",
+      "gain_db": -12.5,
+      "pan": 0.25
+    },
+    {
+      "t": 34.25,
+      "dur": 7.15,
+      "source": "harp_calm",
+      "label": "mus_water_hope",
+      "gain_db": -12.5,
+      "pan": 0.0
+    },
+    {
+      "t": 53.25,
+      "dur": 17.15,
+      "source": "harp_calm",
+      "label": "mus_warm_resolve",
+      "gain_db": -12.0,
+      "pan": 0.0
+    }
+  ]
+}

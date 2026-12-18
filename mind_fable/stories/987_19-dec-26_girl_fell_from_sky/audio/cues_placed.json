@@ -1,0 +1,410 @@
+[
+  {
+    "t": 0.0,
+    "dur": 16.6,
+    "source": "wind_storm",
+    "label": "wind_roar_bed",
+    "gain_db": -14.0,
+    "pan": -0.25
+  },
+  {
+    "t": 0.0,
+    "dur": 8.5,
+    "source": "thunder_distant",
+    "label": "distant_thunder_bed",
+    "gain_db": -13.0,
+    "pan": 0.25
+  },
+  {
+    "t": 8.5,
+    "dur": 8.0,
+    "source": "thunder_distant",
+    "label": "distant_thunder_bed_2",
+    "gain_db": -14.5,
+    "pan": -0.2
+  },
+  {
+    "t": 17.45,
+    "dur": 23.15,
+    "source": "jungle_ambience",
+    "label": "jungle_bed_1",
+    "gain_db": -15.0,
+    "pan": 0.2
+  },
+  {
+    "t": 33.0,
+    "dur": 3.6,
+    "source": "stream_water",
+    "label": "stream_trickle",
+    "gain_db": -17.0,
+    "pan": 0.3
+  },
+  {
+    "t": 36.3,
+    "dur": 8.55,
+    "source": "river_water",
+    "label": "river_widening_jcut",
+    "gain_db": -15.5,
+    "pan": -0.25
+  },
+  {
+    "t": 40.6,
+    "dur": 4.65,
+    "source": "rain_foliage",
+    "label": "rain_on_foliage",
+    "gain_db": -14.5,
+    "pan": 0.25
+  },
+  {
+    "t": 44.85,
+    "dur": 4.5,
+    "source": "river_water",
+    "label": "river_jcut_s23",
+    "gain_db": -14.5,
+    "pan": -0.25
+  },
+  {
+    "t": 45.6,
+    "dur": 4.0,
+    "source": "dawn_birds",
+    "label": "dawn_birds_zico_look",
+    "gain_db": -15.5,
+    "pan": 0.35
+  },
+  {
+    "t": 49.35,
+    "dur": 1.65,
+    "source": "jungle_ambience",
+    "label": "palm_roof_wind",
+    "gain_db": -16.5,
+    "pan": -0.3
+  },
+  {
+    "t": 53.25,
+    "dur": 17.25,
+    "source": "jungle_ambience",
+    "label": "jungle_resolve",
+    "gain_db": -16.5,
+    "pan": 0.25
+  },
+  {
+    "t": 57.5,
+    "dur": 12.8,
+    "source": "river_water",
+    "label": "calm_river",
+    "gain_db": -16.0,
+    "pan": -0.25
+  },
+  {
+    "t": 70.5,
+    "dur": 1.5,
+    "source": "wind_storm",
+    "label": "wind_jcut_loop",
+    "gain_db": -15.0,
+    "pan": -0.2
+  },
+  {
+    "t": 1.0,
+    "dur": 2.2,
+    "source": "thunder_distant",
+    "label": "s01_thunder_roll",
+    "gain_db": -11.5,
+    "pan": 0.0
+  },
+  {
+    "t": 3.37,
+    "dur": 0.55,
+    "source": "sub_thud",
+    "label": "s03_shock_sub_thud",
+    "gain_db": -8.5,
+    "pan": 0.0
+  },
+  {
+    "t": 5.0,
+    "dur": 0.35,
+    "source": "stamp_paper",
+    "label": "s04_stamp",
+    "gain_db": -10.5,
+    "pan": 0.0
+  },
+  {
+    "t": 11.2,
+    "dur": 0.45,
+    "source": "cloth_flap",
+    "label": "s06_cloth_flap",
+    "gain_db": -14.0,
+    "pan": 0.0
+  },
+  {
+    "t": 12.12,
+    "dur": 0.35,
+    "source": "marker_paper",
+    "label": "s06_red_x_marker",
+    "gain_db": -12.5,
+    "pan": 0.0
+  },
+  {
+    "t": 12.55,
+    "dur": 1.85,
+    "source": "thunder_crack",
+    "label": "s07_thunder_crack",
+    "gain_db": -7.5,
+    "pan": 0.0
+  },
+  {
+    "t": 13.3,
+    "dur": 1.15,
+    "source": "metal_creak",
+    "label": "s07_wing_metal_creak",
+    "gain_db": -11.5,
+    "pan": 0.0
+  },
+  {
+    "t": 17.6,
+    "dur": 0.9,
+    "source": "leaf_rustle",
+    "label": "s09_sit_up_leaves",
+    "gain_db": -16.0,
+    "pan": 0.0
+  },
+  {
+    "t": 19.7,
+    "dur": 0.6,
+    "source": "leaf_rustle",
+    "label": "s09_uneven_steps",
+    "gain_db": -15.5,
+    "pan": 0.0
+  },
+  {
+    "t": 22.0,
+    "dur": 0.32,
+    "source": "stamp_paper",
+    "label": "s11_badge_92",
+    "gain_db": -11.5,
+    "pan": 0.0
+  },
+  {
+    "t": 23.3,
+    "dur": 0.4,
+    "source": "sub_thud",
+    "label": "s11_badge_1",
+    "gain_db": -12.0,
+    "pan": 0.0
+  },
+  {
+    "t": 27.3,
+    "dur": 0.85,
+    "source": "leaf_rustle",
+    "label": "s13_canopy_swish",
+    "gain_db": -14.5,
+    "pan": 0.0
+  },
+  {
+    "t": 29.75,
+    "dur": 0.4,
+    "source": "page_flip",
+    "label": "s14_page_flip",
+    "gain_db": -13.0,
+    "pan": 0.0
+  },
+  {
+    "t": 30.6,
+    "dur": 0.65,
+    "source": "frog_call",
+    "label": "s14_frog_call",
+    "gain_db": -16.0,
+    "pan": 0.0
+  },
+  {
+    "t": 34.25,
+    "dur": 2.2,
+    "source": "stream_water",
+    "label": "s16_wading_steps",
+    "gain_db": -15.5,
+    "pan": 0.0
+  },
+  {
+    "t": 38.4,
+    "dur": 0.9,
+    "source": "wood_chime",
+    "label": "s17_people_chime",
+    "gain_db": -11.5,
+    "pan": 0.0
+  },
+  {
+    "t": 38.9,
+    "dur": 0.28,
+    "source": "stamp_paper",
+    "label": "s18_day3_stamp",
+    "gain_db": -12.0,
+    "pan": 0.0
+  },
+  {
+    "t": 39.75,
+    "dur": 0.28,
+    "source": "stamp_paper",
+    "label": "s19_day5_stamp",
+    "gain_db": -12.0,
+    "pan": 0.0
+  },
+  {
+    "t": 40.6,
+    "dur": 0.28,
+    "source": "stamp_paper",
+    "label": "s20_day7_stamp",
+    "gain_db": -12.0,
+    "pan": 0.0
+  },
+  {
+    "t": 45.9,
+    "dur": 0.7,
+    "source": "breath_in",
+    "label": "s23_zico_breath",
+    "gain_db": -14.5,
+    "pan": 0.0
+  },
+  {
+    "t": 46.2,
+    "dur": 0.3,
+    "source": "stamp_paper",
+    "label": "s23_day9_stamp",
+    "gain_db": -12.5,
+    "pan": 0.0
+  },
+  {
+    "t": 48.0,
+    "dur": 1.1,
+    "source": "leaf_rustle",
+    "label": "s24_rush_steps_stop",
+    "gain_db": -13.5,
+    "pan": 0.0
+  },
+  {
+    "t": 53.25,
+    "dur": 0.3,
+    "source": "stamp_paper",
+    "label": "s27_day11_stamp",
+    "gain_db": -12.5,
+    "pan": 0.0
+  },
+  {
+    "t": 53.35,
+    "dur": 3.3,
+    "source": "crowd_murmur",
+    "label": "s27_men_murmur_lcut",
+    "gain_db": -18.5,
+    "pan": 0.0
+  },
+  {
+    "t": 54.6,
+    "dur": 0.95,
+    "source": "water_cup",
+    "label": "s27_cup_water",
+    "gain_db": -14.0,
+    "pan": 0.0
+  },
+  {
+    "t": 58.1,
+    "dur": 0.65,
+    "source": "paddle_water",
+    "label": "s29_paddle_1",
+    "gain_db": -15.0,
+    "pan": 0.0
+  },
+  {
+    "t": 59.3,
+    "dur": 0.65,
+    "source": "paddle_water",
+    "label": "s29_paddle_2",
+    "gain_db": -15.0,
+    "pan": 0.0
+  },
+  {
+    "t": 60.45,
+    "dur": 0.65,
+    "source": "paddle_water",
+    "label": "s29_paddle_3",
+    "gain_db": -15.0,
+    "pan": 0.0
+  },
+  {
+    "t": 71.05,
+    "dur": 0.18,
+    "source": "wood_knock",
+    "label": "fable_knock_1",
+    "gain_db": -9.5,
+    "pan": 0.0
+  },
+  {
+    "t": 71.3,
+    "dur": 0.18,
+    "source": "wood_knock",
+    "label": "fable_knock_2",
+    "gain_db": -9.5,
+    "pan": 0.0
+  },
+  {
+    "t": 71.3,
+    "dur": 0.65,
+    "source": "kalimba",
+    "label": "fable_knock_kalimba",
+    "gain_db": -10.5,
+    "pan": 0.0
+  },
+  {
+    "t": 3.4,
+    "dur": 13.0,
+    "source": "felt_piano",
+    "label": "mus_tension_piano",
+    "gain_db": -12.5,
+    "pan": 0.0
+  },
+  {
+    "t": 17.45,
+    "dur": 6.15,
+    "source": "harp_calm",
+    "label": "mus_aftermath_harp",
+    "gain_db": -13.0,
+    "pan": 0.0
+  },
+  {
+    "t": 23.95,
+    "dur": 0.7,
+    "source": "felt_piano",
+    "label": "mus_92_note",
+    "gain_db": -12.0,
+    "pan": 0.0
+  },
+  {
+    "t": 24.7,
+    "dur": 9.3,
+    "source": "felt_piano",
+    "label": "mus_wrong_answer_2",
+    "gain_db": -13.5,
+    "pan": 0.0
+  },
+  {
+    "t": 33.7,
+    "dur": 0.55,
+    "source": "kalimba",
+    "label": "mus_rule_kalimba",
+    "gain_db": -12.5,
+    "pan": 0.25
+  },
+  {
+    "t": 34.25,
+    "dur": 7.15,
+    "source": "harp_calm",
+    "label": "mus_water_hope",
+    "gain_db": -12.5,
+    "pan": 0.0
+  },
+  {
+    "t": 53.25,
+    "dur": 17.15,
+    "source": "harp_calm",
+    "label": "mus_warm_resolve",
+    "gain_db": -12.0,
+    "pan": 0.0
+  }
+]
