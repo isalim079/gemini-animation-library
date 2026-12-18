@@ -1,0 +1,26 @@
+{
+  "channel": "mind_fable",
+  "handle": "@mindFable079",
+  "medium": "Drawn 2D Lit Paper Diorama on a three.js multiplane camera",
+  "long_form": {"width": 1920, "height": 1080, "fps": 30, "color": null},
+  "shorts": {"width": 1080, "height": 1920, "fps": 30, "color": null, "min_duration_s": 18, "max_duration_s": 35, "lra_min": 4, "lra_max": 8},
+  "fps_notes": {"current_sheet_value": {"long_form": 60, "shorts": 60}, "decision": "owner D1 30 fps", "status": "pending proposal approval"},
+  "drawing_fps": {"current": 12, "proposed_at_30fps": 15},
+  "tone_mapping": "NeutralToneMapping",
+  "video": {"codec": "h264", "pixel_format": null},
+  "audio": {"codec": "aac", "sample_rate": 48000, "channels": 2, "lufs_target": -14.0, "lufs_tolerance": 0.5, "true_peak_max_dbtp": -1.0, "lra_min": null, "lra_max": null, "clipped_samples": 0, "earshot_p_real_min": 0.77},
+  "sync_tolerance_ms": 17,
+  "sync_status": "proposed, pending approval",
+  "captions": {"font": "Nunito 900", "shorts_px": 60, "long_form_px": 52, "stroke_px": 9, "long_form_stroke_px": 8, "keyword_color": "#FFC400", "shorts_band_y": [1340, 1480], "long_form_band_y": [880, 1000]},
+  "voice": {"engine": "Qwen3-TTS", "narrator": "ryan", "zico": "aiden", "asr_required": true},
+  "allowed_skills": ["shot-director", "earshot", "real-sfx", "real-sound", "openverse", "threejs-fundamentals", "threejs-lighting", "threejs-materials", "threejs-postprocessing", "threejs-textures", "threejs-shaders", "threejs-performance", "webapp-testing"],
+  "forbidden_skills": ["still-to-film", "threejs-asset-pipeline", "threejs-react-three-fiber", "timber-shorts", "video"],
+  "open_questions": [
+    "DRAFT for owner review: allowed and forbidden skills. Limit three.js helpers to the channel's flat artwork pipeline and use external sourcing only when authorized.",
+    "Approve the proposed 15 fps drawing cadence and 17 ms audio sync tolerance.",
+    "MindFable specifies renderer sRGB output. Confirm whether the encoded delivery must carry SDR Rec.709 tags and which encoded pixel format to require.",
+    "Confirm long-form LRA. STYLE_SHEET.md section 10 gives 4–8 LU without an aspect qualifier. MINDFABLE_MASTER_STYLE_GUIDE.md section 11.5 gives 5–10 LU for long-form.",
+    "Confirm a long-form duration gate if one is wanted. The master guide describes scaling options.",
+    "Confirm the default production voice route when a story uses VoiceDesign or another cast member. The style sheet gives ryan and aiden."
+  ]
+}
