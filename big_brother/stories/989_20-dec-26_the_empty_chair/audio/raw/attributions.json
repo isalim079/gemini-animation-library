@@ -1,0 +1,85 @@
+{
+  "room_tone.wav": {
+    "source": "Mixkit Free Sound Effects / Free Stock Music",
+    "license": "Mixkit Free License",
+    "reused_from": "big_brother\\stories\\990_19-dec-26_fathers_shoes\\audio\\raw\\room_tone.wav"
+  },
+  "clock_tick.wav": {
+    "source": "Mixkit Free Sound Effects / Free Stock Music",
+    "license": "Mixkit Free License",
+    "reused_from": "big_brother\\stories\\990_19-dec-26_fathers_shoes\\audio\\raw\\clock_tick.wav"
+  },
+  "teacup_spoon.wav": {
+    "source": "Mixkit Free Sound Effects / Free Stock Music",
+    "license": "Mixkit Free License",
+    "reused_from": "big_brother\\stories\\990_19-dec-26_fathers_shoes\\audio\\raw\\teacup_spoon.wav"
+  },
+  "door_creak.wav": {
+    "source": "Mixkit Free Sound Effects / Free Stock Music",
+    "license": "Mixkit Free License",
+    "reused_from": "big_brother\\stories\\990_19-dec-26_fathers_shoes\\audio\\raw\\door_creak.wav"
+  },
+  "footsteps.wav": {
+    "source": "Mixkit Free Sound Effects / Free Stock Music",
+    "license": "Mixkit Free License",
+    "reused_from": "big_brother\\stories\\990_19-dec-26_fathers_shoes\\audio\\raw\\footsteps.wav"
+  },
+  "street_traffic.wav": {
+    "source": "Mixkit Free Sound Effects / Free Stock Music",
+    "license": "Mixkit Free License",
+    "reused_from": "big_brother\\stories\\990_19-dec-26_fathers_shoes\\audio\\raw\\street_traffic.wav"
+  },
+  "shot12_piano.wav": {
+    "source": "Mixkit Free Sound Effects / Free Stock Music",
+    "license": "Mixkit Free License",
+    "reused_from": "big_brother\\stories\\990_19-dec-26_fathers_shoes\\audio\\raw\\shot12_piano.wav"
+  },
+  "rain_foliage.wav": {
+    "source": "Mixkit Free Sound Effects / Free Stock Music",
+    "license": "Mixkit Free License",
+    "reused_from": "mind_fable\\stories\\986_20-dec-26_small_yes_heavy\\audio\\raw\\rain_foliage.wav"
+  },
+  "thunder_distant.wav": {
+    "source": "Mixkit Free Sound Effects / Free Stock Music",
+    "license": "Mixkit Free License",
+    "reused_from": "mind_fable\\stories\\986_20-dec-26_small_yes_heavy\\audio\\raw\\thunder_distant.wav"
+  },
+  "water_cup.wav": {
+    "source": "Mixkit Free Sound Effects / Free Stock Music",
+    "license": "Mixkit Free License",
+    "reused_from": "mind_fable\\stories\\986_20-dec-26_small_yes_heavy\\audio\\raw\\water_cup.wav"
+  },
+  "wood_knock.wav": {
+    "source": "Mixkit Free Sound Effects / Free Stock Music",
+    "license": "Mixkit Free License",
+    "reused_from": "mind_fable\\stories\\986_20-dec-26_small_yes_heavy\\audio\\raw\\wood_knock.wav"
+  },
+  "phone_buzz.wav": {
+    "source": "Mixkit Free Sound Effects / Free Stock Music",
+    "license": "Mixkit Free License",
+    "reused_from": "mind_fable\\stories\\986_20-dec-26_small_yes_heavy\\audio\\raw\\phone_buzz.wav"
+  },
+  "breath_in.wav": {
+    "source": "Mixkit Free Sound Effects / Free Stock Music",
+    "license": "Mixkit Free License",
+    "reused_from": "mind_fable\\stories\\986_20-dec-26_small_yes_heavy\\audio\\raw\\breath_in.wav"
+  },
+  "metal_creak.wav": {
+    "source": "Mixkit Free Sound Effects / Free Stock Music",
+    "license": "Mixkit Free License",
+    "reused_from": "mind_fable\\stories\\986_20-dec-26_small_yes_heavy\\audio\\raw\\metal_creak.wav"
+  },
+  "felt_piano.wav": {
+    "source": "Mixkit Free Sound Effects / Free Stock Music",
+    "license": "Mixkit Free License",
+    "reused_from": "mind_fable\\stories\\986_20-dec-26_small_yes_heavy\\audio\\raw\\felt_piano.wav"
+  },
+  "chair_scrape.wav": {
+    "source": "https://assets.mixkit.co/active_storage/sfx/2402/2402-preview.mp3",
+    "license": "Mixkit Free License"
+  },
+  "phone_ring.wav": {
+    "source": "https://assets.mixkit.co/active_storage/sfx/1359/1359-preview.mp3",
+    "license": "Mixkit Free License"
+  }
+}

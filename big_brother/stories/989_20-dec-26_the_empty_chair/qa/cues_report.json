@@ -1,0 +1,238 @@
+{
+  "file": "D:\\Salim\\personal_project\\gemini-animation-library\\big_brother\\stories\\989_20-dec-26_the_empty_chair\\out\\final_short.mp4",
+  "measure": {
+    "duration": 55.633,
+    "lufs": -14.1,
+    "true_peak_dbtp": -1.9,
+    "lra_lu": 7.8,
+    "centroid_hz": 835,
+    "rolloff95_hz": 3720,
+    "onsets_per_s": 2.41,
+    "clipped_samples": 0
+  },
+  "realness": {
+    "p_real": 0.893,
+    "verdict": "real or pro-produced",
+    "why": "0 of 14 windows lean synthesized (p_real < 0.5); mean CLAP head score +2.0"
+  },
+  "timeline_summary": "final_short.mp4: 0:00.00-0:55.63 (55.6 s). Loudness -14.1 LUFS integrated, true peak -1.9 dBTP, LRA 7.8 LU; loudest 0:01.50-0:04.50 (-12.0 LUFS short-term). 10 stop-down(s)/gap(s): 0:00.65 0.5 s drop, 0:01.15 0.3 s drop, 0:05.65 1.1 s drop, 0:09.40 0.7 s drop, 0:10.15 0.4 s drop. Quiet lead-in 0.6 s (drop) and tail 1.3 s (drop). No steady beat grid (pulse clarity 0.08 < 0.15). 5 section(s): 0:00.00-0:09.45 also: breaking, shatter (AST) | voice: voice-over narration; 0:09.45-0:18.70 trap beat?, vocal chop; 0:18.70-0:36.45 tech house music?, vocal chop | also: thunk (AST) | voice: voice-over narration; 0:36.45-0:47.20 tech house music?, vocal chop | also: breaking (AST) | voice: voice-over narration; 0:47.20-0:55.63 tech house music?, vocal chop, confident and cool. 240 events (4.3/s); 20 tagged (7 foley, 4 note, 2 hit, 2 voice, 2 key, 2 ui, 1 step; tags are hints). Strongest accents over a running bed: 0:17.45 +50 dB, 0:14.35 +48 dB, 0:11.50 +40 dB. Sync to 11 cuts: 9% have an onset within 1 frame (chance 14%), 46% within 100 ms, median |offset| 56 ms; 0% land on a strong accent (>= 20 dB over the bed) within 1 frame (chance 3%); 6 without a hit: 0:12.48, 0:21.07, 0:31.38, 0:35.53, 0:39.10, 0:40.35. Sync to 28 cues: 43% have an onset within 40 ms (chance 32%), 71% within 100 ms, median |offset| 41 ms; 11% land on a strong accent (>= 20 dB over the bed) within 40 ms (chance 7%); 2 only by a level peak (soft whoosh / swell?); 6 without a hit: 0:21.06, 0:30.22, 0:31.37, 0:35.53, 0:39.09, 0:40.34.",
+  "critique": {
+    "verdict": "needs work",
+    "summary": "final_short.mp4 vs 7 reference films (bundled launch films): needs work - 20 of 23 scored metrics in range (weighted 85%), 1 critical and 1 major issues. Fix first: music is heard in only 27% of 5 s windows (refs 67% .. 100%); no music at 0:00.00-0:10.00, 0:15.00-0:45.00: run one continuous track under the whole film and duck it under VO instead of stopping it.",
+    "actions": [
+      {
+        "weight": "critical",
+        "metric": "music_frac",
+        "action": "music is heard in only 27% of 5 s windows (refs 67% .. 100%); no music at 0:00.00-0:10.00, 0:15.00-0:45.00: run one continuous track under the whole film and duck it under VO instead of stopping it"
+      },
+      {
+        "weight": "major",
+        "metric": "cuts_with_sound",
+        "action": "8 of 11 visual events have no onset (new attack) within +-100 ms (refs 50% .. 100%); no sound at all at 0:12.48, 0:21.07, 0:31.38, 0:35.53, 0:39.10, 0:40.35: add a whoosh into the transition (peak on the cut), a hit or a UI click there; 2 have sound playing through them (a swell, music or a level peak) but no new attack: add an accent on the ones that matter"
+      },
+      {
+        "weight": "minor",
+        "metric": "band_sub",
+        "action": "thin bottom: add a sub layer (sub drop or kick) under reveals, or pick music with real low end (-22.4 dB share, refs -16.2 dB .. -4.1 dB)"
+      }
+    ]
+  },
+  "cues": [
+    {
+      "t": 0.0,
+      "dur": 21.061,
+      "source": "clock_tick",
+      "label": "clock_alone_s1_s3",
+      "gain_db": -18.5
+    },
+    {
+      "t": 0.0,
+      "dur": 11.119,
+      "source": "street_traffic",
+      "label": "evening_street_s1",
+      "gain_db": -25.0
+    },
+    {
+      "t": 21.061,
+      "dur": 5.284,
+      "source": "rain_foliage",
+      "label": "rain_exterior_s4",
+      "gain_db": -14.5
+    },
+    {
+      "t": 22.261,
+      "dur": 3.2,
+      "source": "thunder_distant",
+      "label": "thunder_far_s4",
+      "gain_db": -19.0
+    },
+    {
+      "t": 26.345,
+      "dur": 5.025,
+      "source": "rain_foliage",
+      "label": "rain_interior_s5",
+      "gain_db": -19.0
+    },
+    {
+      "t": 31.37,
+      "dur": 4.158,
+      "source": "rain_foliage",
+      "label": "rain_door_open_s6",
+      "gain_db": -15.5
+    },
+    {
+      "t": 35.528,
+      "dur": 13.471,
+      "source": "rain_foliage",
+      "label": "rain_easing_s7_s8",
+      "gain_db": -22.5
+    },
+    {
+      "t": 40.342,
+      "dur": 13.791,
+      "source": "clock_tick",
+      "label": "clock_soft_s8_s9",
+      "gain_db": -24.5
+    },
+    {
+      "t": 0.55,
+      "dur": 0.85,
+      "source": "teacup_spoon",
+      "label": "s01_plate_ceramic",
+      "gain_db": -14.0
+    },
+    {
+      "t": 1.45,
+      "dur": 0.65,
+      "source": "teacup_spoon",
+      "label": "s01_spoon_align",
+      "gain_db": -15.5
+    },
+    {
+      "t": 6.621,
+      "dur": 0.45,
+      "source": "chair_scrape",
+      "label": "s01_chair_nudge",
+      "gain_db": -18.5
+    },
+    {
+      "t": 11.369,
+      "dur": 0.95,
+      "source": "phone_ring",
+      "label": "s02_phone_ring",
+      "gain_db": -13.5
+    },
+    {
+      "t": 12.319,
+      "dur": 0.35,
+      "source": "breath_in",
+      "label": "s02_mother_breath",
+      "gain_db": -19.0
+    },
+    {
+      "t": 17.868,
+      "dur": 0.75,
+      "source": "teacup_spoon",
+      "label": "s03_bowl_cover",
+      "gain_db": -14.0
+    },
+    {
+      "t": 19.261,
+      "dur": 1.05,
+      "source": "water_cup",
+      "label": "s03_water_half",
+      "gain_db": -15.5
+    },
+    {
+      "t": 26.795,
+      "dur": 0.6,
+      "source": "phone_ring",
+      "label": "s05_phone_ring_short",
+      "gain_db": -15.0
+    },
+    {
+      "t": 30.22,
+      "dur": 0.18,
+      "source": "wood_knock",
+      "label": "s05_knock_1",
+      "gain_db": -12.5
+    },
+    {
+      "t": 30.5,
+      "dur": 0.18,
+      "source": "wood_knock",
+      "label": "s05_knock_2",
+      "gain_db": -12.0
+    },
+    {
+      "t": 30.78,
+      "dur": 0.18,
+      "source": "wood_knock",
+      "label": "s05_knock_3",
+      "gain_db": -11.5
+    },
+    {
+      "t": 31.52,
+      "dur": 0.85,
+      "source": "door_creak",
+      "label": "s06_door_open",
+      "gain_db": -14.5
+    },
+    {
+      "t": 32.07,
+      "dur": 0.55,
+      "source": "teacup_spoon",
+      "label": "s06_cups_tray",
+      "gain_db": -18.0
+    },
+    {
+      "t": 36.428,
+      "dur": 1.05,
+      "source": "chair_scrape",
+      "label": "s07_chair_scrape_peak",
+      "gain_db": -9.5
+    },
+    {
+      "t": 39.092,
+      "dur": 0.2,
+      "source": "wood_knock",
+      "label": "s07_cane_hook",
+      "gain_db": -16.5
+    },
+    {
+      "t": 39.492,
+      "dur": 0.65,
+      "source": "teacup_spoon",
+      "label": "s07_uncover_plate",
+      "gain_db": -15.5
+    },
+    {
+      "t": 40.692,
+      "dur": 0.7,
+      "source": "teacup_spoon",
+      "label": "s08_spoon",
+      "gain_db": -16.0
+    },
+    {
+      "t": 44.475,
+      "dur": 10.208,
+      "source": "felt_piano",
+      "label": "s08_s09_piano_resolve",
+      "gain_db": -14.5
+    },
+    {
+      "t": 53.083,
+      "dur": 0.65,
+      "source": "door_creak",
+      "label": "s09_door_close",
+      "gain_db": -17.5
+    },
+    {
+      "t": 49.199,
+      "dur": 1.8,
+      "source": "footsteps",
+      "label": "s09_lane_steps",
+      "gain_db": -19.5
+    }
+  ]
+}
