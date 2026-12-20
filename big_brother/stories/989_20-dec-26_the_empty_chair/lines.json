@@ -5,10 +5,10 @@
     "voice": "uncle_fu",
     "shot": "S01",
     "tag": "[softly]",
-    "text": "Every evening, she set the table for two.",
-    "emphasis": ["two."],
-    "hold_after": 1.35,
-    "instruct": "Softly. A warm deep male narrator about fifty years old, elder brother telling a true family story at night, low-mid pitch with narrow range, slow pace, soft low energy, close microphone, gentle breath before speaking, tiny lift on two then pitch falls gently, never dramatic."
+    "text": "There was a mother who waited for her son every evening.",
+    "emphasis": ["mother"],
+    "hold_after": 0.95,
+    "instruct": "Softly. A warm deep male narrator about fifty years old, elder brother telling a true family story at night, low-mid pitch with narrow range, slow pace, soft low energy, close microphone, gentle lift on mother, pitch falls gently on evening, never dramatic."
   },
   {
     "id": "N2",
@@ -16,10 +16,21 @@
     "voice": "uncle_fu",
     "shot": "S01",
     "tag": "[thoughtfully]",
-    "text": "One chair was always empty.",
-    "emphasis": ["empty."],
-    "hold_after": 1.65,
-    "instruct": "Thoughtfully. Warm deep male narrator about fifty years old, matter-of-fact quiet tenderness, small breath before speaking, gentle stress on always, pitch falls softly on empty, slow unhurried pace, never dramatic."
+    "text": "He lived far from home, but she still set the table for two.",
+    "emphasis": ["still", "two."],
+    "hold_after": 1.40,
+    "instruct": "Thoughtfully. Warm deep male narrator about fifty years old, plain honest tenderness, small breath before speaking, gentle stress on still, pitch falls softly on two, slow unhurried pace."
+  },
+  {
+    "id": "N3",
+    "who": "narrator",
+    "voice": "uncle_fu",
+    "shot": "S02",
+    "tag": "[warmly]",
+    "text": "That evening, her son called. The phone rang.",
+    "emphasis": ["called."],
+    "hold_after": 0.75,
+    "instruct": "Warmly. Warm deep male narrator about fifty years old, warmer breath as hope enters, small rise on called, clear calm pitch fall on rang, slow natural speech."
   },
   {
     "id": "L1",
@@ -27,10 +38,10 @@
     "voice": "serena",
     "shot": "S02",
     "tag": "[warmly]",
-    "text": "You ate?",
-    "emphasis": ["ate?"],
+    "text": "Son? You ate?",
+    "emphasis": ["Son?", "ate?"],
     "hold_after": 0.65,
-    "instruct": "Warmly. A gentle mother in her sixties, soft warm slightly breathy voice, smiling with hope on a phone call to her son, small natural pitch rise on ate as a real loving question, intimate and quiet."
+    "instruct": "Warmly. A gentle mother in her sixties, soft warm slightly breathy voice, smiling with hope answering her son's call, tender rise on Son and small loving rise on ate, intimate and quiet."
   },
   {
     "id": "L2",
@@ -38,12 +49,33 @@
     "voice": "ryan",
     "shot": "S02",
     "tag": "[cheerfully]",
-    "text": "Ma, I have to run, I—",
-    "caption": "Ma, I—",
-    "emphasis": ["Ma,"],
-    "hold_after": 1.75,
-    "cut_after_words": 2,
-    "instruct": "Cheerfully. A warm man in his early thirties on a phone call from abroad, quick bright friendly greeting on Ma, slightly fast pace hiding guilt, cut off mid sentence."
+    "text": "Ma, I am fine. I will come home soon, I promise—",
+    "caption": "Ma, I am fine. I will come home soon, I promise—",
+    "emphasis": ["soon,"],
+    "hold_after": 1.40,
+    "instruct": "Cheerfully. A warm man in his early thirties speaking on a phone call from far away, quick bright friendly greeting on Ma, warm on soon, slightly fast pace hiding guilt, cut off right at promise."
+  },
+  {
+    "id": "N4",
+    "who": "narrator",
+    "voice": "uncle_fu",
+    "shot": "S02",
+    "tag": "[quietly]",
+    "text": "Then the phone cut off.",
+    "emphasis": ["cut"],
+    "hold_after": 1.25,
+    "instruct": "Quietly. Warm deep male narrator about fifty years old, slow out-breath before line, low narrow pitch falling gently through off, very soft and slow."
+  },
+  {
+    "id": "N5",
+    "who": "narrator",
+    "voice": "uncle_fu",
+    "shot": "S03",
+    "tag": "[sadly]",
+    "text": "But the mother still waited, as if his voice might come back.",
+    "emphasis": ["waited,"],
+    "hold_after": 1.25,
+    "instruct": "Sadly. Warm deep male narrator about fifty years old, gentle breath, controlled quiet sadness without crying, soft stress on still waited, pitch falls on back, slow."
   },
   {
     "id": "L3",
@@ -53,19 +85,19 @@
     "tag": "[softly]",
     "text": "It will get cold.",
     "emphasis": ["cold."],
-    "hold_after": 1.85,
-    "instruct": "Softly. A gentle mother in her sixties speaking quietly to an empty chair, slow out-breath before speaking, low narrow pitch falling gently through cold, very soft slow acceptance, never crying."
+    "hold_after": 1.55,
+    "instruct": "Softly. A gentle mother in her sixties speaking quietly to an empty chair, slow out-breath before speaking, low narrow pitch falling gently through cold, very soft slow acceptance."
   },
   {
-    "id": "N3",
+    "id": "N6",
     "who": "narrator",
     "voice": "uncle_fu",
     "shot": "S04",
     "tag": "[calmly]",
-    "text": "The next evening, it rained.",
-    "emphasis": ["rained."],
+    "text": "The next evening, it rained. Still, she set the table for two, and waited again.",
+    "emphasis": ["Still,", "again."],
     "hold_after": 1.15,
-    "instruct": "Calmly. Warm deep male narrator about fifty years old, calm in-breath, level neutral delivery, tiny lift on evening then pitch falls gently on rained, slow and soft, never dramatic."
+    "instruct": "Calmly. Warm deep male narrator about fifty years old, calm in-breath over rain, level first sentence, gentle stress on Still and again, pitch falls softly, slow."
   },
   {
     "id": "L4",
@@ -75,8 +107,19 @@
     "tag": "[whispers]",
     "text": "Tomorrow, then.",
     "emphasis": ["Tomorrow,"],
-    "hold_after": 1.75,
-    "instruct": "Whispers. A gentle mother in her sixties whispering quietly to herself after a missed call, breathy soft acceptance she does not quite believe, low trailing voice, pitch falls away on then, slow."
+    "hold_after": 1.45,
+    "instruct": "Whispers. A gentle mother in her sixties whispering quietly to herself after a missed call, breathy soft acceptance, low trailing voice, pitch falls away on then, slow."
+  },
+  {
+    "id": "N7",
+    "who": "narrator",
+    "voice": "uncle_fu",
+    "shot": "S05",
+    "tag": "[softly]",
+    "text": "Then someone knocked at her door.",
+    "emphasis": ["knocked"],
+    "hold_after": 0.90,
+    "instruct": "Softly. Warm deep male narrator about fifty years old, quiet breath, gentle curiosity not drama, small lift on someone, pitch falls softly on door, slow."
   },
   {
     "id": "L5",
@@ -86,8 +129,8 @@
     "tag": "[dryly]",
     "text": "My chair was empty too.",
     "emphasis": ["empty"],
-    "hold_after": 1.45,
-    "instruct": "Dryly. An elderly widow in her seventies standing at a doorway in the rain, dry low unhurried voice, narrow pitch range, plain speech with quiet dry humor and dignity, pitch falls on too, never pitiful."
+    "hold_after": 1.40,
+    "instruct": "Dryly. An elderly widow in her seventies standing at a doorway in the rain, dry low unhurried voice, narrow pitch range, plain speech with quiet dry humor and dignity, pitch falls on too."
   },
   {
     "id": "L6",
@@ -97,7 +140,7 @@
     "tag": "[hesitantly]",
     "text": "Sit... please.",
     "emphasis": ["Sit..."],
-    "hold_after": 1.45,
+    "hold_after": 1.35,
     "instruct": "Hesitantly. A gentle mother in her sixties inviting her neighbor to sit, small careful in-breath, gentle micro-pause after Sit, please softer and warm, pitch falls gently."
   },
   {
@@ -108,7 +151,7 @@
     "tag": "[warmly]",
     "text": "He always liked this one.",
     "emphasis": ["always"],
-    "hold_after": 1.35,
+    "hold_after": 1.25,
     "instruct": "Warmly. An elderly widow in her seventies sharing a warm quiet memory at dinner, low unhurried voice, slight warm lift on always, pitch falls gently on one, casual kindness."
   },
   {
@@ -119,8 +162,19 @@
     "tag": "[laughs softly]",
     "text": "He took the big piece. Always.",
     "emphasis": ["Always."],
-    "hold_after": 1.85,
+    "hold_after": 1.40,
     "instruct": "Soft gentle laugh before speaking. A warm mother in her sixties turning grief into fond shared memory, soft laugh-breath, pitch lifts tenderly on big piece then falls warmly on Always, unhurried."
+  },
+  {
+    "id": "N8",
+    "who": "narrator",
+    "voice": "uncle_fu",
+    "shot": "S08",
+    "tag": "[warmly]",
+    "text": "That night, the empty chair was not empty anymore.",
+    "emphasis": ["anymore."],
+    "hold_after": 1.25,
+    "instruct": "Warmly. Warm deep male narrator about fifty years old, warm steady breath, gentle stress on not empty anymore, pitch falls peacefully, soft and slow."
   },
   {
     "id": "L9",

@@ -148,15 +148,18 @@ for ki, dt in enumerate([0.0, 0.28, 0.56]):
 place(sfx_bus, "door_creak", EV["s06_door_open"], 0.85, -14.5, pan=0.38, label="s06_door_open")
 place(sfx_bus, "teacup_spoon", EV["s06_door_open"] + 0.55, 0.55, -18.0, pan=0.35, offset_s=0.3, label="s06_cups_tray")
 
-# Shot 7 PEAK: chair scrape (loudest honest sound in the film!)
-place(sfx_bus, chair_src, EV["s07_chair_scrape"], 1.05, -9.5, pan=0.10, fi=0.01, fo=0.12, label="s07_chair_scrape_peak")
+# Shot 7 PEAK: chair scrape (cleanly before L6 so L6 'Sit... please.' is never masked!)
+place(sfx_bus, chair_src, EV["s07_chair_scrape"], 0.90, -10.5, pan=0.10, fi=0.01, fo=0.14, label="s07_chair_scrape_peak")
 place(sfx_bus, "wood_knock", EV["s07_cane_tap"], 0.20, -16.5, pan=0.25, label="s07_cane_hook")
 place(sfx_bus, "teacup_spoon", EV["s07_uncover"], 0.65, -15.5, pan=0.05, offset_s=0.1, label="s07_uncover_plate")
 
-# Shot 8: spoons + gentle piano entering ONLY at L8
+# Shot 8: spoons + restrained warm felt piano bed (stops for designed silences in S02 post-call-drop & S05 pre-knock, swells warmly at S08->S09!)
 place(sfx_bus, "teacup_spoon", EV["s08_spoon_1"], 0.70, -16.0, pan=-0.1, offset_s=0.5, label="s08_spoon")
 piano_src = "felt_piano" if (RAW / "felt_piano.wav").exists() else "shot12_piano"
-place(mus_bus, piano_src, EV["s08_piano_enter"], max(1.0, EV["s09_piano_resolve"] + 1.8 - EV["s08_piano_enter"]), -14.5, fi=0.6, fo=1.6, lp=4200, label="s08_s09_piano_resolve")
+place(mus_bus, piano_src, 1.2, max(1.0, EV["s02_call_dead"] - 1.2), -21.5, fi=1.2, fo=0.25, lp=2600, label="piano_underscore_act1")
+place(mus_bus, piano_src, s03["t0"] + 0.5, max(1.0, EV["s05_knock"] - 1.6 - (s03["t0"] + 0.5)), -22.5, offset_s=18.0, fi=0.8, fo=0.5, lp=2400, label="piano_underscore_act2")
+place(mus_bus, piano_src, s06["t0"] + 0.6, max(1.0, EV["s08_piano_enter"] - (s06["t0"] + 0.6)), -21.0, offset_s=36.0, fi=0.8, fo=0.4, lp=2800, label="piano_underscore_act3")
+place(mus_bus, piano_src, EV["s08_piano_enter"], max(1.0, EV["s09_piano_resolve"] + 2.0 - EV["s08_piano_enter"]), -15.0, offset_s=48.0, fi=0.6, fo=1.8, lp=4200, label="s08_s09_piano_resolve")
 
 # Shot 9: soft door close, lane silence hold
 place(sfx_bus, "door_creak", EV["s09_door_close"], 0.65, -17.5, pan=0.2, label="s09_door_close")
@@ -194,19 +197,25 @@ if np.max(np.abs(diag_m)) > 1e-6:
     diag_m *= db(-2.5) / (np.max(np.abs(diag_m)) + 1e-9)
 
 if np.max(np.abs(son_m)) > 1e-6:
-    # Phone speaker bandpass (320-3200 Hz) + gentle saturation
-    sos_bp = signal.butter(3, [320.0 / (SR * 0.5), 3200.0 / (SR * 0.5)], btype="band", output="sos")
-    son_m = np.tanh(signal.sosfiltfilt(sos_bp, son_m) * 2.2)
-    son_m *= db(-4.0) / (np.max(np.abs(son_m)) + 1e-9)
+    # Phone speaker bandpass (300-3400 Hz) + RMS match so Son is crystal clear (never 8 dB too quiet!)
+    sos_bp = signal.butter(3, [300.0 / (SR * 0.5), 3400.0 / (SR * 0.5)], btype="band", output="sos")
+    son_m = np.tanh(signal.sosfiltfilt(sos_bp, son_m) * 2.4)
+    nz_s = son_m[np.abs(son_m) > 1e-4]
+    if len(nz_s):
+        son_m *= db(-16.5) / (np.sqrt(np.mean(nz_s ** 2)) + 1e-9)
+    pk_s = np.max(np.abs(son_m))
+    if pk_s > db(-2.5):
+        son_m *= db(-2.5) / pk_s
 
 voice_st = np.stack([diag_m + son_m, diag_m + son_m], axis=1) + light_reverb(narr_m)
 
-# Gentle ducking under voice
+# Gentle ducking under voice (both ambience & felt piano underscore)
 v_env = signal.sosfiltfilt(signal.butter(1, 4.0 / (SR * 0.5), btype="low", output="sos"), np.abs(diag_m) + np.abs(narr_m) + np.abs(son_m))
 talking = np.clip((v_env - 0.015) / 0.04, 0.0, 1.0)
 amb_duck = 1.0 - talking * (1.0 - db(-5.5))
+mus_duck = 1.0 - talking * (1.0 - db(-6.0))
 
-mix = room_bus + amb_bus * amb_duck[:, None] + sfx_bus + mus_bus + voice_st
+mix = room_bus + amb_bus * amb_duck[:, None] + sfx_bus + mus_bus * mus_duck[:, None] + voice_st
 pk = np.max(np.abs(mix))
 if pk > 0.90:
     mix *= 0.90 / pk

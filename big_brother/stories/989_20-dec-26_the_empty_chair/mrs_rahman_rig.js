@@ -1,7 +1,8 @@
-// Mrs. Rahman (70s widow next door) 2D Drawn Character Rig — Big Brother: The Empty Chair
-// Taller, white hair, plain cream shawl over dark dress, wooden cane, optional tray with two steaming tea cups.
+// Mrs. Rahman (70s widow next door) — Painterly 2D Gouache Rig (Let's Eat Style Study Upgrade)
+// Taller, soft white hair, textured cream shawl (#D2C2AE/#EFE7D6) over deep plum-slate dress (#26232B),
+// wooden cane, tray with two steaming tea cups catching gold porch rim light.
 (function () {
-  const INK = '#1C120F';
+  const INK = '#26232B';
 
   function drawRahman(ctx, opts = {}) {
     const W = ctx.canvas.width;
@@ -17,7 +18,7 @@
       lightSide = 'left', // left | top | right | back
       mouthOpen = 0,
       blink = 0,
-      facing = -1, // -1 faces left toward Mother, 1 faces right
+      facing = -1,
       holdingTray = false,
       wetRain = false,
       steamPhase = 0,
@@ -31,8 +32,8 @@
     ctx.scale(scale * facing, scale);
 
     if (pose === 'silhouette') {
-      ctx.fillStyle = '#181416';
-      ctx.strokeStyle = '#FFD38A';
+      ctx.fillStyle = '#1E181B';
+      ctx.strokeStyle = 'rgba(255, 215, 148, 0.85)';
       ctx.lineWidth = 4;
       ctx.beginPath();
       ctx.arc(0, -455, 56, 0, Math.PI * 2);
@@ -43,20 +44,28 @@
       return;
     }
 
-    const lw = 7.5;
-    const skinLit = lightSide === 'top' ? '#D6A47E' : '#E2AC82';
-    const skinShade = '#A86E4A';
-    const shawlLit = '#EFE7D6';
-    const shawlShade = '#B4A995';
-    const dressCol = '#262933';
-    const hairCol = '#F2F4F7';
-    const hairShade = '#B5BCC6';
-
-    const sitDrop = pose === 'sit' ? 92 : 0;
+    const lw = 5.5;
+    const sitDrop = pose === 'sit' ? 90 : 0;
     const torsoY = -395 + sitDrop;
 
+    const skinGrad = ctx.createLinearGradient(-60, 0, 60, 0);
+    if (lightSide === 'top') {
+      skinGrad.addColorStop(0, '#C89876');
+      skinGrad.addColorStop(0.5, '#D8A884');
+      skinGrad.addColorStop(1, '#966549');
+    } else {
+      skinGrad.addColorStop(0, '#EAC098');
+      skinGrad.addColorStop(0.55, '#D49E76');
+      skinGrad.addColorStop(1, '#986448');
+    }
+
+    const shawlGrad = ctx.createLinearGradient(-84, torsoY, 84, torsoY + 190);
+    shawlGrad.addColorStop(0, '#F2E9D9');
+    shawlGrad.addColorStop(0.55, '#D5C7B2');
+    shawlGrad.addColorStop(1, '#968A7B');
+
     // Dark dress lower
-    ctx.fillStyle = dressCol;
+    ctx.fillStyle = '#2A2732';
     ctx.strokeStyle = INK;
     ctx.lineWidth = lw;
     ctx.beginPath();
@@ -68,28 +77,37 @@
     ctx.fill();
     ctx.stroke();
 
-    // Cream shawl draped over shoulders and torso
-    ctx.fillStyle = shawlLit;
+    // Painterly cream shawl with soft drape folds & gold top rim
+    ctx.fillStyle = shawlGrad;
     ctx.beginPath();
     ctx.moveTo(-76, torsoY + 16);
     ctx.quadraticCurveTo(0, torsoY - 12, 76, torsoY + 16);
     ctx.lineTo(84, torsoY + 195);
-    ctx.quadraticCurveTo(0, torsoY + 215, -84, torsoY + 195);
+    ctx.quadraticCurveTo(0, torsoY + 216, -84, torsoY + 195);
     ctx.closePath();
     ctx.fill();
     ctx.save();
     ctx.clip();
-    ctx.fillStyle = shawlShade;
-    if (lightSide === 'left') ctx.fillRect(6, torsoY - 20, 100, 260);
-    else if (lightSide === 'top') ctx.fillRect(-95, torsoY + 65, 190, 175);
-    else if (lightSide === 'right') ctx.fillRect(-100, torsoY - 20, 100, 260);
-    else ctx.fillRect(-100, torsoY - 20, 200, 260);
-    // Raindrop highlights on shawl if wet
+    ctx.strokeStyle = 'rgba(80, 68, 58, 0.22)';
+    ctx.lineWidth = 4.5;
+    for (const fx of [-42, -10, 22, 50]) {
+      ctx.beginPath();
+      ctx.moveTo(fx, torsoY + 10);
+      ctx.quadraticCurveTo(fx - 10, torsoY + 105, fx + 4, torsoY + 205);
+      ctx.stroke();
+    }
+    // Gold porch rim on shoulders
+    ctx.strokeStyle = 'rgba(255, 228, 174, 0.78)';
+    ctx.lineWidth = 6;
+    ctx.beginPath();
+    ctx.moveTo(-72, torsoY + 18);
+    ctx.quadraticCurveTo(0, torsoY - 8, 72, torsoY + 18);
+    ctx.stroke();
     if (wetRain) {
-      ctx.fillStyle = 'rgba(225, 240, 255, 0.72)';
+      ctx.fillStyle = 'rgba(225, 240, 255, 0.78)';
       for (let i = -3; i <= 3; i++) {
         ctx.beginPath();
-        ctx.arc(i * 19, torsoY + 24 + (Math.abs(i) % 2) * 14, 3.2, 0, Math.PI * 2);
+        ctx.arc(i * 19, torsoY + 26 + (Math.abs(i) % 2) * 14, 3.2, 0, Math.PI * 2);
         ctx.fill();
       }
     }
@@ -98,69 +116,68 @@
     ctx.lineWidth = lw;
     ctx.stroke();
 
-    // Wooden cane (when standing or walking)
+    // Wooden cane
     if (showCane && pose !== 'sit') {
       ctx.strokeStyle = INK;
-      ctx.lineWidth = 17;
+      ctx.lineWidth = 15;
       ctx.beginPath();
       ctx.moveTo(-92, torsoY + 140);
       ctx.lineTo(-98, -12);
       ctx.moveTo(-110, torsoY + 140);
       ctx.quadraticCurveTo(-92, torsoY + 122, -74, torsoY + 140);
       ctx.stroke();
-      ctx.strokeStyle = '#7A5033';
-      ctx.lineWidth = 9;
+      ctx.strokeStyle = '#8B5B3A';
+      ctx.lineWidth = 8.5;
       ctx.stroke();
     }
 
-    // Tray with two steaming cups (Shot 6)
+    // Steaming tea tray (Shot 6)
     if (holdingTray) {
       const tx = 86;
       const ty = torsoY + 135;
-      // Steel tray
-      ctx.fillStyle = '#B8C0CC';
+      const trayG = ctx.createLinearGradient(tx - 64, ty, tx + 64, ty);
+      trayG.addColorStop(0, '#DCE2EC');
+      trayG.addColorStop(0.5, '#A6B0BE');
+      trayG.addColorStop(1, '#788292');
+      ctx.fillStyle = trayG;
       ctx.strokeStyle = INK;
-      ctx.lineWidth = 6;
+      ctx.lineWidth = 5;
       ctx.beginPath();
       ctx.roundRect(tx - 64, ty, 128, 16, 6);
       ctx.fill();
       ctx.stroke();
-      // Two warm ceramic cups
       for (const cxOff of [-28, 28]) {
         ctx.fillStyle = '#F7EFE2';
         ctx.beginPath();
         ctx.roundRect(tx + cxOff - 16, ty - 34, 32, 34, 6);
         ctx.fill();
         ctx.stroke();
-        // Tea surface
-        ctx.fillStyle = '#7A4220';
+        ctx.fillStyle = '#804522';
         ctx.fillRect(tx + cxOff - 12, ty - 31, 24, 6);
-        // Gold lit steam wisps
-        ctx.strokeStyle = 'rgba(255, 224, 162, 0.72)';
+        ctx.strokeStyle = 'rgba(255, 226, 168, 0.78)';
         ctx.lineWidth = 3.5;
         for (let s = 0; s < 2; s++) {
-          const wob = Math.sin(steamPhase * 2.5 + s * 2 + cxOff) * 5;
+          const wob = Math.sin(steamPhase * 2.4 + s * 2 + cxOff) * 5.5;
           ctx.beginPath();
           ctx.moveTo(tx + cxOff - 4 + s * 8, ty - 40);
-          ctx.quadraticCurveTo(tx + cxOff - 4 + s * 8 + wob, ty - 62, tx + cxOff - 4 + s * 8 - wob * 0.6, ty - 84);
+          ctx.quadraticCurveTo(tx + cxOff - 4 + s * 8 + wob, ty - 64, tx + cxOff - 4 + s * 8 - wob * 0.6, ty - 88);
           ctx.stroke();
         }
       }
-      // Hand under tray
-      ctx.fillStyle = skinLit;
+      ctx.fillStyle = '#DDA880';
       ctx.strokeStyle = INK;
-      ctx.lineWidth = 5.5;
+      ctx.lineWidth = 4.5;
       ctx.beginPath();
-      ctx.arc(tx - 16, ty + 18, 13, 0, Math.PI * 2);
+      ctx.arc(tx - 16, ty + 18, 12.5, 0, Math.PI * 2);
       ctx.fill();
       ctx.stroke();
     }
 
-    // Head (taller, angular dignity, white hair)
+    // Head (taller, calm dignity, painterly white hair)
     ctx.save();
     ctx.translate(0, torsoY - 56);
 
-    ctx.fillStyle = skinLit;
+    ctx.fillStyle = skinGrad;
     ctx.strokeStyle = INK;
     ctx.lineWidth = lw;
     ctx.beginPath();
@@ -168,22 +185,22 @@
     ctx.fill();
     ctx.save();
     ctx.clip();
-    ctx.fillStyle = skinShade;
-    if (lightSide === 'left') ctx.fillRect(8, -80, 75, 170);
-    else if (lightSide === 'top') ctx.fillRect(-75, 14, 150, 80);
-    else if (lightSide === 'right') ctx.fillRect(-83, -80, 75, 170);
-    else ctx.fillRect(-80, -80, 160, 170);
-
-    // White hair swept neatly back
-    ctx.fillStyle = hairCol;
+    const hairG = ctx.createLinearGradient(-64, -70, 64, -10);
+    hairG.addColorStop(0, '#F7F8FA');
+    hairG.addColorStop(0.6, '#D8DDE6');
+    hairG.addColorStop(1, '#9BA3B0');
+    ctx.fillStyle = hairG;
     ctx.beginPath();
     ctx.ellipse(0, -48, 66, 42, 0, Math.PI, Math.PI * 2);
     ctx.lineTo(64, -10);
     ctx.quadraticCurveTo(0, -34, -64, -10);
     ctx.closePath();
     ctx.fill();
-    ctx.fillStyle = hairShade;
-    ctx.fillRect(10, -90, 62, 72);
+    ctx.strokeStyle = 'rgba(255, 232, 184, 0.78)';
+    ctx.lineWidth = 5;
+    ctx.beginPath();
+    ctx.arc(0, 0, 56, Math.PI * 1.1, Math.PI * 1.9);
+    ctx.stroke();
     ctx.restore();
 
     ctx.strokeStyle = INK;
@@ -197,7 +214,7 @@
       const drawEye = (ex) => {
         if (blink > 0.5) {
           ctx.strokeStyle = INK;
-          ctx.lineWidth = 5;
+          ctx.lineWidth = 4.5;
           ctx.beginPath();
           ctx.moveTo(ex - 10, eyeY);
           ctx.lineTo(ex + 10, eyeY);
@@ -205,27 +222,30 @@
         } else {
           ctx.fillStyle = '#FFFDF8';
           ctx.strokeStyle = INK;
-          ctx.lineWidth = 4.5;
+          ctx.lineWidth = 4;
           ctx.beginPath();
-          ctx.ellipse(ex, eyeY, 11, 11.5, 0, 0, Math.PI * 2);
+          ctx.ellipse(ex, eyeY, 11.5, 12, 0, 0, Math.PI * 2);
           ctx.fill();
           ctx.stroke();
-          ctx.fillStyle = INK;
+          ctx.fillStyle = '#36231C';
           ctx.beginPath();
-          ctx.arc(ex, eyeY, 5.5, 0, Math.PI * 2);
+          ctx.arc(ex, eyeY, 6.2, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.fillStyle = '#181012';
+          ctx.beginPath();
+          ctx.arc(ex, eyeY, 3.5, 0, Math.PI * 2);
           ctx.fill();
           ctx.fillStyle = '#FFF9E8';
           ctx.beginPath();
-          ctx.arc(ex - 2, eyeY - 2.5, 2, 0, Math.PI * 2);
+          ctx.arc(ex - 2.2, eyeY - 2.6, 2.2, 0, Math.PI * 2);
           ctx.fill();
         }
       };
       drawEye(-21);
       drawEye(21);
 
-      // Calm horizontal white brows
-      ctx.strokeStyle = '#9EA6B2';
-      ctx.lineWidth = 5;
+      ctx.strokeStyle = '#A6AEBA';
+      ctx.lineWidth = 4.8;
       ctx.beginPath();
       ctx.moveTo(-33, eyeY - 17);
       ctx.lineTo(-10, eyeY - 17);
@@ -233,10 +253,9 @@
       ctx.lineTo(33, eyeY - 17);
       ctx.stroke();
 
-      // Mouth (dry wry warmth)
       const my = 32;
       ctx.strokeStyle = INK;
-      ctx.lineWidth = 5;
+      ctx.lineWidth = 4.5;
       const mo = Math.min(1, Math.max(0, mouthOpen));
       if (mo > 0.14) {
         ctx.fillStyle = '#6E2B2B';
@@ -247,7 +266,7 @@
       } else if (expr === 'wry_warm') {
         ctx.beginPath();
         ctx.moveTo(-14, my + 1);
-        ctx.quadraticCurveTo(2, my + 7, 15, my - 3);
+        ctx.quadraticCurveTo(2, my + 7.5, 15, my - 3);
         ctx.stroke();
       } else {
         ctx.beginPath();

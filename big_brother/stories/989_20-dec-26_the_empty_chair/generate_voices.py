@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Generate Big Brother (The Empty Chair) 12 lines via Qwen3-TTS-12Hz-1.7B-CustomVoice offline.
-Bracket tags are folded into instruct and never spoken. 3 takes/line (5 takes for final L9).
-55 ms trailing silence pad so final words never clip or fade out. Never time-stretches.
+"""Generate Big Brother (The Empty Chair) directed takes via Qwen3-TTS-12Hz-1.7B-CustomVoice offline.
+Supports --only ID1,ID2,... to regenerate only updated lines while preserving already-verified takes.
+60 ms trailing silence pad so final words never clip or fade out. Never time-stretches.
 """
 import argparse
 import json
@@ -28,7 +28,9 @@ SR_OUT = 48000
 
 ap = argparse.ArgumentParser()
 ap.add_argument("--takes", type=int, default=3)
+ap.add_argument("--only", default="", help="Comma-separated line IDs to regenerate")
 args = ap.parse_args()
+only = set(filter(None, args.only.split(",")))
 
 lines = json.loads((ROOT / "lines.json").read_text(encoding="utf-8"))
 snap_root = WS / ".cache" / "huggingface" / "hub" / "models--Qwen--Qwen3-TTS-12Hz-1.7B-CustomVoice" / "snapshots"
@@ -44,23 +46,26 @@ t0 = time.time()
 model = Qwen3TTSModel.from_pretrained(model_path, device_map=device, dtype=torch.float32, local_files_only=True)
 print(f"1.7B-CustomVoice loaded on {device} in {time.time() - t0:.1f}s", flush=True)
 
-for old in OUT.glob("*.wav"):
-    old.unlink()
-
 
 def strip_tags(s):
     return re.sub(r"\s+", " ", re.sub(r"\[[^\]]+\]", "", s)).strip()
 
 
-manifest = {}
+manifest_path = OUT / "manifest.json"
+manifest = json.loads(manifest_path.read_text(encoding="utf-8")) if manifest_path.exists() else {}
+
 for ln in lines:
     lid = ln["id"]
+    if only and lid not in only:
+        continue
+    for old in OUT.glob(f"{lid}_*.wav"):
+        old.unlink()
     clean_text = strip_tags(ln["text"])
     full_instruct = ln["instruct"]
     n_takes = max(args.takes, int(ln.get("takes", args.takes)))
     take_logs = []
     for k in range(n_takes):
-        seed = 8100 + 71 * k + sum(map(ord, lid))
+        seed = 8300 + 73 * k + sum(map(ord, lid))
         torch.manual_seed(seed)
         np.random.seed(seed % (2**32))
         t1 = time.time()
@@ -69,7 +74,7 @@ for ln in lines:
             language="english",
             speaker=[ln["voice"]],
             instruct=[full_instruct],
-            max_new_tokens=240,
+            max_new_tokens=260,
         )
         y = np.asarray(wavs[0], dtype=np.float64)
         if y.ndim > 1:
@@ -93,6 +98,6 @@ for ln in lines:
         take_logs.append({"file": p.name, "seed": seed, "dur": round(dur, 3)})
         print(f"{p.name:10s} [{ln['who']:10s}/{ln['voice']:8s}] dur={dur:.2f}s ({time.time()-t1:.1f}s) | {clean_text}", flush=True)
     manifest[lid] = {"who": ln["who"], "voice": ln["voice"], "model": "Qwen3-TTS-12Hz-1.7B-CustomVoice", "clean_text": clean_text, "instruct": full_instruct, "takes": take_logs}
-    (OUT / "manifest.json").write_text(json.dumps(manifest, indent=2), encoding="utf-8")
+    manifest_path.write_text(json.dumps(manifest, indent=2), encoding="utf-8")
 
-print("DONE generating all 1.7B directed voice takes for The Empty Chair.", flush=True)
+print("DONE generating updated 1.7B directed voice takes.", flush=True)

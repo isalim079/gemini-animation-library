@@ -1,0 +1,12 @@
+shot_id,start_s,end_s,duration_s,shot_size,camera_move,transition_in,transition_out,palette_act,dialogue_ids,music_state,key_sfx
+S01A,0.000,3.200,3.200,ECU,push-in 2.0%/s ease-in-out,fade-in 0.3s,hard cut,act1_warm_ritual,N1 (part 1),room tone + clock,0.55s plate set; 1.45s spoon align
+S01B,3.200,6.400,3.200,MCU,drift L->R 1.6%/s,hard cut,hard cut,act1_warm_ritual,N1 (part 2),clock steady,3.60s cloth/bangle rustle
+S01C,6.400,11.119,4.719,WS,push-in 1.8%/s to chair,hard cut,hard cut,act1_warm_ritual,N2,clock prominent,6.62s chair nudge
+S02,11.119,16.768,5.649,CU,push-in 2.2%/s,hard cut,hard cut,act2_isolation_rain,L1; L2,SILENCE 1 (15.02-16.77s),11.37s phone ring; 12.32s breath
+S03,16.768,21.061,4.293,WS,static hold (0.5% drift),hard cut,fade-through-black 0.8s,act2_isolation_rain,L3,clock alone,17.87s bowl cover; 19.26s water half-glass
+S04,21.061,26.345,5.284,EWS,lateral truck L->R,fade-through-black 0.8s,cross-dissolve 0.75s,act2_isolation_rain,N3,exterior rain + thunder,21.06s rain; 22.26s distant thunder
+S05,26.345,31.370,5.025,MCU,push-in 1.8%/s,cross-dissolve 0.75s,hard cut,act3_turning_point,L4,SILENCE 2 (29.0-30.2s),26.80s short ring; 30.22s 3x knocks
+S06,31.370,35.528,4.158,MS,push-in 1.4%/s,hard cut,hard cut,act3_turning_point,L5,rain louder at door,31.52s door latch; 32.07s cups tray
+S07,35.528,40.342,4.814,MS_LOW,hold -> push 1.5%/s,hard cut,cross-dissolve 0.75s,act3_turning_point,L6,steam silence (peak Foley),36.43s CHAIR SCRAPE; 39.09s cane; 39.49s uncover
+S08,40.342,48.999,8.657,MS_TWO,unbroken warm hold + arc 1.4%/s,cross-dissolve 0.75s,cross-dissolve 0.80s,act4_warm_resolve,L7; L8,piano enters softly at 44.48s,40.69s spoon clink; rain easing
+S09,48.999,55.633,6.634,EWS,slow pull-back 2.4%/s,cross-dissolve 0.80s,fade-to-black 0.85s,act4_warm_resolve,L9,piano resolves 52.88s -> 3s silence,49.20s footsteps; 53.08s door close

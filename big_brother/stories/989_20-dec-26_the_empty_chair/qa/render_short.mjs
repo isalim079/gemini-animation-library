@@ -96,13 +96,15 @@ if (mode === '--stills') {
   }
 } else if (mode === '--video' || mode === '--clean') {
   const showCaps = mode === '--video';
-  const total = Math.round(DUR * FPS);
+  const OUT_FPS = 30;
+  const total = Math.round(DUR * OUT_FPS);
   const outMp4 = path.join(OUT_DIR, showCaps ? 'picture.mp4' : 'picture_clean.mp4');
   const ff = spawn(
     'ffmpeg',
     [
       '-y', '-loglevel', 'error',
-      '-f', 'image2pipe', '-vcodec', 'mjpeg', '-r', String(FPS), '-i', '-',
+      '-f', 'image2pipe', '-vcodec', 'mjpeg', '-r', String(OUT_FPS), '-i', '-',
+      '-vf', 'noise=alls=4:allf=t+u',
       '-c:v', 'libx264', '-preset', 'medium', '-crf', '17',
       '-pix_fmt', 'yuv420p', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-colorspace', 'bt709',
       '-movflags', '+faststart', outMp4,
@@ -111,10 +113,10 @@ if (mode === '--stills') {
   );
   const t0 = Date.now();
   for (let f = 0; f < total; f++) {
-    await page.evaluate(([tt, sc]) => window.render(tt, sc), [f / FPS, showCaps]);
+    await page.evaluate(([tt, sc]) => window.render(tt, sc), [f / OUT_FPS, showCaps]);
     const buf = await stage.screenshot({ type: 'jpeg', quality: 95 });
     if (!ff.stdin.write(buf)) await new Promise((r) => ff.stdin.once('drain', r));
-    if (f % 180 === 0) console.log(`${mode} frame ${f}/${total}  ${((Date.now() - t0) / 1000).toFixed(0)}s`);
+    if (f % 150 === 0) console.log(`${mode} frame ${f}/${total}  ${((Date.now() - t0) / 1000).toFixed(0)}s`);
   }
   ff.stdin.end();
   await new Promise((res, rej) => ff.on('close', (c) => (c === 0 ? res() : rej(new Error('ffmpeg ' + c)))));

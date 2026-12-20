@@ -1,9 +1,9 @@
-// Hero Props 2D Drawn Rigs — Big Brother: The Empty Chair
-// 1. Hero Empty Chair (top rail gold highlight, seat shaded in Shots 1-6, brightens in Shot 7)
-// 2. Phone on Stand (off | ringing | frozen_son | dead — clean non-branded UI per STYLE_SHEET §14)
-// 3. Table Settings (covered steel bowl vs steaming dinner, two plates, spoons, two water glasses)
+// Painterly 2D Gouache Hero Props — Big Brother: The Empty Chair (Let's Eat Style Study Upgrade)
+// 1. Hero Empty Chair (warm #C28E69/#DECCB3 wood grain + golden rail highlight, seat brightens in Shot 7)
+// 2. Phone on Stand (non-branded clean video call UI)
+// 3. Painterly Steaming Dinner Table Settings (rice, warm braised dish, ceramic plates, steel dome, water glasses)
 (function () {
-  const INK = '#1C120F';
+  const INK = '#26232B';
 
   function drawEmptyChair(ctx, opts = {}) {
     const W = ctx.canvas.width;
@@ -13,94 +13,96 @@
     ctx.lineCap = 'round';
     ctx.lineJoin = 'round';
 
-    const {
-      seatLit = false, // false = absence in shade (Shots 1-6), true = pulled into warm key light (Shot 7+)
-      caneHooked = false,
-      facing = -1, // -1 = faces left toward table center
-    } = opts;
-
+    const { seatLit = false, caneHooked = false, facing = -1 } = opts;
     const cx = W * 0.5;
     const baseY = H * 0.94;
     const s = H / 640;
     ctx.translate(cx, baseY);
     ctx.scale(s * facing, s);
 
-    const woodLit = '#9A6339';
-    const woodMid = '#6B4123';
-    const woodDark = '#3E2312';
-    const railGold = '#FFD58C';
+    const woodG = ctx.createLinearGradient(-95, -420, 85, 0);
+    woodG.addColorStop(0, '#B37E58');
+    woodG.addColorStop(0.5, '#7E5134');
+    woodG.addColorStop(1, '#462A1B');
 
     ctx.strokeStyle = INK;
-    ctx.lineWidth = 7;
+    ctx.lineWidth = 5.5;
 
-    // Back legs & tall backrest posts
-    ctx.fillStyle = woodMid;
+    // Back post
+    ctx.fillStyle = woodG;
     ctx.beginPath();
     ctx.roundRect(-92, -420, 24, 412, 8);
     ctx.fill();
     ctx.stroke();
 
     // Front leg
-    ctx.fillStyle = woodDark;
+    ctx.fillStyle = '#4A2D1C';
     ctx.beginPath();
     ctx.roundRect(62, -200, 22, 192, 7);
     ctx.fill();
     ctx.stroke();
 
-    // Backrest horizontal slats
-    ctx.fillStyle = woodLit;
+    // Backrest slats
+    ctx.fillStyle = '#A8734C';
     ctx.beginPath();
-    ctx.roundRect(-84, -408, 36, 44, 6);
-    ctx.roundRect(-84, -338, 30, 32, 6);
+    ctx.roundRect(-84, -408, 38, 44, 6);
+    ctx.roundRect(-84, -338, 32, 32, 6);
     ctx.fill();
     ctx.stroke();
 
-    // Warm gold highlight on top rail (catches warmest light in every wide shot!)
-    ctx.strokeStyle = railGold;
-    ctx.lineWidth = 6;
+    // Warm golden highlight on top rail (catches warmest light in every wide shot!)
+    ctx.strokeStyle = '#FFE4AD';
+    ctx.lineWidth = 6.5;
     ctx.beginPath();
     ctx.moveTo(-88, -414);
-    ctx.lineTo(-50, -414);
+    ctx.lineTo(-48, -414);
     ctx.stroke();
 
-    // Seat plane (shaded when empty, brightens warmly in Shot 7!)
-    ctx.fillStyle = seatLit ? '#B07544' : woodDark;
+    // Seat plane (deep plum-umber shade in Shots 1-6 -> bright golden hearth light in Shot 7+)
+    const seatG = ctx.createLinearGradient(-94, -214, 92, -186);
+    if (seatLit) {
+      seatG.addColorStop(0, '#DECCB3');
+      seatG.addColorStop(0.45, '#C28E69');
+      seatG.addColorStop(1, '#7E594A');
+    } else {
+      seatG.addColorStop(0, '#50392E');
+      seatG.addColorStop(1, '#261B1A');
+    }
+    ctx.fillStyle = seatG;
     ctx.strokeStyle = INK;
-    ctx.lineWidth = 7;
+    ctx.lineWidth = 5.5;
     ctx.beginPath();
     ctx.roundRect(-94, -214, 186, 28, 8);
     ctx.fill();
     ctx.stroke();
     if (seatLit) {
-      ctx.strokeStyle = '#FFE2A8';
-      ctx.lineWidth = 4;
+      ctx.strokeStyle = '#FFF0CC';
+      ctx.lineWidth = 4.5;
       ctx.beginPath();
       ctx.moveTo(-82, -208);
       ctx.lineTo(78, -208);
       ctx.stroke();
     }
 
-    // Stretcher bar
-    ctx.fillStyle = woodDark;
+    // Stretcher
+    ctx.fillStyle = '#4A2D1C';
     ctx.beginPath();
     ctx.roundRect(-72, -92, 138, 16, 4);
     ctx.fill();
     ctx.stroke();
 
-    // Hooked wooden cane (Shot 7+)
     if (caneHooked) {
       ctx.strokeStyle = INK;
-      ctx.lineWidth = 14;
+      ctx.lineWidth = 13;
       ctx.beginPath();
       ctx.moveTo(-82, -395);
       ctx.quadraticCurveTo(-110, -420, -112, -380);
       ctx.lineTo(-104, -14);
       ctx.stroke();
-      ctx.strokeStyle = '#855838';
+      ctx.strokeStyle = '#8F603E';
       ctx.lineWidth = 7;
       ctx.stroke();
     }
-
     ctx.restore();
   }
 
@@ -112,67 +114,61 @@
     ctx.lineCap = 'round';
     ctx.lineJoin = 'round';
 
-    const {
-      screenState = 'frozen_son', // off | ringing | frozen_son | dead
-      shimmer = 0,
-    } = opts;
-
+    const { screenState = 'frozen_son', shimmer = 0 } = opts;
     const cx = W * 0.5;
     const cy = H * 0.52;
     const s = Math.min(W, H) / 420;
     ctx.translate(cx, cy);
     ctx.scale(s, s);
 
-    // Charging cable
-    ctx.strokeStyle = '#2B2B30';
-    ctx.lineWidth = 7;
+    ctx.strokeStyle = '#2B2830';
+    ctx.lineWidth = 6.5;
     ctx.beginPath();
     ctx.moveTo(0, 128);
     ctx.quadraticCurveTo(38, 168, 135, 175);
     ctx.stroke();
 
-    // Small wooden phone stand
-    ctx.fillStyle = '#6E4528';
+    ctx.fillStyle = '#7A4E31';
     ctx.strokeStyle = INK;
-    ctx.lineWidth = 6;
+    ctx.lineWidth = 5;
     ctx.beginPath();
     ctx.roundRect(-76, 118, 152, 26, 8);
     ctx.fill();
     ctx.stroke();
 
-    // Phone body (clean non-branded)
-    ctx.fillStyle = '#1E2128';
+    ctx.fillStyle = '#1D1D24';
     ctx.beginPath();
     ctx.roundRect(-92, -155, 184, 286, 22);
     ctx.fill();
     ctx.stroke();
 
-    // Screen rect
     ctx.save();
     ctx.beginPath();
     ctx.roundRect(-80, -140, 160, 254, 14);
     ctx.clip();
 
     if (screenState === 'off' || screenState === 'dead') {
-      ctx.fillStyle = '#11141B';
+      ctx.fillStyle = '#111216';
       ctx.fillRect(-80, -140, 160, 254);
-      // Small tungsten bulb reflection dot
       ctx.fillStyle = 'rgba(255, 226, 175, 0.55)';
       ctx.beginPath();
       ctx.arc(-28, -76, 8, 0, Math.PI * 2);
       ctx.fill();
       if (screenState === 'dead') {
-        ctx.fillStyle = 'rgba(200, 210, 224, 0.72)';
+        ctx.fillStyle = 'rgba(210, 218, 232, 0.78)';
         ctx.font = '700 18px sans-serif';
         ctx.textAlign = 'center';
         ctx.fillText('Call ended', 0, 10);
       }
     } else if (screenState === 'ringing') {
-      ctx.fillStyle = '#1A2B3C';
+      const rg = ctx.createLinearGradient(-80, -140, 80, 114);
+      rg.addColorStop(0, '#1E3145');
+      rg.addColorStop(1, '#121D2B');
+      ctx.fillStyle = rg;
       ctx.fillRect(-80, -140, 160, 254);
       const pulse = 36 + Math.sin(shimmer * 8) * 8;
-      ctx.strokeStyle = 'rgba(130, 210, 255, 0.65)';
-      ctx.lineWidth = 4;
+      ctx.strokeStyle = 'rgba(145, 212, 255, 0.65)';
+      ctx.lineWidth = 3.5;
       ctx.beginPath();
       ctx.arc(0, -25, pulse, 0, Math.PI * 2);
       ctx.stroke();
@@ -184,39 +180,34 @@
       ctx.font = '600 15px sans-serif';
       ctx.fillText('Incoming video...', 0, 36);
     } else if (screenState === 'frozen_son') {
-      // Cool bright foreign room background
       ctx.fillStyle = '#536A82';
       ctx.fillRect(-80, -140, 160, 254);
-      // Son (30s, smiling, flat frozen lighting)
       ctx.fillStyle = '#334254';
       ctx.beginPath();
       ctx.roundRect(-58, 34, 116, 95, 26);
       ctx.fill();
-      ctx.fillStyle = '#EAB58A';
+      ctx.fillStyle = '#EAB88E';
       ctx.strokeStyle = INK;
-      ctx.lineWidth = 5;
+      ctx.lineWidth = 4.5;
       ctx.beginPath();
       ctx.ellipse(0, -22, 42, 48, 0, 0, Math.PI * 2);
       ctx.fill();
       ctx.stroke();
-      // Short dark hair
       ctx.fillStyle = '#241B18';
       ctx.beginPath();
       ctx.ellipse(0, -54, 44, 24, 0, Math.PI, Math.PI * 2);
       ctx.fill();
-      // Smiling eyes & mouth (frozen still)
       ctx.fillStyle = INK;
       ctx.beginPath();
       ctx.arc(-15, -24, 4.5, 0, Math.PI * 2);
       ctx.arc(15, -24, 4.5, 0, Math.PI * 2);
       ctx.fill();
       ctx.strokeStyle = INK;
-      ctx.lineWidth = 4;
+      ctx.lineWidth = 3.8;
       ctx.beginPath();
       ctx.moveTo(-14, -2);
       ctx.quadraticCurveTo(0, 12, 14, -2);
       ctx.stroke();
-      // Connecting shimmer overlay
       const a = 0.25 + 0.2 * Math.sin(shimmer * 10);
       ctx.fillStyle = `rgba(180, 220, 255, ${a.toFixed(2)})`;
       ctx.fillRect(-80, 74, 160, 40);
@@ -237,94 +228,106 @@
     ctx.lineCap = 'round';
     ctx.lineJoin = 'round';
 
-    const {
-      covered = false,
-      halfGlass = false,
-      equalGlasses = false,
-      steamPhase = 0,
-      eaten = false,
-    } = opts;
-
+    const { covered = false, halfGlass = false, equalGlasses = false, steamPhase = 0, eaten = false } = opts;
     const s = W / 720;
     ctx.scale(s, s);
     ctx.strokeStyle = INK;
-    ctx.lineWidth = 6;
+    ctx.lineWidth = 4.8;
 
-    // Mother's plate (left)
-    ctx.fillStyle = '#F5EEE2';
-    ctx.beginPath();
-    ctx.ellipse(150, 180, 86, 30, 0, 0, Math.PI * 2);
-    ctx.fill();
-    ctx.stroke();
-    if (!eaten) {
-      ctx.fillStyle = '#D9A76A';
+    const drawMealPlate = (px, isCovered) => {
+      // Soft contact shadow under plate
+      ctx.fillStyle = 'rgba(20, 15, 18, 0.36)';
       ctx.beginPath();
-      ctx.ellipse(145, 176, 46, 15, 0, 0, Math.PI * 2);
+      ctx.ellipse(px + 6, 188, 90, 28, 0, 0, Math.PI * 2);
       ctx.fill();
-    }
-
-    // Son's / Guest's plate (right)
-    ctx.fillStyle = '#F5EEE2';
-    ctx.beginPath();
-    ctx.ellipse(540, 180, 86, 30, 0, 0, Math.PI * 2);
-    ctx.fill();
-    ctx.stroke();
-
-    if (covered) {
-      // Steel dome cover over his plate with bright specular streak
-      ctx.fillStyle = '#8C96A4';
+      // Ceramic plate with warm rim
+      const pg = ctx.createLinearGradient(px - 86, 160, px + 86, 198);
+      pg.addColorStop(0, '#FFF8EC');
+      pg.addColorStop(0.65, '#E4D8C6');
+      pg.addColorStop(1, '#B8AA98');
+      ctx.fillStyle = pg;
       ctx.beginPath();
-      ctx.ellipse(540, 176, 78, 24, 0, 0, Math.PI);
-      ctx.arc(540, 176, 78, Math.PI, Math.PI * 2);
-      ctx.closePath();
+      ctx.ellipse(px, 180, 86, 30, 0, 0, Math.PI * 2);
       ctx.fill();
       ctx.stroke();
-      ctx.strokeStyle = '#FFF7E2';
-      ctx.lineWidth = 6;
-      ctx.beginPath();
-      ctx.arc(540, 174, 58, Math.PI * 1.15, Math.PI * 1.48);
-      ctx.stroke();
-    } else if (!eaten) {
-      ctx.fillStyle = '#D48A4C';
-      ctx.beginPath();
-      ctx.ellipse(540, 175, 50, 16, 0, 0, Math.PI * 2);
-      ctx.fill();
-      // Rising warm steam
-      ctx.strokeStyle = 'rgba(255, 228, 170, 0.72)';
-      ctx.lineWidth = 4;
-      for (let i = -1; i <= 1; i++) {
-        const wob = Math.sin(steamPhase * 2.4 + i * 1.7) * 8;
+
+      if (isCovered) {
+        const dg = ctx.createRadialGradient(px - 28, 136, 10, px, 165, 86);
+        dg.addColorStop(0, '#DCE4EE');
+        dg.addColorStop(0.45, '#8F9AA8');
+        dg.addColorStop(1, '#4C5462');
+        ctx.fillStyle = dg;
         ctx.beginPath();
-        ctx.moveTo(540 + i * 24, 152);
-        ctx.quadraticCurveTo(540 + i * 24 + wob, 118, 540 + i * 24 - wob * 0.5, 84);
+        ctx.ellipse(px, 176, 78, 24, 0, 0, Math.PI);
+        ctx.arc(px, 176, 78, Math.PI, Math.PI * 2);
+        ctx.closePath();
+        ctx.fill();
         ctx.stroke();
+        // Specular streak
+        ctx.strokeStyle = '#FFF9E8';
+        ctx.lineWidth = 6;
+        ctx.beginPath();
+        ctx.arc(px, 174, 58, Math.PI * 1.15, Math.PI * 1.48);
+        ctx.stroke();
+        ctx.strokeStyle = INK;
+        ctx.lineWidth = 4.8;
+      } else if (!eaten) {
+        // Warm gouache rice mound + braised curry & greens (inspired by Let's Eat's painted food!)
+        ctx.fillStyle = '#FAF4E8';
+        ctx.beginPath();
+        ctx.ellipse(px - 22, 174, 34, 15, 0, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.fillStyle = '#B86438';
+        ctx.beginPath();
+        ctx.ellipse(px + 22, 176, 28, 13, 0, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.fillStyle = '#5D7D54';
+        ctx.beginPath();
+        ctx.ellipse(px + 4, 168, 20, 7, -0.2, 0, Math.PI * 2);
+        ctx.fill();
+        // Rising soft gouache steam curls
+        ctx.strokeStyle = 'rgba(255, 232, 184, 0.65)';
+        ctx.lineWidth = 3.8;
+        for (let i = -1; i <= 1; i++) {
+          const wob = Math.sin(steamPhase * 2.1 + i * 1.7) * 9;
+          ctx.beginPath();
+          ctx.moveTo(px + i * 24, 148);
+          ctx.quadraticCurveTo(px + i * 24 + wob, 112, px + i * 24 - wob * 0.6, 74);
+          ctx.stroke();
+        }
+        ctx.strokeStyle = INK;
+        ctx.lineWidth = 4.8;
       }
-    }
+    };
 
-    // Steel spoons beside plates
-    ctx.strokeStyle = '#CBD3DE';
-    ctx.lineWidth = 6;
+    drawMealPlate(150, false);
+    drawMealPlate(540, covered);
+
+    // Steel spoons
+    ctx.strokeStyle = '#DCE2EA';
+    ctx.lineWidth = 5.5;
     ctx.beginPath();
-    ctx.moveTo(248, 168);
-    ctx.lineTo(266, 198);
-    ctx.moveTo(436, 168);
-    ctx.lineTo(454, 198);
+    ctx.moveTo(248, 168); ctx.lineTo(266, 198);
+    ctx.moveTo(436, 168); ctx.lineTo(454, 198);
     ctx.stroke();
 
-    // Two glasses of water
+    // Two glasses of water catching cool blue window reflection
     const drawGlass = (gx, fillFrac) => {
-      ctx.fillStyle = 'rgba(215, 232, 245, 0.35)';
+      ctx.fillStyle = 'rgba(215, 232, 245, 0.32)';
       ctx.strokeStyle = INK;
-      ctx.lineWidth = 5;
+      ctx.lineWidth = 4.2;
       ctx.beginPath();
       ctx.roundRect(gx - 18, 102, 36, 56, 5);
       ctx.fill();
       ctx.stroke();
       const wh = Math.round(44 * fillFrac);
-      ctx.fillStyle = 'rgba(130, 185, 224, 0.65)';
+      const wg = ctx.createLinearGradient(gx - 14, 154 - wh, gx + 14, 154);
+      wg.addColorStop(0, 'rgba(150, 202, 238, 0.72)');
+      wg.addColorStop(1, 'rgba(90, 140, 185, 0.65)');
+      ctx.fillStyle = wg;
       ctx.fillRect(gx - 14, 154 - wh, 28, wh);
-      ctx.strokeStyle = '#E8F5FF';
-      ctx.lineWidth = 3;
+      ctx.strokeStyle = '#EEF7FF';
+      ctx.lineWidth = 2.8;
       ctx.beginPath();
       ctx.moveTo(gx - 11, 108);
       ctx.lineTo(gx - 11, 148);
@@ -332,7 +335,6 @@
     };
     drawGlass(290, equalGlasses ? 0.78 : 0.75);
     drawGlass(410, equalGlasses ? 0.78 : (halfGlass ? 0.45 : 0.75));
-
     ctx.restore();
   }
 

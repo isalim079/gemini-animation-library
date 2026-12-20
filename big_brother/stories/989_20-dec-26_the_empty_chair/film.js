@@ -206,6 +206,33 @@ chairShadow.rotation.x = -Math.PI / 2;
 chairShadow.position.set(0.86, 0.005, 0.04);
 diningSet.add(chairShadow);
 
+// Diagonal volumetric-style 2D golden afternoon/hearth window shaft (soft feathered gradient, Let's Eat signature!)
+const shaftC = document.createElement('canvas');
+shaftC.width = 256; shaftC.height = 256;
+const shaftCtx = shaftC.getContext('2d');
+const sg = shaftCtx.createLinearGradient(0, 0, 256, 0);
+sg.addColorStop(0.0, 'rgba(222, 204, 179, 0.0)');
+sg.addColorStop(0.28, 'rgba(222, 204, 179, 0.72)');
+sg.addColorStop(0.55, 'rgba(255, 224, 174, 0.95)');
+sg.addColorStop(0.82, 'rgba(222, 204, 179, 0.45)');
+sg.addColorStop(1.0, 'rgba(222, 204, 179, 0.0)');
+shaftCtx.fillStyle = sg;
+shaftCtx.fillRect(0, 0, 256, 256);
+const shaftTex = new THREE.CanvasTexture(shaftC);
+shaftTex.colorSpace = THREE.SRGBColorSpace;
+const sunShaftMat = new THREE.MeshBasicMaterial({
+  map: shaftTex,
+  transparent: true,
+  opacity: 0.22,
+  blending: THREE.AdditiveBlending,
+  depthWrite: false,
+  side: THREE.DoubleSide,
+});
+const sunShaft = new THREE.Mesh(new THREE.PlaneGeometry(2.4, 3.8), sunShaftMat);
+sunShaft.position.set(-0.42, 1.48, -0.82);
+sunShaft.rotation.z = -0.40;
+diningSet.add(sunShaft);
+
 // Warm key-beam dust motes
 const dustCount = 40;
 const dustBase = new Float32Array(dustCount * 3);
@@ -232,41 +259,55 @@ const wetLane = new THREE.Mesh(new THREE.PlaneGeometry(14, 12), makeMat('#121824
 wetLane.rotation.x = -Math.PI / 2;
 laneSet.add(wetLane);
 
-// Left house: Mrs. Rahman's house & lit window
-const leftHouse = new THREE.Mesh(new THREE.BoxGeometry(3.2, 3.6, 1.2), makeMat('#1D2432', 0.92));
-leftHouse.position.set(-1.65, 1.8, -2.4);
+// Left house: Mrs. Rahman's house & lit window (proportioned for 9:16 narrow lane!)
+const leftHouse = new THREE.Mesh(new THREE.BoxGeometry(1.55, 3.6, 1.0), makeMat('#1D2432', 0.92));
+leftHouse.position.set(-0.92, 1.8, -2.3);
 laneSet.add(leftHouse);
 const rahmanWinMat = new THREE.MeshBasicMaterial({ color: '#FFCB7D' });
-const rahmanWin = new THREE.Mesh(new THREE.PlaneGeometry(1.15, 1.25), rahmanWinMat);
-rahmanWin.position.set(-1.35, 1.65, -1.78);
+const rahmanWin = new THREE.Mesh(new THREE.PlaneGeometry(0.76, 0.96), rahmanWinMat);
+rahmanWin.position.set(-0.76, 1.62, -1.78);
 laneSet.add(rahmanWin);
 
-// Right house: Mother's house, doorway, lit dining window & porch bulb
-const rightHouse = new THREE.Mesh(new THREE.BoxGeometry(3.4, 3.6, 1.2), makeMat('#242733', 0.92));
-rightHouse.position.set(1.75, 1.8, -2.4);
+// Right house: Mother's house, doorway, lit dining window & soft radial porch glow
+const rightHouse = new THREE.Mesh(new THREE.BoxGeometry(1.85, 3.6, 1.0), makeMat('#242733', 0.92));
+rightHouse.position.set(0.95, 1.8, -2.3);
 laneSet.add(rightHouse);
-const motherWin = new THREE.Mesh(new THREE.PlaneGeometry(1.05, 1.05), new THREE.MeshBasicMaterial({ color: '#FFCA7A' }));
-motherWin.position.set(2.15, 1.65, -1.78);
+const motherWin = new THREE.Mesh(new THREE.PlaneGeometry(0.68, 0.82), new THREE.MeshBasicMaterial({ color: '#FFCA7A' }));
+motherWin.position.set(1.06, 1.62, -1.78);
 laneSet.add(motherWin);
-const porchDoor = new THREE.Mesh(new THREE.PlaneGeometry(0.95, 1.95), new THREE.MeshBasicMaterial({ color: '#3A2618' }));
-porchDoor.position.set(0.75, 0.98, -1.78);
+const porchDoor = new THREE.Mesh(new THREE.PlaneGeometry(0.72, 1.68), new THREE.MeshBasicMaterial({ color: '#3A2618' }));
+porchDoor.position.set(0.38, 0.86, -1.78);
 laneSet.add(porchDoor);
-const porchBulbGlow = new THREE.Mesh(new THREE.SphereGeometry(0.08, 12, 12), new THREE.MeshBasicMaterial({ color: '#FFE9B5' }));
-porchBulbGlow.position.set(0.75, 2.18, -1.68);
+const porchBulbGlow = new THREE.Mesh(new THREE.SphereGeometry(0.055, 12, 12), new THREE.MeshBasicMaterial({ color: '#FFF0C4' }));
+porchBulbGlow.position.set(0.38, 1.90, -1.68);
 laneSet.add(porchBulbGlow);
+
+// Soft radial-gradient glow halo (replaces hard flat circle!)
+const haloC = document.createElement('canvas');
+haloC.width = 256; haloC.height = 256;
+const haloCtx = haloC.getContext('2d');
+const hg = haloCtx.createRadialGradient(128, 128, 6, 128, 128, 124);
+hg.addColorStop(0.0, 'rgba(255, 232, 174, 0.95)');
+hg.addColorStop(0.32, 'rgba(255, 196, 112, 0.42)');
+hg.addColorStop(0.68, 'rgba(255, 175, 88, 0.12)');
+hg.addColorStop(1.0, 'rgba(255, 175, 88, 0.0)');
+haloCtx.fillStyle = hg;
+haloCtx.fillRect(0, 0, 256, 256);
+const haloTex = new THREE.CanvasTexture(haloC);
+haloTex.colorSpace = THREE.SRGBColorSpace;
 const porchHalo = new THREE.Mesh(
-  new THREE.CircleGeometry(0.65, 24),
-  new THREE.MeshBasicMaterial({ color: '#FFBE68', transparent: true, opacity: 0.26, blending: THREE.AdditiveBlending, depthWrite: false }),
+  new THREE.PlaneGeometry(1.55, 1.55),
+  new THREE.MeshBasicMaterial({ map: haloTex, transparent: true, opacity: 0.9, blending: THREE.AdditiveBlending, depthWrite: false }),
 );
-porchHalo.position.set(0.75, 2.15, -1.65);
+porchHalo.position.set(0.38, 1.88, -1.65);
 laneSet.add(porchHalo);
 
-// Three gold reflection ribbons on wet lane stone
+// Three soft gold reflection ribbons on wet lane stone (all 3 visible inside 9:16!)
 const reflRibbons = [];
-for (const rx of [-1.35, 0.75, 2.15]) {
+for (const rx of [-0.76, 0.38, 1.06]) {
   const r = new THREE.Mesh(
-    new THREE.PlaneGeometry(0.55, 2.8),
-    new THREE.MeshBasicMaterial({ color: '#FFC978', transparent: true, opacity: 0.26, blending: THREE.AdditiveBlending, depthWrite: false }),
+    new THREE.PlaneGeometry(0.42, 2.8),
+    new THREE.MeshBasicMaterial({ color: '#FFC978', transparent: true, opacity: 0.24, blending: THREE.AdditiveBlending, depthWrite: false }),
   );
   r.rotation.x = -Math.PI / 2;
   r.position.set(rx, 0.01, -0.2);
@@ -358,7 +399,7 @@ function renderCaptions(T, showCaps) {
 function renderFrame(t, showCaps = true) {
   const T = clamp(t, 0, DUR);
   const fIdx = Math.min(TL.frames - 1, Math.max(0, Math.floor(T * FPS)));
-  const Td = Math.floor(T * 12) / 12; // 12 fps stepped 2D drawing cadence
+  const Td = Math.floor(T * 15) / 15; // 15 fps stepped 2D drawing cadence on twos @ 30 fps
   const mRms = TL.rms_mother[fIdx] || 0;
   const rRms = TL.rms_rahman[fIdx] || 0;
   const mBlink = Math.sin(T * 1.45) > 0.985 ? 1 : 0;
@@ -375,21 +416,37 @@ function renderFrame(t, showCaps = true) {
   const su = seg(T, shot.t0, shot.t1);
   const sc = SC_MAP[sid];
 
-  // Camera interpolation (numeric 1:1 keys + subtle breath drift)
-  camera.fov = sc.fov;
+  // Camera interpolation (numeric 1:1 keys + subtle breath drift; S01 splits into 3-shot Let's Eat visual hook montage!)
   camera.aspect = 1080 / 1920;
-  const breathX = Math.sin(T * 0.7) * 0.008;
-  const breathY = Math.cos(T * 0.55) * 0.006;
-  camera.position.set(
-    lerp(sc.p0[0], sc.p1[0], su) + breathX,
-    lerp(sc.p0[1], sc.p1[1], su) + breathY,
-    lerp(sc.p0[2], sc.p1[2], su),
-  );
-  camera.lookAt(lerp(sc.l0[0], sc.l1[0], su), lerp(sc.l0[1], sc.l1[1], su), lerp(sc.l0[2], sc.l1[2], su));
+  const breathX = Math.sin(T * 0.7) * 0.007;
+  const breathY = Math.cos(T * 0.55) * 0.005;
+  if (sid === 'S01' && T < 3.2) {
+    // S01A: ECU centered on steaming hero dinner plate + aligned spoon (Let's Eat Act 1 Hook!)
+    const uA = smooth(seg(T, 0.0, 3.2));
+    camera.fov = 23;
+    camera.position.set(lerp(0.22, 0.28, uA) + breathX, lerp(1.05, 1.01, uA) + breathY, lerp(1.92, 1.72, uA));
+    camera.lookAt(0.26, 0.88, 0.06);
+  } else if (sid === 'S01' && T < 6.4) {
+    // S01B: MCU Mother warm rim-lit with reading glasses
+    const uB = smooth(seg(T, 3.2, 6.4));
+    camera.fov = 26;
+    camera.position.set(lerp(-0.46, -0.34, uB) + breathX, 1.24 + breathY, lerp(2.55, 2.38, uB));
+    camera.lookAt(-0.42, 1.18, -0.18);
+  } else {
+    camera.fov = sc.fov;
+    camera.position.set(
+      lerp(sc.p0[0], sc.p1[0], su) + breathX,
+      lerp(sc.p0[1], sc.p1[1], su) + breathY,
+      lerp(sc.p0[2], sc.p1[2], su),
+    );
+    camera.lookAt(lerp(sc.l0[0], sc.l1[0], su), lerp(sc.l0[1], sc.l1[1], su), lerp(sc.l0[2], sc.l1[2], su));
+  }
   camera.updateProjectionMatrix();
 
   hideAll();
   drawClock(T);
+  sunShaft.visible = (sid === 'S01' || sid === 'S07' || sid === 'S08');
+  sunShaftMat.opacity = sid === 'S08' ? 0.18 : (sid === 'S07' ? 0.15 : 0.13);
 
   // Update floating dust motes
   const dp = dustGeo.attributes.position;
@@ -455,7 +512,7 @@ function renderFrame(t, showCaps = true) {
     chairCard.tex.needsUpdate = true;
 
     motherCard.mesh.visible = true;
-    motherCard.mesh.position.set(-0.34, 0.50, -0.18);
+    motherCard.mesh.position.set(-0.30, 0.50, -0.10);
     window.EmptyChairMother.drawMother(motherCard.ctx, {
       pose: 'sit',
       expr: isDead ? 'quiet_ache' : 'hopeful',
@@ -466,7 +523,7 @@ function renderFrame(t, showCaps = true) {
     motherCard.tex.needsUpdate = true;
 
     phoneCard.mesh.visible = true;
-    phoneCard.mesh.position.set(0.18, 0.94, 0.36);
+    phoneCard.mesh.position.set(0.24, 0.98, 0.28);
     window.EmptyChairProps.drawPhoneStand(phoneCard.ctx, { screenState: phoneState, shimmer: T });
     phoneCard.tex.needsUpdate = true;
   } else if (sid === 'S03') {
@@ -511,8 +568,8 @@ function renderFrame(t, showCaps = true) {
     animRain(0.42);
 
     rahmanCard.mesh.visible = true;
-    rahmanCard.mesh.position.set(-1.35, 1.05, -1.72);
-    rahmanCard.mesh.scale.set(0.55, 0.55, 1);
+    rahmanCard.mesh.position.set(-0.76, 1.15, -1.72);
+    rahmanCard.mesh.scale.set(0.46, 0.46, 1);
     window.EmptyChairRahman.drawRahman(rahmanCard.ctx, { pose: 'silhouette' });
     rahmanCard.tex.needsUpdate = true;
   } else if (sid === 'S05') {
@@ -533,7 +590,7 @@ function renderFrame(t, showCaps = true) {
     chairCard.tex.needsUpdate = true;
 
     motherCard.mesh.visible = true;
-    motherCard.mesh.position.set(-0.42, 0.50, -0.14);
+    motherCard.mesh.position.set(-0.36, 0.50, -0.12);
     window.EmptyChairMother.drawMother(motherCard.ctx, {
       pose: 'sit',
       expr: hasKnock ? 'listening' : 'quiet_ache',
@@ -567,7 +624,7 @@ function renderFrame(t, showCaps = true) {
     animRain(0.32);
 
     motherCard.mesh.visible = true;
-    motherCard.mesh.position.set(-0.36, 0.12, 0.06);
+    motherCard.mesh.position.set(-0.30, 0.14, 0.04);
     window.EmptyChairMother.drawMother(motherCard.ctx, {
       pose: 'doorway',
       expr: 'listening',
@@ -577,7 +634,7 @@ function renderFrame(t, showCaps = true) {
     motherCard.tex.needsUpdate = true;
 
     rahmanCard.mesh.visible = true;
-    rahmanCard.mesh.position.set(0.42, 0.10, -0.04);
+    rahmanCard.mesh.position.set(0.36, 0.12, -0.04);
     rahmanCard.mesh.scale.set(1, 1, 1);
     window.EmptyChairRahman.drawRahman(rahmanCard.ctx, {
       pose: 'stand',
@@ -611,7 +668,7 @@ function renderFrame(t, showCaps = true) {
     chairShadow.position.set(chairX + lerp(0.08, -0.04, pullU), 0.005, 0.06);
 
     motherCard.mesh.visible = true;
-    motherCard.mesh.position.set(lerp(-0.28, -0.44, smooth(seg(T, EV.s07_cane_tap, EV.s07_uncover + 0.5))), 0.34, -0.16);
+    motherCard.mesh.position.set(lerp(-0.24, -0.38, smooth(seg(T, EV.s07_cane_tap, EV.s07_uncover + 0.5))), 0.36, -0.14);
     window.EmptyChairMother.drawMother(motherCard.ctx, {
       pose: pullU > 0.05 && !satDown ? 'reach_chair' : 'stand',
       expr: 'calm',
@@ -623,7 +680,7 @@ function renderFrame(t, showCaps = true) {
     motherCard.tex.needsUpdate = true;
 
     rahmanCard.mesh.visible = true;
-    rahmanCard.mesh.position.set(lerp(0.76, 0.44, smooth(seg(T, EV.s07_chair_scrape + 0.6, EV.s07_cane_tap + 0.2))), satDown ? 0.50 : 0.26, 0.10);
+    rahmanCard.mesh.position.set(lerp(0.54, 0.38, smooth(seg(T, EV.s07_chair_scrape + 0.6, EV.s07_cane_tap + 0.2))), satDown ? 0.50 : 0.28, 0.08);
     rahmanCard.mesh.scale.set(1, 1, 1);
     window.EmptyChairRahman.drawRahman(rahmanCard.ctx, {
       pose: satDown ? 'sit' : 'stand',
@@ -693,12 +750,12 @@ function renderFrame(t, showCaps = true) {
     hemi.color.set('#3E5880'); hemi.intensity = 0.28;
     keySpot.intensity = 0.6;
     porchLight.intensity = 3.2;
-    porchLight.position.set(0.75, 2.18, -1.2);
+    porchLight.position.set(0.38, 1.90, -1.2);
 
     const doorClosed = T >= EV.s09_door_close;
     motherCard.mesh.visible = !doorClosed;
-    motherCard.mesh.position.set(0.75, 0.02, -1.62);
-    motherCard.mesh.scale.set(0.86, 0.86, 1);
+    motherCard.mesh.position.set(0.38, 0.02, -1.62);
+    motherCard.mesh.scale.set(0.76, 0.76, 1);
     window.EmptyChairMother.drawMother(motherCard.ctx, {
       pose: 'doorway',
       expr: 'dignity',
@@ -709,8 +766,8 @@ function renderFrame(t, showCaps = true) {
     motherCard.tex.needsUpdate = true;
 
     rahmanCard.mesh.visible = true;
-    rahmanCard.mesh.position.set(-1.35, 1.05, -1.72);
-    rahmanCard.mesh.scale.set(0.55, 0.55, 1);
+    rahmanCard.mesh.position.set(-0.76, 1.15, -1.72);
+    rahmanCard.mesh.scale.set(0.46, 0.46, 1);
     window.EmptyChairRahman.drawRahman(rahmanCard.ctx, { pose: 'silhouette' });
     rahmanCard.tex.needsUpdate = true;
 
@@ -729,6 +786,16 @@ function renderFrame(t, showCaps = true) {
   if (sid !== 'S04' && sid !== 'S09') {
     rahmanCard.mesh.scale.y = 1.0 + Math.sin(T * 1.85 + 1.1) * 0.011;
   }
+
+  // Let's Eat measured transition grammar: 0.8s fade-through at S03->S04, soft 0.75-0.80s dissolves at S04->S05, S07->S08, S08->S09
+  let veil = Number(veilEl.style.opacity || '0');
+  const fadeThru = (edgeT, halfDur) => Math.max(0, 1 - Math.abs(T - edgeT) / halfDur);
+  veil = Math.max(veil, fadeThru(0.0, 0.35)); // gentle opening fade-in
+  veil = Math.max(veil, fadeThru(SHOTS[3].t0, 0.42)); // S03 -> S04 fade-through-black (0.84s)
+  veil = Math.max(veil, fadeThru(SHOTS[4].t0, 0.36) * 0.72); // S04 -> S05 soft dissolve (0.72s)
+  veil = Math.max(veil, fadeThru(SHOTS[7].t0, 0.36) * 0.65); // S07 -> S08 soft dissolve (0.72s)
+  veil = Math.max(veil, fadeThru(SHOTS[8].t0, 0.40) * 0.75); // S08 -> S09 soft dissolve (0.80s)
+  veilEl.style.opacity = String(clamp(veil, 0, 1).toFixed(3));
 
   renderCaptions(T, showCaps);
   post.composer.render();
