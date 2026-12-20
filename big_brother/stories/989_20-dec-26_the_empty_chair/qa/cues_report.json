@@ -1,90 +1,90 @@
 {
   "file": "D:\\Salim\\personal_project\\gemini-animation-library\\big_brother\\stories\\989_20-dec-26_the_empty_chair\\out\\final_short.mp4",
   "measure": {
-    "duration": 77.353,
-    "lufs": -14.6,
-    "true_peak_dbtp": -1.9,
-    "lra_lu": 5.3,
-    "centroid_hz": 684,
-    "rolloff95_hz": 1916,
-    "onsets_per_s": 2.57,
+    "duration": 96.149,
+    "lufs": -14.5,
+    "true_peak_dbtp": -1.8,
+    "lra_lu": 5.0,
+    "centroid_hz": 629,
+    "rolloff95_hz": 1691,
+    "onsets_per_s": 2.51,
     "clipped_samples": 0
   },
   "realness": {
-    "p_real": 0.895,
+    "p_real": 0.882,
     "verdict": "real or pro-produced",
-    "why": "0 of 20 windows lean synthesized (p_real < 0.5); mean CLAP head score +2.2"
+    "why": "1 of 24 windows lean synthesized (p_real < 0.5); mean CLAP head score +2.1"
   },
-  "timeline_summary": "final_short.mp4: 0:00.00-1:17.35 (77.4 s). Loudness -14.6 LUFS integrated, true peak -1.9 dBTP, LRA 5.3 LU; loudest 1:11.50-1:14.50 (-11.4 LUFS short-term). 4 stop-down(s)/gap(s): 0:00.65 0.5 s drop, 0:22.85 0.5 s drop, 0:23.30 0.9 s drop, 0:25.35 1.9 s drop. Quiet lead-in 0.5 s (drop) and tail 1.2 s (drop). No steady beat grid (pulse clarity 0.07 < 0.15). 6 section(s): 0:00.00-0:16.95 tech house music?, vocal chop, confident and cool | also: tick-tock, tick (AST) | voice: voice-over narration; 0:16.95-0:24.25 funk music?, vocal chop, confident and cool; 0:24.25-0:27.35 tech house music?, vocal chop | voice: voice-over narration; 0:27.35-0:43.85 inspirational corporate background music, vocal chop, confident and cool | voice: voice-over narration; 0:43.85-0:50.20 tech house music?, vocal chop, confident and cool; 0:50.20-1:17.35 inspirational corporate background music, vocal chop, confident and cool | also: telephone bell ringing (AST) | voice: voice-over narration. 377 events (4.9/s); 20 tagged (6 voice, 5 foley, 4 ui, 2 hit, 2 note, 1 drum; tags are hints). Strongest accents over a running bed: 0:27.34 +48 dB (speech (AST 0.53)), 0:24.26 +46 dB, 0:00.52 +34 dB (heavy thud). Sync to 11 cuts: 27% have an onset within 1 frame (chance 32%), 27% within 100 ms, median |offset| 80 ms; 9% land on a strong accent (>= 15 dB over the bed) within 1 frame (chance 6%); 1 met by a whoosh / riser peak; 2 only by a level peak (soft whoosh / swell?); 5 without a hit: 0:00.30, 0:14.97, 0:26.80, 0:49.93, 0:54.00. Sync to 31 cues: 48% have an onset within 40 ms (chance 37%), 74% within 100 ms, median |offset| 38 ms; 10% land on a strong accent (>= 15 dB over the bed) within 40 ms (chance 8%); 2 met by a whoosh / riser peak; 2 only by a level peak (soft whoosh / swell?); 4 without a hit: 0:46.24, 0:49.92, 0:53.98, 0:58.59.",
+  "timeline_summary": "final_short.mp4: 0:00.00-1:36.15 (96.1 s). Loudness -14.5 LUFS integrated, true peak -1.8 dBTP, LRA 5.0 LU; loudest 1:21.50-1:24.50 (-10.9 LUFS short-term). 4 stop-down(s)/gap(s): 0:00.65 0.5 s drop, 0:29.05 0.5 s drop, 0:29.55 0.9 s drop, 0:31.70 1.8 s drop. Quiet lead-in 0.5 s (drop) and tail 0.9 s (drop). No steady beat grid (pulse clarity 0.10 < 0.15). 5 section(s): 0:00.00-0:07.70 minimal electronic music?, vocal chop, confident and cool | voice: voice-over narration; 0:07.70-0:22.65 lo-fi hip hop beat?, vocal chop, confident and cool | also: tick, tick-tock, clock (AST) | voice: voice-over narration; 0:22.65-0:39.20 tech house music?, vocal chop, confident and cool | also: tick (AST) | voice: voice-over narration; 0:39.20-0:50.15 inspirational corporate background music, vocal chop, confident and cool | voice: voice-over narration; 0:50.15-1:36.15 inspirational corporate background music, vocal chop, confident and cool | also: breaking (AST) | voice: voice-over narration. 456 events (4.7/s); 20 tagged (6 voice, 6 ui, 3 foley, 2 note, 1 hit, 1 step, 1 key; tags are hints). Strongest accents over a running bed: 0:30.51 +47 dB, 0:33.64 +40 dB, 0:00.52 +34 dB (heavy thud). Sync to 13 cuts: 15% have an onset within 1 frame (chance 31%), 62% within 100 ms, median |offset| 45 ms; 8% land on a strong accent (>= 13 dB over the bed) within 1 frame (chance 7%); 5 without a hit: 0:00.30, 0:48.57, 0:52.57, 1:00.00, 1:04.07. Sync to 33 cues: 46% have an onset within 40 ms (chance 36%), 70% within 100 ms, median |offset| 35 ms; 9% land on a strong accent (>= 13 dB over the bed) within 40 ms (chance 8%); 4 only by a level peak (soft whoosh / swell?); 6 without a hit: 0:10.40, 0:48.56, 0:52.54, 0:60.00, 1:04.05, 1:08.67.",
   "critique": {
     "verdict": "launch-grade",
-    "summary": "final_short.mp4 vs 7 reference films (bundled launch films): launch-grade - 21 of 23 scored metrics in range (weighted 92%), 0 critical and 1 major issues. Fix first: 8 of 12 visual events have no onset (new attack) within +-100 ms (refs 50% .. 100%); no sound at all at 0:00.30, 0:14.97, 0:26.80, 0:49.93, 0:54.00: add a whoosh into the transition (peak on the cut), a hit or a UI click there; 3 have sound playing through them (a swell, music or a level peak) but no new attack: add an accent on the ones that matter.",
+    "summary": "final_short.mp4 vs 7 reference films (bundled launch films): launch-grade - 21 of 23 scored metrics in range (weighted 92%), 0 critical and 1 major issues. Fix first: 9 of 14 visual events have no onset (new attack) within +-100 ms (refs 50% .. 100%); no sound at all at 0:00.30, 0:48.57, 0:52.57, 1:00.00, 1:04.07: add a whoosh into the transition (peak on the cut), a hit or a UI click there; 4 have sound playing through them (a swell, music or a level peak) but no new attack: add an accent on the ones that matter.",
     "actions": [
       {
         "weight": "major",
         "metric": "cuts_with_sound",
-        "action": "8 of 12 visual events have no onset (new attack) within +-100 ms (refs 50% .. 100%); no sound at all at 0:00.30, 0:14.97, 0:26.80, 0:49.93, 0:54.00: add a whoosh into the transition (peak on the cut), a hit or a UI click there; 3 have sound playing through them (a swell, music or a level peak) but no new attack: add an accent on the ones that matter"
+        "action": "9 of 14 visual events have no onset (new attack) within +-100 ms (refs 50% .. 100%); no sound at all at 0:00.30, 0:48.57, 0:52.57, 1:00.00, 1:04.07: add a whoosh into the transition (peak on the cut), a hit or a UI click there; 4 have sound playing through them (a swell, music or a level peak) but no new attack: add an accent on the ones that matter"
       },
       {
         "weight": "minor",
         "metric": "band_sub",
-        "action": "thin bottom: add a sub layer (sub drop or kick) under reveals, or pick music with real low end (-24.6 dB share, refs -16.2 dB .. -4.1 dB)"
+        "action": "thin bottom: add a sub layer (sub drop or kick) under reveals, or pick music with real low end (-24.3 dB share, refs -16.2 dB .. -4.1 dB)"
       }
     ]
   },
   "cues": [
     {
       "t": 0.0,
-      "dur": 34.832,
+      "dur": 41.132,
       "source": "clock_tick",
       "label": "clock_alone_s1_s3",
       "gain_db": -18.5
     },
     {
       "t": 0.0,
-      "dur": 10.85,
+      "dur": 16.85,
       "source": "street_traffic",
       "label": "evening_street_s1",
       "gain_db": -25.0
     },
     {
-      "t": 34.832,
+      "t": 41.132,
       "dur": 7.43,
       "source": "rain_foliage",
       "label": "rain_exterior_s4",
       "gain_db": -14.5
     },
     {
-      "t": 36.032,
+      "t": 42.332,
       "dur": 3.2,
       "source": "thunder_distant",
       "label": "thunder_far_s4",
       "gain_db": -19.0
     },
     {
-      "t": 42.262,
-      "dur": 7.656,
+      "t": 48.562,
+      "dur": 11.434,
       "source": "rain_foliage",
       "label": "rain_interior_s5",
       "gain_db": -19.0
     },
     {
-      "t": 49.918,
+      "t": 59.996,
       "dur": 4.058,
       "source": "rain_foliage",
       "label": "rain_door_open_s6",
       "gain_db": -15.5
     },
     {
-      "t": 53.976,
+      "t": 64.054,
       "dur": 16.793,
       "source": "rain_foliage",
       "label": "rain_easing_s7_s8",
       "gain_db": -22.5
     },
     {
-      "t": 58.59,
-      "dur": 17.263,
+      "t": 68.668,
+      "dur": 26.006,
       "source": "clock_tick",
       "label": "clock_soft_s8_s9",
       "gain_db": -24.5
@@ -111,140 +111,154 @@
       "gain_db": -18.5
     },
     {
-      "t": 13.743,
+      "t": 20.043,
       "dur": 0.95,
       "source": "phone_ring",
       "label": "s02_phone_ring",
       "gain_db": -13.5
     },
     {
-      "t": 14.793,
+      "t": 21.093,
       "dur": 0.35,
       "source": "breath_in",
       "label": "s02_mother_breath",
       "gain_db": -19.0
     },
     {
-      "t": 31.989,
+      "t": 38.289,
       "dur": 0.75,
       "source": "teacup_spoon",
       "label": "s03_bowl_cover",
       "gain_db": -14.0
     },
     {
-      "t": 33.382,
+      "t": 39.682,
       "dur": 1.05,
       "source": "water_cup",
       "label": "s03_water_half",
       "gain_db": -15.5
     },
     {
-      "t": 42.662,
+      "t": 48.962,
       "dur": 0.6,
       "source": "phone_ring",
       "label": "s05_phone_ring_short",
       "gain_db": -15.0
     },
     {
-      "t": 46.237,
+      "t": 58.746,
       "dur": 0.18,
       "source": "wood_knock",
       "label": "s05_knock_1",
       "gain_db": -12.5
     },
     {
-      "t": 46.517,
+      "t": 59.026,
       "dur": 0.18,
       "source": "wood_knock",
       "label": "s05_knock_2",
       "gain_db": -12.0
     },
     {
-      "t": 46.797,
+      "t": 59.306,
       "dur": 0.18,
       "source": "wood_knock",
       "label": "s05_knock_3",
       "gain_db": -11.5
     },
     {
-      "t": 50.068,
+      "t": 60.146,
       "dur": 0.85,
       "source": "door_creak",
       "label": "s06_door_open",
       "gain_db": -14.5
     },
     {
-      "t": 50.618,
+      "t": 60.696,
       "dur": 0.55,
       "source": "teacup_spoon",
       "label": "s06_cups_tray",
       "gain_db": -18.0
     },
     {
-      "t": 54.676,
+      "t": 64.754,
       "dur": 0.9,
       "source": "chair_scrape",
       "label": "s07_chair_scrape_peak",
       "gain_db": -10.5
     },
     {
-      "t": 57.44,
+      "t": 67.518,
       "dur": 0.2,
       "source": "wood_knock",
       "label": "s07_cane_hook",
       "gain_db": -16.5
     },
     {
-      "t": 57.79,
+      "t": 67.868,
       "dur": 0.65,
       "source": "teacup_spoon",
       "label": "s07_uncover_plate",
       "gain_db": -15.5
     },
     {
-      "t": 58.94,
+      "t": 69.018,
       "dur": 0.7,
       "source": "teacup_spoon",
       "label": "s08_spoon",
       "gain_db": -16.0
     },
     {
-      "t": 1.2,
-      "dur": 21.583,
+      "t": 1.0,
+      "dur": 9.85,
       "source": "felt_piano",
-      "label": "piano_underscore_act1",
-      "gain_db": -21.5
+      "label": "piano_soothing_intro",
+      "gain_db": -20.8
     },
     {
-      "t": 27.272,
-      "dur": 17.365,
+      "t": 10.4,
+      "dur": 6.85,
       "source": "felt_piano",
-      "label": "piano_underscore_act2",
-      "gain_db": -22.5
+      "label": "piano_title_reveal",
+      "gain_db": -16.8
     },
     {
-      "t": 50.518,
-      "dur": 12.055,
+      "t": 16.95,
+      "dur": 12.133,
       "source": "felt_piano",
-      "label": "piano_underscore_act3",
-      "gain_db": -21.0
+      "label": "piano_soothing_act1",
+      "gain_db": -21.2
     },
     {
-      "t": 62.573,
-      "dur": 14.03,
+      "t": 33.472,
+      "dur": 17.665,
+      "source": "felt_piano",
+      "label": "piano_soothing_act2",
+      "gain_db": -21.8
+    },
+    {
+      "t": 52.537,
+      "dur": 20.114,
+      "source": "felt_piano",
+      "label": "piano_soothing_act3",
+      "gain_db": -20.8
+    },
+    {
+      "t": 72.651,
+      "dur": 22.923,
       "source": "felt_piano",
       "label": "s08_s09_piano_resolve",
-      "gain_db": -15.0
+      "gain_db": -15.2
     },
     {
-      "t": 74.803,
+      "t": 85.046,
       "dur": 0.65,
       "source": "door_creak",
       "label": "s09_door_close",
       "gain_db": -17.5
     },
     {
-      "t": 70.969,
+      "t": 81.047,
       "dur": 1.8,
       "source": "footsteps",
       "label": "s09_lane_steps",

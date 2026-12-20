@@ -75,15 +75,15 @@ events["s01_plate_set"] = round(s01_t0 + 0.50, 3)
 events["s01_spoon_align"] = round(s01_t0 + 1.30, 3)
 t = add_line("N1", t) + selected["N1"]["ln"]["hold_after"]
 events["s01_chair_straighten"] = round(t - 0.30, 3)
-t = add_line("N2", t) + 0.85
+t = add_line("N2", t) + 1.20
 events["title_start"] = round(t, 3)
-t += 3.60
+t += 6.20
 events["title_end"] = round(t, 3)
 shots.append({"id": "S01", "name": "The ritual & title", "t0": round(s01_t0, 3), "t1": round(t, 3)})
 
 # Shot 2: The call (N3 + ringtone under 'rang' -> L1 'Son? You ate?' -> L2 promise cut -> N4 'Then the phone cut off.')
 s02_t0 = t
-t += 0.35
+t += 0.65
 t_n3_end = add_line("N3", t)
 events["s02_ring"] = round(t_n3_end - 0.65, 3)
 events["s02_connect"] = round(t_n3_end + 0.55, 3)

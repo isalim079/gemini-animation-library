@@ -1,56 +1,56 @@
 [
   {
     "t": 0.0,
-    "dur": 34.832,
+    "dur": 41.132,
     "source": "clock_tick",
     "label": "clock_alone_s1_s3",
     "gain_db": -18.5
   },
   {
     "t": 0.0,
-    "dur": 10.85,
+    "dur": 16.85,
     "source": "street_traffic",
     "label": "evening_street_s1",
     "gain_db": -25.0
   },
   {
-    "t": 34.832,
+    "t": 41.132,
     "dur": 7.43,
     "source": "rain_foliage",
     "label": "rain_exterior_s4",
     "gain_db": -14.5
   },
   {
-    "t": 36.032,
+    "t": 42.332,
     "dur": 3.2,
     "source": "thunder_distant",
     "label": "thunder_far_s4",
     "gain_db": -19.0
   },
   {
-    "t": 42.262,
-    "dur": 7.656,
+    "t": 48.562,
+    "dur": 11.434,
     "source": "rain_foliage",
     "label": "rain_interior_s5",
     "gain_db": -19.0
   },
   {
-    "t": 49.918,
+    "t": 59.996,
     "dur": 4.058,
     "source": "rain_foliage",
     "label": "rain_door_open_s6",
     "gain_db": -15.5
   },
   {
-    "t": 53.976,
+    "t": 64.054,
     "dur": 16.793,
     "source": "rain_foliage",
     "label": "rain_easing_s7_s8",
     "gain_db": -22.5
   },
   {
-    "t": 58.59,
-    "dur": 17.263,
+    "t": 68.668,
+    "dur": 26.006,
     "source": "clock_tick",
     "label": "clock_soft_s8_s9",
     "gain_db": -24.5
@@ -77,140 +77,154 @@
     "gain_db": -18.5
   },
   {
-    "t": 13.743,
+    "t": 20.043,
     "dur": 0.95,
     "source": "phone_ring",
     "label": "s02_phone_ring",
     "gain_db": -13.5
   },
   {
-    "t": 14.793,
+    "t": 21.093,
     "dur": 0.35,
     "source": "breath_in",
     "label": "s02_mother_breath",
     "gain_db": -19.0
   },
   {
-    "t": 31.989,
+    "t": 38.289,
     "dur": 0.75,
     "source": "teacup_spoon",
     "label": "s03_bowl_cover",
     "gain_db": -14.0
   },
   {
-    "t": 33.382,
+    "t": 39.682,
     "dur": 1.05,
     "source": "water_cup",
     "label": "s03_water_half",
     "gain_db": -15.5
   },
   {
-    "t": 42.662,
+    "t": 48.962,
     "dur": 0.6,
     "source": "phone_ring",
     "label": "s05_phone_ring_short",
     "gain_db": -15.0
   },
   {
-    "t": 46.237,
+    "t": 58.746,
     "dur": 0.18,
     "source": "wood_knock",
     "label": "s05_knock_1",
     "gain_db": -12.5
   },
   {
-    "t": 46.517,
+    "t": 59.026,
     "dur": 0.18,
     "source": "wood_knock",
     "label": "s05_knock_2",
     "gain_db": -12.0
   },
   {
-    "t": 46.797,
+    "t": 59.306,
     "dur": 0.18,
     "source": "wood_knock",
     "label": "s05_knock_3",
     "gain_db": -11.5
   },
   {
-    "t": 50.068,
+    "t": 60.146,
     "dur": 0.85,
     "source": "door_creak",
     "label": "s06_door_open",
     "gain_db": -14.5
   },
   {
-    "t": 50.618,
+    "t": 60.696,
     "dur": 0.55,
     "source": "teacup_spoon",
     "label": "s06_cups_tray",
     "gain_db": -18.0
   },
   {
-    "t": 54.676,
+    "t": 64.754,
     "dur": 0.9,
     "source": "chair_scrape",
     "label": "s07_chair_scrape_peak",
     "gain_db": -10.5
   },
   {
-    "t": 57.44,
+    "t": 67.518,
     "dur": 0.2,
     "source": "wood_knock",
     "label": "s07_cane_hook",
     "gain_db": -16.5
   },
   {
-    "t": 57.79,
+    "t": 67.868,
     "dur": 0.65,
     "source": "teacup_spoon",
     "label": "s07_uncover_plate",
     "gain_db": -15.5
   },
   {
-    "t": 58.94,
+    "t": 69.018,
     "dur": 0.7,
     "source": "teacup_spoon",
     "label": "s08_spoon",
     "gain_db": -16.0
   },
   {
-    "t": 1.2,
-    "dur": 21.583,
+    "t": 1.0,
+    "dur": 9.85,
     "source": "felt_piano",
-    "label": "piano_underscore_act1",
-    "gain_db": -21.5
+    "label": "piano_soothing_intro",
+    "gain_db": -20.8
   },
   {
-    "t": 27.272,
-    "dur": 17.365,
+    "t": 10.4,
+    "dur": 6.85,
     "source": "felt_piano",
-    "label": "piano_underscore_act2",
-    "gain_db": -22.5
+    "label": "piano_title_reveal",
+    "gain_db": -16.8
   },
   {
-    "t": 50.518,
-    "dur": 12.055,
+    "t": 16.95,
+    "dur": 12.133,
     "source": "felt_piano",
-    "label": "piano_underscore_act3",
-    "gain_db": -21.0
+    "label": "piano_soothing_act1",
+    "gain_db": -21.2
   },
   {
-    "t": 62.573,
-    "dur": 14.03,
+    "t": 33.472,
+    "dur": 17.665,
+    "source": "felt_piano",
+    "label": "piano_soothing_act2",
+    "gain_db": -21.8
+  },
+  {
+    "t": 52.537,
+    "dur": 20.114,
+    "source": "felt_piano",
+    "label": "piano_soothing_act3",
+    "gain_db": -20.8
+  },
+  {
+    "t": 72.651,
+    "dur": 22.923,
     "source": "felt_piano",
     "label": "s08_s09_piano_resolve",
-    "gain_db": -15.0
+    "gain_db": -15.2
   },
   {
-    "t": 74.803,
+    "t": 85.046,
     "dur": 0.65,
     "source": "door_creak",
     "label": "s09_door_close",
     "gain_db": -17.5
   },
   {
-    "t": 70.969,
+    "t": 81.047,
     "dur": 1.8,
     "source": "footsteps",
     "label": "s09_lane_steps",
