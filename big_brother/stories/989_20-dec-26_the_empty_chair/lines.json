@@ -116,10 +116,10 @@
     "voice": "uncle_fu",
     "shot": "S05",
     "tag": "[softly]",
-    "text": "Then someone knocked at her door.",
-    "emphasis": ["knocked"],
+    "text": "Next door lived Mrs. Rahman, an old widow who also ate alone. That night, she knocked at the mother's door.",
+    "emphasis": ["Mrs.", "Rahman,", "alone.", "knocked"],
     "hold_after": 0.90,
-    "instruct": "Softly. Warm deep male narrator about fifty years old, quiet breath, gentle curiosity not drama, small lift on someone, pitch falls softly on door, slow."
+    "instruct": "Softly. Warm deep male narrator about fifty years old, quiet breath, gentle lift on Mrs. Rahman, soft fall on alone, clear fall on door, slow."
   },
   {
     "id": "L5",
@@ -182,10 +182,21 @@
     "voice": "serena",
     "shot": "S09",
     "tag": "[warmly]",
-    "text": "Leave the light on. Someone may come.",
-    "emphasis": ["light"],
+    "text": "Leave the light on. He may come.",
+    "emphasis": ["light", "He"],
+    "hold_after": 1.50,
+    "takes": 4,
+    "instruct": "Warmly. A gentle mother in her sixties standing in a warm doorway at night, steady calm breath, clear quiet dignity, one tender catch on He, firm peaceful pitch fall on come, not loud, certain."
+  },
+  {
+    "id": "N9",
+    "who": "narrator",
+    "voice": "uncle_fu",
+    "shot": "S09",
+    "tag": "[softly]",
+    "text": "And still, every night, she leaves the light on — because a mother never stops hoping that one evening, her son will come home.",
+    "emphasis": ["light", "hoping", "home."],
     "hold_after": 3.00,
-    "takes": 5,
-    "instruct": "Warmly. A gentle mother in her sixties standing in a warm doorway at night, steady calm breath, clear quiet dignity, one tender catch on Someone, firm peaceful pitch fall on come, not loud, certain."
+    "instruct": "Softly. Warm deep male narrator about fifty years old, slow warm breath with smile inside sadness, gentle lift on still, soft stress on never stops hoping, pitch falls warm and slow on home."
   }
 ]

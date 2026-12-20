@@ -35,6 +35,7 @@ SR_OUT = 48000
 ap = argparse.ArgumentParser()
 ap.add_argument("--takes", type=int, default=3)
 ap.add_argument("--demo-only", action="store_true")
+ap.add_argument("--only", default="", help="Comma-separated line IDs to generate (e.g. N7,N9)")
 args = ap.parse_args()
 
 model_path = str(WS / ".cache" / "huggingface" / "hub" / "models--Qwen--Qwen3-TTS-12Hz-1.7B-Base" / "snapshots" / "main")
@@ -68,22 +69,24 @@ def post_wav(wav, sr):
     return y
 
 
-# 1. Generate standalone ~9s demo clip first
-DEMO_OUT.parent.mkdir(parents=True, exist_ok=True)
-torch.manual_seed(9501)
-np.random.seed(9501)
-t1 = time.time()
-demo_text = "There was a mother who waited for her son every evening. He lived far from home, but she still set the table for two."
-wavs, sr = model.generate_voice_clone(text=[demo_text], language="english", voice_clone_prompt=prompt_items, max_new_tokens=300)
-y_demo = post_wav(wavs[0], sr)
-sf.write(str(DEMO_OUT), y_demo, SR_OUT, subtype="PCM_24")
-print(f"DEMO -> {DEMO_OUT.name} dur={len(y_demo)/SR_OUT:.2f}s ({time.time()-t1:.1f}s)", flush=True)
+# 1. Generate standalone ~9s demo clip first (skip when --only is specified)
+if not args.only:
+    DEMO_OUT.parent.mkdir(parents=True, exist_ok=True)
+    torch.manual_seed(9501)
+    np.random.seed(9501)
+    t1 = time.time()
+    demo_text = "There was a mother who waited for her son every evening. He lived far from home, but she still set the table for two."
+    wavs, sr = model.generate_voice_clone(text=[demo_text], language="english", voice_clone_prompt=prompt_items, max_new_tokens=300)
+    y_demo = post_wav(wavs[0], sr)
+    sf.write(str(DEMO_OUT), y_demo, SR_OUT, subtype="PCM_24")
+    print(f"DEMO -> {DEMO_OUT.name} dur={len(y_demo)/SR_OUT:.2f}s ({time.time()-t1:.1f}s)", flush=True)
 
 if args.demo_only:
     raise SystemExit(0)
 
-# 2. Generate all 8 narrator lines (N1-N8, 3 takes each) for The Empty Chair
-lines = [ln for ln in json.loads((ROOT / "lines.json").read_text(encoding="utf-8")) if ln["who"] == "narrator"]
+# 2. Generate narrator lines (3 takes each) for The Empty Chair
+only_ids = {x.strip() for x in args.only.split(",") if x.strip()} if args.only else None
+lines = [ln for ln in json.loads((ROOT / "lines.json").read_text(encoding="utf-8")) if ln["who"] == "narrator" and (only_ids is None or ln["id"] in only_ids)]
 for ln in lines:
     lid = ln["id"]
     clean_text = re.sub(r"\s+", " ", re.sub(r"\[[^\]]+\]", "", ln["text"])).strip()
@@ -94,10 +97,10 @@ for ln in lines:
         torch.manual_seed(seed)
         np.random.seed(seed % (2**32))
         t2 = time.time()
-        wavs, sr = model.generate_voice_clone(text=[clean_text], language="english", voice_clone_prompt=prompt_items, max_new_tokens=260)
+        wavs, sr = model.generate_voice_clone(text=[clean_text], language="english", voice_clone_prompt=prompt_items, max_new_tokens=380)
         y = post_wav(wavs[0], sr)
         p = OUT_TAKES / f"{lid}_{k}.wav"
         sf.write(str(p), y, SR_OUT, subtype="PCM_24")
         print(f"{p.name:10s} [CLONED narrator] dur={len(y)/SR_OUT:.2f}s ({time.time()-t2:.1f}s) | {clean_text}", flush=True)
 
-print("DONE cloning all 8 Big Brother narrator lines!", flush=True)
+print("DONE cloning Big Brother narrator lines!", flush=True)

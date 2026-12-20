@@ -68,15 +68,18 @@ def add_line(lid, start_t):
     return t1
 
 
-# Shot 1: The ritual (N1 over Mother setting plates -> N2 over empty chair / second plate)
+# Shot 1: The ritual (N1 over Mother setting plates -> N2 over empty chair -> 3.6s animated hand-written title reveal 'THE EMPTY CHAIR')
 s01_t0 = t
 t += 1.40
 events["s01_plate_set"] = round(s01_t0 + 0.50, 3)
 events["s01_spoon_align"] = round(s01_t0 + 1.30, 3)
 t = add_line("N1", t) + selected["N1"]["ln"]["hold_after"]
 events["s01_chair_straighten"] = round(t - 0.30, 3)
-t = add_line("N2", t) + selected["N2"]["ln"]["hold_after"]
-shots.append({"id": "S01", "name": "The ritual", "t0": round(s01_t0, 3), "t1": round(t, 3)})
+t = add_line("N2", t) + 0.85
+events["title_start"] = round(t, 3)
+t += 3.60
+events["title_end"] = round(t, 3)
+shots.append({"id": "S01", "name": "The ritual & title", "t0": round(s01_t0, 3), "t1": round(t, 3)})
 
 # Shot 2: The call (N3 + ringtone under 'rang' -> L1 'Son? You ate?' -> L2 promise cut -> N4 'Then the phone cut off.')
 s02_t0 = t
@@ -110,15 +113,19 @@ t += 0.85
 t = add_line("N6", t) + selected["N6"]["ln"]["hold_after"]
 shots.append({"id": "S04", "name": "The other window", "t0": round(s04_t0, 3), "t1": round(t, 3)})
 
-# Shot 5: Rain evening, second failure (one ring dies -> L4 'Tomorrow, then.' -> three soft knocks -> N7 'Then someone knocked at her door.')
+# Shot 5: Rain evening, second failure (one ring dies -> L4 'Tomorrow, then.' -> N7 introduces Mrs. Rahman over her lit window -> three soft knocks)
 s05_t0 = t
 events["s05_ring_short"] = round(s05_t0 + 0.40, 3)
 events["s05_phone_die"] = round(s05_t0 + 1.10, 3)
 t = s05_t0 + 1.55
 t = add_line("L4", t) + selected["L4"]["ln"]["hold_after"]
-events["s05_knock"] = round(t, 3)
-t += 0.85
-t = add_line("N7", t) + selected["N7"]["ln"]["hold_after"]
+events["s05_rahman_win_start"] = round(t, 3)
+t_n7_start = t + 0.25
+t_n7_end = add_line("N7", t_n7_start)
+n7_dur = t_n7_end - t_n7_start
+events["s05_rahman_win_end"] = round(t_n7_start + n7_dur * 0.58, 3)
+events["s05_knock"] = round(t_n7_end - 0.35, 3)
+t = t_n7_end + selected["N7"]["ln"]["hold_after"]
 shots.append({"id": "S05", "name": "Rain evening", "t0": round(s05_t0, 3), "t1": round(t, 3)})
 
 # Shot 6: The door (Mrs. Rahman wet, two cups -> L5 'My chair was empty too.')
@@ -149,13 +156,15 @@ t = add_line("L8", t) + selected["L8"]["ln"]["hold_after"]
 t = add_line("N8", t) + selected["N8"]["ln"]["hold_after"]
 shots.append({"id": "S08", "name": "Eating together", "t0": round(s08_t0, 3), "t1": round(t, 3)})
 
-# Shot 9: Ending — the light left on (L9 -> door closes -> 3.0s silent hold, no end text)
+# Shot 9: Ending — the light left on (L9 -> door closes -> N9 narrator closing on her hope -> 3.0s silent hold, no end text)
 s09_t0 = t
 t += 0.85
 t = add_line("L9", t)
 events["s09_door_close"] = round(t + 0.45, 3)
-events["s09_piano_resolve"] = round(t + 0.25, 3)
 t += selected["L9"]["ln"]["hold_after"]
+t = add_line("N9", t)
+events["s09_piano_resolve"] = round(t + 0.20, 3)
+t += selected["N9"]["ln"]["hold_after"]
 events["s09_fade"] = round(t - 0.85, 3)
 shots.append({"id": "S09", "name": "The light left on", "t0": round(s09_t0, 3), "t1": round(t, 3)})
 
@@ -214,17 +223,31 @@ for idx, pl in enumerate(placements, 1):
             wt1 = round(pl["t0"] + dur_line * ((wi + 1) / max(1, len(toks))), 3)
         clean_w = tok.lower().strip(".,?!—")
         word_items.append({"w": tok, "t0": wt0, "t1": wt1, "emp": clean_w in emp_set})
-    # Split long captions (> 8 words) into clean 2-page chunks (<= 2 lines, never cramped!)
-    if len(word_items) > 8:
-        mid = len(word_items) // 2
-        # Prefer splitting right after punctuation (. , ?) near the middle
-        for k in range(max(3, mid - 3), min(len(word_items) - 2, mid + 3)):
-            if word_items[k]["w"].endswith((".", ",", "?", "!")):
-                mid = k + 1
-                break
-        pages = [word_items[:mid], word_items[mid:]]
-    else:
-        pages = [word_items]
+    # Split long captions into clean pages (<= 8-9 words per page, never cramped!)
+    def split_pages(items, max_w=9):
+        if len(items) <= max_w:
+            return [items]
+        n_pages = 3 if len(items) > 17 else 2
+        target = len(items) / n_pages
+        cuts = []
+        prev = 0
+        for p_i in range(1, n_pages):
+            ideal = round(p_i * target)
+            best = ideal
+            for k in range(max(prev + 3, ideal - 3), min(len(items) - 2, ideal + 3)):
+                if items[k]["w"].endswith((".", ",", "?", "!", "—")):
+                    best = k + 1
+                    break
+            cuts.append(best)
+            prev = best
+        out_p, last = [], 0
+        for c in cuts:
+            out_p.append(items[last:c])
+            last = c
+        out_p.append(items[last:])
+        return [pg for pg in out_p if pg]
+
+    pages = split_pages(word_items)
 
     for pi, pwords in enumerate(pages):
         pt0 = pwords[0]["t0"]

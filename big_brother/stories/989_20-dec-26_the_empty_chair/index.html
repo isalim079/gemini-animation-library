@@ -51,6 +51,10 @@
     pointer-events: none;
   }
 
+  #titleCanvas {
+    position: absolute; inset: 0; width: 1080px; height: 1920px; pointer-events: none;
+  }
+
   #blackVeil {
     position: absolute; inset: 0; background: #0E0D11; opacity: 0; pointer-events: none;
   }
@@ -85,6 +89,7 @@
   <canvas id="gl" width="1080" height="1920"></canvas>
   <div id="ui">
     <div id="vignette"></div>
+    <canvas id="titleCanvas" width="1080" height="1920"></canvas>
     <p id="captions"></p>
     <div id="coverTitle">EMPTY CHAIR</div>
     <div id="blackVeil"></div>

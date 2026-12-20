@@ -20,6 +20,8 @@ window.FPS = FPS;
 window.SHOTS = SHOTS;
 
 const canvas = document.getElementById('gl');
+const titleCanvas = document.getElementById('titleCanvas');
+const titleCtx = titleCanvas ? titleCanvas.getContext('2d') : null;
 const capEl = document.getElementById('captions');
 const coverEl = document.getElementById('coverTitle');
 const veilEl = document.getElementById('blackVeil');
@@ -573,46 +575,71 @@ function renderFrame(t, showCaps = true) {
     window.EmptyChairRahman.drawRahman(rahmanCard.ctx, { pose: 'silhouette' });
     rahmanCard.tex.needsUpdate = true;
   } else if (sid === 'S05') {
-    // Shot 5 — Rain evening, second failure: split-face storm blue vs warm tungsten, shadow at door glass
-    diningSet.visible = true;
-    scene.background.set('#0E1320');
-    winPaneMat.color.set('#284672');
-    hemi.color.set('#3C5F92'); hemi.intensity = 0.38;
-    const flicker = 1.0 + Math.sin(T * 19.0) * 0.03;
-    keySpot.intensity = 2.9 * flicker;
+    // Shot 5 — Rain evening, second failure -> cut to Mrs. Rahman's lit window during N7 intro -> cut back inside for knock!
+    const showRahmanWin = EV.s05_rahman_win_start != null && T >= EV.s05_rahman_win_start && T < EV.s05_rahman_win_end;
+    if (showRahmanWin) {
+      laneSet.visible = true;
+      scene.background.set('#0B101E');
+      hemi.color.set('#3A537A'); hemi.intensity = 0.28;
+      keySpot.intensity = 0.5;
+      porchLight.intensity = 2.4;
+      porchLight.position.set(0.38, 1.90, -1.2);
+      animRain(0.68);
+      camera.fov = 29;
+      camera.position.set(-0.56, 1.15, 4.45);
+      camera.lookAt(-0.62, 1.05, -1.65);
+      camera.updateProjectionMatrix();
 
-    const hasKnock = T >= EV.s05_knock - 0.25;
-    doorSilMat.opacity = hasKnock ? smooth(seg(T, EV.s05_knock - 0.25, EV.s05_knock + 0.1)) * 0.78 : 0.0;
+      rahmanCard.mesh.visible = true;
+      rahmanCard.mesh.position.set(-0.76, 1.15, -1.72);
+      rahmanCard.mesh.scale.set(0.46, 0.46, 1);
+      window.EmptyChairRahman.drawRahman(rahmanCard.ctx, { pose: 'silhouette' });
+      rahmanCard.tex.needsUpdate = true;
 
-    chairCard.mesh.visible = true;
-    chairCard.mesh.position.set(0.56, 0.0, 0.05);
-    window.EmptyChairProps.drawEmptyChair(chairCard.ctx, { seatLit: false });
-    chairCard.tex.needsUpdate = true;
+      reflRibbons.forEach((r, idx) => {
+        r.material.opacity = 0.22 + Math.sin(T * 2.5 + idx) * 0.05;
+      });
+    } else {
+      diningSet.visible = true;
+      scene.background.set('#0E1320');
+      winPaneMat.color.set('#284672');
+      hemi.color.set('#3C5F92'); hemi.intensity = 0.38;
+      const flicker = 1.0 + Math.sin(T * 19.0) * 0.03;
+      keySpot.intensity = 2.9 * flicker;
 
-    motherCard.mesh.visible = true;
-    motherCard.mesh.position.set(-0.36, 0.50, -0.12);
-    window.EmptyChairMother.drawMother(motherCard.ctx, {
-      pose: 'sit',
-      expr: hasKnock ? 'listening' : 'quiet_ache',
-      lightSide: 'split',
-      mouthOpen: mRms,
-      blink: mBlink,
-      headTilt: hasKnock ? -0.06 : 0.04,
-    });
-    motherCard.tex.needsUpdate = true;
+      const hasKnock = T >= EV.s05_knock - 0.25;
+      doorSilMat.opacity = hasKnock ? smooth(seg(T, EV.s05_knock - 0.25, EV.s05_knock + 0.1)) * 0.78 : 0.0;
 
-    tablePropsCard.mesh.visible = true;
-    tablePropsCard.mesh.position.set(0.0, 0.90, 0.06);
-    window.EmptyChairProps.drawTableSettings(tablePropsCard.ctx, { covered: true, steamPhase: Td });
-    tablePropsCard.tex.needsUpdate = true;
+      chairCard.mesh.visible = true;
+      chairCard.mesh.position.set(0.56, 0.0, 0.05);
+      window.EmptyChairProps.drawEmptyChair(chairCard.ctx, { seatLit: false });
+      chairCard.tex.needsUpdate = true;
 
-    phoneCard.mesh.visible = true;
-    phoneCard.mesh.position.set(-0.06, 0.94, 0.34);
-    window.EmptyChairProps.drawPhoneStand(phoneCard.ctx, {
-      screenState: T < EV.s05_phone_die ? 'ringing' : 'off',
-      shimmer: T,
-    });
-    phoneCard.tex.needsUpdate = true;
+      motherCard.mesh.visible = true;
+      motherCard.mesh.position.set(-0.36, 0.50, -0.12);
+      window.EmptyChairMother.drawMother(motherCard.ctx, {
+        pose: 'sit',
+        expr: hasKnock ? 'listening' : 'quiet_ache',
+        lightSide: 'split',
+        mouthOpen: mRms,
+        blink: mBlink,
+        headTilt: hasKnock ? -0.06 : 0.04,
+      });
+      motherCard.tex.needsUpdate = true;
+
+      tablePropsCard.mesh.visible = true;
+      tablePropsCard.mesh.position.set(0.0, 0.90, 0.06);
+      window.EmptyChairProps.drawTableSettings(tablePropsCard.ctx, { covered: true, steamPhase: Td });
+      tablePropsCard.tex.needsUpdate = true;
+
+      phoneCard.mesh.visible = true;
+      phoneCard.mesh.position.set(-0.06, 0.94, 0.34);
+      window.EmptyChairProps.drawPhoneStand(phoneCard.ctx, {
+        screenState: T < EV.s05_phone_die ? 'ringing' : 'off',
+        shimmer: T,
+      });
+      phoneCard.tex.needsUpdate = true;
+    }
   } else if (sid === 'S06') {
     // Shot 6 — The door: Mother inside warm, Mrs. Rahman outside blue/wet holding two steaming tea cups
     diningSet.visible = true;
@@ -782,8 +809,8 @@ function renderFrame(t, showCaps = true) {
   }
 
   // Subtle alive breathing on characters
-  motherCard.mesh.scale.y = (sid === 'S09' ? 0.86 : 1.0) * (1.0 + Math.sin(T * 2.0) * 0.011);
-  if (sid !== 'S04' && sid !== 'S09') {
+  motherCard.mesh.scale.y = (sid === 'S09' ? 0.76 : 1.0) * (1.0 + Math.sin(T * 2.0) * 0.011);
+  if (sid !== 'S04' && sid !== 'S09' && !(sid === 'S05' && EV.s05_rahman_win_start != null && T >= EV.s05_rahman_win_start && T < EV.s05_rahman_win_end)) {
     rahmanCard.mesh.scale.y = 1.0 + Math.sin(T * 1.85 + 1.1) * 0.011;
   }
 
@@ -797,8 +824,236 @@ function renderFrame(t, showCaps = true) {
   veil = Math.max(veil, fadeThru(SHOTS[8].t0, 0.40) * 0.75); // S08 -> S09 soft dissolve (0.80s)
   veilEl.style.opacity = String(clamp(veil, 0, 1).toFixed(3));
 
+  renderTitleCard(T);
   renderCaptions(T, showCaps);
   post.composer.render();
+}
+
+// =========================================================================
+// HAND-WRITTEN BRUSH-STROKE TITLE REVEAL (YZSIcq5qrWs inspired: soft warm dim veil
+// + organic left-to-right stroke-by-stroke write-on for 'the EMPTY CHAIR')
+// =========================================================================
+const TITLE_STROKES = {
+  E: [
+    [[0.78, 0.08], [0.16, 0.08], [0.12, 0.50], [0.16, 0.92], [0.80, 0.92]],
+    [[0.15, 0.50], [0.66, 0.48]],
+  ],
+  M: [
+    [[0.08, 0.94], [0.14, 0.10], [0.50, 0.62], [0.84, 0.10], [0.92, 0.94]],
+  ],
+  P: [
+    [[0.18, 0.94], [0.18, 0.10]],
+    [[0.18, 0.12], [0.62, 0.10], [0.84, 0.24], [0.82, 0.44], [0.58, 0.56], [0.18, 0.56]],
+  ],
+  T: [
+    [[0.06, 0.12], [0.94, 0.10]],
+    [[0.50, 0.12], [0.48, 0.94]],
+  ],
+  Y: [
+    [[0.10, 0.10], [0.48, 0.52], [0.88, 0.10]],
+    [[0.48, 0.52], [0.46, 0.94]],
+  ],
+  C: [
+    [[0.84, 0.22], [0.62, 0.08], [0.30, 0.14], [0.12, 0.42], [0.14, 0.72], [0.34, 0.92], [0.66, 0.92], [0.86, 0.78]],
+  ],
+  H: [
+    [[0.16, 0.08], [0.16, 0.94]],
+    [[0.84, 0.08], [0.82, 0.94]],
+    [[0.16, 0.50], [0.83, 0.49]],
+  ],
+  A: [
+    [[0.10, 0.94], [0.48, 0.08], [0.88, 0.94]],
+    [[0.25, 0.64], [0.73, 0.62]],
+  ],
+  I: [
+    [[0.30, 0.10], [0.70, 0.10]],
+    [[0.50, 0.10], [0.50, 0.92]],
+    [[0.28, 0.92], [0.72, 0.92]],
+  ],
+  R: [
+    [[0.18, 0.94], [0.18, 0.10]],
+    [[0.18, 0.12], [0.60, 0.10], [0.82, 0.24], [0.78, 0.44], [0.54, 0.54], [0.18, 0.54]],
+    [[0.48, 0.54], [0.86, 0.94]],
+  ],
+};
+
+function strokePolylinePartial(ctx, pts, frac, jitterSeed) {
+  if (frac <= 0 || pts.length < 2) return;
+  let total = 0;
+  const segLens = [];
+  for (let i = 1; i < pts.length; i++) {
+    const d = Math.hypot(pts[i][0] - pts[i - 1][0], pts[i][1] - pts[i - 1][1]);
+    segLens.push(d);
+    total += d;
+  }
+  const target = total * clamp(frac, 0, 1);
+  let acc = 0;
+  ctx.beginPath();
+  const jx = Math.sin(jitterSeed * 12.7) * 1.4;
+  const jy = Math.cos(jitterSeed * 9.3) * 1.4;
+  ctx.moveTo(pts[0][0] + jx, pts[0][1] + jy);
+  for (let i = 1; i < pts.length; i++) {
+    const d = segLens[i - 1];
+    if (acc + d <= target) {
+      ctx.lineTo(pts[i][0] + Math.sin((jitterSeed + i) * 11.3) * 1.2, pts[i][1] + Math.cos((jitterSeed + i) * 7.9) * 1.2);
+      acc += d;
+    } else {
+      const u = d > 1e-4 ? (target - acc) / d : 0;
+      const px = lerp(pts[i - 1][0], pts[i][0], u);
+      const py = lerp(pts[i - 1][1], pts[i][1], u);
+      ctx.lineTo(px, py);
+      break;
+    }
+  }
+  ctx.stroke();
+}
+
+function drawBrushWord(ctx, word, cx, cy, boxW, boxH, gap, progress, opts) {
+  const letters = word.split('');
+  const totalW = letters.length * boxW + (letters.length - 1) * gap;
+  const startX = cx - totalW * 0.5;
+  const n = letters.length;
+  for (let li = 0; li < n; li++) {
+    const ch = letters[li];
+    const strokes = TITLE_STROKES[ch];
+    if (!strokes) continue;
+    const lp = clamp((progress * n - li * 0.72) / (1.0 + (n - 1) * 0.28), 0, 1);
+    if (lp <= 0) continue;
+    const ox = startX + li * (boxW + gap);
+    const oy = cy - boxH * 0.5 + Math.sin(li * 1.7) * 5;
+    const mapped = strokes.map((st) => st.map(([u, v]) => [ox + u * boxW, oy + v * boxH]));
+    const sc = mapped.length;
+    ctx.save();
+    ctx.lineCap = 'round';
+    ctx.lineJoin = 'round';
+    if (opts.outerColor) {
+      ctx.strokeStyle = opts.outerColor;
+      ctx.lineWidth = opts.outerWidth;
+      ctx.shadowColor = opts.glowColor || 'transparent';
+      ctx.shadowBlur = opts.glowBlur || 0;
+      for (let si = 0; si < sc; si++) {
+        const sp = clamp(lp * sc - si, 0, 1);
+        strokePolylinePartial(ctx, mapped[si], sp, opts.boil + li * 7 + si * 3);
+      }
+    }
+    ctx.strokeStyle = opts.fillColor;
+    ctx.lineWidth = opts.innerWidth;
+    ctx.shadowColor = opts.innerGlow || 'transparent';
+    ctx.shadowBlur = opts.innerGlowBlur || 0;
+    for (let si = 0; si < sc; si++) {
+      const sp = clamp(lp * sc - si, 0, 1);
+      strokePolylinePartial(ctx, mapped[si], sp, opts.boil + li * 7 + si * 3);
+    }
+    ctx.restore();
+  }
+}
+
+function renderTitleCard(T) {
+  if (!titleCtx) return;
+  titleCtx.clearRect(0, 0, 1080, 1920);
+  const t0 = EV.title_start;
+  const t1 = EV.title_end;
+  if (t0 == null || t1 == null || T < t0 || T > t1) return;
+
+  const dt = T - t0;
+  const dur = t1 - t0;
+  const fadeIn = smooth(seg(dt, 0.0, 0.45));
+  const fadeOut = 1.0 - smooth(seg(dt, dur - 0.55, dur));
+  const masterA = fadeIn * fadeOut;
+  const boil = Math.floor(T * 15); // 15 fps organic hand-drawn boil
+
+  // 1. Soft warm-dark atmospheric dim veil (scene stays alive behind it)
+  titleCtx.save();
+  titleCtx.fillStyle = `rgba(14, 11, 13, ${(0.50 * masterA).toFixed(3)})`;
+  titleCtx.fillRect(0, 0, 1080, 1920);
+
+  // Subtle warm radial spotlight behind the title
+  const rg = titleCtx.createRadialGradient(540, 880, 40, 540, 880, 460);
+  rg.addColorStop(0, `rgba(255, 178, 92, ${(0.14 * masterA).toFixed(3)})`);
+  rg.addColorStop(1, 'rgba(255, 178, 92, 0)');
+  titleCtx.fillStyle = rg;
+  titleCtx.fillRect(0, 0, 1080, 1920);
+
+  titleCtx.globalAlpha = masterA;
+
+  // 2. Delicate italic 'the' floating gently above
+  const theA = smooth(seg(dt, 0.18, 0.58));
+  if (theA > 0.01) {
+    titleCtx.save();
+    titleCtx.globalAlpha = masterA * theA * 0.92;
+    titleCtx.font = "italic 600 58px Georgia, 'Times New Roman', serif";
+    titleCtx.textAlign = 'center';
+    titleCtx.fillStyle = '#F7E7CE';
+    titleCtx.shadowColor = 'rgba(0, 0, 0, 0.7)';
+    titleCtx.shadowBlur = 16;
+    titleCtx.fillText('the', 540, 742 + (1 - theA) * 14);
+    titleCtx.restore();
+  }
+
+  // 3. 'EMPTY' — warm amber hand-lettered brush write-on (like 'PUMPKIN' in YZSIcq5qrWs)
+  const emptyP = smooth(seg(dt, 0.30, 1.45));
+  const amberGrad = titleCtx.createLinearGradient(220, 780, 860, 910);
+  amberGrad.addColorStop(0, '#FFC56E');
+  amberGrad.addColorStop(0.55, '#FF9E40');
+  amberGrad.addColorStop(1, '#F27D2C');
+  drawBrushWord(titleCtx, 'EMPTY', 540, 855, 106, 132, 26, emptyP, {
+    outerColor: 'rgba(22, 13, 10, 0.88)',
+    outerWidth: 32,
+    glowColor: 'rgba(255, 168, 72, 0.45)',
+    glowBlur: 24,
+    fillColor: amberGrad,
+    innerWidth: 20,
+    boil,
+  });
+
+  // Tiny warm glowing porch-bulb spark perched near top-right of 'EMPTY'
+  const bulbA = smooth(seg(dt, 1.25, 1.65));
+  if (bulbA > 0.01) {
+    const bx = 852;
+    const by = 772;
+    const bg = titleCtx.createRadialGradient(bx, by, 2, bx, by, 38);
+    bg.addColorStop(0, `rgba(255, 246, 210, ${(0.95 * bulbA * masterA).toFixed(3)})`);
+    bg.addColorStop(0.35, `rgba(255, 186, 84, ${(0.55 * bulbA * masterA).toFixed(3)})`);
+    bg.addColorStop(1, 'rgba(255, 186, 84, 0)');
+    titleCtx.fillStyle = bg;
+    titleCtx.beginPath();
+    titleCtx.arc(bx, by, 38, 0, Math.PI * 2);
+    titleCtx.fill();
+  }
+
+  // 4. 'CHAIR' — deep hearth-ink brush write-on with warm golden-cream rim (like 'CAT' in YZSIcq5qrWs)
+  const chairP = smooth(seg(dt, 1.05, 2.20));
+  drawBrushWord(titleCtx, 'CHAIR', 540, 1030, 108, 134, 24, chairP, {
+    outerColor: '#FFE1A8',
+    outerWidth: 30,
+    glowColor: 'rgba(255, 198, 112, 0.55)',
+    glowBlur: 22,
+    fillColor: '#19110D',
+    innerWidth: 20,
+    boil: boil + 19,
+  });
+
+  // 5. Hairline gold rule drawing outward + refined 'A BIG BROTHER FILM' subtitle
+  const subA = smooth(seg(dt, 1.95, 2.48));
+  if (subA > 0.01) {
+    titleCtx.save();
+    titleCtx.globalAlpha = masterA * subA * 0.85;
+    const halfW = 170 * subA;
+    titleCtx.strokeStyle = 'rgba(255, 205, 128, 0.72)';
+    titleCtx.lineWidth = 2.5;
+    titleCtx.beginPath();
+    titleCtx.moveTo(540 - halfW, 1146);
+    titleCtx.lineTo(540 + halfW, 1146);
+    titleCtx.stroke();
+
+    titleCtx.font = "700 28px 'Nunito', sans-serif";
+    titleCtx.textAlign = 'center';
+    titleCtx.fillStyle = '#EED9B8';
+    titleCtx.fillText('A   B I G   B R O T H E R   F I L M', 540, 1194);
+    titleCtx.restore();
+  }
+
+  titleCtx.restore();
 }
 
 // =========================================================================
@@ -815,6 +1070,7 @@ function renderCover(mode = 'vertical') {
   post = makePost(renderer, scene, camera, cw, ch);
 
   hideAll();
+  if (titleCtx) titleCtx.clearRect(0, 0, 1080, 1920);
   capEl.style.opacity = '0';
   coverEl.style.opacity = mode === 'vertical' ? '1' : '0';
 
