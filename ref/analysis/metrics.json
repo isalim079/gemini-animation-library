@@ -1,0 +1,179 @@
+{
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 24.0,
+    "duration_s": 510.35
+  },
+  "pacing": {
+    "total_shots": 54,
+    "avg_shot_s": 9.45,
+    "median_shot_s": 3.62,
+    "cuts_per_10s": 1.04,
+    "histogram": {
+      "<1.5s": 1,
+      "1.5-3.0s": 16,
+      "3.0-5.0s": 16,
+      "5.0-8.0s": 8,
+      ">8.0s": 13
+    },
+    "pace_curve": {
+      "hook_0_60s": {
+        "shots": 12,
+        "avg_s": 5.05,
+        "cuts_per_10s": 2.0
+      },
+      "build_60_240s": {
+        "shots": 33,
+        "avg_s": 5.5,
+        "cuts_per_10s": 1.83
+      },
+      "peak_240_390s": {
+        "shots": 8,
+        "avg_s": 32.21,
+        "cuts_per_10s": 0.53
+      },
+      "resolve_390_end": {
+        "shots": 1,
+        "avg_s": 10.69,
+        "cuts_per_10s": 0.08
+      }
+    }
+  },
+  "palettes_kmeans5": {
+    "act1_hook_0_60s": {
+      "colors": [
+        {
+          "hex": "#26232B",
+          "pct": 33.0,
+          "luma": 36.2
+        },
+        {
+          "hex": "#C28E69",
+          "pct": 23.3,
+          "luma": 150.4
+        },
+        {
+          "hex": "#7E594A",
+          "pct": 17.4,
+          "luma": 95.8
+        },
+        {
+          "hex": "#DECCB3",
+          "pct": 16.4,
+          "luma": 206.0
+        },
+        {
+          "hex": "#798396",
+          "pct": 9.9,
+          "luma": 130.2
+        }
+      ],
+      "luma_contrast_ratio": 4.47
+    },
+    "act2_build_60_240s": {
+      "colors": [
+        {
+          "hex": "#111216",
+          "pct": 30.1,
+          "luma": 18.1
+        },
+        {
+          "hex": "#353131",
+          "pct": 22.2,
+          "luma": 49.9
+        },
+        {
+          "hex": "#665244",
+          "pct": 21.8,
+          "luma": 85.2
+        },
+        {
+          "hex": "#918579",
+          "pct": 13.4,
+          "luma": 134.7
+        },
+        {
+          "hex": "#D1C4B8",
+          "pct": 12.5,
+          "luma": 197.9
+        }
+      ],
+      "luma_contrast_ratio": 6.83
+    },
+    "act3_peak_240_390s": {
+      "colors": [
+        {
+          "hex": "#221A1D",
+          "pct": 26.9,
+          "luma": 27.9
+        },
+        {
+          "hex": "#7A6F6D",
+          "pct": 22.6,
+          "luma": 113.2
+        },
+        {
+          "hex": "#503F41",
+          "pct": 21.2,
+          "luma": 66.8
+        },
+        {
+          "hex": "#A29A9E",
+          "pct": 18.2,
+          "luma": 156.0
+        },
+        {
+          "hex": "#D9D4D6",
+          "pct": 11.0,
+          "luma": 213.2
+        }
+      ],
+      "luma_contrast_ratio": 5.56
+    },
+    "act4_resolve_390_end": {
+      "colors": [
+        {
+          "hex": "#665552",
+          "pct": 38.6,
+          "luma": 88.4
+        },
+        {
+          "hex": "#7C6F6D",
+          "pct": 23.0,
+          "luma": 113.6
+        },
+        {
+          "hex": "#9D908D",
+          "pct": 18.7,
+          "luma": 146.5
+        },
+        {
+          "hex": "#D2C2AE",
+          "pct": 14.5,
+          "luma": 196.0
+        },
+        {
+          "hex": "#B37E58",
+          "pct": 5.3,
+          "luma": 134.5
+        }
+      ],
+      "luma_contrast_ratio": 2.06
+    }
+  },
+  "audio_spectral": {
+    "bpm_est": 123.0,
+    "centroid_hz": 1473.7,
+    "rolloff95_hz": 5147.5,
+    "onsets_per_s": 1.89,
+    "cuts_within_2frames_pct": 39.6,
+    "bands": {
+      "sub_20_80hz_pct": 0.3,
+      "low_80_250hz_pct": 20.9,
+      "mid_250_2000hz_pct": 73.6,
+      "high_mid_2000_6000hz_pct": 4.9,
+      "air_6000_plus_pct": 0.2
+    }
+  }
+}

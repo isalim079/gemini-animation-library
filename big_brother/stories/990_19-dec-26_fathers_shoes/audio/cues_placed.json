@@ -1,0 +1,240 @@
+[
+  {
+    "t": 0.15,
+    "dur": 1.4,
+    "source": "door_creak",
+    "label": "s01_door_creak",
+    "gain_db": -14.0
+  },
+  {
+    "t": 0.0,
+    "dur": 8.22,
+    "source": "morning_birds",
+    "label": "s01_morning_birds",
+    "gain_db": -18.5
+  },
+  {
+    "t": 1.15,
+    "dur": 0.9,
+    "source": "footsteps",
+    "label": "s01_shoe_scrape",
+    "gain_db": -15.5
+  },
+  {
+    "t": 8.62,
+    "dur": 0.9,
+    "source": "teacup_spoon",
+    "label": "s02_teacup",
+    "gain_db": -15.0
+  },
+  {
+    "t": 8.22,
+    "dur": 5.625,
+    "source": "clock_tick",
+    "label": "s02_clock_motif",
+    "gain_db": -21.0
+  },
+  {
+    "t": 13.845,
+    "dur": 3.403,
+    "source": "street_traffic",
+    "label": "s03_road_amb",
+    "gain_db": -20.0
+  },
+  {
+    "t": 14.095,
+    "dur": 0.85,
+    "source": "rickshaw_bell",
+    "label": "s03_rickshaw_bell",
+    "gain_db": -13.5
+  },
+  {
+    "t": 14.945,
+    "dur": 1.4,
+    "source": "kids_laugh",
+    "label": "s03_kids_laugh_dist",
+    "gain_db": -17.5
+  },
+  {
+    "t": 14.045,
+    "dur": 3.003,
+    "source": "footsteps",
+    "label": "s03_walk_steps",
+    "gain_db": -16.5
+  },
+  {
+    "t": 17.248,
+    "dur": 3.3,
+    "source": "street_traffic",
+    "label": "s04_distant_vehicle",
+    "gain_db": -19.0
+  },
+  {
+    "t": 18.448,
+    "dur": 1.6,
+    "source": "work_breath",
+    "label": "s04_heavy_breath",
+    "gain_db": -15.0
+  },
+  {
+    "t": 20.448,
+    "dur": 1.4,
+    "source": "cloth_rub",
+    "label": "s04_wipe_shoes",
+    "gain_db": -16.5
+  },
+  {
+    "t": 20.948,
+    "dur": 6.453,
+    "source": "shop_fan",
+    "label": "s05_shop_fan",
+    "gain_db": -18.5
+  },
+  {
+    "t": 24.951,
+    "dur": 1.3,
+    "source": "shoe_box",
+    "label": "s05_shoe_box",
+    "gain_db": -13.5
+  },
+  {
+    "t": 27.401,
+    "dur": 4.196,
+    "source": "shop_fan",
+    "label": "s06_shop_fan",
+    "gain_db": -19.0
+  },
+  {
+    "t": 27.581,
+    "dur": 1.5,
+    "source": "money_paper",
+    "label": "s06_money_count",
+    "gain_db": -13.0
+  },
+  {
+    "t": 33.197,
+    "dur": 2.2,
+    "source": "street_traffic",
+    "label": "s07_street_fade",
+    "gain_db": -19.5
+  },
+  {
+    "t": 35.297,
+    "dur": 1.8,
+    "source": "work_breath",
+    "label": "s07_sam_breath",
+    "gain_db": -17.5
+  },
+  {
+    "t": 36.247,
+    "dur": 1.1,
+    "source": "door_creak",
+    "label": "s08_door",
+    "gain_db": -15.5
+  },
+  {
+    "t": 37.697,
+    "dur": 0.7,
+    "source": "footsteps",
+    "label": "s08_shoes_down",
+    "gain_db": -17.0
+  },
+  {
+    "t": 36.097,
+    "dur": 3.0,
+    "source": "clock_tick",
+    "label": "s08_clock",
+    "gain_db": -21.0
+  },
+  {
+    "t": 39.497,
+    "dur": 8.045,
+    "source": "night_crickets",
+    "label": "s09_crickets",
+    "gain_db": -19.5
+  },
+  {
+    "t": 39.497,
+    "dur": 8.045,
+    "source": "clock_tick",
+    "label": "s09_clock",
+    "gain_db": -22.5
+  },
+  {
+    "t": 42.192,
+    "dur": 4.95,
+    "source": "cloth_rub",
+    "label": "s09_cloth_polish",
+    "gain_db": -14.5
+  },
+  {
+    "t": 47.542,
+    "dur": 3.6,
+    "source": "morning_birds",
+    "label": "s10_morning_birds",
+    "gain_db": -17.5
+  },
+  {
+    "t": 51.392,
+    "dur": 0.9,
+    "source": "bag_set",
+    "label": "s11_bag_set",
+    "gain_db": -13.0
+  },
+  {
+    "t": 53.642,
+    "dur": 0.7,
+    "source": "teacup_spoon",
+    "label": "s11_cup",
+    "gain_db": -16.5
+  },
+  {
+    "t": 51.142,
+    "dur": 8.237,
+    "source": "clock_tick",
+    "label": "s11_clock_stops",
+    "gain_db": -21.5
+  },
+  {
+    "t": 62.957,
+    "dur": 10.472,
+    "source": "morning_birds",
+    "label": "s12_birds",
+    "gain_db": -18.0
+  },
+  {
+    "t": 63.057,
+    "dur": 1.2,
+    "source": "footsteps",
+    "label": "s12_steps_in",
+    "gain_db": -16.0
+  },
+  {
+    "t": 64.807,
+    "dur": 1.3,
+    "source": "cloth_rub",
+    "label": "s12_lace_tie",
+    "gain_db": -17.0
+  },
+  {
+    "t": 68.729,
+    "dur": 4.6,
+    "source": "footsteps",
+    "label": "s12_shared_steps_out",
+    "gain_db": -15.5
+  },
+  {
+    "t": 68.929,
+    "dur": 2.2,
+    "source": "school_bell",
+    "label": "s12_school_bell",
+    "gain_db": -18.5
+  },
+  {
+    "t": 68.729,
+    "dur": 4.1,
+    "source": "shot12_piano",
+    "label": "s12_piano_after_line",
+    "gain_db": -12.0
+  }
+]

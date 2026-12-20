@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="data:,">
+<title>MindFable — Why One Small "Yes" Feels So Heavy</title>
+<link rel="stylesheet" href="./fonts/fonts.css">
+<style>
+  html, body { margin: 0; padding: 0; background: #10141C; overflow: hidden; }
+  #stage { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: #10141C; }
+  #gl { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; display: block; }
+  #ui { position: absolute; inset: 0; pointer-events: none; font-family: 'Nunito', sans-serif; }
+
+  /* Frame-0 Hook text: 3 words, 86 px, y 200-520, crisp 1-2 lines, fully visible at t = 0 */
+  #hookText {
+    position: absolute; left: 40px; width: 1000px; top: 218px; text-align: center;
+    font-weight: 900; font-size: 88px; line-height: 98px; letter-spacing: 1px;
+    color: #FFFFFF; opacity: 1;
+    -webkit-text-stroke: 12px #151820; paint-order: stroke fill;
+    text-shadow: 0 8px 22px rgba(16, 20, 28, 0.55);
+  }
+  #hookText .hl { color: #FFC400; }
+
+  /* Source pill (top-centre, <=2 s display if used) */
+  #topPill {
+    position: absolute; left: 50%; top: 185px; transform: translateX(-50%);
+    padding: 10px 26px; border-radius: 999px;
+    background: rgba(16, 20, 28, 0.84); border: 3px solid #C9CFD8;
+    color: #EFE9DD; font-weight: 900; font-size: 32px; letter-spacing: 1.5px;
+    white-space: nowrap; opacity: 0;
+  }
+
+  /* Stamp badge (optional labels) */
+  #stampBox {
+    position: absolute; left: 50%; top: 250px; transform: translateX(-50%);
+    padding: 14px 30px; border-radius: 16px;
+    background: #EFE9DD; border: 6px solid #2B2B2B;
+    color: #182030; font-weight: 900; font-size: 50px; line-height: 58px;
+    text-align: center; white-space: nowrap; opacity: 0;
+    box-shadow: 0 10px 26px rgba(16, 20, 28, 0.45);
+  }
+  #stampBox.dark {
+    background: rgba(24, 32, 48, 0.92); border-color: #C9CFD8; color: #EFE9DD;
+  }
+  #stampBox .gold { color: #F4B400; }
+
+  /* Spoken dialogue captions: Nunito 900, 60 px, 9 px #151820 stroke, band y 1350-1480 */
+  #caps { position: absolute; inset: 0; pointer-events: none; }
+  .cap { position: absolute; left: 50px; width: 980px; top: 1350px; text-align: center; }
+  .cap .line {
+    display: block; white-space: nowrap; font-weight: 900; font-size: 60px; line-height: 72px;
+    color: #FFFFFF;
+  }
+  .cap .w {
+    display: inline-block; margin: 0 14px; transform-origin: 50% 70%;
+    -webkit-text-stroke: 9px #151820; paint-order: stroke fill;
+    text-shadow: 0 5px 14px rgba(10, 14, 22, 0.55);
+  }
+  .cap .w.k { color: #FFC400; }
+
+  /* Dedicated Cover Title (y 480-1460, inside top zone) */
+  #coverTitle {
+    position: absolute; left: 30px; width: 1020px; top: 440px; text-align: center;
+    font-weight: 900; font-size: 150px; line-height: 156px; letter-spacing: 1px;
+    color: #FFFFFF; opacity: 0;
+    -webkit-text-stroke: 18px #151820; paint-order: stroke fill;
+    text-shadow: 0 12px 30px rgba(16, 20, 28, 0.65);
+  }
+  #coverTitle .hl { color: #FFC400; }
+
+  /* SHOCK flash overlay */
+  #flashOverlay {
+    position: absolute; inset: 0; background: #FFFFFF; opacity: 0; pointer-events: none;
+  }
+
+  /* Whip smear overlay (optional transition) */
+  #whipOverlay {
+    position: absolute; inset: 0;
+    background: linear-gradient(90deg, rgba(19,75,79,0) 0%, rgba(19,75,79,0.55) 50%, rgba(19,75,79,0) 100%);
+    opacity: 0; pointer-events: none;
+  }
+</style>
+<script type="importmap">
+{
+  "imports": {
+    "three": "./three/build/three.module.js",
+    "three/addons/": "./three/examples/jsm/"
+  }
+}
+</script>
+</head>
+<body>
+<div id="stage">
+  <canvas id="gl" width="1080" height="1920"></canvas>
+  <div id="ui">
+    <div id="hookText">ONE <span class="hl">SMALL</span> YES</div>
+    <div id="topPill"></div>
+    <div id="stampBox"></div>
+    <div id="coverTitle">SO <span class="hl">HEAVY?!</span></div>
+    <div id="caps"></div>
+    <div id="flashOverlay"></div>
+    <div id="whipOverlay"></div>
+  </div>
+</div>
+<script src="./zico_rig.js"></script>
+<script src="./leo_rig.js"></script>
+<script src="./maya_rig.js"></script>
+<script type="module" src="./film.js"></script>
+</body>
+</html>

@@ -1,0 +1,162 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: label_1,Sans,139,&H00FEEFE0,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_2,Sans,52,&H0041597E,&H0000FFFF,&H00F1F6FC,&H00000000,0,0,0,0,100,100,0,-2,1,1,0,5,0,0,0,1
+Style: label_3,Sans,43,&H0096B8BD,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_4,Sans,141,&H00A1B6C2,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_5,Sans,47,&H00606F85,&H0000FFFF,&H00F0F3F7,&H00000000,0,0,0,0,100,100,0,-0,1,2,0,5,0,0,0,1
+Style: label_6,Sans,146,&H005B67C6,&H0000FFFF,&H0096AACC,&H00000000,0,0,0,0,100,100,0,-10,1,2,0,5,0,0,0,1
+Style: huazi_7,Sans,128,&H005760C9,&H0000FFFF,&H008B9EC3,&H00000000,0,0,0,0,100,100,0,-4,1,2,0,5,0,0,0,1
+Style: subtitle_8,Sans,53,&H00F2F8FB,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: subtitle_9,Sans,51,&H005181B1,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: subtitle_10,Sans,47,&H0078A5DA,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_11,Sans,196,&H008EB1DD,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: label_12,Sans,53,&H00B4BCBD,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_13,Sans,148,&H004C83C8,&H0000FFFF,&H0061A5E4,&H00000000,0,0,0,0,100,100,0,-0,1,2,0,5,0,0,0,1
+Style: label_14,Sans,48,&H00596F9A,&H0000FFFF,&H00534761,&H00000000,0,0,0,0,100,100,0,-8,1,1,0,5,0,0,0,1
+Style: label_15,Sans,100,&H005A5D55,&H0000FFFF,&H007E7E80,&H007E7E80,0,0,0,0,100,100,0,-0,3,8,0,5,0,0,0,1
+Style: subtitle_16,Sans,49,&H000A1319,&H0000FFFF,&H00F4F6F7,&H00000000,0,0,0,0,100,100,0,-0,1,2,0,5,0,0,0,1
+Style: subtitle_17,Sans,45,&H00292628,&H0000FFFF,&H00EEF3F6,&H00000000,0,0,0,0,100,100,0,-1,1,2,0,5,0,0,0,1
+Style: huazi_18,Sans,265,&H0068635B,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,2,1,0,0,5,0,0,0,1
+Style: label_19,Sans,22,&H005C686E,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,4,1,0,0,5,0,0,0,1
+Style: label_20,Sans,13,&H006C7B82,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_21,Sans,50,&H00905553,&H0000FFFF,&H00BAA4A6,&H00000000,0,0,0,0,100,100,0,4,1,1,0,5,0,0,0,1
+Style: label_22,Sans,54,&H00564877,&H0000FFFF,&H00C5B6BA,&H00000000,0,0,0,0,100,100,0,-0,1,1,0,5,0,0,0,1
+Style: label_23,Sans,54,&H00A76E6B,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-3,1,0,0,5,0,0,0,1
+Style: label_24,Sans,48,&H009C625F,&H0000FFFF,&H00CEB3AD,&H00000000,0,0,0,0,100,100,0,3,1,1,0,5,0,0,0,1
+Style: label_25,Sans,54,&H00925956,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,3,1,0,0,5,0,0,0,1
+Style: label_26,Sans,47,&H00D0C7C2,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,2,1,0,0,5,0,0,0,1
+Style: label_27,Sans,85,&H00291F3A,&H0000FFFF,&H0076605D,&H00000000,0,0,0,0,100,100,0,-0,1,3,0,5,0,0,0,1
+Style: label_28,Sans,87,&H004A3F67,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_29,Sans,64,&H00554A70,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,2,1,0,0,5,0,0,0,1
+Style: label_30,Sans,42,&H008D504C,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,6,1,0,0,5,0,0,0,1
+Style: label_31,Sans,67,&H00B2AAA5,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,4,1,0,0,5,0,0,0,1
+Style: label_32,Sans,81,&H004A3F73,&H0000FFFF,&H00877893,&H00000000,0,0,0,0,100,100,0,-0,1,1,0,5,0,0,0,1
+Style: label_33,Sans,91,&H005D4D7B,&H0000FFFF,&H0096829B,&H00000000,0,0,0,0,100,100,0,-2,1,2,0,5,0,0,0,1
+Style: label_34,Sans,85,&H00705F82,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,2,1,0,0,5,0,0,0,1
+Style: subtitle_35,Sans,71,&H007A6A7C,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: huazi_36,Sans,81,&H00574571,&H0000FFFF,&H009C8291,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,5,0,0,0,1
+Style: label_37,Sans,81,&H00453C6E,&H0000FFFF,&H0094879B,&H00000000,0,0,0,0,100,100,0,1,1,1,0,5,0,0,0,1
+Style: label_38,Sans,60,&H008C514F,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,2,1,0,0,5,0,0,0,1
+Style: label_39,Sans,45,&H009C5B4F,&H0000FFFF,&H00BB8E81,&H00000000,0,0,0,0,100,100,0,4,1,1,0,5,0,0,0,1
+Style: label_40,Sans,81,&H00844340,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,3,1,0,0,5,0,0,0,1
+Style: subtitle_41,Sans,54,&H00A99E9B,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,3,1,0,0,5,0,0,0,1
+Style: label_42,Sans,84,&H003C3560,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_43,Sans,80,&H0072413E,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,3,1,0,0,5,0,0,0,1
+Style: label_44,Sans,51,&H00C6B9B5,&H0000FFFF,&H008A4F4D,&H00000000,0,0,0,0,100,100,0,-0,1,2,0,5,0,0,0,1
+Style: huazi_45,Sans,56,&H009A605D,&H0000FFFF,&H00C7ACA8,&H00000000,0,0,0,0,100,100,0,2,1,1,0,5,0,0,0,1
+Style: label_46,Sans,56,&H00CDC2BD,&H0000FFFF,&H008F4E4A,&H00000000,0,0,0,0,100,100,0,-1,1,2,0,5,0,0,0,1
+Style: label_47,Sans,65,&H00724044,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: label_48,Sans,55,&H004E4569,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_49,Sans,56,&H006E2D0D,&H0000FFFF,&H00B0A49B,&H00000000,0,0,0,0,100,100,0,-1,1,1,0,5,0,0,0,1
+Style: label_50,Sans,439,&H009AAFD0,&H0000FFFF,&H007A8CAD,&H00000000,0,0,0,0,100,100,0,-6,1,3,0,5,0,0,0,1
+Style: label_51,Sans,482,&H00475E93,&H0000FFFF,&H002C2936,&H002C2936,0,0,0,0,100,100,0,-9,3,8,0,5,0,0,0,1
+Style: label_52,Sans,36,&H00E6E0E0,&H0000FFFF,&H00788496,&H00000000,-1,0,0,0,100,100,0,-0,1,2,0,5,0,0,0,1
+Style: label_53,Sans,38,&H00B0BBC6,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_54,Sans,64,&H00336E90,&H0000FFFF,&H0044596D,&H00000000,0,0,0,0,100,100,0,-0,1,1,0,5,0,0,0,1
+Style: label_55,Sans,66,&H00693D4F,&H0000FFFF,&H00A395A4,&H00000000,0,0,0,0,100,100,0,-0,1,1,0,5,0,0,0,1
+Style: label_56,Sans,27,&H00EBE1E5,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_57,Sans,37,&H0094959A,&H0000FFFF,&H005F636F,&H00000000,-1,0,0,0,100,100,0,-0,1,2,0,5,0,0,0,1
+Style: subtitle_58,Sans,38,&H00C9D0DC,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_59,Sans,53,&H00FDFCFB,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_60,Sans,47,&H00FAFAFA,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_61,Sans,50,&H00FDFCFB,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_62,Sans,46,&H00FCFCFC,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_63,Sans,43,&H00FCFAFC,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_64,Sans,33,&H00F9FAFD,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+Style: subtitle_65,Sans,46,&H00FEFAFB,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_66,Sans,31,&H00FAFAFA,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: subtitle_67,Sans,46,&H00EAE5E8,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_68,Sans,32,&H00F9FAFD,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+Style: subtitle_69,Sans,55,&H00FFFBFC,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: subtitle_70,Sans,46,&H00FCFCFC,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_71,Sans,47,&H00FCFCFC,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_72,Sans,50,&H00FDFCFB,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_73,Sans,43,&H00FCFCFC,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_74,Sans,46,&H00FDFCFB,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_75,Sans,120,&H00E9F4FC,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_76,Sans,60,&H00E9F4FC,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:07.93,0:00:11.90,label_1,,0,0,0,,{\pos(1186,378)}let'stat
+Dialogue: 0,0:00:27.21,0:00:28.35,subtitle_2,,0,0,0,,{\pos(959,992)}Sweetie!
+Dialogue: 1,0:00:30.05,0:00:30.33,label_3,,0,0,0,,{\pos(1049,48)}13
+Dialogue: 1,0:00:31.18,0:00:32.88,label_4,,0,0,0,,{\pos(555,643)}13
+Dialogue: 0,0:00:36.00,0:00:36.57,subtitle_5,,0,0,0,,{\pos(954,992)\fad(200,200)}What's this?
+Dialogue: 1,0:00:37.14,0:00:42.52,label_6,,0,0,0,,{\pos(766,273)}HappY
+Dialogue: 1,0:00:37.14,0:00:42.52,huazi_7,,0,0,0,,{\pos(1180,332)}BiRthdaY!
+Dialogue: 0,0:00:37.99,0:00:40.54,subtitle_8,,0,0,0,,{\pos(959,994)}Wow! How pretty!
+Dialogue: 0,0:00:41.39,0:00:42.81,subtitle_9,,0,0,0,,{\pos(959,993)}Thanks, Sweetie!
+Dialogue: 0,0:00:43.94,0:00:45.36,subtitle_10,,0,0,0,,{\pos(962,995)}You hungry?
+Dialogue: 1,0:00:45.93,0:00:48.19,label_11,,0,0,0,,{\pos(1555,224)}9
+Dialogue: 1,0:00:49.89,0:00:50.18,label_12,,0,0,0,,{\pos(1827,383)}13
+Dialogue: 1,0:01:17.96,0:01:18.25,label_13,,0,0,0,,{\pos(1008,852)}SR
+Dialogue: 1,0:01:37.24,0:01:39.51,label_14,,0,0,0,,{\pos(1181,781)}Ceesebumps
+Dialogue: 1,0:01:53.12,0:01:54.82,label_15,,0,0,0,,{\pos(1753,248)}12
+Dialogue: 0,0:02:15.23,0:02:16.37,subtitle_16,,0,0,0,,{\pos(958,994)}Where do you think you're going?
+Dialogue: 0,0:02:17.22,0:02:18.92,subtitle_17,,0,0,0,,{\pos(955,994)}I don't care, you're not going!
+Dialogue: 1,0:02:41.03,0:02:44.72,huazi_18,,0,0,0,,{\pos(1163,638)}HO
+Dialogue: 1,0:03:36.04,0:03:36.32,label_19,,0,0,0,,{\pos(1678,654)}ofOrC
+Dialogue: 1,0:03:39.72,0:03:40.29,label_20,,0,0,0,,{\pos(1330,629)}for You
+Dialogue: 1,0:03:45.68,0:03:46.53,label_21,,0,0,0,,{\pos(1192,303)}4 10:45 am Meeting
+Dialogue: 1,0:03:45.68,0:03:46.24,label_22,,0,0,0,,{\pos(408,341)}3
+Dialogue: 1,0:03:45.68,0:03:46.24,label_23,,0,0,0,,{\pos(128,355)}Meeting
+Dialogue: 1,0:03:45.68,0:03:46.53,label_24,,0,0,0,,{\pos(636,531)}Business Training\N@ Convention\NCenter\N6:30pm Dinner\NAnna
+Dialogue: 1,0:03:45.68,0:03:46.53,label_25,,0,0,0,,{\pos(1216,499)}w/JulieM.\N1:30pm Lunch\Nw/Jen f Hale\N4:30 pm Meetin
+Dialogue: 1,0:03:45.68,0:03:46.53,label_26,,0,0,0,,{\pos(650,634)}w/ Gina, Nora,
+Dialogue: 1,0:03:45.68,0:03:46.24,label_27,,0,0,0,,{\pos(1643,889)}12
+Dialogue: 1,0:03:45.68,0:03:46.24,label_28,,0,0,0,,{\pos(994,902)}11
+Dialogue: 1,0:03:45.68,0:03:46.53,label_29,,0,0,0,,{\pos(563,909)}1O 4pm Mee+ing
+Dialogue: 1,0:03:45.68,0:03:46.24,label_30,,0,0,0,,{\pos(77,949)}leeting\NKat
+Dialogue: 1,0:03:45.68,0:03:46.53,label_31,,0,0,0,,{\pos(689,976)}w/Wilson
+Dialogue: 1,0:03:45.96,0:03:51.91,label_32,,0,0,0,,{\pos(1218,184)}Tuesday
+Dialogue: 1,0:03:45.96,0:03:51.91,label_33,,0,0,0,,{\pos(164,228)}Sunday
+Dialogue: 1,0:03:47.94,0:03:48.23,label_34,,0,0,0,,{\pos(1701,180)}Wednesda
+Dialogue: 0,0:03:47.94,0:03:48.23,subtitle_35,,0,0,0,,{\pos(1560,949)}10
+Dialogue: 1,0:03:49.08,0:03:51.06,huazi_36,,0,0,0,,{\pos(423,43)}VANOL
+Dialogue: 1,0:03:49.08,0:03:50.50,label_37,,0,0,0,,{\pos(1806,172)}Wed
+Dialogue: 1,0:03:49.08,0:03:51.06,label_38,,0,0,0,,{\pos(1348,449)}2 9am Meeting\Nw/Ale\NIpm Lunch w/Chris
+Dialogue: 1,0:03:49.08,0:03:51.63,label_39,,0,0,0,,{\pos(204,476)}Make copies for\Npresentation\NOrder cat food
+Dialogue: 1,0:03:49.08,0:03:50.78,label_40,,0,0,0,,{\pos(1324,719)}w/Max
+Dialogue: 0,0:03:49.08,0:03:51.06,subtitle_41,,0,0,0,,{\pos(1369,945)}llam Meeting
+Dialogue: 1,0:03:49.65,0:03:50.50,label_42,,0,0,0,,{\pos(1791,946)\fad(200,200)}10
+Dialogue: 1,0:03:49.65,0:03:50.50,label_43,,0,0,0,,{\pos(1403,1014)\fad(200,200)}w/Kat
+Dialogue: 1,0:03:49.93,0:03:50.21,label_44,,0,0,0,,{\pos(1839,359)}Busint
+Dialogue: 1,0:03:49.93,0:03:51.35,huazi_45,,0,0,0,,{\pos(756,438)}1 1pm Company BBQ\N5pm meeting
+Dialogue: 1,0:03:49.93,0:03:51.06,label_46,,0,0,0,,{\pos(740,692)}Mas Birthday
+Dialogue: 1,0:03:49.93,0:03:51.91,label_47,,0,0,0,,{\pos(152,956)}:30pm Gym
+Dialogue: 1,0:03:49.93,0:03:51.06,label_48,,0,0,0,,{\pos(496,963)}8
+Dialogue: 1,0:03:57.87,0:03:58.15,label_49,,0,0,0,,{\pos(855,493)}HAPPY BiRTHDAY!
+Dialogue: 1,0:04:27.07,0:04:29.62,label_50,,0,0,0,,{\pos(785,442)}A
+Dialogue: 1,0:05:23.21,0:05:24.34,label_51,,0,0,0,,{\pos(1551,596)}P
+Dialogue: 1,0:06:11.97,0:06:14.52,label_52,,0,0,0,,{\pos(427,158)\fscx60\fscy60\t(0,180,\fscx110\fscy110)\t(180,260,\fscx100\fscy100)}DIXON WONG
+Dialogue: 1,0:06:17.93,0:06:24.16,label_53,,0,0,0,,{\pos(334,203)}TAKASHI CHENG
+Dialogue: 1,0:06:17.93,0:06:24.16,label_54,,0,0,0,,{\pos(1828,257)\fscx60\fscy60\t(0,180,\fscx110\fscy110)\t(180,260,\fscx100\fscy100)}B
+Dialogue: 1,0:06:17.93,0:06:22.18,label_55,,0,0,0,,{\pos(1572,289)\fscx60\fscy60\t(0,180,\fscx110\fscy110)\t(180,260,\fscx100\fscy100)}E
+Dialogue: 1,0:06:23.88,0:06:30.40,label_56,,0,0,0,,{\pos(915,106)\fad(200,200)}CO-PRODUCERS
+Dialogue: 1,0:06:23.88,0:06:28.42,label_57,,0,0,0,,{\pos(915,174)}MILEE&KOUNG WONG\NSSOCIATEPRODUCERS
+Dialogue: 0,0:06:31.82,0:06:38.62,subtitle_58,,0,0,0,,{\pos(1669,278)\fscx60\fscy60\t(0,180,\fscx110\fscy110)\t(180,260,\fscx100\fscy100)}MAX LOH
+Dialogue: 0,0:06:41.17,0:06:46.84,subtitle_59,,0,0,0,,{\pos(840,127)}CAST
+Dialogue: 0,0:06:47.13,0:06:52.51,subtitle_60,,0,0,0,,{\pos(818,127)}VISUALDEVELOPMENT
+Dialogue: 0,0:06:53.08,0:06:58.47,subtitle_61,,0,0,0,,{\pos(823,127)}MODELING
+Dialogue: 0,0:06:59.04,0:07:04.42,subtitle_62,,0,0,0,,{\pos(818,126)}TEXTURING
+Dialogue: 0,0:07:05.27,0:07:10.38,subtitle_63,,0,0,0,,{\pos(576,124)}CAMERA&STAGING
+Dialogue: 0,0:07:05.27,0:07:10.38,subtitle_64,,0,0,0,,{\pos(786,901)}JAMES DAICHI VREELAND
+Dialogue: 0,0:07:11.23,0:07:16.33,subtitle_65,,0,0,0,,{\pos(587,123)\fad(200,200)}SETDRESSING
+Dialogue: 0,0:07:11.23,0:07:16.33,subtitle_66,,0,0,0,,{\pos(431,869)}PRODUCTION ASSISTANTS
+Dialogue: 0,0:07:17.18,0:07:27.67,subtitle_67,,0,0,0,,{\pos(566,125)}ANIMATION
+Dialogue: 0,0:07:25.12,0:07:27.67,subtitle_68,,0,0,0,,{\pos(472,848)}PRODUCTION COORDINATORS DOW-YI KOU\NAMY KUO
+Dialogue: 0,0:07:27.95,0:07:34.19,subtitle_69,,0,0,0,,{\pos(539,124)}V F X
+Dialogue: 0,0:07:33.34,0:07:38.44,subtitle_70,,0,0,0,,{\pos(1306,126)}LIGHTING&COMPOSITING
+Dialogue: 0,0:07:39.01,0:07:42.70,subtitle_71,,0,0,0,,{\pos(1319,126)}COLOR
+Dialogue: 0,0:07:43.26,0:07:47.52,subtitle_72,,0,0,0,,{\pos(1316,124)}PIPELINE&TOOLS
+Dialogue: 0,0:07:47.80,0:07:52.62,subtitle_73,,0,0,0,,{\pos(1328,126)}MARKETING
+Dialogue: 0,0:08:11.05,0:08:16.72,subtitle_74,,0,0,0,,{\pos(576,124)}SPECIALTHANKS
+Dialogue: 1,0:08:25.51,0:08:30.04,label_75,,0,0,0,,{\pos(1109,510)\fscx60\fscy60\t(0,180,\fscx110\fscy110)\t(180,260,\fscx100\fscy100)}ANAMON
+Dialogue: 1,0:08:26.08,0:08:28.34,label_76,,0,0,0,,{\pos(1104,644)}STUDIOS

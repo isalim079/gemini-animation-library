@@ -1,0 +1,184 @@
+{
+  "wind_storm": {
+    "title": "Mixkit SFX #788 (wind)",
+    "creator": "Mixkit",
+    "license": "Mixkit Sound Effects Free License",
+    "url": "https://mixkit.co/free-sound-effects/wind/",
+    "asset_url": "https://assets.mixkit.co/active_storage/sfx/788/788-preview.mp3"
+  },
+  "thunder_distant": {
+    "title": "Mixkit SFX #1287 (thunder)",
+    "creator": "Mixkit",
+    "license": "Mixkit Sound Effects Free License",
+    "url": "https://mixkit.co/free-sound-effects/thunder/",
+    "asset_url": "https://assets.mixkit.co/active_storage/sfx/1287/1287-preview.mp3"
+  },
+  "thunder_crack": {
+    "title": "Mixkit SFX #2390 (thunder)",
+    "creator": "Mixkit",
+    "license": "Mixkit Sound Effects Free License",
+    "url": "https://mixkit.co/free-sound-effects/thunder/",
+    "asset_url": "https://assets.mixkit.co/active_storage/sfx/2390/2390-preview.mp3"
+  },
+  "sub_thud": {
+    "title": "Mixkit SFX #1143 (impact)",
+    "creator": "Mixkit",
+    "license": "Mixkit Sound Effects Free License",
+    "url": "https://mixkit.co/free-sound-effects/impact/",
+    "asset_url": "https://assets.mixkit.co/active_storage/sfx/1143/1143-preview.mp3"
+  },
+  "stamp_paper": {
+    "title": "Mixkit SFX #2182 (wood)",
+    "creator": "Mixkit",
+    "license": "Mixkit Sound Effects Free License",
+    "url": "https://mixkit.co/free-sound-effects/wood/",
+    "asset_url": "https://assets.mixkit.co/active_storage/sfx/2182/2182-preview.mp3"
+  },
+  "cloth_flap": {
+    "title": "Mixkit SFX #1491 (whoosh)",
+    "creator": "Mixkit",
+    "license": "Mixkit Sound Effects Free License",
+    "url": "https://mixkit.co/free-sound-effects/whoosh/",
+    "asset_url": "https://assets.mixkit.co/active_storage/sfx/1491/1491-preview.mp3"
+  },
+  "marker_paper": {
+    "title": "Mixkit SFX #3194 (writing)",
+    "creator": "Mixkit",
+    "license": "Mixkit Sound Effects Free License",
+    "url": "https://mixkit.co/free-sound-effects/writing/",
+    "asset_url": "https://assets.mixkit.co/active_storage/sfx/3194/3194-preview.mp3"
+  },
+  "metal_creak": {
+    "title": "Mixkit SFX #2858 (metal)",
+    "creator": "Mixkit",
+    "license": "Mixkit Sound Effects Free License",
+    "url": "https://mixkit.co/free-sound-effects/metal/",
+    "asset_url": "https://assets.mixkit.co/active_storage/sfx/2858/2858-preview.mp3"
+  },
+  "jungle_ambience": {
+    "title": "Mixkit SFX #2415 (jungle)",
+    "creator": "Mixkit",
+    "license": "Mixkit Sound Effects Free License",
+    "url": "https://mixkit.co/free-sound-effects/jungle/",
+    "asset_url": "https://assets.mixkit.co/active_storage/sfx/2415/2415-preview.mp3"
+  },
+  "leaf_rustle": {
+    "title": "Mixkit SFX #542 (footsteps)",
+    "creator": "Mixkit",
+    "license": "Mixkit Sound Effects Free License",
+    "url": "https://mixkit.co/free-sound-effects/footsteps/",
+    "asset_url": "https://assets.mixkit.co/active_storage/sfx/542/542-preview.mp3"
+  },
+  "page_flip": {
+    "title": "Mixkit SFX #1530 (paper)",
+    "creator": "Mixkit",
+    "license": "Mixkit Sound Effects Free License",
+    "url": "https://mixkit.co/free-sound-effects/paper/",
+    "asset_url": "https://assets.mixkit.co/active_storage/sfx/1530/1530-preview.mp3"
+  },
+  "frog_call": {
+    "title": "Mixkit SFX #1241 (frog)",
+    "creator": "Mixkit",
+    "license": "Mixkit Sound Effects Free License",
+    "url": "https://mixkit.co/free-sound-effects/frog/",
+    "asset_url": "https://assets.mixkit.co/active_storage/sfx/1241/1241-preview.mp3"
+  },
+  "stream_water": {
+    "title": "Mixkit SFX #1185 (water)",
+    "creator": "Mixkit",
+    "license": "Mixkit Sound Effects Free License",
+    "url": "https://mixkit.co/free-sound-effects/water/",
+    "asset_url": "https://assets.mixkit.co/active_storage/sfx/1185/1185-preview.mp3"
+  },
+  "river_water": {
+    "title": "Mixkit SFX #2454 (river)",
+    "creator": "Mixkit",
+    "license": "Mixkit Sound Effects Free License",
+    "url": "https://mixkit.co/free-sound-effects/river/",
+    "asset_url": "https://assets.mixkit.co/active_storage/sfx/2454/2454-preview.mp3"
+  },
+  "rain_foliage": {
+    "title": "Mixkit SFX #2393 (rain)",
+    "creator": "Mixkit",
+    "license": "Mixkit Sound Effects Free License",
+    "url": "https://mixkit.co/free-sound-effects/rain/",
+    "asset_url": "https://assets.mixkit.co/active_storage/sfx/2393/2393-preview.mp3"
+  },
+  "wood_chime": {
+    "title": "Mixkit SFX #600 (bell)",
+    "creator": "Mixkit",
+    "license": "Mixkit Sound Effects Free License",
+    "url": "https://mixkit.co/free-sound-effects/bell/",
+    "asset_url": "https://assets.mixkit.co/active_storage/sfx/600/600-preview.mp3"
+  },
+  "breath_in": {
+    "title": "Mixkit SFX #2234 (breath)",
+    "creator": "Mixkit",
+    "license": "Mixkit Sound Effects Free License",
+    "url": "https://mixkit.co/free-sound-effects/breath/",
+    "asset_url": "https://assets.mixkit.co/active_storage/sfx/2234/2234-preview.mp3"
+  },
+  "dawn_birds": {
+    "title": "Mixkit SFX #17 (birds)",
+    "creator": "Mixkit",
+    "license": "Mixkit Sound Effects Free License",
+    "url": "https://mixkit.co/free-sound-effects/birds/",
+    "asset_url": "https://assets.mixkit.co/active_storage/sfx/17/17-preview.mp3"
+  },
+  "crowd_murmur": {
+    "title": "Mixkit SFX #478 (crowd)",
+    "creator": "Mixkit",
+    "license": "Mixkit Sound Effects Free License",
+    "url": "https://mixkit.co/free-sound-effects/crowd/",
+    "asset_url": "https://assets.mixkit.co/active_storage/sfx/478/478-preview.mp3"
+  },
+  "water_cup": {
+    "title": "Mixkit SFX #1318 (pour)",
+    "creator": "Mixkit",
+    "license": "Mixkit Sound Effects Free License",
+    "url": "https://mixkit.co/free-sound-effects/pour/",
+    "asset_url": "https://assets.mixkit.co/active_storage/sfx/1318/1318-preview.mp3"
+  },
+  "paddle_water": {
+    "title": "Mixkit SFX #1311 (splash)",
+    "creator": "Mixkit",
+    "license": "Mixkit Sound Effects Free License",
+    "url": "https://mixkit.co/free-sound-effects/splash/",
+    "asset_url": "https://assets.mixkit.co/active_storage/sfx/1311/1311-preview.mp3"
+  },
+  "kalimba": {
+    "title": "Mixkit SFX #2489 (harp)",
+    "creator": "Mixkit",
+    "license": "Mixkit Sound Effects Free License",
+    "url": "https://mixkit.co/free-sound-effects/harp/",
+    "asset_url": "https://assets.mixkit.co/active_storage/sfx/2489/2489-preview.mp3"
+  },
+  "room_tone": {
+    "title": "Mixkit SFX #2465 (ambient)",
+    "creator": "Mixkit",
+    "license": "Mixkit Sound Effects Free License",
+    "url": "https://mixkit.co/free-sound-effects/ambient/",
+    "asset_url": "https://assets.mixkit.co/active_storage/sfx/2465/2465-preview.mp3"
+  },
+  "felt_piano": {
+    "title": "Mixkit Music #32 (piano)",
+    "creator": "Mixkit",
+    "license": "Mixkit Stock Music Free License",
+    "url": "https://mixkit.co/free-stock-music/tag/piano/",
+    "asset_url": "https://assets.mixkit.co/music/32/32.mp3"
+  },
+  "harp_calm": {
+    "title": "Mixkit Music #443 (calm)",
+    "creator": "Mixkit",
+    "license": "Mixkit Stock Music Free License",
+    "url": "https://mixkit.co/free-stock-music/tag/calm/",
+    "asset_url": "https://assets.mixkit.co/music/443/443.mp3"
+  },
+  "wood_knock": {
+    "title": "Mixkit SFX #195 (wood)",
+    "creator": "Mixkit",
+    "license": "Mixkit Sound Effects Free License",
+    "url": "https://mixkit.co/free-sound-effects/wood/",
+    "asset_url": "https://assets.mixkit.co/active_storage/sfx/195/195-preview.mp3"
+  }
+}

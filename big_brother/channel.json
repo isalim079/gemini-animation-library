@@ -1,0 +1,24 @@
+{
+  "channel": "big_brother",
+  "handle": "@bigBrother079",
+  "medium": "Original drawn 2D characters in a layered, dimensional drawn room",
+  "long_form": {"width": 1920, "height": 1080, "fps": 30, "color": "Rec.709 SDR"},
+  "shorts": {"width": 1080, "height": 1920, "fps": 30, "color": "Rec.709 SDR"},
+  "fps_notes": {"current_sheet_value": {"long_form": 24, "shorts": 60}, "decision": "owner D1 30 fps", "status": "pending proposal approval"},
+  "drawing_fps": {"current": 12, "proposed_at_30fps": 15},
+  "drawing_notes": "Current long-form acting is on twos at 24 fps where appropriate, and current Shorts acting is on fives at 60 fps. The draft sets ordinary acting on twos at 30 fps and retains on-ones exceptions.",
+  "video": {"codec": "h264", "pixel_format": "yuv420p"},
+  "audio": {"codec": "aac", "sample_rate": 48000, "channels": 2, "lufs_target": -14.0, "lufs_tolerance": 0.8, "true_peak_max_dbtp": -1.5, "lra_min": null, "lra_max": null, "clipped_samples": 0, "earshot_p_real_min": null},
+  "sync_tolerance_ms": 17,
+  "sync_status": "proposed, pending approval",
+  "captions": {"font": "Nunito ExtraBold", "long_form_font": "Nunito bold/extra-bold", "shorts_px": 64, "long_form_px": 52, "stroke_px": [5, 7], "long_form_stroke_px": [4, 5], "keyword_color": "#FFC400", "shorts_band_y": [1250, 1450], "shorts_bounds_x": [90, 900], "shorts_entrance_ms": 100, "long_form_lower_baseline_y": 970, "phrase_onset_tolerance_ms": 80},
+  "voice": {"local_engine": "Qwen3-TTS", "approved_speaker": null, "routes": ["1.7B-CustomVoice", "1.7B-VoiceDesign", "1.7B-Base with approved reference", "authorized human recording"], "scratch_route": "0.6B-CustomVoice"},
+  "allowed_skills": ["shot-director", "earshot", "real-sfx", "real-sound", "openverse", "threejs-fundamentals", "threejs-textures", "threejs-performance", "webapp-testing"],
+  "forbidden_skills": ["still-to-film", "threejs-asset-pipeline", "threejs-react-three-fiber", "timber-shorts", "video"],
+  "open_questions": [
+    "DRAFT for owner review: allowed and forbidden skills. Keep three.js helpers in the local vertical drawn-layer workflow and use external sourcing only when authorized.",
+    "Approve the proposed 15 fps ordinary drawing cadence and 17 ms audio sync tolerance.",
+    "The sheet does not specify an LRA range, numeric earshot p_real threshold or a general Shorts duration range. Supply values if they should be automated gates.",
+    "The sheet does not lock a final speaker. Select and approve a voice per production."
+  ]
+}
