@@ -957,8 +957,8 @@ function renderTitleCard(T) {
 
   const dt = T - t0;
   const dur = t1 - t0;
-  const fadeIn = smooth(seg(dt, 0.0, 0.45));
-  const fadeOut = 1.0 - smooth(seg(dt, dur - 0.55, dur));
+  const fadeIn = smooth(seg(dt, 0.0, 0.70));
+  const fadeOut = 1.0 - smooth(seg(dt, dur - 0.90, dur));
   const masterA = fadeIn * fadeOut;
   const boil = Math.floor(T * 15); // 15 fps organic hand-drawn boil
 
@@ -977,7 +977,7 @@ function renderTitleCard(T) {
   titleCtx.globalAlpha = masterA;
 
   // 2. Delicate italic 'the' floating gently above
-  const theA = smooth(seg(dt, 0.18, 0.58));
+  const theA = smooth(seg(dt, 0.35, 0.90));
   if (theA > 0.01) {
     titleCtx.save();
     titleCtx.globalAlpha = masterA * theA * 0.92;
@@ -990,8 +990,8 @@ function renderTitleCard(T) {
     titleCtx.restore();
   }
 
-  // 3. 'EMPTY' — warm amber hand-lettered brush write-on (like 'PUMPKIN' in YZSIcq5qrWs)
-  const emptyP = smooth(seg(dt, 0.30, 1.45));
+  // 3. 'EMPTY' — warm amber hand-lettered brush write-on (unhurried 1.55s draw)
+  const emptyP = smooth(seg(dt, 0.60, 2.15));
   const amberGrad = titleCtx.createLinearGradient(220, 780, 860, 910);
   amberGrad.addColorStop(0, '#FFC56E');
   amberGrad.addColorStop(0.55, '#FF9E40');
@@ -1007,7 +1007,7 @@ function renderTitleCard(T) {
   });
 
   // Tiny warm glowing porch-bulb spark perched near top-right of 'EMPTY'
-  const bulbA = smooth(seg(dt, 1.25, 1.65));
+  const bulbA = smooth(seg(dt, 1.90, 2.40));
   if (bulbA > 0.01) {
     const bx = 852;
     const by = 772;
@@ -1021,8 +1021,8 @@ function renderTitleCard(T) {
     titleCtx.fill();
   }
 
-  // 4. 'CHAIR' — deep hearth-ink brush write-on with warm golden-cream rim (like 'CAT' in YZSIcq5qrWs)
-  const chairP = smooth(seg(dt, 1.05, 2.20));
+  // 4. 'CHAIR' — deep hearth-ink brush write-on with warm golden-cream rim (unhurried 1.55s draw)
+  const chairP = smooth(seg(dt, 1.70, 3.25));
   drawBrushWord(titleCtx, 'CHAIR', 540, 1030, 108, 134, 24, chairP, {
     outerColor: '#FFE1A8',
     outerWidth: 30,
@@ -1033,8 +1033,8 @@ function renderTitleCard(T) {
     boil: boil + 19,
   });
 
-  // 5. Hairline gold rule drawing outward + refined 'A BIG BROTHER FILM' subtitle
-  const subA = smooth(seg(dt, 1.95, 2.48));
+  // 5. Hairline gold rule drawing outward + refined 'A BIG BROTHER FILM' subtitle (holds 1.65s cleanly before 0.90s fade-out)
+  const subA = smooth(seg(dt, 2.95, 3.65));
   if (subA > 0.01) {
     titleCtx.save();
     titleCtx.globalAlpha = masterA * subA * 0.85;
