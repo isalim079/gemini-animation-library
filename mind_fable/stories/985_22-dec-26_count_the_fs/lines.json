@@ -1,0 +1,98 @@
+[
+  {
+    "id": "L01",
+    "speaker": "leo",
+    "voice": "ryan",
+    "tag": "[smugly]",
+    "tts": "Bet you miss one.",
+    "asr": "Bet you miss one.",
+    "caption": "Bet you *miss* one.",
+    "target_start": 0.12,
+    "target_end": 1.15,
+    "instruct": "Young adult male in his early 20s, smooth lower-midrange voice, speaking smugly with a playful smirk, crisp fast delivery, slight amused breath at the start, teasing upward-downward cadence."
+  },
+  {
+    "id": "L02",
+    "speaker": "zico",
+    "voice": "aiden",
+    "tag": "[confidently][smile]",
+    "tts": "I never miss.",
+    "asr": "I never miss.",
+    "caption": "I *never* miss.",
+    "target_start": 1.22,
+    "target_end": 2.12,
+    "instruct": "Relatable 22-year-old young adult male, bright clear midrange voice, speaking confidently with a warm smile, upbeat assured pitch, crisp punchy stress on never."
+  },
+  {
+    "id": "L03",
+    "speaker": "zico",
+    "voice": "aiden",
+    "tag": "[proud]",
+    "tts": "Four!",
+    "asr": "Four",
+    "caption": "*Four!*",
+    "target_start": 7.80,
+    "target_end": 8.38,
+    "instruct": "Relatable 22-year-old young adult male, bright clear midrange voice, exclaiming Four immediately with proud confidence and a bright rising-falling inflection."
+  },
+  {
+    "id": "L04",
+    "speaker": "leo",
+    "voice": "ryan",
+    "tag": "[smugly]",
+    "tts": "Four. Easy.",
+    "asr": "Four. Easy.",
+    "caption": "*Four.* Easy.",
+    "target_start": 8.45,
+    "target_end": 9.38,
+    "instruct": "Young adult male in his early 20s, smooth lower-midrange voice, casual and smug, brief beat pause between Four and Easy, relaxed falling pitch."
+  },
+  {
+    "id": "L05",
+    "speaker": "zico",
+    "voice": "aiden",
+    "tag": "[vindicated]",
+    "tts": "See? Four.",
+    "asr": "See? Four.",
+    "caption": "See? *Four.*",
+    "target_start": 10.62,
+    "target_end": 11.36,
+    "instruct": "Relatable 22-year-old young adult male, bright clear midrange voice, smugly vindicated and cheerful, playful lift on See followed by a short pause and crisp Four."
+  },
+  {
+    "id": "L06",
+    "speaker": "zico",
+    "voice": "aiden",
+    "tag": "[shocked]",
+    "tts": "Six?!",
+    "asr": "Six",
+    "caption": "*SIX?!*",
+    "target_start": 12.65,
+    "target_end": 13.38,
+    "instruct": "Relatable 22-year-old young adult male, bright clear midrange voice, genuinely shocked gasp-in breath then high-pitched incredulous exclamation Six?!"
+  },
+  {
+    "id": "L07",
+    "speaker": "leo",
+    "voice": "ryan",
+    "tag": "[dryly][sniffs]",
+    "tts": "Those don't count.",
+    "asr": "Those don't count.",
+    "caption": "Those don't *count.*",
+    "target_start": 13.45,
+    "target_end": 14.38,
+    "instruct": "Young adult male in his early 20s, smooth lower-midrange voice, completely deadpan and dryly dismissive after a quick subtle scoff breath, flat low pitch, crisp ending."
+  },
+  {
+    "id": "L08",
+    "speaker": "zico",
+    "voice": "aiden",
+    "tag": "[playful]",
+    "tts": "Send this to a friend who says easy.",
+    "asr": "Send this to a friend who says easy.",
+    "caption": "Send this to a *friend* who says easy.",
+    "target_start": 15.35,
+    "target_end": 16.82,
+    "instruct": "Relatable 22-year-old young adult male, bright clear midrange voice, warm playful conversational tone, lively brisk pace, light emphasis on friend and cheeky smile on easy."
+  }
+]

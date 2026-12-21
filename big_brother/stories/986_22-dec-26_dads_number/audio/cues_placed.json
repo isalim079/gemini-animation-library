@@ -1,0 +1,156 @@
+[
+  {
+    "t": 0.0,
+    "dur": 174.655,
+    "label": "room_tone_and_fan",
+    "source": "room_tone_1.wav",
+    "gain_db": -23.0
+  },
+  {
+    "t": 87.659,
+    "dur": 8.8,
+    "label": "dhaka_street_bus_ambience",
+    "source": "crowd_murmur_0.wav",
+    "gain_db": -18.5
+  },
+  {
+    "t": 96.459,
+    "dur": 25.46,
+    "label": "dhaka_office_ambience",
+    "source": "crowd_murmur_1.wav",
+    "gain_db": -24.0
+  },
+  {
+    "t": 41.039,
+    "dur": 0.113,
+    "label": "tap_s02_game",
+    "source": "switch_click_0.wav",
+    "gain_db": -16.0
+  },
+  {
+    "t": 42.639,
+    "dur": 0.113,
+    "label": "tap_s02_screens",
+    "source": "switch_click_0.wav",
+    "gain_db": -16.0
+  },
+  {
+    "t": 44.239,
+    "dur": 0.113,
+    "label": "tap_s02_videos",
+    "source": "switch_click_0.wav",
+    "gain_db": -16.0
+  },
+  {
+    "t": 45.739,
+    "dur": 0.113,
+    "label": "tap_s02_chats",
+    "source": "switch_click_0.wav",
+    "gain_db": -16.0
+  },
+  {
+    "t": 66.53,
+    "dur": 0.101,
+    "label": "s04_voicemail_click",
+    "source": "switch_click_0.wav",
+    "gain_db": -13.0
+  },
+  {
+    "t": 72.709,
+    "dur": 0.047,
+    "label": "s05_tear_plip",
+    "source": "idea_ding_0.wav",
+    "gain_db": -16.5
+  },
+  {
+    "t": 74.909,
+    "dur": 0.113,
+    "label": "s05_cancel_tap",
+    "source": "switch_click_0.wav",
+    "gain_db": -12.5
+  },
+  {
+    "t": 75.659,
+    "dur": 0.65,
+    "label": "s05_exhale",
+    "source": "breath_0.wav",
+    "gain_db": -16.5
+  },
+  {
+    "t": 85.459,
+    "dur": 1.8,
+    "label": "s06_morning_steps",
+    "source": "footsteps_tiles_0.wav",
+    "gain_db": -18.5
+  },
+  {
+    "t": 122.569,
+    "dur": 0.35,
+    "label": "s11_phone_vibrate",
+    "source": "oscilloscope_buzz_0.wav",
+    "gain_db": -15.0
+  },
+  {
+    "t": 129.939,
+    "dur": 0.9,
+    "label": "s12_ma_ring",
+    "source": "phone_ring_0.wav",
+    "gain_db": -14.0
+  },
+  {
+    "t": 154.675,
+    "dur": 0.079,
+    "label": "s13_key_1",
+    "source": "switch_click_0.wav",
+    "gain_db": -17.0
+  },
+  {
+    "t": 155.015,
+    "dur": 0.075,
+    "label": "s13_key_2",
+    "source": "switch_click_0.wav",
+    "gain_db": -17.0
+  },
+  {
+    "t": 155.355,
+    "dur": 0.071,
+    "label": "s13_key_3",
+    "source": "switch_click_0.wav",
+    "gain_db": -17.0
+  },
+  {
+    "t": 155.695,
+    "dur": 0.067,
+    "label": "s13_key_4",
+    "source": "switch_click_0.wav",
+    "gain_db": -17.0
+  },
+  {
+    "t": 158.075,
+    "dur": 0.701,
+    "label": "s13_save_chime",
+    "source": "idea_ding_1.wav",
+    "gain_db": -14.5
+  },
+  {
+    "t": 160.525,
+    "dur": 0.65,
+    "label": "s14_pillow_set",
+    "source": "cushion_sit_0.wav",
+    "gain_db": -16.5
+  },
+  {
+    "t": 78.059,
+    "dur": 5.2,
+    "label": "title_piano_motif",
+    "source": "pluck.py felt harp",
+    "gain_db": -17.0
+  },
+  {
+    "t": 153.875,
+    "dur": 20.78,
+    "label": "final_night_piano_resolution",
+    "source": "pluck.py felt harp",
+    "gain_db": -17.5
+  }
+]

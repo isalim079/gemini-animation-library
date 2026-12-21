@@ -1,0 +1,272 @@
+[
+  {
+    "id": "A01",
+    "scene": "S01",
+    "speaker": "arif",
+    "tts": "Seriously?",
+    "asr": "Seriously?",
+    "caption": "*Seriously?*",
+    "last_word": "seriously",
+    "instruct": "Ordinary 24-year-old Bangladeshi young man speaking natural English, tired and quiet late at night, mild unexaggerated frustration, low volume, clear ending."
+  },
+  {
+    "id": "N01",
+    "scene": "S01",
+    "speaker": "narrator",
+    "tts": "Arif was twenty-four. He lived in a small rented room in Dhaka, trying to build a life of his own.",
+    "asr": "Arif was twenty-four. He lived in a small rented room in Dhaka, trying to build a life of his own.",
+    "caption": "Arif was twenty-four. He lived in a small rented room in *Dhaka,* trying to build a life of his own.",
+    "last_word": "own",
+    "instruct": "Warm, literary, measured elder brother narrator in his early 30s, calm intimate storytelling voice, unhurried pace, grounded gentle fall on own."
+  },
+  {
+    "id": "N02",
+    "scene": "S01",
+    "speaker": "narrator",
+    "tts": "His father had been gone for two years. His mother still called to ask whether he had eaten, whether work was going well.",
+    "asr": "His father had been gone for two years. His mother still called to ask whether he had eaten, whether work was going well.",
+    "caption": "His father had been gone for *two* years. His mother still called to ask whether he had eaten.",
+    "last_word": "well",
+    "instruct": "Warm, literary, measured elder brother narrator in his early 30s, slightly softer and reflective, gentle pause after years, tender calm fall on well."
+  },
+  {
+    "id": "N03",
+    "scene": "S01",
+    "speaker": "narrator",
+    "tts": "But inside Arif's phone, something had remained exactly where it was. His photographs, his conversations, his father's voice, and one contact he could never bring himself to delete.",
+    "asr": "But inside Arif's phone, something had remained exactly where it was. His photographs, his conversations, his father's voice, and one contact he could never bring himself to delete.",
+    "caption": "Inside his phone, one *contact* remained exactly where it was.",
+    "last_word": "delete",
+    "instruct": "Warm, literary, measured elder brother narrator in his early 30s, slow thoughtful pacing, soft emphasis on one contact, clean crisp finish on delete."
+  },
+  {
+    "id": "N04",
+    "scene": "S03",
+    "speaker": "narrator",
+    "tts": "He had kept everything. Even the little things nobody else would think twice about.",
+    "asr": "He had kept everything. Even the little things nobody else would think twice about.",
+    "caption": "He had kept *everything.* Even the little things nobody else would think twice about.",
+    "last_word": "about",
+    "instruct": "Warm, literary, gentle reflective elder brother narrator in his early 30s, quiet affectionate tone, natural pause after everything, clear ending on about."
+  },
+  {
+    "id": "A02",
+    "scene": "S03",
+    "speaker": "arif",
+    "tts": "Baba...",
+    "asr": "Baba",
+    "caption": "*Baba...*",
+    "last_word": "baba",
+    "instruct": "Ordinary 24-year-old Bangladeshi young man, very soft affectionate whisper with a tiny warm smile while looking at his father's photo, gentle natural pronunciation of Baba."
+  },
+  {
+    "id": "N05",
+    "scene": "S04",
+    "speaker": "narrator",
+    "tts": "For two years, he had deleted almost everything else. But this one name had always remained.",
+    "asr": "For two years, he had deleted almost everything else. But this one name had always remained.",
+    "caption": "For two years, this *one* name had always remained.",
+    "last_word": "remained",
+    "instruct": "Warm, literary, very soft intimate elder brother narrator in his early 30s, quiet measured tone, clear complete ending on remained."
+  },
+  {
+    "id": "A03",
+    "scene": "S04",
+    "speaker": "arif",
+    "tts": "One tap.",
+    "asr": "One tap.",
+    "caption": "*One* tap.",
+    "last_word": "tap",
+    "instruct": "Ordinary 24-year-old Bangladeshi young man, quiet hesitant whisper, fragile weight, clear final consonant on tap."
+  },
+  {
+    "id": "F01",
+    "scene": "S05",
+    "speaker": "father",
+    "tts": "Hey, it's Dad. Call when you're free.",
+    "asr": "Hey, it's Dad. Call when you're free.",
+    "caption": "Hey, it's Dad. Call when you're *free.*",
+    "last_word": "free",
+    "instruct": "Warm, calm, slightly deep older Bangladeshi father in his late 50s speaking natural casual English on an ordinary voicemail with a friendly slight smile, no sadness, comfortable familiar ending on free."
+  },
+  {
+    "id": "A04",
+    "scene": "S05",
+    "speaker": "arif",
+    "tts": "I can't.",
+    "asr": "I can't.",
+    "caption": "I *can't.*",
+    "last_word": "cant",
+    "instruct": "Ordinary 24-year-old Bangladeshi young man, shaky fragile whisper with breath breaking slightly, held-back grief, clear final consonant t."
+  },
+  {
+    "id": "SUP01",
+    "scene": "S09",
+    "speaker": "supervisor",
+    "tts": "Good work, Arif.",
+    "asr": "Good work, Arif.",
+    "caption": "*Good* work, Arif.",
+    "last_word": "arif",
+    "instruct": "Natural approving male office supervisor in his late 30s in Dhaka, calm friendly everyday workplace tone, modest genuine praise."
+  },
+  {
+    "id": "A05",
+    "scene": "S09",
+    "speaker": "arif",
+    "tts": "Thank you, sir.",
+    "asr": "Thank you, sir.",
+    "caption": "Thank you, sir.",
+    "last_word": "sir",
+    "instruct": "Ordinary 24-year-old Bangladeshi young man, genuine modest smile, polite quiet workplace gratitude, clear ending on sir."
+  },
+  {
+    "id": "A06",
+    "scene": "S09",
+    "speaker": "arif",
+    "tts": "You would've liked this.",
+    "asr": "You would've liked this.",
+    "caption": "You would've *liked* this.",
+    "last_word": "this",
+    "instruct": "Ordinary 24-year-old Bangladeshi young man, quiet affectionate murmur nearly smiling while looking at his phone, soft restrained warmth, clear finish on this."
+  },
+  {
+    "id": "INT01",
+    "scene": "S10",
+    "speaker": "interviewer",
+    "tts": "Tell me a little about your recent work.",
+    "asr": "Tell me a little about your recent work.",
+    "caption": "Tell me a little about your *recent* work.",
+    "last_word": "work",
+    "instruct": "Neutral, polite, professional interviewer in his 40s, steady conversational office pace, clear diction ending on work."
+  },
+  {
+    "id": "A07",
+    "scene": "S10",
+    "speaker": "arif",
+    "tts": "I've been working on small projects and handling day-to-day development tasks. I've learned a lot from working directly on them.",
+    "asr": "I've been working on small projects and handling day-to-day development tasks. I've learned a lot from working directly on them.",
+    "caption": "I've been handling day-to-day tasks. I've *learned* a lot from them.",
+    "last_word": "them",
+    "instruct": "Ordinary 24-year-old Bangladeshi young man, polite, slightly nervous yet clear and sincere job interview tone, natural steady pace ending clearly on them."
+  },
+  {
+    "id": "INT02",
+    "scene": "S10",
+    "speaker": "interviewer",
+    "tts": "Thank you for coming in, Arif. We'll be in touch.",
+    "asr": "Thank you for coming in, Arif. We'll be in touch.",
+    "caption": "Thank you for coming in, Arif. We'll be in *touch.*",
+    "last_word": "touch",
+    "instruct": "Polite professional interviewer in his 40s, courteous closing tone, clear ending on touch."
+  },
+  {
+    "id": "A08",
+    "scene": "S10",
+    "speaker": "arif",
+    "tts": "Thank you for your time.",
+    "asr": "Thank you for your time.",
+    "caption": "Thank you for your time.",
+    "last_word": "time",
+    "instruct": "Ordinary 24-year-old Bangladeshi young man, polite small smile, respectful closing tone, clear finish on time."
+  },
+  {
+    "id": "A09",
+    "scene": "S11",
+    "speaker": "arif",
+    "tts": "I could've used your advice.",
+    "asr": "I could've used your advice.",
+    "caption": "I could've used your *advice.*",
+    "last_word": "advice",
+    "instruct": "Ordinary 24-year-old Bangladeshi young man, very low quiet tone almost speaking to himself in an empty room, tired restrained ache, clear ending on advice."
+  },
+  {
+    "id": "M01",
+    "scene": "S12",
+    "speaker": "mother",
+    "tts": "Eid Mubarak, baba. Have you eaten anything?",
+    "asr": "Eid Mubarak, baba. Have you eaten anything?",
+    "caption": "Eid Mubarak, baba. Have you *eaten* anything?",
+    "last_word": "anything",
+    "instruct": "Warm, mature Bangladeshi mother in her early 50s talking naturally to her son over the phone, affectionate gentle morning voice, soft conversational lift on anything."
+  },
+  {
+    "id": "A10",
+    "scene": "S12",
+    "speaker": "arif",
+    "tts": "Eid Mubarak, Ma. Not yet. I'll eat in a little while.",
+    "asr": "Eid Mubarak, Ma. Not yet. I'll eat in a little while.",
+    "caption": "Eid Mubarak, Ma. I'll eat in a little *while.*",
+    "last_word": "while",
+    "instruct": "Ordinary 24-year-old Bangladeshi young man, gentle warm smile on Eid morning speaking to his mother, relaxed affectionate pace ending clearly on while."
+  },
+  {
+    "id": "M02",
+    "scene": "S12",
+    "speaker": "mother",
+    "tts": "You still keep his number?",
+    "asr": "You still keep his number?",
+    "caption": "You still keep his *number?*",
+    "last_word": "number",
+    "instruct": "Warm, mature Bangladeshi mother in her early 50s, gentle quiet hesitation, lower volume, asking carefully with understanding and love, never accusatory, soft rising end on number."
+  },
+  {
+    "id": "A11",
+    "scene": "S12",
+    "speaker": "arif",
+    "tts": "It feels like home is still one tap away.",
+    "asr": "It feels like home is still one tap away.",
+    "caption": "It feels like *home* is still one tap away.",
+    "last_word": "away",
+    "instruct": "Ordinary 24-year-old Bangladeshi young man, quiet emotionally honest voice with slight throat tension, tender sincere phrasing, clear soft fall on away."
+  },
+  {
+    "id": "M03",
+    "scene": "S12",
+    "speaker": "mother",
+    "tts": "Then keep home.",
+    "asr": "Then keep home.",
+    "caption": "Then keep *home.*",
+    "last_word": "home",
+    "instruct": "Warm, mature Bangladeshi mother in her early 50s, very soft gentle warm permission and acceptance, slight emotional catch with no crying, peaceful tender finish on home."
+  },
+  {
+    "id": "A12",
+    "scene": "S12",
+    "speaker": "arif",
+    "tts": "Okay, Ma.",
+    "asr": "Okay, Ma.",
+    "caption": "Okay, Ma.",
+    "last_word": "ma",
+    "instruct": "Ordinary 24-year-old Bangladeshi young man, very soft relieved quiet acceptance with a tiny warm smile, gentle finish on Ma."
+  },
+  {
+    "id": "A13",
+    "scene": "S13",
+    "speaker": "arif",
+    "tts": "Home.",
+    "asr": "Home.",
+    "caption": "*Home.*",
+    "last_word": "home",
+    "instruct": "Ordinary 24-year-old Bangladeshi young man, soft relieved peaceful whisper almost smiling, sustaining the gentle m cleanly."
+  },
+  {
+    "id": "N06",
+    "scene": "S14",
+    "speaker": "narrator",
+    "tts": "Some numbers we keep not to call someone.",
+    "asr": "Some numbers we keep not to call someone.",
+    "caption": "Some numbers we keep *not* to call someone.",
+    "last_word": "someone",
+    "instruct": "Warm, literary, deeply restrained elder brother narrator in his early 30s, quiet gentle observation, never motivational, soft calm finish on someone."
+  },
+  {
+    "id": "N07",
+    "scene": "S14",
+    "speaker": "narrator",
+    "tts": "We keep them because love still needs an address.",
+    "asr": "We keep them because love still needs an address.",
+    "caption": "We keep them because *love* still needs an address.",
+    "last_word": "address",
+    "instruct": "Warm, literary, deeply restrained elder brother narrator in his early 30s, slower gentle final emphasis on love and address, peaceful warm resolution with clear final s."
+  }
+]

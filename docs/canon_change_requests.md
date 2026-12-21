@@ -412,3 +412,17 @@ _(none yet)_
 +
 +Use `channel.json` for delivery checks. Draw locally in Krita or Blender Grease Pencil. Use Blender or the existing three.js vertical workflow, local Qwen or authorized recordings, and FFmpeg. Use `shot-director` for boards and contacts, `real-sfx` and `real-sound` for cue and stem work, and `earshot` for QA. Restrict any three.js helpers to compositing and previewing drawn layers. Keep `still-to-film`, `threejs-asset-pipeline`, `threejs-react-three-fiber`, `timber-shorts` and the AI `video` skill out of the channel production path. Use `openverse` only for authorized, rights-verified asset sourcing.
 ~~~
+
+
+---
+
+## 2026-12-21 — Big Brother (`big_brother/STYLE_SHEET.md`): Mandatory Full Anatomy, Directional Light Shafts, Cast/Contact Shadows, Realistic Phone UI, and Kinetic Word-Synced Captions
+
+**Requested by:** Owner feedback during `986_22-dec-26_dads_number` review.
+**Target protected file:** `big_brother/STYLE_SHEET.md` (§5, §7, §10, §14)
+
+### Proposed additions (pending owner "yes"):
+1. **Full Anatomy Gate (§5 / §11):** Never render floating armless torsos or missing limbs. Every medium/wide character shot must include articulated arms, elbows, wrists, rounded hands with thumbs, and grounded legs/feet (bare feet or shoes) unless explicitly occluded by a foreground prop (e.g., seated behind a foreground desk).
+2. **Directional Lighting & Shadow Gate (§7):** Every scene must establish a visible, motivated light direction (e.g., diagonal window beam, lamp cone, overhead light pool) with consistent directional cel-shadows + lit rims across face, nose, chin/neck, hair, torso, arms, hands, and legs, plus ground contact shadows and directional cast shadows beneath every character and piece of furniture.
+3. **Realistic Smartphone UI (§14):** Close-up phone props must include physical chamfered bezel + side buttons, speaker slit, status bar (time, signal, Wi-Fi, battery — no brand logos), subtle glass specular reflection, realistic call/contact controls (dual Decline/Answer buttons, progress/waveform bars), and a physical cast shadow onto the surface behind the phone.
+4. **Verbatim Word-by-Word Kinetic Captions (§10):** Every spoken word must appear verbatim in 3–6 word timed chunks aligned 1-to-1 to Whisper ASR word timestamps, animating in word-by-word on exact spoken onsets (`easeOutQuart` rise + unblur + gold hero keyword).

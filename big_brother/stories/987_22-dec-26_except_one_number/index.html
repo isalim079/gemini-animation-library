@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="data:,">
+<title>Big Brother — He Deleted Everything of Dad's. Except One Number.</title>
+<link rel="stylesheet" href="./fonts/fonts.css">
+<style>
+  html, body { margin: 0; padding: 0; background: #0C101A; overflow: hidden; }
+  #stage { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: #0C101A; }
+  #gl { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; display: block; }
+  #thumbCanvas { position: absolute; inset: 0; width: 1080px; height: 1920px; pointer-events: none; }
+  #ui { position: absolute; inset: 0; pointer-events: none; font-family: 'Nunito', sans-serif; }
+
+  #vignette {
+    position: absolute; inset: 0; pointer-events: none;
+    background: radial-gradient(ellipse at 50% 48%, rgba(10,14,24,0) 46%, rgba(8,10,18,0.52) 100%);
+  }
+
+  /* Shorts Captions: Nunito ExtraBold 60px, warm white #FFF8EC, 6px #1C120F stroke, x=90..900, y=1410 */
+  #captions {
+    position: absolute; left: 90px; width: 900px; top: 1412px; margin: 0; text-align: center;
+    font: 800 60px / 1.14 'Nunito', sans-serif; letter-spacing: -0.3px;
+    color: #FFF8EC; -webkit-text-stroke: 6px #1C120F; paint-order: stroke fill;
+    text-shadow: 0 8px 24px rgba(8, 10, 16, 0.78);
+    opacity: 0;
+  }
+  #captions.narr { font-size: 56px; color: #EFE6D8; }
+  #captions.dad { font-size: 54px; font-style: italic; color: #DCEBFF; }
+  #captions .w { display: inline-block; margin: 0 7px; transform-origin: 50% 75%; }
+  #captions .w.k { color: #FFC400; text-shadow: 0 6px 22px rgba(255, 196, 0, 0.32), 0 6px 18px rgba(8,10,16,0.85); }
+
+  /* Subtle Ending Reflection Question (S10, clean below phone UI, no moral card!) */
+  #endQuestion {
+    position: absolute; left: 90px; width: 900px; top: 1372px; text-align: center;
+    font: 800 50px / 1.24 'Nunito', sans-serif; color: #FFF4E2;
+    -webkit-text-stroke: 5px #1C120F; paint-order: stroke fill;
+    text-shadow: 0 8px 24px rgba(8, 10, 18, 0.75);
+    opacity: 0;
+  }
+
+  /* Cover Title (vertical cover only) */
+  #coverTitle {
+    position: absolute; left: 70px; width: 940px; top: 1360px; text-align: center;
+    font: 900 68px / 1.16 'Nunito', sans-serif; color: #FFF8EC;
+    -webkit-text-stroke: 8px #1C120F; paint-order: stroke fill;
+    text-shadow: 0 10px 28px rgba(8, 10, 18, 0.82);
+    opacity: 0;
+  }
+  #coverTitle .gold { color: #FFC400; }
+</style>
+<script type="importmap">
+{ "imports": { "three": "./three/build/three.module.js", "three/addons/": "./three/examples/jsm/" } }
+</script>
+</head>
+<body>
+<div id="stage">
+  <canvas id="gl" width="1080" height="1920"></canvas>
+  <canvas id="thumbCanvas" width="1080" height="1920"></canvas>
+  <div id="ui">
+    <div id="vignette"></div>
+    <div id="endQuestion">Whose number could you<br>never delete?</div>
+    <p id="captions"></p>
+    <div id="coverTitle">EXCEPT <span class="gold">ONE</span> NUMBER.</div>
+  </div>
+</div>
+<script src="./arif_rig.js"></script>
+<script src="./phone_ui_rig.js"></script>
+<script type="module" src="./film.js"></script>
+</body>
+</html>

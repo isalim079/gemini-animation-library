@@ -1,0 +1,163 @@
+[
+  {
+    "t": 0.0,
+    "dur": 42.733,
+    "label": "bedroom_2am_room_tone",
+    "source": "room_tone_1.wav",
+    "gain_db": -23.0
+  },
+  {
+    "t": 0.1,
+    "dur": 0.65,
+    "label": "s01_duvet_curl",
+    "source": "fabric_rustle_0.wav",
+    "gain_db": -18.0
+  },
+  {
+    "t": 9.587,
+    "dur": 0.127,
+    "label": "s03_clear_tap_1",
+    "source": "switch_click_0.wav",
+    "gain_db": -14.5
+  },
+  {
+    "t": 9.987,
+    "dur": 0.12,
+    "label": "s03_clear_tap_2",
+    "source": "switch_click_0.wav",
+    "gain_db": -14.5
+  },
+  {
+    "t": 10.387,
+    "dur": 0.113,
+    "label": "s03_clear_tap_3",
+    "source": "switch_click_0.wav",
+    "gain_db": -14.5
+  },
+  {
+    "t": 10.787,
+    "dur": 0.107,
+    "label": "s03_clear_tap_4",
+    "source": "switch_click_0.wav",
+    "gain_db": -14.5
+  },
+  {
+    "t": 11.187,
+    "dur": 0.101,
+    "label": "s03_clear_tap_5",
+    "source": "switch_click_0.wav",
+    "gain_db": -14.5
+  },
+  {
+    "t": 10.487,
+    "dur": 0.4,
+    "label": "s03_sweep_whoosh",
+    "source": "cloth_whoosh_0.wav",
+    "gain_db": -17.0
+  },
+  {
+    "t": 11.587,
+    "dur": 0.339,
+    "label": "s03_chat_stop",
+    "source": "paper_flip_0.wav",
+    "gain_db": -16.0
+  },
+  {
+    "t": 16.247,
+    "dur": 0.142,
+    "label": "s04_wake_tap",
+    "source": "switch_click_0.wav",
+    "gain_db": -13.5
+  },
+  {
+    "t": 18.447,
+    "dur": 0.047,
+    "label": "s05_tear_plip",
+    "source": "idea_ding_0.wav",
+    "gain_db": -16.5
+  },
+  {
+    "t": 18.797,
+    "dur": 0.45,
+    "label": "s05_arif_inhale",
+    "source": "breath_0.wav",
+    "gain_db": -17.5
+  },
+  {
+    "t": 22.147,
+    "dur": 0.101,
+    "label": "s06_cancel_tap",
+    "source": "switch_click_0.wav",
+    "gain_db": -11.5
+  },
+  {
+    "t": 24.116,
+    "dur": 0.7,
+    "label": "s06_exhale",
+    "source": "breath_0.wav",
+    "gain_db": -16.0
+  },
+  {
+    "t": 31.113,
+    "dur": 0.079,
+    "label": "s08_key_1",
+    "source": "switch_click_0.wav",
+    "gain_db": -16.5
+  },
+  {
+    "t": 31.413,
+    "dur": 0.075,
+    "label": "s08_key_2",
+    "source": "switch_click_0.wav",
+    "gain_db": -16.5
+  },
+  {
+    "t": 31.713,
+    "dur": 0.071,
+    "label": "s08_key_3",
+    "source": "switch_click_0.wav",
+    "gain_db": -16.5
+  },
+  {
+    "t": 32.013,
+    "dur": 0.067,
+    "label": "s08_key_4",
+    "source": "switch_click_0.wav",
+    "gain_db": -16.5
+  },
+  {
+    "t": 34.083,
+    "dur": 0.701,
+    "label": "s08_home_chime",
+    "source": "idea_ding_1.wav",
+    "gain_db": -14.0
+  },
+  {
+    "t": 37.733,
+    "dur": 0.65,
+    "label": "s09_pillow_settle",
+    "source": "cushion_sit_0.wav",
+    "gain_db": -16.0
+  },
+  {
+    "t": 36.833,
+    "dur": 0.55,
+    "label": "s09_sheet_rustle",
+    "source": "fabric_rustle_1.wav",
+    "gain_db": -19.0
+  },
+  {
+    "t": 22.147,
+    "dur": 10.266,
+    "label": "scored_silence_cancel_to_rename",
+    "source": "silence",
+    "gain_db": -99
+  },
+  {
+    "t": 32.413,
+    "dur": 10.32,
+    "label": "warm_home_piano_bloom",
+    "source": "pluck.py felt harp",
+    "gain_db": -16.0
+  }
+]

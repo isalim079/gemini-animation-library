@@ -1,0 +1,218 @@
+{
+  "file": "/Volumes/Salim_EX/salim/production_house/big_brother/stories/987_22-dec-26_except_one_number/out/final_short.mp4",
+  "measure": {
+    "duration": 42.733,
+    "lufs": -14.9,
+    "true_peak_dbtp": -1.8,
+    "lra_lu": 12.2,
+    "centroid_hz": 690,
+    "rolloff95_hz": 2664,
+    "onsets_per_s": 1.76,
+    "clipped_samples": 0
+  },
+  "realness": {
+    "p_real": 0.841,
+    "verdict": "real or pro-produced",
+    "why": "0 of 11 windows lean synthesized (p_real < 0.5); mean CLAP head score +1.7"
+  },
+  "timeline_summary": "final_short.mp4: 0:00.00-0:42.73 (42.7 s). Loudness -14.9 LUFS integrated, true peak -1.8 dBTP, LRA 12.2 LU; loudest 0:04.50-0:07.50 (-13.5 LUFS short-term). 5 stop-down(s)/gap(s): 0:03.15 1.1 s drop, 0:08.70 0.9 s drop, 0:12.35 0.6 s drop, 0:20.40 0.3 s drop, 0:27.35 0.5 s drop. No steady beat grid (pulse clarity 0.08 < 0.15). 5 section(s): 0:00.00-0:15.20 voice: voice-over narration; 0:15.20-0:23.05 voice: person breathing; 0:23.05-0:28.90 lo-fi hip hop beat?, vocal chop | voice: voice-over narration; 0:28.90-0:34.60 trap beat?, glockenspiel; 0:34.60-0:42.73 lo-fi hip hop beat. 107 events (2.5/s); 20 tagged (6 voice, 4 whoosh, 4 note, 4 ui, 2 key; tags are hints). Strongest accents over a running bed: 0:09.92 +34 dB (speech (AST 0.55)), 0:04.63 +34 dB (glockenspiel note), 0:28.00 +33 dB (chat message pop). Sync to 21 cuts: 19% have an onset within 1 frame (chance 8%), 29% within 100 ms, median |offset| 74 ms; 0% land on a strong accent (>= 22 dB over the bed) within 1 frame (chance 2%); 1 met by a whoosh / riser peak; 4 only by a level peak (soft whoosh / swell?); 10 without a hit: 0:04.05, 0:09.35, 0:12.75, 0:22.35, 0:22.58, 0:25.37. Sync to 23 cues: 78% have an onset within 40 ms (chance 20%), 91% within 100 ms, median |offset| 16 ms; 0% land on a strong accent (>= 22 dB over the bed) within 40 ms (chance 4%); 1 only by a level peak (soft whoosh / swell?); 1 without a hit: 0:32.41.",
+  "critique": {
+    "verdict": "needs work",
+    "summary": "final_short.mp4 vs 7 reference films (bundled launch films): needs work - 17 of 23 scored metrics in range (weighted 72%), 1 critical and 3 major issues. Fix first: music is heard in only 22% of 5 s windows (refs 67% .. 100%); no music at 0:00.00-0:30.00, 0:40.00-0:42.73: run one continuous track under the whole film and duck it under VO instead of stopping it.",
+    "actions": [
+      {
+        "weight": "critical",
+        "metric": "music_frac",
+        "action": "music is heard in only 22% of 5 s windows (refs 67% .. 100%); no music at 0:00.00-0:30.00, 0:40.00-0:42.73: run one continuous track under the whole film and duck it under VO instead of stopping it"
+      },
+      {
+        "weight": "major",
+        "metric": "cuts_with_sound",
+        "action": "15 of 21 visual events have no onset (new attack) within +-100 ms (refs 50% .. 100%); no sound at all at 0:04.05, 0:09.35, 0:12.75, 0:22.35, 0:22.58, 0:25.37, 0:31.90, 0:32.17 (+2 more): add a whoosh into the transition (peak on the cut), a hit or a UI click there; 5 have sound playing through them (a swell, music or a level peak) but no new attack: add an accent on the ones that matter"
+      },
+      {
+        "weight": "major",
+        "metric": "final_lu",
+        "action": "the final moment sits 8.2 LU below the body: end on a logo sting / hit at the last visual event (0:42.32) instead of fading away (refs -2.2 LU .. 5.6 LU)"
+      },
+      {
+        "weight": "major",
+        "metric": "onset_rate",
+        "action": "sparse: 1.8 onsets/s (refs 2.46 /s .. 8.22 /s): use music with more rhythmic drive, or add UI foley (clicks, typing, ticks) on the on-screen actions"
+      },
+      {
+        "weight": "minor",
+        "metric": "fade_s",
+        "action": "8.8 s fade-out (refs 0.08 s .. 2.54 s): end on a sting with a short ring-out, or cut hard on the last picture cut"
+      },
+      {
+        "weight": "minor",
+        "metric": "band_sub",
+        "action": "thin bottom: add a sub layer (sub drop or kick) under reveals, or pick music with real low end (-27.0 dB share, refs -16.2 dB .. -4.1 dB)"
+      }
+    ]
+  },
+  "cues": [
+    {
+      "t": 0.0,
+      "dur": 42.733,
+      "label": "bedroom_2am_room_tone",
+      "source": "room_tone_1.wav",
+      "gain_db": -23.0
+    },
+    {
+      "t": 0.1,
+      "dur": 0.65,
+      "label": "s01_duvet_curl",
+      "source": "fabric_rustle_0.wav",
+      "gain_db": -18.0
+    },
+    {
+      "t": 9.587,
+      "dur": 0.127,
+      "label": "s03_clear_tap_1",
+      "source": "switch_click_0.wav",
+      "gain_db": -14.5
+    },
+    {
+      "t": 9.987,
+      "dur": 0.12,
+      "label": "s03_clear_tap_2",
+      "source": "switch_click_0.wav",
+      "gain_db": -14.5
+    },
+    {
+      "t": 10.387,
+      "dur": 0.113,
+      "label": "s03_clear_tap_3",
+      "source": "switch_click_0.wav",
+      "gain_db": -14.5
+    },
+    {
+      "t": 10.787,
+      "dur": 0.107,
+      "label": "s03_clear_tap_4",
+      "source": "switch_click_0.wav",
+      "gain_db": -14.5
+    },
+    {
+      "t": 11.187,
+      "dur": 0.101,
+      "label": "s03_clear_tap_5",
+      "source": "switch_click_0.wav",
+      "gain_db": -14.5
+    },
+    {
+      "t": 10.487,
+      "dur": 0.4,
+      "label": "s03_sweep_whoosh",
+      "source": "cloth_whoosh_0.wav",
+      "gain_db": -17.0
+    },
+    {
+      "t": 11.587,
+      "dur": 0.339,
+      "label": "s03_chat_stop",
+      "source": "paper_flip_0.wav",
+      "gain_db": -16.0
+    },
+    {
+      "t": 16.247,
+      "dur": 0.142,
+      "label": "s04_wake_tap",
+      "source": "switch_click_0.wav",
+      "gain_db": -13.5
+    },
+    {
+      "t": 18.447,
+      "dur": 0.047,
+      "label": "s05_tear_plip",
+      "source": "idea_ding_0.wav",
+      "gain_db": -16.5
+    },
+    {
+      "t": 18.797,
+      "dur": 0.45,
+      "label": "s05_arif_inhale",
+      "source": "breath_0.wav",
+      "gain_db": -17.5
+    },
+    {
+      "t": 22.147,
+      "dur": 0.101,
+      "label": "s06_cancel_tap",
+      "source": "switch_click_0.wav",
+      "gain_db": -11.5
+    },
+    {
+      "t": 24.116,
+      "dur": 0.7,
+      "label": "s06_exhale",
+      "source": "breath_0.wav",
+      "gain_db": -16.0
+    },
+    {
+      "t": 31.113,
+      "dur": 0.079,
+      "label": "s08_key_1",
+      "source": "switch_click_0.wav",
+      "gain_db": -16.5
+    },
+    {
+      "t": 31.413,
+      "dur": 0.075,
+      "label": "s08_key_2",
+      "source": "switch_click_0.wav",
+      "gain_db": -16.5
+    },
+    {
+      "t": 31.713,
+      "dur": 0.071,
+      "label": "s08_key_3",
+      "source": "switch_click_0.wav",
+      "gain_db": -16.5
+    },
+    {
+      "t": 32.013,
+      "dur": 0.067,
+      "label": "s08_key_4",
+      "source": "switch_click_0.wav",
+      "gain_db": -16.5
+    },
+    {
+      "t": 34.083,
+      "dur": 0.701,
+      "label": "s08_home_chime",
+      "source": "idea_ding_1.wav",
+      "gain_db": -14.0
+    },
+    {
+      "t": 37.733,
+      "dur": 0.65,
+      "label": "s09_pillow_settle",
+      "source": "cushion_sit_0.wav",
+      "gain_db": -16.0
+    },
+    {
+      "t": 36.833,
+      "dur": 0.55,
+      "label": "s09_sheet_rustle",
+      "source": "fabric_rustle_1.wav",
+      "gain_db": -19.0
+    },
+    {
+      "t": 22.147,
+      "dur": 10.266,
+      "label": "scored_silence_cancel_to_rename",
+      "source": "silence",
+      "gain_db": -99
+    },
+    {
+      "t": 32.413,
+      "dur": 10.32,
+      "label": "warm_home_piano_bloom",
+      "source": "pluck.py felt harp",
+      "gain_db": -16.0
+    }
+  ]
+}

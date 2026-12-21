@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="data:,">
+<title>MindFable — Count the F's in 5 Seconds (Brain Test)</title>
+<link rel="stylesheet" href="./fonts/fonts.css">
+<style>
+  html, body { margin: 0; padding: 0; background: #10141C; overflow: hidden; }
+  #stage { position: relative; width: 1080px; height: 1920px; overflow: hidden; }
+  #gl { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; display: block; }
+  #caps { position: absolute; inset: 0; pointer-events: none; font-family: 'Nunito', sans-serif; }
+
+  /* Frame-0 Hook Header: y 148-286, fully visible at t = 0, clear of sentence card */
+  .hook { position: absolute; left: 40px; width: 1000px; top: 148px; text-align: center; }
+  .hook .l {
+    display: block; font-weight: 900; font-size: 74px; line-height: 82px; color: #FFFFFF;
+    -webkit-text-stroke: 10px #151820; paint-order: stroke fill;
+    text-shadow: 0 6px 18px rgba(10,12,18,.55);
+    letter-spacing: 1px;
+  }
+  .hook .sub-pill {
+    display: inline-block; margin-top: 8px; padding: 4px 24px 6px;
+    background: #182030; color: #EFE9DD; border: 4px solid #151820; border-radius: 30px;
+    font-weight: 900; font-size: 28px; letter-spacing: 3px;
+    box-shadow: 0 6px 0 rgba(16,20,28,.40);
+  }
+  .k { color: #FFC400; }
+
+  /* 5-second countdown bar (hidden during dialogue; appears when counting starts) */
+  .cbar {
+    position: absolute; left: 230px; width: 620px; top: 300px; height: 22px;
+    background: rgba(16, 20, 28, 0.82); border: 4px solid #151820; border-radius: 14px;
+    overflow: hidden; box-shadow: 0 6px 0 rgba(16, 20, 28, 0.35); opacity: 0;
+  }
+  .cbar-fill {
+    width: 100%; height: 100%; background: linear-gradient(90deg, #FFC400, #FF9900);
+    transform-origin: left center;
+  }
+
+  /* LOCKED? buzzer stamp — placed cleanly in open band below sentence card, never overlaps card/header */
+  .locked-badge {
+    position: absolute; left: 50%; top: 874px; transform: translateX(-50%);
+    background: #C4553A; color: #FFFFFF; border: 6px solid #151820; border-radius: 36px;
+    padding: 8px 44px 10px; font-weight: 900; font-size: 50px; letter-spacing: 4px;
+    box-shadow: 0 10px 0 rgba(16,20,28,.48); opacity: 0; white-space: nowrap;
+  }
+
+  /* Cognitive explanation card: BIG, centered in safe area (y 470-920) */
+  .explain-card {
+    position: absolute; left: 56px; width: 968px; top: 470px;
+    background: #EFE9DD; color: #182030; border: 8px solid #151820; border-radius: 36px;
+    padding: 46px 48px 50px; text-align: center; box-sizing: border-box;
+    box-shadow: 12px 14px 0 rgba(16,20,28,.46); opacity: 0;
+  }
+  .explain-card .tag {
+    display: block; font-size: 32px; font-weight: 900; letter-spacing: 5px;
+    color: #6E5846; margin-bottom: 16px;
+  }
+  .explain-card .body {
+    display: block; font-size: 58px; font-weight: 900; line-height: 72px; color: #182030;
+  }
+  .explain-card .hi { color: #C4553A; }
+
+  /* HOW MANY DID YOU COUNT? prompt */
+  .ask-banner {
+    position: absolute; left: 60px; width: 960px; top: 162px; text-align: center; opacity: 0;
+  }
+  .ask-banner .l {
+    display: block; font-weight: 900; font-size: 62px; line-height: 74px; color: #FFFFFF;
+    -webkit-text-stroke: 9px #151820; paint-order: stroke fill;
+    text-shadow: 0 6px 18px rgba(10,12,18,.55);
+  }
+
+  /* Captions: ABOVE bodies, never overlapping faces/bodies, speaker-staged left/right */
+  .cap { position: absolute; text-align: center; }
+  .cap.cap-left  { left: 32px;  width: 500px; top: 888px; }
+  .cap.cap-right { left: 548px; width: 500px; top: 888px; }
+  .cap.cap-center { left: 40px; width: 1000px; top: 860px; }
+  .cap.cap-cu { left: 50px; width: 980px; top: 486px; }
+
+  .cap .line {
+    display: block; white-space: nowrap; font-weight: 900; font-size: 54px; line-height: 66px;
+    color: #FFFFFF; word-spacing: 10px;
+  }
+  .cap.cap-center .line { font-size: 54px; line-height: 68px; }
+  .cap.cap-cu .line { font-size: 68px; line-height: 82px; }
+  .cap .w {
+    display: inline-block; margin: 0 7px; transform-origin: 50% 70%;
+    -webkit-text-stroke: 9px #151820; paint-order: stroke fill;
+    text-shadow: 0 4px 14px rgba(10,12,18,.5);
+  }
+  .cap .w.k { color: #FFC400; }
+</style>
+<script type="importmap">
+{ "imports": { "three": "./three/build/three.module.js", "three/addons/": "./three/examples/jsm/" } }
+</script>
+<script src="./zico_rig.js"></script>
+<script src="./leo_rig.js"></script>
+</head>
+<body>
+<div id="stage"><canvas id="gl" width="1080" height="1920"></canvas><div id="caps"></div></div>
+<script type="module" src="./film.js"></script>
+</body>
+</html>

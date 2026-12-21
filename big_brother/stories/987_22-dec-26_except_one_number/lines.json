@@ -1,0 +1,72 @@
+[
+  {
+    "id": "D01",
+    "speaker": "dad",
+    "tag": "[warmly][smile][pauses]",
+    "tts": "Hey, it's Dad. Call when you're free.",
+    "asr": "Hey, it's Dad. Call when you're free.",
+    "caption": "Hey, it's Dad. Call when you're *free.*",
+    "last_word": "free",
+    "instruct": "Warm, gentle older father in his late 50s with a comforting low-midrange voice, speaking affectionately on a voicemail with a soft smile, natural pause after Dad, unhurried loving fall on free, completely clear ending."
+  },
+  {
+    "id": "N01",
+    "speaker": "narrator",
+    "tag": "[softly][sighs][pauses]",
+    "tts": "Arif cleared his phone, the way you clear a house.",
+    "asr": "Arif cleared his phone, the way you clear a house.",
+    "caption": "Arif cleared his phone, the way you clear a *house.*",
+    "last_word": "house",
+    "instruct": "Low, warm, tired elder brother literary storyteller in his early 30s, speaking softly with a gentle quiet breath at the start, natural pause after phone, tender grounded downward inflection on house, every final word spoken clearly."
+  },
+  {
+    "id": "N02",
+    "speaker": "narrator",
+    "tag": "[quietly][pauses]",
+    "tts": "One room, at a time.",
+    "asr": "One room, at a time.",
+    "caption": "One *room,* at a time.",
+    "last_word": "time",
+    "instruct": "Low, warm, tired elder brother literary storyteller in his early 30s, speaking quietly and deliberately with a brief thoughtful pause after room, gentle steady fall on time, clear final consonant."
+  },
+  {
+    "id": "N03",
+    "speaker": "narrator",
+    "tag": "[softly][breath catches]",
+    "tts": "And the last room... was Dad's.",
+    "asr": "And the last room was Dad's.",
+    "caption": "And the last room... was *Dad's.*",
+    "last_word": "dads",
+    "instruct": "Low, warm, tired elder brother literary storyteller in his early 30s, speaking very softly with a slight catch of breath and tender pause after room, quiet heavy reverence on Dad's, finishing the word completely."
+  },
+  {
+    "id": "A01",
+    "speaker": "arif",
+    "tag": "[breath in][whispers]",
+    "tts": "One tap.",
+    "asr": "One tap.",
+    "caption": "*One* tap.",
+    "last_word": "tap",
+    "instruct": "Sensitive young man in his early 20s, speaking in a fragile hushed low voice close to a whisper after a quiet breath in, hesitant emotional weight on One tap, clear crisp final consonant p."
+  },
+  {
+    "id": "A02",
+    "speaker": "arif",
+    "tag": "[breath][voice breaks][whispers]",
+    "tts": "I can't.",
+    "asr": "I can't.",
+    "caption": "I *can't.*",
+    "last_word": "cant",
+    "instruct": "Sensitive young man in his early 20s, voice trembling and breaking softly with held-back grief in a fragile hushed whisper, tender raw emotion on I can't, finishing the final t cleanly."
+  },
+  {
+    "id": "A03",
+    "speaker": "arif",
+    "tag": "[soft breath][whispers][smile]",
+    "tts": "Still home.",
+    "asr": "Still home.",
+    "caption": "Still *home.*",
+    "last_word": "home",
+    "instruct": "Sensitive young man in his early 20s, exhaling a soft relieved breath and speaking in a warm gentle whisper with a small tender smile, peaceful hopeful warmth on Still home, sustaining the m cleanly."
+  }
+]
