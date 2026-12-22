@@ -1,0 +1,14 @@
+{
+  "key": "bathroom",
+  "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+  "model": "mlx-community/flux2-klein-4b-4bit",
+  "mflux": "0.25.0",
+  "width": 1024,
+  "height": 576,
+  "steps": 4,
+  "prompt": "Inside a small American apartment in the morning, view down a short hallway to an open bathroom doorway, the bathroom light is on, a white pedestal sink with a chrome faucet running water, a mirror cabinet, a blue towel on a hook, white tiles, a light switch beside the door frame, painted drywall and baseboards, soft daylight from the left. No people. Widescreen single hand-drawn 2D animated feature film frame, mature American independent drama, beautifully art-directed daylight. Fine expressive tapered ink contours and broad shaped cool cel shadow shapes on characters, painterly gouache backgrounds, soft natural daylight with one clear sun or window direction, gentle warm highlights and cool blue-grey shadows, atmospheric depth, faint paper tooth. Cinematic, understated, lived-in, no lettering, no readable signs, no logos, no borders.",
+  "seed": 5105,
+  "refs": [],
+  "seconds": 30.5,
+  "peak_mlx_gb": 5.59
+}

@@ -1,0 +1,16 @@
+{
+  "key": "phone_day",
+  "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+  "model": "mlx-community/flux2-klein-4b-4bit",
+  "mflux": "0.25.0",
+  "width": 1024,
+  "height": 576,
+  "steps": 4,
+  "prompt": "Keep this exact hand, the exact same phone position, size, angle and framing, the screen still completely blank dark navy. Change only the light: soft cool morning daylight from a window, the rumpled quilt behind is light slate blue and grey in daylight, gentle warm highlight on the knuckles. No symbols or graphics on the screen. Widescreen single hand-drawn 2D animated feature film frame, mature American independent drama, beautifully art-directed daylight. Fine expressive tapered ink contours and broad shaped cool cel shadow shapes on characters, painterly gouache backgrounds, soft natural daylight with one clear sun or window direction, gentle warm highlights and cool blue-grey shadows, atmospheric depth, faint paper tooth. Cinematic, understated, lived-in, no lettering, no readable signs, no logos, no borders.",
+  "seed": 5111,
+  "refs": [
+    "phone"
+  ],
+  "seconds": 54.82,
+  "peak_mlx_gb": 5.59
+}

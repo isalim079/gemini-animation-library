@@ -1,0 +1,16 @@
+{
+  "key": "home_smile",
+  "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+  "model": "mlx-community/flux2-klein-4b-4bit",
+  "mflux": "0.25.0",
+  "width": 1024,
+  "height": 576,
+  "steps": 4,
+  "prompt": "Keep this exact young man, same room, same camera, same framing and same lighting. Only change his expression: a small peaceful smile with closed lips, eyes calm and soft, gazing down at the warm glow of his phone below frame, relief on his face, no tears. Same tousled dark brown hair, light stubble, navy T-shirt, blue window blinds on the left and amber desk lamp on the right. Widescreen single hand-drawn 2D animated feature film frame, mature American independent drama, beautifully art-directed nocturne. Fine expressive tapered ink contours and rich deep indigo cel shadow shapes on characters, painterly gouache backgrounds, pools of amber practical light, desaturated petrol-blue night, atmospheric depth, faint paper tooth. Cinematic, understated, lived-in, no lettering, no borders.",
+  "seed": 4106,
+  "refs": [
+    "near"
+  ],
+  "seconds": 79.65,
+  "peak_mlx_gb": 5.59
+}

@@ -1,0 +1,16 @@
+{
+  "key": "jaw",
+  "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+  "model": "mlx-community/flux2-klein-4b-4bit",
+  "mflux": "0.25.0",
+  "width": 1024,
+  "height": 576,
+  "steps": 4,
+  "prompt": "Keep this exact young man in the same true right side profile, same framing and same room. Change only the moment: early evening, his jaw is set and tight, lips closed in a thin line, eyes lowered, a muscle tense along the jaw, disappointed but holding it in. Same hair, light stubble and navy T-shirt, deep blue window on the left, warm lamp rim on the right. Widescreen single hand-drawn 2D animated feature film frame, mature American independent drama, beautifully art-directed nocturne. Fine expressive tapered ink contours and rich deep indigo cel shadow shapes on characters, painterly gouache backgrounds, pools of amber practical light, desaturated petrol-blue night, atmospheric depth, faint paper tooth. Cinematic, understated, lived-in, no lettering, no borders.",
+  "seed": 4104,
+  "refs": [
+    "profile"
+  ],
+  "seconds": 59.5,
+  "peak_mlx_gb": 5.59
+}

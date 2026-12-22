@@ -1,0 +1,16 @@
+{
+  "key": "dad2",
+  "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+  "model": "mlx-community/flux2-klein-4b-4bit",
+  "mflux": "0.25.0",
+  "width": 1024,
+  "height": 576,
+  "steps": 4,
+  "prompt": "A warm fictional family snapshot: this same smiling middle-aged father with a dark mustache, wearing a red plaid shirt and a canvas apron, stands at a backyard charcoal grill on a summer evening holding tongs and laughing toward the camera, a wooden fence and green trees behind him, golden late sunlight. Waist-up, natural adult anatomy, five fingers. Widescreen single hand-drawn 2D animated feature film frame, mature American independent drama, beautifully art-directed daylight. Fine expressive tapered ink contours and broad shaped cool cel shadow shapes on characters, painterly gouache backgrounds, soft natural daylight with one clear sun or window direction, gentle warm highlights and cool blue-grey shadows, atmospheric depth, faint paper tooth. Cinematic, understated, lived-in, no lettering, no readable signs, no logos, no borders.",
+  "seed": 5120,
+  "refs": [
+    "father"
+  ],
+  "seconds": 35.01,
+  "peak_mlx_gb": 5.59
+}

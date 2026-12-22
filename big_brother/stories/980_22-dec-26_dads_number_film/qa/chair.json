@@ -1,0 +1,14 @@
+{
+  "key": "chair",
+  "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+  "model": "mlx-community/flux2-klein-4b-4bit",
+  "mflux": "0.25.0",
+  "width": 1024,
+  "height": 576,
+  "steps": 4,
+  "prompt": "Quiet small American apartment bedroom at night seen from the bed. An empty simple wooden desk chair stands pushed slightly away from a small wooden desk against the wall. A closed laptop, a few books and a water bottle on the desk, a black metal arm desk lamp casting a warm amber pool of light onto the desk and the empty chair seat, a grey jacket hanging on the chair back. Painted drywall with a white baseboard, a wall outlet, cool blue night light from blinds on the left edge. The empty chair is the subject. No people. Widescreen single hand-drawn 2D animated feature film frame, mature American independent drama, beautifully art-directed nocturne. Fine expressive tapered ink contours and rich deep indigo cel shadow shapes on characters, painterly gouache backgrounds, pools of amber practical light, desaturated petrol-blue night, atmospheric depth, faint paper tooth. Cinematic, understated, lived-in, no lettering, no borders.",
+  "seed": 4105,
+  "refs": [],
+  "seconds": 45.97,
+  "peak_mlx_gb": 5.59
+}

@@ -1,0 +1,6560 @@
+{
+ "fps": 30,
+ "frames": 6480,
+ "shots": [
+  {
+   "name": "night",
+   "in_frame": 0,
+   "out_frame": 120,
+   "action": "Find the one warm window in a quiet American brick apartment building.",
+   "light": "One warm 2700K window against 6300K night."
+  },
+  {
+   "name": "bed",
+   "in_frame": 120,
+   "out_frame": 320,
+   "action": "Ethan sits on edge of bed at 2:14 AM with smartphone. Establish room and hands.",
+   "light": "East desk lamp 2700K warm practical right; north window 6300K cool night fill left; ceiling off."
+  },
+  {
+   "name": "profile",
+   "in_frame": 320,
+   "out_frame": 458,
+   "action": "Right side profile, eyes lowered toward phone.",
+   "light": "East desk lamp 2700K warm practical right; north window 6300K cool night fill left; ceiling off."
+  },
+  {
+   "name": "storage",
+   "in_frame": 458,
+   "out_frame": 538,
+   "action": "Phone displays Storage Full. Finger taps Manage Storage.",
+   "light": "Cool-neutral phone screen on hand; warm 2700K rim on right knuckles; cool shadows."
+  },
+  {
+   "name": "near_e1",
+   "in_frame": 538,
+   "out_frame": 608,
+   "action": "Ethan exhales quietly: Seriously?",
+   "light": "East desk lamp 2700K warm practical right; north window 6300K cool night fill left; ceiling off."
+  },
+  {
+   "name": "cleanup",
+   "in_frame": 608,
+   "out_frame": 868,
+   "action": "Ethan deletes five categories of files; Dad stays untouched.",
+   "light": "Cool-neutral phone screen on hand; warm 2700K rim on right knuckles; cool shadows."
+  },
+  {
+   "name": "phone_photo",
+   "in_frame": 868,
+   "out_frame": 944,
+   "action": "Ethan lands on a smiling photo of his father.",
+   "light": "Cool-neutral phone screen on hand; warm 2700K rim on right knuckles; cool shadows."
+  },
+  {
+   "name": "near_e2",
+   "in_frame": 944,
+   "out_frame": 1020,
+   "action": "Smallest warm smile: Dad...",
+   "light": "East desk lamp 2700K warm practical right; north window 6300K cool night fill left; ceiling off."
+  },
+  {
+   "name": "pictures",
+   "in_frame": 1020,
+   "out_frame": 1060,
+   "action": "Dad contact: Pictures highlighted.",
+   "light": "Cool-neutral phone screen on hand; warm 2700K rim on right knuckles; cool shadows."
+  },
+  {
+   "name": "messages",
+   "in_frame": 1060,
+   "out_frame": 1094,
+   "action": "Dad contact: Messages highlighted.",
+   "light": "Cool-neutral phone screen on hand; warm 2700K rim on right knuckles; cool shadows."
+  },
+  {
+   "name": "notes",
+   "in_frame": 1094,
+   "out_frame": 1138,
+   "action": "Dad contact: Voice notes highlighted.",
+   "light": "Cool-neutral phone screen on hand; warm 2700K rim on right knuckles; cool shadows."
+  },
+  {
+   "name": "memory_1",
+   "in_frame": 1138,
+   "out_frame": 1200,
+   "action": "Saved summer lake portrait of Dad.",
+   "light": "Warm late-afternoon sunlight in saved photo."
+  },
+  {
+   "name": "memory_2",
+   "in_frame": 1200,
+   "out_frame": 1254,
+   "action": "Saved backyard grill photo of Dad.",
+   "light": "Warm golden summer evening light in saved photo."
+  },
+  {
+   "name": "memory_3",
+   "in_frame": 1254,
+   "out_frame": 1308,
+   "action": "Saved fishing boat photo of Dad and young Ethan.",
+   "light": "Warm afternoon lake light in saved photo."
+  },
+  {
+   "name": "near_hesitate",
+   "in_frame": 1308,
+   "out_frame": 1392,
+   "action": "Ethan hesitates; drawn blink.",
+   "light": "East desk lamp 2700K warm practical right; north window 6300K cool night fill left; ceiling off."
+  },
+  {
+   "name": "hover_delete",
+   "in_frame": 1392,
+   "out_frame": 1554,
+   "action": "Thumb hovers over Delete, pulls back, approaches again; accidentally triggers Voicemail.",
+   "light": "Cool-neutral phone screen on hand; warm 2700K rim on right knuckles; cool shadows."
+  },
+  {
+   "name": "play_vm",
+   "in_frame": 1554,
+   "out_frame": 1612,
+   "action": "Voicemail waveform plays Dad voice.",
+   "light": "Cool-neutral phone screen on hand; warm 2700K rim on right knuckles; cool shadows."
+  },
+  {
+   "name": "freeze",
+   "in_frame": 1612,
+   "out_frame": 1676,
+   "action": "Ethan freezes completely as Dad finishes speaking. Hold 1s in silence.",
+   "light": "East desk lamp 2700K warm practical right; north window 6300K cool night fill left; ceiling off."
+  },
+  {
+   "name": "listen",
+   "in_frame": 1676,
+   "out_frame": 1756,
+   "action": "Close-up on Ethan; tear forms and catches the light.",
+   "light": "East desk lamp 2700K warm practical right; north window 6300K cool night fill left; ceiling off."
+  },
+  {
+   "name": "tear_drop",
+   "in_frame": 1756,
+   "out_frame": 1814,
+   "action": "A single tear lands on the phone screen.",
+   "light": "Cool-neutral phone screen on hand; warm 2700K rim on right knuckles; cool shadows."
+  },
+  {
+   "name": "cant",
+   "in_frame": 1814,
+   "out_frame": 1898,
+   "action": "Ethan whispers: I cant. Soft sniff, hold.",
+   "light": "East desk lamp 2700K warm practical right; north window 6300K cool night fill left; ceiling off."
+  },
+  {
+   "name": "cancel",
+   "in_frame": 1898,
+   "out_frame": 1988,
+   "action": "Finger taps Cancel on Delete sheet; Dad contact remains.",
+   "light": "Cool-neutral phone screen on hand; warm 2700K rim on right knuckles; cool shadows."
+  },
+  {
+   "name": "chest",
+   "in_frame": 1988,
+   "out_frame": 2144,
+   "action": "Ethan closes eyes and holds phone to his chest. Slow pull-back, fade to black.",
+   "light": "East desk lamp 2700K warm practical right; north window 6300K cool night fill left; ceiling off."
+  },
+  {
+   "name": "title",
+   "in_frame": 2144,
+   "out_frame": 2310,
+   "action": "Dad voicemail waveform resolves into gold rule under DAD\u2019S NUMBER.",
+   "light": "Graphic on near-black #050709."
+  },
+  {
+   "name": "day_ext",
+   "in_frame": 2310,
+   "out_frame": 2394,
+   "action": "Same American brick apartment building in soft morning sunlight.",
+   "light": "Low golden morning sun from left, cool sky fill."
+  },
+  {
+   "name": "wake",
+   "in_frame": 2394,
+   "out_frame": 2472,
+   "action": "Ethan wakes in morning daylight, looks toward phone on bedside table.",
+   "light": "North window 5600K soft morning daylight left; east desk lamp off; warm floor bounce."
+  },
+  {
+   "name": "wake_check",
+   "in_frame": 2472,
+   "out_frame": 2536,
+   "action": "Phone in morning light: Dad contact still there.",
+   "light": "Soft daylight on hand and quilt; clean phone display."
+  },
+  {
+   "name": "wake_smile",
+   "in_frame": 2536,
+   "out_frame": 2606,
+   "action": "Small quiet morning smile on pillow.",
+   "light": "North window 5600K soft morning daylight left; east desk lamp off; warm floor bounce."
+  },
+  {
+   "name": "feet",
+   "in_frame": 2606,
+   "out_frame": 2678,
+   "action": "Both bare feet plant on the oak floor beside bed.",
+   "light": "Morning window stripes across floor."
+  },
+  {
+   "name": "bathroom",
+   "in_frame": 2678,
+   "out_frame": 2758,
+   "action": "Hallway view of running bathroom faucet.",
+   "light": "Soft morning daylight and warm bathroom fixture."
+  },
+  {
+   "name": "crosswalk",
+   "in_frame": 2758,
+   "out_frame": 2856,
+   "action": "Ethan waits at an ordinary American residential crosswalk.",
+   "light": "Crisp low morning sun from left, long shadows right."
+  },
+  {
+   "name": "bus",
+   "in_frame": 2856,
+   "out_frame": 2970,
+   "action": "Ethan rides an American city transit bus looking out the window.",
+   "light": "Bright daylight from bus window left."
+  },
+  {
+   "name": "office_sup",
+   "in_frame": 2970,
+   "out_frame": 3042,
+   "action": "Supervisor compliments Ethan at his desk.",
+   "light": "Soft daylight from office window; neutral overhead ceiling panels; short contact shadows."
+  },
+  {
+   "name": "office_e",
+   "in_frame": 3042,
+   "out_frame": 3106,
+   "action": "Ethan smiles modestly: Thanks.",
+   "light": "Soft daylight from office window; neutral overhead ceiling panels; short contact shadows."
+  },
+  {
+   "name": "office_desk",
+   "in_frame": 3106,
+   "out_frame": 3172,
+   "action": "Alone at desk, Ethan picks up his phone.",
+   "light": "Soft daylight from office window; neutral overhead ceiling panels; short contact shadows."
+  },
+  {
+   "name": "office_phone",
+   "in_frame": 3172,
+   "out_frame": 3290,
+   "action": "Dad contact: finger approaches Call button, stops and withdraws.",
+   "light": "Neutral office daylight on hand and desk; clean phone display."
+  },
+  {
+   "name": "office_liked",
+   "in_frame": 3290,
+   "out_frame": 3386,
+   "action": "Ethan quietly says: You wouldve liked this.",
+   "light": "Soft daylight from office window; neutral overhead ceiling panels; short contact shadows."
+  },
+  {
+   "name": "lobby",
+   "in_frame": 3386,
+   "out_frame": 3476,
+   "action": "Ethan waits in a quiet corporate lobby, takes a steady breath.",
+   "light": "Soft afternoon daylight from tall left windows."
+  },
+  {
+   "name": "int_q1",
+   "in_frame": 3476,
+   "out_frame": 3558,
+   "action": "Interviewer asks about Ethans recent work.",
+   "light": "Soft daylight from office window; neutral overhead ceiling panels; short contact shadows."
+  },
+  {
+   "name": "int_a1",
+   "in_frame": 3558,
+   "out_frame": 3714,
+   "action": "Ethan answers calmly about small projects and development tasks.",
+   "light": "Soft daylight from office window; neutral overhead ceiling panels; short contact shadows."
+  },
+  {
+   "name": "int_q2",
+   "in_frame": 3714,
+   "out_frame": 3794,
+   "action": "Interviewer asks about Ethans biggest strength.",
+   "light": "Soft daylight from office window; neutral overhead ceiling panels; short contact shadows."
+  },
+  {
+   "name": "int_a2",
+   "in_frame": 3794,
+   "out_frame": 3928,
+   "action": "Ethan answers: I learn quickly, and I like figuring things out.",
+   "light": "Soft daylight from office window; neutral overhead ceiling panels; short contact shadows."
+  },
+  {
+   "name": "int_q3",
+   "in_frame": 3928,
+   "out_frame": 4012,
+   "action": "Interviewer thanks him: Well be in touch.",
+   "light": "Soft daylight from office window; neutral overhead ceiling panels; short contact shadows."
+  },
+  {
+   "name": "int_a3",
+   "in_frame": 4012,
+   "out_frame": 4088,
+   "action": "Ethan thanks him: Thank you for your time.",
+   "light": "Soft daylight from office window; neutral overhead ceiling panels; short contact shadows."
+  },
+  {
+   "name": "exit",
+   "in_frame": 4088,
+   "out_frame": 4178,
+   "action": "Ethan stands outside the office building in late afternoon sun, hopeful.",
+   "light": "Low warm afternoon sun from right."
+  },
+  {
+   "name": "rejection",
+   "in_frame": 4178,
+   "out_frame": 4262,
+   "action": "Blue-hour bedroom; phone vibrates in Ethans hand.",
+   "light": "Fading blue dusk left; warm 2700K desk lamp right."
+  },
+  {
+   "name": "mail",
+   "in_frame": 4262,
+   "out_frame": 4390,
+   "action": "Email on phone: Weve decided to move forward with another candidate.",
+   "light": "Cool-neutral phone screen on hand; warm 2700K rim on right knuckles; cool shadows."
+  },
+  {
+   "name": "jaw",
+   "in_frame": 4390,
+   "out_frame": 4478,
+   "action": "Profile close-up: jaw tight, composed disappointment.",
+   "light": "East desk lamp 2700K warm practical right; north window 6300K cool night fill left; ceiling off."
+  },
+  {
+   "name": "loss_phone",
+   "in_frame": 4478,
+   "out_frame": 4602,
+   "action": "Dad contact: finger approaches Call button, stops and withdraws.",
+   "light": "Cool-neutral phone screen on hand; warm 2700K rim on right knuckles; cool shadows."
+  },
+  {
+   "name": "advice",
+   "in_frame": 4602,
+   "out_frame": 4712,
+   "action": "Ethan quietly says: I couldve used your advice.",
+   "light": "East desk lamp 2700K warm practical right; north window 6300K cool night fill left; ceiling off."
+  },
+  {
+   "name": "chair",
+   "in_frame": 4712,
+   "out_frame": 4812,
+   "action": "Quiet hold on the empty desk chair under the warm lamp.",
+   "light": "East desk lamp 2700K warm practical right; north window 6300K cool night fill left; ceiling off."
+  },
+  {
+   "name": "mom_ring",
+   "in_frame": 4812,
+   "out_frame": 4908,
+   "action": "Incoming call from Mom; finger taps Accept.",
+   "light": "Soft daylight on hand and quilt; clean phone display."
+  },
+  {
+   "name": "mom_wide",
+   "in_frame": 4908,
+   "out_frame": 5094,
+   "action": "Ethan sits on bed in weekend morning light talking with Mom.",
+   "light": "North window 5600K soft morning daylight left; east desk lamp off; warm floor bounce."
+  },
+  {
+   "name": "mom_ask",
+   "in_frame": 5094,
+   "out_frame": 5200,
+   "action": "Mom grows quieter and asks: You still keep his number?",
+   "light": "North window 5600K soft morning daylight left; east desk lamp off; warm floor bounce."
+  },
+  {
+   "name": "mom_dad",
+   "in_frame": 5200,
+   "out_frame": 5274,
+   "action": "Ethan looks at Dad contact while Mom stays on speaker.",
+   "light": "Soft daylight on hand and quilt; clean phone display."
+  },
+  {
+   "name": "mom_close",
+   "in_frame": 5274,
+   "out_frame": 5434,
+   "action": "Ethan answers: It feels like home is still one tap away. Silence.",
+   "light": "North window 5600K soft morning daylight left; east desk lamp off; warm floor bounce."
+  },
+  {
+   "name": "mom_smile",
+   "in_frame": 5434,
+   "out_frame": 5608,
+   "action": "Mom says softly: Then keep home. Ethan smiles: Okay, Mom.",
+   "light": "North window 5600K soft morning daylight left; east desk lamp off; warm floor bounce."
+  },
+  {
+   "name": "open_edit",
+   "in_frame": 5608,
+   "out_frame": 5672,
+   "action": "Night: Ethan opens Dad contact and taps Edit.",
+   "light": "Cool-neutral phone screen on hand; warm 2700K rim on right knuckles; cool shadows."
+  },
+  {
+   "name": "edit_name",
+   "in_frame": 5672,
+   "out_frame": 5832,
+   "action": "Ethan edits Dad to Dad \u2014 Home and adds a small house icon.",
+   "light": "Cool-neutral phone screen on hand; warm 2700K rim on right knuckles; cool shadows."
+  },
+  {
+   "name": "home_smile",
+   "in_frame": 5832,
+   "out_frame": 5912,
+   "action": "Ethan looks at the name with a peaceful smile: Home.",
+   "light": "East desk lamp 2700K warm practical right; north window 6300K cool night fill left; ceiling off."
+  },
+  {
+   "name": "save_home",
+   "in_frame": 5912,
+   "out_frame": 6002,
+   "action": "Ethan taps Save; contact confirms Dad \u2014 Home.",
+   "light": "Cool-neutral phone screen on hand; warm 2700K rim on right knuckles; cool shadows."
+  },
+  {
+   "name": "rest",
+   "in_frame": 6002,
+   "out_frame": 6138,
+   "action": "Ethan lies down beside the glowing phone and closes his eyes.",
+   "light": "East desk lamp 2700K warm practical right; north window 6300K cool night fill left; ceiling off."
+  },
+  {
+   "name": "pillow",
+   "in_frame": 6138,
+   "out_frame": 6480,
+   "action": "Overhead bedside phone reading Dad \u2014 Home. Final narration and fade to black.",
+   "light": "East desk lamp 2700K warm practical right; north window 6300K cool night fill left; ceiling off."
+  }
+ ],
+ "events": [
+  {
+   "frame": 0,
+   "action": "Night exterior street",
+   "stem": "Ambience",
+   "source": "street",
+   "onset_ms": 63.69,
+   "sample": 0
+  },
+  {
+   "frame": 0,
+   "action": "Opening piano",
+   "stem": "Music",
+   "source": "resolve",
+   "onset_ms": 16.88,
+   "sample": 0
+  },
+  {
+   "frame": 110,
+   "action": "Night window street #1",
+   "stem": "Ambience",
+   "source": "street",
+   "onset_ms": 403.12,
+   "sample": 176000
+  },
+  {
+   "frame": 110,
+   "action": "Night room tone #1",
+   "stem": "Ambience",
+   "source": "room",
+   "onset_ms": 271.96,
+   "sample": 176000
+  },
+  {
+   "frame": 376,
+   "action": "Night room tone #2",
+   "stem": "Ambience",
+   "source": "room",
+   "onset_ms": 223.65,
+   "sample": 601600
+  },
+  {
+   "frame": 514,
+   "action": "Tap Manage Storage",
+   "stem": "Foley_SFX",
+   "source": "pick",
+   "onset_ms": 11.25,
+   "sample": 822400
+  },
+  {
+   "frame": 540,
+   "action": "Tired exhale",
+   "stem": "Foley_SFX",
+   "source": "breath",
+   "onset_ms": 28.56,
+   "sample": 864000
+  },
+  {
+   "frame": 630,
+   "action": "Night window street #2",
+   "stem": "Ambience",
+   "source": "street",
+   "onset_ms": 331.06,
+   "sample": 1008000
+  },
+  {
+   "frame": 638,
+   "action": "Cleanup tap 1",
+   "stem": "Foley_SFX",
+   "source": "tap",
+   "onset_ms": 0.69,
+   "sample": 1020800
+  },
+  {
+   "frame": 642,
+   "action": "Night room tone #3",
+   "stem": "Ambience",
+   "source": "room",
+   "onset_ms": 223.65,
+   "sample": 1027200
+  },
+  {
+   "frame": 686,
+   "action": "Cleanup tap 2",
+   "stem": "Foley_SFX",
+   "source": "tap",
+   "onset_ms": 0.38,
+   "sample": 1097600
+  },
+  {
+   "frame": 734,
+   "action": "Cleanup tap 3",
+   "stem": "Foley_SFX",
+   "source": "tap",
+   "onset_ms": 0.69,
+   "sample": 1174400
+  },
+  {
+   "frame": 782,
+   "action": "Cleanup tap 4",
+   "stem": "Foley_SFX",
+   "source": "tap",
+   "onset_ms": 1.06,
+   "sample": 1251200
+  },
+  {
+   "frame": 830,
+   "action": "Cleanup tap 5",
+   "stem": "Foley_SFX",
+   "source": "tap",
+   "onset_ms": 64.69,
+   "sample": 1328000
+  },
+  {
+   "frame": 908,
+   "action": "Night room tone #4",
+   "stem": "Ambience",
+   "source": "room",
+   "onset_ms": 223.65,
+   "sample": 1452800
+  },
+  {
+   "frame": 1150,
+   "action": "Night window street #3",
+   "stem": "Ambience",
+   "source": "street",
+   "onset_ms": 331.06,
+   "sample": 1840000
+  },
+  {
+   "frame": 1174,
+   "action": "Night room tone #5",
+   "stem": "Ambience",
+   "source": "room",
+   "onset_ms": 223.65,
+   "sample": 1878400
+  },
+  {
+   "frame": 1440,
+   "action": "Night room tone #6",
+   "stem": "Ambience",
+   "source": "room",
+   "onset_ms": 223.65,
+   "sample": 2304000
+  },
+  {
+   "frame": 1536,
+   "action": "Accidental voicemail tap",
+   "stem": "Foley_SFX",
+   "source": "pick",
+   "onset_ms": 11.25,
+   "sample": 2457600
+  },
+  {
+   "frame": 1670,
+   "action": "Night window street #4",
+   "stem": "Ambience",
+   "source": "street",
+   "onset_ms": 331.06,
+   "sample": 2672000
+  },
+  {
+   "frame": 1695,
+   "action": "Quiet breath on tear",
+   "stem": "Foley_SFX",
+   "source": "breath",
+   "onset_ms": 28.56,
+   "sample": 2712000
+  },
+  {
+   "frame": 1706,
+   "action": "Night room tone #7",
+   "stem": "Ambience",
+   "source": "room",
+   "onset_ms": 223.65,
+   "sample": 2729600
+  },
+  {
+   "frame": 1860,
+   "action": "Soft sniff",
+   "stem": "Foley_SFX",
+   "source": "sniff",
+   "onset_ms": 8.5,
+   "sample": 2976000
+  },
+  {
+   "frame": 1938,
+   "action": "Tap Cancel",
+   "stem": "Foley_SFX",
+   "source": "pick",
+   "onset_ms": 11.25,
+   "sample": 3100800
+  },
+  {
+   "frame": 1972,
+   "action": "Night room tone #8",
+   "stem": "Ambience",
+   "source": "room",
+   "onset_ms": 223.65,
+   "sample": 3155200
+  },
+  {
+   "frame": 2004,
+   "action": "Phone to chest cloth",
+   "stem": "Foley_SFX",
+   "source": "cloth",
+   "onset_ms": 15.69,
+   "sample": 3206400
+  },
+  {
+   "frame": 2045,
+   "action": "Long breath",
+   "stem": "Foley_SFX",
+   "source": "breath",
+   "onset_ms": 28.58,
+   "sample": 3272000
+  },
+  {
+   "frame": 2156,
+   "action": "Title single piano note",
+   "stem": "Music",
+   "source": "note",
+   "onset_ms": 13.21,
+   "sample": 3449600
+  },
+  {
+   "frame": 2310,
+   "action": "Morning birds exterior/room",
+   "stem": "Ambience",
+   "source": "bird",
+   "onset_ms": 384.25,
+   "sample": 3696000
+  },
+  {
+   "frame": 2310,
+   "action": "Morning distant street",
+   "stem": "Ambience",
+   "source": "street",
+   "onset_ms": 346.21,
+   "sample": 3696000
+  },
+  {
+   "frame": 2394,
+   "action": "Morning room tone #1",
+   "stem": "Ambience",
+   "source": "room",
+   "onset_ms": 271.96,
+   "sample": 3830400
+  },
+  {
+   "frame": 2415,
+   "action": "Morning sheet rustle",
+   "stem": "Foley_SFX",
+   "source": "cloth",
+   "onset_ms": 33.12,
+   "sample": 3864000
+  },
+  {
+   "frame": 2615,
+   "action": "Getting out of bed",
+   "stem": "Foley_SFX",
+   "source": "cloth",
+   "onset_ms": 220.38,
+   "sample": 4184000
+  },
+  {
+   "frame": 2642,
+   "action": "Step 1",
+   "stem": "Foley_SFX",
+   "source": "step0",
+   "onset_ms": 0.52,
+   "sample": 4227200
+  },
+  {
+   "frame": 2644,
+   "action": "Morning room tone #2",
+   "stem": "Ambience",
+   "source": "room",
+   "onset_ms": 223.62,
+   "sample": 4230400
+  },
+  {
+   "frame": 2662,
+   "action": "Step 2",
+   "stem": "Foley_SFX",
+   "source": "step1",
+   "onset_ms": 0.5,
+   "sample": 4259200
+  },
+  {
+   "frame": 2682,
+   "action": "Step 3",
+   "stem": "Foley_SFX",
+   "source": "step2",
+   "onset_ms": 0.5,
+   "sample": 4291200
+  },
+  {
+   "frame": 2694,
+   "action": "Bathroom faucet water",
+   "stem": "Foley_SFX",
+   "source": "water",
+   "onset_ms": 554.38,
+   "sample": 4310400
+  },
+  {
+   "frame": 2700,
+   "action": "Step 4",
+   "stem": "Foley_SFX",
+   "source": "step3",
+   "onset_ms": 0.48,
+   "sample": 4320000
+  },
+  {
+   "frame": 2758,
+   "action": "Crosswalk traffic",
+   "stem": "Ambience",
+   "source": "street",
+   "onset_ms": 90.9,
+   "sample": 4412800
+  },
+  {
+   "frame": 2780,
+   "action": "Passing car",
+   "stem": "Ambience",
+   "source": "car",
+   "onset_ms": 74.75,
+   "sample": 4448000
+  },
+  {
+   "frame": 2856,
+   "action": "City bus engine",
+   "stem": "Ambience",
+   "source": "car",
+   "onset_ms": 70.12,
+   "sample": 4569600
+  },
+  {
+   "frame": 2858,
+   "action": "Bus brake hiss",
+   "stem": "Foley_SFX",
+   "source": "water",
+   "onset_ms": 12.04,
+   "sample": 4572800
+  },
+  {
+   "frame": 2912,
+   "action": "Bus turn signal",
+   "stem": "Foley_SFX",
+   "source": "turn",
+   "onset_ms": 202.33,
+   "sample": 4659200
+  },
+  {
+   "frame": 2970,
+   "action": "Office HVAC bed #1",
+   "stem": "Ambience",
+   "source": "fan",
+   "onset_ms": 218.29,
+   "sample": 4752000
+  },
+  {
+   "frame": 2970,
+   "action": "Office room tone #1",
+   "stem": "Ambience",
+   "source": "room",
+   "onset_ms": 235.02,
+   "sample": 4752000
+  },
+  {
+   "frame": 3120,
+   "action": "Pick up phone at desk",
+   "stem": "Foley_SFX",
+   "source": "cloth",
+   "onset_ms": 19.67,
+   "sample": 4992000
+  },
+  {
+   "frame": 3220,
+   "action": "Office room tone #2",
+   "stem": "Ambience",
+   "source": "room",
+   "onset_ms": 223.65,
+   "sample": 5152000
+  },
+  {
+   "frame": 3352,
+   "action": "Office quiet exhale",
+   "stem": "Foley_SFX",
+   "source": "breath",
+   "onset_ms": 28.58,
+   "sample": 5363200
+  },
+  {
+   "frame": 3370,
+   "action": "Office HVAC bed #2",
+   "stem": "Ambience",
+   "source": "fan",
+   "onset_ms": 73.29,
+   "sample": 5392000
+  },
+  {
+   "frame": 3386,
+   "action": "Interview room tone #1",
+   "stem": "Ambience",
+   "source": "room",
+   "onset_ms": 235.02,
+   "sample": 5417600
+  },
+  {
+   "frame": 3386,
+   "action": "Interview HVAC #1",
+   "stem": "Ambience",
+   "source": "fan",
+   "onset_ms": 226.62,
+   "sample": 5417600
+  },
+  {
+   "frame": 3408,
+   "action": "Straighten shirt",
+   "stem": "Foley_SFX",
+   "source": "cloth",
+   "onset_ms": 24.54,
+   "sample": 5452800
+  },
+  {
+   "frame": 3426,
+   "action": "Pre-interview breath",
+   "stem": "Foley_SFX",
+   "source": "breath",
+   "onset_ms": 28.58,
+   "sample": 5481600
+  },
+  {
+   "frame": 3652,
+   "action": "Interview room tone #2",
+   "stem": "Ambience",
+   "source": "room",
+   "onset_ms": 223.65,
+   "sample": 5843200
+  },
+  {
+   "frame": 3786,
+   "action": "Interview HVAC #2",
+   "stem": "Ambience",
+   "source": "fan",
+   "onset_ms": 154.27,
+   "sample": 6057600
+  },
+  {
+   "frame": 3918,
+   "action": "Interview room tone #3",
+   "stem": "Ambience",
+   "source": "room",
+   "onset_ms": 223.65,
+   "sample": 6268800
+  },
+  {
+   "frame": 4088,
+   "action": "Afternoon street exit",
+   "stem": "Ambience",
+   "source": "street",
+   "onset_ms": 82.62,
+   "sample": 6540800
+  },
+  {
+   "frame": 4096,
+   "action": "Office exit door",
+   "stem": "Foley_SFX",
+   "source": "door",
+   "onset_ms": 153.08,
+   "sample": 6553600
+  },
+  {
+   "frame": 4178,
+   "action": "Evening room tone #1",
+   "stem": "Ambience",
+   "source": "room",
+   "onset_ms": 271.96,
+   "sample": 6684800
+  },
+  {
+   "frame": 4178,
+   "action": "Evening window street #1",
+   "stem": "Ambience",
+   "source": "street",
+   "onset_ms": 291.75,
+   "sample": 6684800
+  },
+  {
+   "frame": 4206,
+   "action": "Phone vibration email",
+   "stem": "Foley_SFX",
+   "source": "buzz",
+   "onset_ms": 4.31,
+   "sample": 6729600
+  },
+  {
+   "frame": 4444,
+   "action": "Evening room tone #2",
+   "stem": "Ambience",
+   "source": "room",
+   "onset_ms": 223.65,
+   "sample": 7110400
+  },
+  {
+   "frame": 4608,
+   "action": "Evening window street #2",
+   "stem": "Ambience",
+   "source": "street",
+   "onset_ms": 279.85,
+   "sample": 7372800
+  },
+  {
+   "frame": 4668,
+   "action": "Quiet breath after advice",
+   "stem": "Foley_SFX",
+   "source": "breath",
+   "onset_ms": 28.58,
+   "sample": 7468800
+  },
+  {
+   "frame": 4710,
+   "action": "Evening room tone #3",
+   "stem": "Ambience",
+   "source": "room",
+   "onset_ms": 223.62,
+   "sample": 7536000
+  },
+  {
+   "frame": 4812,
+   "action": "Weekend morning birds",
+   "stem": "Ambience",
+   "source": "bird",
+   "onset_ms": 201.33,
+   "sample": 7699200
+  },
+  {
+   "frame": 4812,
+   "action": "Weekend room tone #1",
+   "stem": "Ambience",
+   "source": "room",
+   "onset_ms": 271.96,
+   "sample": 7699200
+  },
+  {
+   "frame": 4818,
+   "action": "Mom incoming ring 1",
+   "stem": "Foley_SFX",
+   "source": "ring",
+   "onset_ms": 1.31,
+   "sample": 7708800
+  },
+  {
+   "frame": 4852,
+   "action": "Mom incoming ring 2",
+   "stem": "Foley_SFX",
+   "source": "ring",
+   "onset_ms": 1.31,
+   "sample": 7763200
+  },
+  {
+   "frame": 4882,
+   "action": "Tap Accept Mom call",
+   "stem": "Foley_SFX",
+   "source": "pick",
+   "onset_ms": 11.25,
+   "sample": 7811200
+  },
+  {
+   "frame": 5078,
+   "action": "Weekend room tone #2",
+   "stem": "Ambience",
+   "source": "room",
+   "onset_ms": 223.65,
+   "sample": 8124800
+  },
+  {
+   "frame": 5344,
+   "action": "Weekend room tone #3",
+   "stem": "Ambience",
+   "source": "room",
+   "onset_ms": 223.65,
+   "sample": 8550400
+  },
+  {
+   "frame": 5384,
+   "action": "Quiet breath after away",
+   "stem": "Foley_SFX",
+   "source": "breath",
+   "onset_ms": 28.58,
+   "sample": 8614400
+  },
+  {
+   "frame": 5608,
+   "action": "Final night room tone #1",
+   "stem": "Ambience",
+   "source": "room",
+   "onset_ms": 271.96,
+   "sample": 8972800
+  },
+  {
+   "frame": 5608,
+   "action": "Final night window street #1",
+   "stem": "Ambience",
+   "source": "street",
+   "onset_ms": 463.21,
+   "sample": 8972800
+  },
+  {
+   "frame": 5646,
+   "action": "Tap Edit contact",
+   "stem": "Foley_SFX",
+   "source": "pick",
+   "onset_ms": 11.25,
+   "sample": 9033600
+  },
+  {
+   "frame": 5698,
+   "action": "Edit keystroke 1",
+   "stem": "Foley_SFX",
+   "source": "tap",
+   "onset_ms": 1.6,
+   "sample": 9116800
+  },
+  {
+   "frame": 5718,
+   "action": "Edit keystroke 2",
+   "stem": "Foley_SFX",
+   "source": "tap",
+   "onset_ms": 0.67,
+   "sample": 9148800
+  },
+  {
+   "frame": 5736,
+   "action": "Edit keystroke 3",
+   "stem": "Foley_SFX",
+   "source": "tap",
+   "onset_ms": 35.19,
+   "sample": 9177600
+  },
+  {
+   "frame": 5754,
+   "action": "Edit keystroke 4",
+   "stem": "Foley_SFX",
+   "source": "tap",
+   "onset_ms": 1.67,
+   "sample": 9206400
+  },
+  {
+   "frame": 5772,
+   "action": "Edit keystroke 5",
+   "stem": "Foley_SFX",
+   "source": "tap",
+   "onset_ms": 1.58,
+   "sample": 9235200
+  },
+  {
+   "frame": 5796,
+   "action": "Edit keystroke 6",
+   "stem": "Foley_SFX",
+   "source": "tap",
+   "onset_ms": 55.85,
+   "sample": 9273600
+  },
+  {
+   "frame": 5874,
+   "action": "Final night room tone #2",
+   "stem": "Ambience",
+   "source": "room",
+   "onset_ms": 223.65,
+   "sample": 9398400
+  },
+  {
+   "frame": 5942,
+   "action": "Tap Save Dad \u2014 Home",
+   "stem": "Foley_SFX",
+   "source": "pick",
+   "onset_ms": 11.25,
+   "sample": 9507200
+  },
+  {
+   "frame": 6018,
+   "action": "Pillow settle",
+   "stem": "Foley_SFX",
+   "source": "cloth",
+   "onset_ms": 17.42,
+   "sample": 9628800
+  },
+  {
+   "frame": 6068,
+   "action": "Final night window street #2",
+   "stem": "Ambience",
+   "source": "street",
+   "onset_ms": 304.58,
+   "sample": 9708800
+  },
+  {
+   "frame": 6068,
+   "action": "Peaceful breath",
+   "stem": "Foley_SFX",
+   "source": "breath",
+   "onset_ms": 28.58,
+   "sample": 9708800
+  },
+  {
+   "frame": 6140,
+   "action": "Final night room tone #3",
+   "stem": "Ambience",
+   "source": "room",
+   "onset_ms": 223.65,
+   "sample": 9824000
+  },
+  {
+   "frame": 6342,
+   "action": "Final piano resolution",
+   "stem": "Music",
+   "source": "resolve",
+   "onset_ms": 43.77,
+   "sample": 10147200
+  },
+  {
+   "frame": 6406,
+   "action": "Final night room tone #4",
+   "stem": "Ambience",
+   "source": "room",
+   "onset_ms": 223.5,
+   "sample": 10249600
+  }
+ ],
+ "voices": [
+  {
+   "words": [
+    [
+     "At",
+     0.093,
+     0.24
+    ],
+    [
+     "twenty-four,",
+     0.24,
+     1.04
+    ],
+    [
+     "Ethan",
+     1.3,
+     1.65
+    ],
+    [
+     "had",
+     1.65,
+     1.79
+    ],
+    [
+     "gotten",
+     1.79,
+     2.14
+    ],
+    [
+     "pretty",
+     2.14,
+     2.43
+    ],
+    [
+     "good",
+     2.43,
+     2.71
+    ],
+    [
+     "at",
+     2.71,
+     2.82
+    ],
+    [
+     "living",
+     2.82,
+     3.15
+    ],
+    [
+     "alone.",
+     3.15,
+     3.718
+    ]
+   ],
+   "phon": [
+    [
+     "AE",
+     0.093,
+     0.17
+    ],
+    [
+     "T",
+     0.17,
+     0.24
+    ],
+    [
+     "T",
+     0.24,
+     0.29
+    ],
+    [
+     "W",
+     0.29,
+     0.41
+    ],
+    [
+     "EH",
+     0.41,
+     0.44
+    ],
+    [
+     "N",
+     0.44,
+     0.47
+    ],
+    [
+     "T",
+     0.47,
+     0.5
+    ],
+    [
+     "IY",
+     0.5,
+     0.56
+    ],
+    [
+     "F",
+     0.56,
+     0.7
+    ],
+    [
+     "AO",
+     0.7,
+     0.87
+    ],
+    [
+     "R",
+     0.87,
+     1.04
+    ],
+    [
+     "IY",
+     1.3,
+     1.44
+    ],
+    [
+     "TH",
+     1.44,
+     1.52
+    ],
+    [
+     "AH",
+     1.52,
+     1.57
+    ],
+    [
+     "N",
+     1.57,
+     1.65
+    ],
+    [
+     "HH",
+     1.65,
+     1.68
+    ],
+    [
+     "AE",
+     1.68,
+     1.73
+    ],
+    [
+     "D",
+     1.73,
+     1.79
+    ],
+    [
+     "G",
+     1.79,
+     1.88
+    ],
+    [
+     "AA",
+     1.88,
+     1.99
+    ],
+    [
+     "T",
+     1.99,
+     2.02
+    ],
+    [
+     "AH",
+     2.02,
+     2.05
+    ],
+    [
+     "N",
+     2.05,
+     2.14
+    ],
+    [
+     "P",
+     2.14,
+     2.23
+    ],
+    [
+     "R",
+     2.23,
+     2.29
+    ],
+    [
+     "IH",
+     2.29,
+     2.32
+    ],
+    [
+     "T",
+     2.32,
+     2.35
+    ],
+    [
+     "IY",
+     2.35,
+     2.43
+    ],
+    [
+     "G",
+     2.43,
+     2.53
+    ],
+    [
+     "UH",
+     2.53,
+     2.67
+    ],
+    [
+     "D",
+     2.67,
+     2.71
+    ],
+    [
+     "AE",
+     2.71,
+     2.77
+    ],
+    [
+     "T",
+     2.77,
+     2.82
+    ],
+    [
+     "L",
+     2.82,
+     2.93
+    ],
+    [
+     "IH",
+     2.93,
+     2.97
+    ],
+    [
+     "V",
+     2.97,
+     3.03
+    ],
+    [
+     "IH",
+     3.03,
+     3.07
+    ],
+    [
+     "NG",
+     3.07,
+     3.15
+    ],
+    [
+     "AH",
+     3.15,
+     3.18
+    ],
+    [
+     "L",
+     3.18,
+     3.35
+    ],
+    [
+     "OW",
+     3.35,
+     3.53
+    ],
+    [
+     "N",
+     3.53,
+     3.718
+    ]
+   ],
+   "take": "N1",
+   "heard": "At 24, Ethan had gotten pretty good at living alone.",
+   "duration": 3.9021458333333334,
+   "start": 0.093,
+   "stop": 3.718,
+   "id": "N1",
+   "frame": 42,
+   "text": "At twenty-four, Ethan had gotten pretty good at living alone."
+  },
+  {
+   "words": [
+    [
+     "He",
+     0.094,
+     0.2
+    ],
+    [
+     "worked.",
+     0.2,
+     0.72
+    ],
+    [
+     "He",
+     0.98,
+     1.12
+    ],
+    [
+     "paid",
+     1.12,
+     1.38
+    ],
+    [
+     "his",
+     1.38,
+     1.56
+    ],
+    [
+     "bills.",
+     1.56,
+     2.12
+    ],
+    [
+     "He",
+     2.46,
+     2.58
+    ],
+    [
+     "kept",
+     2.58,
+     2.84
+    ],
+    [
+     "moving.",
+     2.84,
+     3.423
+    ]
+   ],
+   "phon": [
+    [
+     "HH",
+     0.094,
+     0.13
+    ],
+    [
+     "IY",
+     0.13,
+     0.2
+    ],
+    [
+     "W",
+     0.2,
+     0.35
+    ],
+    [
+     "ER",
+     0.35,
+     0.49
+    ],
+    [
+     "K",
+     0.49,
+     0.57
+    ],
+    [
+     "T",
+     0.57,
+     0.72
+    ],
+    [
+     "HH",
+     0.98,
+     1.05
+    ],
+    [
+     "IY",
+     1.05,
+     1.12
+    ],
+    [
+     "P",
+     1.12,
+     1.2
+    ],
+    [
+     "EY",
+     1.2,
+     1.35
+    ],
+    [
+     "D",
+     1.35,
+     1.38
+    ],
+    [
+     "HH",
+     1.38,
+     1.41
+    ],
+    [
+     "IH",
+     1.41,
+     1.47
+    ],
+    [
+     "Z",
+     1.47,
+     1.56
+    ],
+    [
+     "B",
+     1.56,
+     1.62
+    ],
+    [
+     "IH",
+     1.62,
+     1.72
+    ],
+    [
+     "L",
+     1.72,
+     1.93
+    ],
+    [
+     "Z",
+     1.93,
+     2.12
+    ],
+    [
+     "HH",
+     2.46,
+     2.52
+    ],
+    [
+     "IY",
+     2.52,
+     2.58
+    ],
+    [
+     "K",
+     2.58,
+     2.66
+    ],
+    [
+     "AE",
+     2.66,
+     2.75
+    ],
+    [
+     "P",
+     2.75,
+     2.81
+    ],
+    [
+     "T",
+     2.81,
+     2.84
+    ],
+    [
+     "M",
+     2.84,
+     2.97
+    ],
+    [
+     "UW",
+     2.97,
+     3.08
+    ],
+    [
+     "V",
+     3.08,
+     3.16
+    ],
+    [
+     "IH",
+     3.16,
+     3.26
+    ],
+    [
+     "NG",
+     3.26,
+     3.423
+    ]
+   ],
+   "take": "N2",
+   "heard": "He worked. He paid his bills. He kept moving.",
+   "duration": 3.6069791666666666,
+   "start": 0.094,
+   "stop": 3.423,
+   "id": "N2",
+   "frame": 183,
+   "text": "He worked. He paid his bills. He kept moving."
+  },
+  {
+   "words": [
+    [
+     "But",
+     0.09,
+     0.19
+    ],
+    [
+     "there",
+     0.19,
+     0.32
+    ],
+    [
+     "was",
+     0.32,
+     0.52
+    ],
+    [
+     "one",
+     0.52,
+     0.82
+    ],
+    [
+     "thing",
+     0.82,
+     1.11
+    ],
+    [
+     "he",
+     1.11,
+     1.3
+    ],
+    [
+     "still",
+     1.3,
+     1.63
+    ],
+    [
+     "hadn't",
+     1.63,
+     1.92
+    ],
+    [
+     "figured",
+     1.92,
+     2.3
+    ],
+    [
+     "out",
+     2.3,
+     2.5
+    ],
+    [
+     "how",
+     2.5,
+     2.69
+    ],
+    [
+     "to",
+     2.69,
+     2.75
+    ],
+    [
+     "let",
+     2.75,
+     3.05
+    ],
+    [
+     "go",
+     3.05,
+     3.42
+    ],
+    [
+     "of.",
+     3.42,
+     3.637
+    ]
+   ],
+   "phon": [
+    [
+     "B",
+     0.09,
+     0.1
+    ],
+    [
+     "AH",
+     0.1,
+     0.15
+    ],
+    [
+     "T",
+     0.15,
+     0.19
+    ],
+    [
+     "DH",
+     0.19,
+     0.24
+    ],
+    [
+     "EH",
+     0.24,
+     0.27
+    ],
+    [
+     "R",
+     0.27,
+     0.32
+    ],
+    [
+     "W",
+     0.32,
+     0.4
+    ],
+    [
+     "AH",
+     0.4,
+     0.43
+    ],
+    [
+     "Z",
+     0.43,
+     0.52
+    ],
+    [
+     "W",
+     0.52,
+     0.68
+    ],
+    [
+     "AH",
+     0.68,
+     0.72
+    ],
+    [
+     "N",
+     0.72,
+     0.82
+    ],
+    [
+     "TH",
+     0.82,
+     0.9
+    ],
+    [
+     "IH",
+     0.9,
+     0.99
+    ],
+    [
+     "NG",
+     0.99,
+     1.11
+    ],
+    [
+     "HH",
+     1.11,
+     1.2
+    ],
+    [
+     "IY",
+     1.2,
+     1.3
+    ],
+    [
+     "S",
+     1.3,
+     1.42
+    ],
+    [
+     "T",
+     1.42,
+     1.47
+    ],
+    [
+     "IH",
+     1.47,
+     1.52
+    ],
+    [
+     "L",
+     1.52,
+     1.63
+    ],
+    [
+     "HH",
+     1.63,
+     1.7
+    ],
+    [
+     "AE",
+     1.7,
+     1.79
+    ],
+    [
+     "D",
+     1.79,
+     1.83
+    ],
+    [
+     "AH",
+     1.83,
+     1.87
+    ],
+    [
+     "N",
+     1.87,
+     1.92
+    ],
+    [
+     "F",
+     1.92,
+     2.02
+    ],
+    [
+     "IH",
+     2.02,
+     2.1
+    ],
+    [
+     "G",
+     2.1,
+     2.15
+    ],
+    [
+     "Y",
+     2.15,
+     2.19
+    ],
+    [
+     "ER",
+     2.19,
+     2.24
+    ],
+    [
+     "D",
+     2.24,
+     2.3
+    ],
+    [
+     "AW",
+     2.3,
+     2.45
+    ],
+    [
+     "T",
+     2.45,
+     2.5
+    ],
+    [
+     "HH",
+     2.5,
+     2.58
+    ],
+    [
+     "AW",
+     2.58,
+     2.69
+    ],
+    [
+     "T",
+     2.69,
+     2.72
+    ],
+    [
+     "AH",
+     2.72,
+     2.75
+    ],
+    [
+     "L",
+     2.75,
+     2.9
+    ],
+    [
+     "EH",
+     2.9,
+     2.97
+    ],
+    [
+     "T",
+     2.97,
+     3.05
+    ],
+    [
+     "G",
+     3.05,
+     3.12
+    ],
+    [
+     "OW",
+     3.12,
+     3.42
+    ],
+    [
+     "AH",
+     3.42,
+     3.48
+    ],
+    [
+     "V",
+     3.48,
+     3.637
+    ]
+   ],
+   "take": "N3_b",
+   "heard": "But there was one thing he still hadn't figured out how to let go of.",
+   "duration": 3.8241666666666667,
+   "start": 0.09,
+   "stop": 3.637,
+   "id": "N3",
+   "frame": 324,
+   "text": "But there was one thing he still hadn't figured out how to let go of."
+  },
+  {
+   "words": [
+    [
+     "Seriously?",
+     0.093,
+     0.714
+    ]
+   ],
+   "phon": [
+    [
+     "S",
+     0.093,
+     0.19
+    ],
+    [
+     "IH",
+     0.19,
+     0.23
+    ],
+    [
+     "R",
+     0.23,
+     0.34
+    ],
+    [
+     "IY",
+     0.34,
+     0.38
+    ],
+    [
+     "AH",
+     0.38,
+     0.42
+    ],
+    [
+     "S",
+     0.42,
+     0.53
+    ],
+    [
+     "L",
+     0.53,
+     0.62
+    ],
+    [
+     "IY",
+     0.62,
+     0.714
+    ]
+   ],
+   "take": "E1",
+   "heard": "Seriously?",
+   "duration": 0.8702291666666667,
+   "start": 0.093,
+   "stop": 0.714,
+   "id": "E1",
+   "frame": 556,
+   "text": "Seriously?"
+  },
+  {
+   "words": [
+    [
+     "Dad...",
+     0.133,
+     0.722
+    ]
+   ],
+   "phon": [
+    [
+     "D",
+     0.133,
+     0.21
+    ],
+    [
+     "AE",
+     0.21,
+     0.54
+    ],
+    [
+     "D",
+     0.54,
+     0.722
+    ]
+   ],
+   "take": "E2",
+   "heard": "Dad.",
+   "duration": 0.911125,
+   "start": 0.133,
+   "stop": 0.722,
+   "id": "E2",
+   "frame": 962,
+   "text": "Dad..."
+  },
+  {
+   "words": [
+    [
+     "Pictures.",
+     0.09,
+     0.71
+    ],
+    [
+     "Messages.",
+     1.17,
+     1.98
+    ],
+    [
+     "Voice",
+     2.17,
+     2.53
+    ],
+    [
+     "notes.",
+     2.53,
+     3.03
+    ]
+   ],
+   "phon": [
+    [
+     "P",
+     0.09,
+     0.14
+    ],
+    [
+     "IH",
+     0.14,
+     0.19
+    ],
+    [
+     "K",
+     0.19,
+     0.23
+    ],
+    [
+     "CH",
+     0.23,
+     0.37
+    ],
+    [
+     "ER",
+     0.37,
+     0.55
+    ],
+    [
+     "Z",
+     0.55,
+     0.71
+    ],
+    [
+     "M",
+     1.17,
+     1.27
+    ],
+    [
+     "EH",
+     1.27,
+     1.35
+    ],
+    [
+     "S",
+     1.35,
+     1.46
+    ],
+    [
+     "IH",
+     1.46,
+     1.51
+    ],
+    [
+     "JH",
+     1.51,
+     1.62
+    ],
+    [
+     "IH",
+     1.62,
+     1.76
+    ],
+    [
+     "Z",
+     1.76,
+     1.98
+    ],
+    [
+     "V",
+     2.17,
+     2.24
+    ],
+    [
+     "OY",
+     2.24,
+     2.4
+    ],
+    [
+     "S",
+     2.4,
+     2.53
+    ],
+    [
+     "N",
+     2.53,
+     2.64
+    ],
+    [
+     "OW",
+     2.64,
+     2.81
+    ],
+    [
+     "T",
+     2.81,
+     2.88
+    ],
+    [
+     "S",
+     2.88,
+     3.03
+    ]
+   ],
+   "take": "N4",
+   "heard": "Pictures, messages, voice notes.",
+   "duration": 3.217875,
+   "start": 0.09,
+   "stop": 3.03,
+   "id": "N4",
+   "frame": 1028,
+   "text": "Pictures. Messages. Voice notes."
+  },
+  {
+   "words": [
+    [
+     "Every",
+     0.09,
+     0.36
+    ],
+    [
+     "little",
+     0.36,
+     0.61
+    ],
+    [
+     "thing",
+     0.61,
+     0.89
+    ],
+    [
+     "he'd",
+     0.89,
+     1.1
+    ],
+    [
+     "kept",
+     1.1,
+     1.51
+    ],
+    [
+     "because",
+     1.51,
+     1.99
+    ],
+    [
+     "deleting",
+     1.99,
+     2.57
+    ],
+    [
+     "it",
+     2.57,
+     2.71
+    ],
+    [
+     "felt",
+     2.71,
+     3.01
+    ],
+    [
+     "like",
+     3.01,
+     3.22
+    ],
+    [
+     "losing",
+     3.22,
+     3.67
+    ],
+    [
+     "him",
+     3.67,
+     3.88
+    ],
+    [
+     "twice.",
+     3.88,
+     4.505
+    ]
+   ],
+   "phon": [
+    [
+     "EH",
+     0.09,
+     0.17
+    ],
+    [
+     "V",
+     0.17,
+     0.25
+    ],
+    [
+     "R",
+     0.25,
+     0.31
+    ],
+    [
+     "IY",
+     0.31,
+     0.36
+    ],
+    [
+     "L",
+     0.36,
+     0.45
+    ],
+    [
+     "IH",
+     0.45,
+     0.48
+    ],
+    [
+     "T",
+     0.48,
+     0.51
+    ],
+    [
+     "AH",
+     0.51,
+     0.54
+    ],
+    [
+     "L",
+     0.54,
+     0.61
+    ],
+    [
+     "TH",
+     0.61,
+     0.72
+    ],
+    [
+     "IH",
+     0.72,
+     0.78
+    ],
+    [
+     "NG",
+     0.78,
+     0.89
+    ],
+    [
+     "HH",
+     0.89,
+     0.96
+    ],
+    [
+     "IY",
+     0.96,
+     1.03
+    ],
+    [
+     "D",
+     1.03,
+     1.1
+    ],
+    [
+     "K",
+     1.1,
+     1.21
+    ],
+    [
+     "AE",
+     1.21,
+     1.33
+    ],
+    [
+     "P",
+     1.33,
+     1.41
+    ],
+    [
+     "T",
+     1.41,
+     1.51
+    ],
+    [
+     "B",
+     1.51,
+     1.58
+    ],
+    [
+     "IH",
+     1.58,
+     1.63
+    ],
+    [
+     "K",
+     1.63,
+     1.75
+    ],
+    [
+     "AH",
+     1.75,
+     1.87
+    ],
+    [
+     "Z",
+     1.87,
+     1.99
+    ],
+    [
+     "D",
+     1.99,
+     2.06
+    ],
+    [
+     "IH",
+     2.06,
+     2.09
+    ],
+    [
+     "L",
+     2.09,
+     2.25
+    ],
+    [
+     "IY",
+     2.25,
+     2.37
+    ],
+    [
+     "T",
+     2.37,
+     2.4
+    ],
+    [
+     "IH",
+     2.4,
+     2.45
+    ],
+    [
+     "NG",
+     2.45,
+     2.57
+    ],
+    [
+     "IH",
+     2.57,
+     2.66
+    ],
+    [
+     "T",
+     2.66,
+     2.71
+    ],
+    [
+     "F",
+     2.71,
+     2.84
+    ],
+    [
+     "EH",
+     2.84,
+     2.88
+    ],
+    [
+     "L",
+     2.88,
+     2.98
+    ],
+    [
+     "T",
+     2.98,
+     3.01
+    ],
+    [
+     "L",
+     3.01,
+     3.07
+    ],
+    [
+     "AY",
+     3.07,
+     3.14
+    ],
+    [
+     "K",
+     3.14,
+     3.22
+    ],
+    [
+     "L",
+     3.22,
+     3.35
+    ],
+    [
+     "UW",
+     3.35,
+     3.46
+    ],
+    [
+     "Z",
+     3.46,
+     3.54
+    ],
+    [
+     "IH",
+     3.54,
+     3.58
+    ],
+    [
+     "NG",
+     3.58,
+     3.67
+    ],
+    [
+     "HH",
+     3.67,
+     3.72
+    ],
+    [
+     "IH",
+     3.72,
+     3.75
+    ],
+    [
+     "M",
+     3.75,
+     3.88
+    ],
+    [
+     "T",
+     3.88,
+     3.94
+    ],
+    [
+     "W",
+     3.94,
+     4.1
+    ],
+    [
+     "AY",
+     4.1,
+     4.25
+    ],
+    [
+     "S",
+     4.25,
+     4.505
+    ]
+   ],
+   "take": "N5",
+   "heard": "Every little thing he'd kept because deleting it felt like losing him twice.",
+   "duration": 4.688604166666667,
+   "start": 0.09,
+   "stop": 4.505,
+   "id": "N5",
+   "frame": 1148,
+   "text": "Every little thing he'd kept because deleting it felt like losing him twice."
+  },
+  {
+   "words": [
+    [
+     "One",
+     0.09,
+     0.32
+    ],
+    [
+     "tap.",
+     0.32,
+     0.72
+    ]
+   ],
+   "phon": [
+    [
+     "W",
+     0.09,
+     0.19
+    ],
+    [
+     "AH",
+     0.19,
+     0.23
+    ],
+    [
+     "N",
+     0.23,
+     0.32
+    ],
+    [
+     "T",
+     0.32,
+     0.4
+    ],
+    [
+     "AE",
+     0.4,
+     0.6
+    ],
+    [
+     "P",
+     0.6,
+     0.72
+    ]
+   ],
+   "take": "E3",
+   "heard": "One tap.",
+   "duration": 0.9083958333333333,
+   "start": 0.09,
+   "stop": 0.72,
+   "id": "E3",
+   "frame": 1446,
+   "text": "One tap."
+  },
+  {
+   "words": [
+    [
+     "Hey,",
+     0.09,
+     0.36
+    ],
+    [
+     "it's",
+     0.79,
+     0.98
+    ],
+    [
+     "Dad.",
+     0.98,
+     1.49
+    ],
+    [
+     "Call",
+     2.22,
+     2.51
+    ],
+    [
+     "when",
+     2.51,
+     2.63
+    ],
+    [
+     "you're",
+     2.63,
+     2.73
+    ],
+    [
+     "free.",
+     2.73,
+     3.171
+    ]
+   ],
+   "phon": [
+    [
+     "HH",
+     0.09,
+     0.11
+    ],
+    [
+     "EY",
+     0.11,
+     0.36
+    ],
+    [
+     "IH",
+     0.79,
+     0.84
+    ],
+    [
+     "T",
+     0.84,
+     0.89
+    ],
+    [
+     "S",
+     0.89,
+     0.98
+    ],
+    [
+     "D",
+     0.98,
+     1.07
+    ],
+    [
+     "AE",
+     1.07,
+     1.32
+    ],
+    [
+     "D",
+     1.32,
+     1.49
+    ],
+    [
+     "K",
+     2.22,
+     2.3
+    ],
+    [
+     "AO",
+     2.3,
+     2.47
+    ],
+    [
+     "L",
+     2.47,
+     2.51
+    ],
+    [
+     "W",
+     2.51,
+     2.57
+    ],
+    [
+     "IH",
+     2.57,
+     2.6
+    ],
+    [
+     "N",
+     2.6,
+     2.63
+    ],
+    [
+     "Y",
+     2.63,
+     2.67
+    ],
+    [
+     "UH",
+     2.67,
+     2.7
+    ],
+    [
+     "R",
+     2.7,
+     2.73
+    ],
+    [
+     "F",
+     2.73,
+     2.85
+    ],
+    [
+     "R",
+     2.85,
+     2.96
+    ],
+    [
+     "IY",
+     2.96,
+     3.171
+    ]
+   ],
+   "take": "D1",
+   "heard": "Hey, it's Dad. Call when you're free.",
+   "duration": 3.373125,
+   "start": 0.09,
+   "stop": 3.171,
+   "id": "D1",
+   "frame": 1536,
+   "text": "Hey, it's Dad. Call when you're free."
+  },
+  {
+   "words": [
+    [
+     "I",
+     0.096,
+     0.18
+    ],
+    [
+     "can't.",
+     0.18,
+     0.694
+    ]
+   ],
+   "phon": [
+    [
+     "AY",
+     0.096,
+     0.18
+    ],
+    [
+     "K",
+     0.18,
+     0.32
+    ],
+    [
+     "AE",
+     0.32,
+     0.5
+    ],
+    [
+     "N",
+     0.5,
+     0.56
+    ],
+    [
+     "T",
+     0.56,
+     0.694
+    ]
+   ],
+   "take": "E4",
+   "heard": "I can't.",
+   "duration": 0.8083958333333333,
+   "start": 0.096,
+   "stop": 0.694,
+   "id": "E4",
+   "frame": 1828,
+   "text": "I can't."
+  },
+  {
+   "words": [
+    [
+     "Good",
+     0.058,
+     0.15
+    ],
+    [
+     "work,",
+     0.15,
+     0.43
+    ],
+    [
+     "Ethan.",
+     0.43,
+     0.839
+    ]
+   ],
+   "phon": [
+    [
+     "G",
+     0.058,
+     0.06
+    ],
+    [
+     "UH",
+     0.06,
+     0.11
+    ],
+    [
+     "D",
+     0.11,
+     0.15
+    ],
+    [
+     "W",
+     0.15,
+     0.26
+    ],
+    [
+     "ER",
+     0.26,
+     0.34
+    ],
+    [
+     "K",
+     0.34,
+     0.43
+    ],
+    [
+     "IY",
+     0.43,
+     0.54
+    ],
+    [
+     "TH",
+     0.54,
+     0.62
+    ],
+    [
+     "AH",
+     0.62,
+     0.68
+    ],
+    [
+     "N",
+     0.68,
+     0.839
+    ]
+   ],
+   "take": "S1",
+   "heard": "Good work, Ethan.",
+   "duration": 1.0226875,
+   "start": 0.058,
+   "stop": 0.839,
+   "id": "S1",
+   "frame": 2990,
+   "text": "Good work, Ethan."
+  },
+  {
+   "words": [
+    [
+     "Thanks.",
+     0.1,
+     0.548
+    ]
+   ],
+   "phon": [
+    [
+     "TH",
+     0.1,
+     0.13
+    ],
+    [
+     "AE",
+     0.13,
+     0.24
+    ],
+    [
+     "NG",
+     0.24,
+     0.32
+    ],
+    [
+     "K",
+     0.32,
+     0.38
+    ],
+    [
+     "S",
+     0.38,
+     0.548
+    ]
+   ],
+   "take": "E5",
+   "heard": "Thanks.",
+   "duration": 0.7397083333333333,
+   "start": 0.1,
+   "stop": 0.548,
+   "id": "E5",
+   "frame": 3054,
+   "text": "Thanks."
+  },
+  {
+   "words": [
+    [
+     "You",
+     0.091,
+     0.23
+    ],
+    [
+     "would've",
+     0.23,
+     0.52
+    ],
+    [
+     "liked",
+     0.52,
+     0.8
+    ],
+    [
+     "this.",
+     0.8,
+     1.254
+    ]
+   ],
+   "phon": [
+    [
+     "Y",
+     0.091,
+     0.17
+    ],
+    [
+     "UW",
+     0.17,
+     0.23
+    ],
+    [
+     "W",
+     0.23,
+     0.32
+    ],
+    [
+     "UH",
+     0.32,
+     0.35
+    ],
+    [
+     "D",
+     0.35,
+     0.38
+    ],
+    [
+     "AH",
+     0.38,
+     0.42
+    ],
+    [
+     "V",
+     0.42,
+     0.52
+    ],
+    [
+     "L",
+     0.52,
+     0.6
+    ],
+    [
+     "AY",
+     0.6,
+     0.7
+    ],
+    [
+     "K",
+     0.7,
+     0.75
+    ],
+    [
+     "T",
+     0.75,
+     0.8
+    ],
+    [
+     "DH",
+     0.8,
+     0.91
+    ],
+    [
+     "IH",
+     0.91,
+     1.02
+    ],
+    [
+     "S",
+     1.02,
+     1.254
+    ]
+   ],
+   "take": "E6_c",
+   "heard": "You would've liked this.",
+   "duration": 1.4448333333333334,
+   "start": 0.091,
+   "stop": 1.254,
+   "id": "E6",
+   "frame": 3304,
+   "text": "You would've liked this."
+  },
+  {
+   "words": [
+    [
+     "Tell",
+     0.074,
+     0.2
+    ],
+    [
+     "me",
+     0.2,
+     0.33
+    ],
+    [
+     "a",
+     0.33,
+     0.37
+    ],
+    [
+     "little",
+     0.37,
+     0.6
+    ],
+    [
+     "about",
+     0.6,
+     0.88
+    ],
+    [
+     "your",
+     0.88,
+     1.02
+    ],
+    [
+     "recent",
+     1.02,
+     1.38
+    ],
+    [
+     "work.",
+     1.38,
+     1.742
+    ]
+   ],
+   "phon": [
+    [
+     "T",
+     0.074,
+     0.11
+    ],
+    [
+     "EH",
+     0.11,
+     0.16
+    ],
+    [
+     "L",
+     0.16,
+     0.2
+    ],
+    [
+     "M",
+     0.2,
+     0.27
+    ],
+    [
+     "IY",
+     0.27,
+     0.33
+    ],
+    [
+     "AH",
+     0.33,
+     0.37
+    ],
+    [
+     "L",
+     0.37,
+     0.44
+    ],
+    [
+     "IH",
+     0.44,
+     0.5
+    ],
+    [
+     "T",
+     0.5,
+     0.53
+    ],
+    [
+     "AH",
+     0.53,
+     0.56
+    ],
+    [
+     "L",
+     0.56,
+     0.6
+    ],
+    [
+     "AH",
+     0.6,
+     0.65
+    ],
+    [
+     "B",
+     0.65,
+     0.72
+    ],
+    [
+     "AW",
+     0.72,
+     0.82
+    ],
+    [
+     "T",
+     0.82,
+     0.88
+    ],
+    [
+     "Y",
+     0.88,
+     0.95
+    ],
+    [
+     "UH",
+     0.95,
+     0.99
+    ],
+    [
+     "R",
+     0.99,
+     1.02
+    ],
+    [
+     "R",
+     1.02,
+     1.1
+    ],
+    [
+     "IY",
+     1.1,
+     1.17
+    ],
+    [
+     "S",
+     1.17,
+     1.28
+    ],
+    [
+     "AH",
+     1.28,
+     1.31
+    ],
+    [
+     "N",
+     1.31,
+     1.35
+    ],
+    [
+     "T",
+     1.35,
+     1.38
+    ],
+    [
+     "W",
+     1.38,
+     1.5
+    ],
+    [
+     "ER",
+     1.5,
+     1.65
+    ],
+    [
+     "K",
+     1.65,
+     1.742
+    ]
+   ],
+   "take": "I1",
+   "heard": "Tell me a little about your recent work.",
+   "duration": 1.91,
+   "start": 0.074,
+   "stop": 1.742,
+   "id": "I1",
+   "frame": 3490,
+   "text": "Tell me a little about your recent work."
+  },
+  {
+   "words": [
+    [
+     "I've",
+     0.091,
+     0.22
+    ],
+    [
+     "been",
+     0.22,
+     0.34
+    ],
+    [
+     "working",
+     0.34,
+     0.71
+    ],
+    [
+     "on",
+     0.71,
+     0.85
+    ],
+    [
+     "small",
+     0.85,
+     1.18
+    ],
+    [
+     "projects",
+     1.18,
+     1.89
+    ],
+    [
+     "and",
+     1.89,
+     1.99
+    ],
+    [
+     "handling",
+     1.99,
+     2.49
+    ],
+    [
+     "day-to-day",
+     2.49,
+     3.03
+    ],
+    [
+     "development",
+     3.03,
+     3.63
+    ],
+    [
+     "tasks.",
+     3.63,
+     4.225
+    ]
+   ],
+   "phon": [
+    [
+     "AY",
+     0.091,
+     0.19
+    ],
+    [
+     "V",
+     0.19,
+     0.22
+    ],
+    [
+     "B",
+     0.22,
+     0.26
+    ],
+    [
+     "IH",
+     0.26,
+     0.29
+    ],
+    [
+     "N",
+     0.29,
+     0.34
+    ],
+    [
+     "W",
+     0.34,
+     0.46
+    ],
+    [
+     "ER",
+     0.46,
+     0.53
+    ],
+    [
+     "K",
+     0.53,
+     0.61
+    ],
+    [
+     "IH",
+     0.61,
+     0.64
+    ],
+    [
+     "NG",
+     0.64,
+     0.71
+    ],
+    [
+     "AA",
+     0.71,
+     0.79
+    ],
+    [
+     "N",
+     0.79,
+     0.85
+    ],
+    [
+     "S",
+     0.85,
+     0.96
+    ],
+    [
+     "M",
+     0.96,
+     1.04
+    ],
+    [
+     "AO",
+     1.04,
+     1.13
+    ],
+    [
+     "L",
+     1.13,
+     1.18
+    ],
+    [
+     "P",
+     1.18,
+     1.3
+    ],
+    [
+     "R",
+     1.3,
+     1.34
+    ],
+    [
+     "AA",
+     1.34,
+     1.47
+    ],
+    [
+     "JH",
+     1.47,
+     1.6
+    ],
+    [
+     "EH",
+     1.6,
+     1.72
+    ],
+    [
+     "K",
+     1.72,
+     1.8
+    ],
+    [
+     "S",
+     1.8,
+     1.89
+    ],
+    [
+     "AH",
+     1.89,
+     1.92
+    ],
+    [
+     "N",
+     1.92,
+     1.95
+    ],
+    [
+     "D",
+     1.95,
+     1.99
+    ],
+    [
+     "HH",
+     1.99,
+     2.1
+    ],
+    [
+     "AE",
+     2.1,
+     2.18
+    ],
+    [
+     "N",
+     2.18,
+     2.24
+    ],
+    [
+     "D",
+     2.24,
+     2.27
+    ],
+    [
+     "AH",
+     2.27,
+     2.3
+    ],
+    [
+     "L",
+     2.3,
+     2.35
+    ],
+    [
+     "IH",
+     2.35,
+     2.39
+    ],
+    [
+     "NG",
+     2.39,
+     2.49
+    ],
+    [
+     "D",
+     2.49,
+     2.56
+    ],
+    [
+     "EY",
+     2.56,
+     2.69
+    ],
+    [
+     "T",
+     2.69,
+     2.73
+    ],
+    [
+     "UW",
+     2.73,
+     2.78
+    ],
+    [
+     "D",
+     2.78,
+     2.88
+    ],
+    [
+     "EY",
+     2.88,
+     3.03
+    ],
+    [
+     "D",
+     3.03,
+     3.1
+    ],
+    [
+     "IH",
+     3.1,
+     3.14
+    ],
+    [
+     "V",
+     3.14,
+     3.23
+    ],
+    [
+     "EH",
+     3.23,
+     3.27
+    ],
+    [
+     "L",
+     3.27,
+     3.36
+    ],
+    [
+     "AH",
+     3.36,
+     3.4
+    ],
+    [
+     "P",
+     3.4,
+     3.44
+    ],
+    [
+     "M",
+     3.44,
+     3.5
+    ],
+    [
+     "AH",
+     3.5,
+     3.53
+    ],
+    [
+     "N",
+     3.53,
+     3.58
+    ],
+    [
+     "T",
+     3.58,
+     3.63
+    ],
+    [
+     "T",
+     3.63,
+     3.72
+    ],
+    [
+     "AE",
+     3.72,
+     3.9
+    ],
+    [
+     "S",
+     3.9,
+     4.01
+    ],
+    [
+     "K",
+     4.01,
+     4.08
+    ],
+    [
+     "S",
+     4.08,
+     4.225
+    ]
+   ],
+   "take": "E7",
+   "heard": "I've been working on small projects and handling day-to-day development tasks.",
+   "duration": 4.372625,
+   "start": 0.091,
+   "stop": 4.225,
+   "id": "E7",
+   "frame": 3568,
+   "text": "I've been working on small projects and handling day-to-day development tasks."
+  },
+  {
+   "words": [
+    [
+     "What",
+     0.094,
+     0.2
+    ],
+    [
+     "would",
+     0.2,
+     0.33
+    ],
+    [
+     "you",
+     0.33,
+     0.43
+    ],
+    [
+     "say",
+     0.43,
+     0.7
+    ],
+    [
+     "is",
+     0.7,
+     0.83
+    ],
+    [
+     "your",
+     0.83,
+     0.93
+    ],
+    [
+     "biggest",
+     0.93,
+     1.27
+    ],
+    [
+     "strength?",
+     1.27,
+     1.77
+    ]
+   ],
+   "phon": [
+    [
+     "W",
+     0.094,
+     0.14
+    ],
+    [
+     "AH",
+     0.14,
+     0.17
+    ],
+    [
+     "T",
+     0.17,
+     0.2
+    ],
+    [
+     "W",
+     0.2,
+     0.25
+    ],
+    [
+     "UH",
+     0.25,
+     0.29
+    ],
+    [
+     "D",
+     0.29,
+     0.33
+    ],
+    [
+     "Y",
+     0.33,
+     0.38
+    ],
+    [
+     "UW",
+     0.38,
+     0.43
+    ],
+    [
+     "S",
+     0.43,
+     0.56
+    ],
+    [
+     "EY",
+     0.56,
+     0.7
+    ],
+    [
+     "IH",
+     0.7,
+     0.76
+    ],
+    [
+     "Z",
+     0.76,
+     0.83
+    ],
+    [
+     "Y",
+     0.83,
+     0.86
+    ],
+    [
+     "UH",
+     0.86,
+     0.9
+    ],
+    [
+     "R",
+     0.9,
+     0.93
+    ],
+    [
+     "B",
+     0.93,
+     1.01
+    ],
+    [
+     "IH",
+     1.01,
+     1.08
+    ],
+    [
+     "G",
+     1.08,
+     1.15
+    ],
+    [
+     "AH",
+     1.15,
+     1.18
+    ],
+    [
+     "S",
+     1.18,
+     1.24
+    ],
+    [
+     "T",
+     1.24,
+     1.27
+    ],
+    [
+     "S",
+     1.27,
+     1.34
+    ],
+    [
+     "T",
+     1.34,
+     1.42
+    ],
+    [
+     "R",
+     1.42,
+     1.48
+    ],
+    [
+     "EH",
+     1.48,
+     1.55
+    ],
+    [
+     "NG",
+     1.55,
+     1.64
+    ],
+    [
+     "TH",
+     1.64,
+     1.77
+    ]
+   ],
+   "take": "I2",
+   "heard": "What would you say is your biggest strength?",
+   "duration": 1.89775,
+   "start": 0.094,
+   "stop": 1.77,
+   "id": "I2",
+   "frame": 3724,
+   "text": "What would you say is your biggest strength?"
+  },
+  {
+   "words": [
+    [
+     "I",
+     0.106,
+     0.21
+    ],
+    [
+     "learn",
+     0.21,
+     0.42
+    ],
+    [
+     "quickly,",
+     0.42,
+     0.96
+    ],
+    [
+     "and",
+     1.87,
+     2.01
+    ],
+    [
+     "I",
+     2.01,
+     2.06
+    ],
+    [
+     "like",
+     2.06,
+     2.34
+    ],
+    [
+     "figuring",
+     2.34,
+     2.76
+    ],
+    [
+     "things",
+     2.76,
+     3.13
+    ],
+    [
+     "out.",
+     3.13,
+     3.485
+    ]
+   ],
+   "phon": [
+    [
+     "AY",
+     0.106,
+     0.21
+    ],
+    [
+     "L",
+     0.21,
+     0.29
+    ],
+    [
+     "ER",
+     0.29,
+     0.35
+    ],
+    [
+     "N",
+     0.35,
+     0.42
+    ],
+    [
+     "K",
+     0.42,
+     0.54
+    ],
+    [
+     "W",
+     0.54,
+     0.59
+    ],
+    [
+     "IH",
+     0.59,
+     0.64
+    ],
+    [
+     "K",
+     0.64,
+     0.78
+    ],
+    [
+     "L",
+     0.78,
+     0.85
+    ],
+    [
+     "IY",
+     0.85,
+     0.96
+    ],
+    [
+     "AE",
+     1.87,
+     1.93
+    ],
+    [
+     "N",
+     1.93,
+     1.96
+    ],
+    [
+     "D",
+     1.96,
+     2.01
+    ],
+    [
+     "AY",
+     2.01,
+     2.06
+    ],
+    [
+     "L",
+     2.06,
+     2.16
+    ],
+    [
+     "AY",
+     2.16,
+     2.27
+    ],
+    [
+     "K",
+     2.27,
+     2.34
+    ],
+    [
+     "F",
+     2.34,
+     2.43
+    ],
+    [
+     "IH",
+     2.43,
+     2.5
+    ],
+    [
+     "G",
+     2.5,
+     2.55
+    ],
+    [
+     "Y",
+     2.55,
+     2.58
+    ],
+    [
+     "ER",
+     2.58,
+     2.64
+    ],
+    [
+     "IH",
+     2.64,
+     2.68
+    ],
+    [
+     "NG",
+     2.68,
+     2.76
+    ],
+    [
+     "TH",
+     2.76,
+     2.87
+    ],
+    [
+     "IH",
+     2.87,
+     2.92
+    ],
+    [
+     "NG",
+     2.92,
+     3.02
+    ],
+    [
+     "Z",
+     3.02,
+     3.13
+    ],
+    [
+     "AW",
+     3.13,
+     3.31
+    ],
+    [
+     "T",
+     3.31,
+     3.485
+    ]
+   ],
+   "take": "E8",
+   "heard": "I learn quickly, and I like figuring things out.",
+   "duration": 3.6675625,
+   "start": 0.106,
+   "stop": 3.485,
+   "id": "E8",
+   "frame": 3804,
+   "text": "I learn quickly, and I like figuring things out."
+  },
+  {
+   "words": [
+    [
+     "Thanks",
+     0.093,
+     0.35
+    ],
+    [
+     "for",
+     0.35,
+     0.43
+    ],
+    [
+     "coming",
+     0.43,
+     0.74
+    ],
+    [
+     "in.",
+     0.74,
+     0.97
+    ],
+    [
+     "We'll",
+     1.24,
+     1.38
+    ],
+    [
+     "be",
+     1.38,
+     1.51
+    ],
+    [
+     "in",
+     1.51,
+     1.64
+    ],
+    [
+     "touch.",
+     1.64,
+     2.046
+    ]
+   ],
+   "phon": [
+    [
+     "TH",
+     0.093,
+     0.13
+    ],
+    [
+     "AE",
+     0.13,
+     0.21
+    ],
+    [
+     "NG",
+     0.21,
+     0.25
+    ],
+    [
+     "K",
+     0.25,
+     0.28
+    ],
+    [
+     "S",
+     0.28,
+     0.35
+    ],
+    [
+     "F",
+     0.35,
+     0.39
+    ],
+    [
+     "ER",
+     0.39,
+     0.43
+    ],
+    [
+     "K",
+     0.43,
+     0.51
+    ],
+    [
+     "AH",
+     0.51,
+     0.57
+    ],
+    [
+     "M",
+     0.57,
+     0.63
+    ],
+    [
+     "IH",
+     0.63,
+     0.66
+    ],
+    [
+     "NG",
+     0.66,
+     0.74
+    ],
+    [
+     "IH",
+     0.74,
+     0.85
+    ],
+    [
+     "N",
+     0.85,
+     0.97
+    ],
+    [
+     "W",
+     1.24,
+     1.31
+    ],
+    [
+     "IH",
+     1.31,
+     1.34
+    ],
+    [
+     "L",
+     1.34,
+     1.38
+    ],
+    [
+     "B",
+     1.38,
+     1.44
+    ],
+    [
+     "IY",
+     1.44,
+     1.51
+    ],
+    [
+     "IH",
+     1.51,
+     1.56
+    ],
+    [
+     "N",
+     1.56,
+     1.64
+    ],
+    [
+     "T",
+     1.64,
+     1.72
+    ],
+    [
+     "AH",
+     1.72,
+     1.87
+    ],
+    [
+     "CH",
+     1.87,
+     2.046
+    ]
+   ],
+   "take": "I3",
+   "heard": "Thanks for coming in, we'll be in touch.",
+   "duration": 2.156833333333333,
+   "start": 0.093,
+   "stop": 2.046,
+   "id": "I3",
+   "frame": 3936,
+   "text": "Thanks for coming in. We'll be in touch."
+  },
+  {
+   "words": [
+    [
+     "Thank",
+     0.123,
+     0.63
+    ],
+    [
+     "you",
+     0.63,
+     0.72
+    ],
+    [
+     "for",
+     0.72,
+     0.87
+    ],
+    [
+     "your",
+     0.87,
+     1.01
+    ],
+    [
+     "time.",
+     1.01,
+     1.535
+    ]
+   ],
+   "phon": [
+    [
+     "TH",
+     0.123,
+     0.45
+    ],
+    [
+     "AE",
+     0.45,
+     0.5
+    ],
+    [
+     "NG",
+     0.5,
+     0.58
+    ],
+    [
+     "K",
+     0.58,
+     0.63
+    ],
+    [
+     "Y",
+     0.63,
+     0.68
+    ],
+    [
+     "UW",
+     0.68,
+     0.72
+    ],
+    [
+     "F",
+     0.72,
+     0.82
+    ],
+    [
+     "ER",
+     0.82,
+     0.87
+    ],
+    [
+     "Y",
+     0.87,
+     0.93
+    ],
+    [
+     "UH",
+     0.93,
+     0.96
+    ],
+    [
+     "R",
+     0.96,
+     1.01
+    ],
+    [
+     "T",
+     1.01,
+     1.15
+    ],
+    [
+     "AY",
+     1.15,
+     1.35
+    ],
+    [
+     "M",
+     1.35,
+     1.535
+    ]
+   ],
+   "take": "E9",
+   "heard": "Thank you for your time.",
+   "duration": 1.7198958333333334,
+   "start": 0.123,
+   "stop": 1.535,
+   "id": "E9",
+   "frame": 4020,
+   "text": "Thank you for your time."
+  },
+  {
+   "words": [
+    [
+     "I",
+     0.09,
+     0.17
+    ],
+    [
+     "could've",
+     0.17,
+     0.45
+    ],
+    [
+     "used",
+     0.45,
+     0.71
+    ],
+    [
+     "your",
+     0.71,
+     0.85
+    ],
+    [
+     "advice.",
+     0.85,
+     1.402
+    ]
+   ],
+   "phon": [
+    [
+     "AY",
+     0.09,
+     0.17
+    ],
+    [
+     "K",
+     0.17,
+     0.29
+    ],
+    [
+     "UH",
+     0.29,
+     0.33
+    ],
+    [
+     "D",
+     0.33,
+     0.36
+    ],
+    [
+     "AH",
+     0.36,
+     0.4
+    ],
+    [
+     "V",
+     0.4,
+     0.45
+    ],
+    [
+     "Y",
+     0.45,
+     0.57
+    ],
+    [
+     "UW",
+     0.57,
+     0.61
+    ],
+    [
+     "Z",
+     0.61,
+     0.68
+    ],
+    [
+     "D",
+     0.68,
+     0.71
+    ],
+    [
+     "Y",
+     0.71,
+     0.75
+    ],
+    [
+     "UH",
+     0.75,
+     0.79
+    ],
+    [
+     "R",
+     0.79,
+     0.85
+    ],
+    [
+     "AH",
+     0.85,
+     0.88
+    ],
+    [
+     "D",
+     0.88,
+     0.91
+    ],
+    [
+     "V",
+     0.91,
+     1.0
+    ],
+    [
+     "AY",
+     1.0,
+     1.18
+    ],
+    [
+     "S",
+     1.18,
+     1.402
+    ]
+   ],
+   "take": "E10",
+   "heard": "I could have used your advice.",
+   "duration": 1.5911666666666666,
+   "start": 0.09,
+   "stop": 1.402,
+   "id": "E10",
+   "frame": 4616,
+   "text": "I could've used your advice."
+  },
+  {
+   "words": [
+    [
+     "Hey,",
+     0.094,
+     0.31
+    ],
+    [
+     "honey.",
+     0.31,
+     0.745
+    ]
+   ],
+   "phon": [
+    [
+     "HH",
+     0.094,
+     0.18
+    ],
+    [
+     "EY",
+     0.18,
+     0.31
+    ],
+    [
+     "HH",
+     0.31,
+     0.42
+    ],
+    [
+     "AH",
+     0.42,
+     0.47
+    ],
+    [
+     "N",
+     0.47,
+     0.54
+    ],
+    [
+     "IY",
+     0.54,
+     0.745
+    ]
+   ],
+   "take": "M1",
+   "heard": "Hey honey.",
+   "duration": 0.9335,
+   "start": 0.094,
+   "stop": 0.745,
+   "id": "M1",
+   "frame": 4920,
+   "text": "Hey, honey."
+  },
+  {
+   "words": [
+    [
+     "Hey,",
+     0.09,
+     0.23
+    ],
+    [
+     "Mom.",
+     0.23,
+     0.614
+    ]
+   ],
+   "phon": [
+    [
+     "HH",
+     0.09,
+     0.17
+    ],
+    [
+     "EY",
+     0.17,
+     0.23
+    ],
+    [
+     "M",
+     0.23,
+     0.33
+    ],
+    [
+     "AA",
+     0.33,
+     0.46
+    ],
+    [
+     "M",
+     0.46,
+     0.614
+    ]
+   ],
+   "take": "E11",
+   "heard": "Hey, Mom.",
+   "duration": 0.8092708333333334,
+   "start": 0.09,
+   "stop": 0.614,
+   "id": "E11",
+   "frame": 4954,
+   "text": "Hey, Mom."
+  },
+  {
+   "words": [
+    [
+     "Have",
+     0.091,
+     0.22
+    ],
+    [
+     "you",
+     0.22,
+     0.35
+    ],
+    [
+     "eaten",
+     0.35,
+     0.63
+    ],
+    [
+     "yet?",
+     0.63,
+     0.986
+    ]
+   ],
+   "phon": [
+    [
+     "HH",
+     0.091,
+     0.14
+    ],
+    [
+     "AE",
+     0.14,
+     0.17
+    ],
+    [
+     "V",
+     0.17,
+     0.22
+    ],
+    [
+     "Y",
+     0.22,
+     0.32
+    ],
+    [
+     "UW",
+     0.32,
+     0.35
+    ],
+    [
+     "IY",
+     0.35,
+     0.49
+    ],
+    [
+     "T",
+     0.49,
+     0.53
+    ],
+    [
+     "AH",
+     0.53,
+     0.57
+    ],
+    [
+     "N",
+     0.57,
+     0.63
+    ],
+    [
+     "Y",
+     0.63,
+     0.71
+    ],
+    [
+     "EH",
+     0.71,
+     0.85
+    ],
+    [
+     "T",
+     0.85,
+     0.986
+    ]
+   ],
+   "take": "M2",
+   "heard": "Have you eaten yet?",
+   "duration": 1.1739583333333334,
+   "start": 0.091,
+   "stop": 0.986,
+   "id": "M2",
+   "frame": 4988,
+   "text": "Have you eaten yet?"
+  },
+  {
+   "words": [
+    [
+     "Not",
+     0.09,
+     0.28
+    ],
+    [
+     "yet.",
+     0.28,
+     0.701
+    ]
+   ],
+   "phon": [
+    [
+     "N",
+     0.09,
+     0.14
+    ],
+    [
+     "AA",
+     0.14,
+     0.22
+    ],
+    [
+     "T",
+     0.22,
+     0.28
+    ],
+    [
+     "Y",
+     0.28,
+     0.4
+    ],
+    [
+     "EH",
+     0.4,
+     0.53
+    ],
+    [
+     "T",
+     0.53,
+     0.701
+    ]
+   ],
+   "take": "E12",
+   "heard": "Not yet.",
+   "duration": 0.8847291666666667,
+   "start": 0.09,
+   "stop": 0.701,
+   "id": "E12",
+   "frame": 5032,
+   "text": "Not yet."
+  },
+  {
+   "words": [
+    [
+     "You",
+     0.09,
+     0.22
+    ],
+    [
+     "still",
+     0.22,
+     0.51
+    ],
+    [
+     "keep",
+     0.51,
+     0.78
+    ],
+    [
+     "his",
+     0.78,
+     0.95
+    ],
+    [
+     "number?",
+     0.95,
+     1.397
+    ]
+   ],
+   "phon": [
+    [
+     "Y",
+     0.09,
+     0.19
+    ],
+    [
+     "UW",
+     0.19,
+     0.22
+    ],
+    [
+     "S",
+     0.22,
+     0.34
+    ],
+    [
+     "T",
+     0.34,
+     0.39
+    ],
+    [
+     "IH",
+     0.39,
+     0.46
+    ],
+    [
+     "L",
+     0.46,
+     0.51
+    ],
+    [
+     "K",
+     0.51,
+     0.64
+    ],
+    [
+     "IY",
+     0.64,
+     0.72
+    ],
+    [
+     "P",
+     0.72,
+     0.78
+    ],
+    [
+     "HH",
+     0.78,
+     0.82
+    ],
+    [
+     "IH",
+     0.82,
+     0.85
+    ],
+    [
+     "Z",
+     0.85,
+     0.95
+    ],
+    [
+     "N",
+     0.95,
+     1.0
+    ],
+    [
+     "AH",
+     1.0,
+     1.06
+    ],
+    [
+     "M",
+     1.06,
+     1.15
+    ],
+    [
+     "B",
+     1.15,
+     1.19
+    ],
+    [
+     "ER",
+     1.19,
+     1.397
+    ]
+   ],
+   "take": "M3",
+   "heard": "You still keep his number?",
+   "duration": 1.5829791666666666,
+   "start": 0.09,
+   "stop": 1.397,
+   "id": "M3",
+   "frame": 5118,
+   "text": "You still keep his number?"
+  },
+  {
+   "words": [
+    [
+     "It",
+     0.09,
+     0.17
+    ],
+    [
+     "feels",
+     0.17,
+     0.53
+    ],
+    [
+     "like",
+     0.53,
+     0.74
+    ],
+    [
+     "home",
+     0.74,
+     1.06
+    ],
+    [
+     "is",
+     1.06,
+     1.16
+    ],
+    [
+     "still",
+     1.16,
+     1.49
+    ],
+    [
+     "one",
+     1.49,
+     1.82
+    ],
+    [
+     "tap",
+     1.82,
+     2.09
+    ],
+    [
+     "away.",
+     2.09,
+     2.514
+    ]
+   ],
+   "phon": [
+    [
+     "IH",
+     0.09,
+     0.13
+    ],
+    [
+     "T",
+     0.13,
+     0.17
+    ],
+    [
+     "F",
+     0.17,
+     0.29
+    ],
+    [
+     "IY",
+     0.29,
+     0.37
+    ],
+    [
+     "L",
+     0.37,
+     0.45
+    ],
+    [
+     "Z",
+     0.45,
+     0.53
+    ],
+    [
+     "L",
+     0.53,
+     0.57
+    ],
+    [
+     "AY",
+     0.57,
+     0.66
+    ],
+    [
+     "K",
+     0.66,
+     0.74
+    ],
+    [
+     "HH",
+     0.74,
+     0.83
+    ],
+    [
+     "OW",
+     0.83,
+     0.95
+    ],
+    [
+     "M",
+     0.95,
+     1.06
+    ],
+    [
+     "IH",
+     1.06,
+     1.1
+    ],
+    [
+     "Z",
+     1.1,
+     1.16
+    ],
+    [
+     "S",
+     1.16,
+     1.26
+    ],
+    [
+     "T",
+     1.26,
+     1.32
+    ],
+    [
+     "IH",
+     1.32,
+     1.36
+    ],
+    [
+     "L",
+     1.36,
+     1.49
+    ],
+    [
+     "W",
+     1.49,
+     1.68
+    ],
+    [
+     "AH",
+     1.68,
+     1.72
+    ],
+    [
+     "N",
+     1.72,
+     1.82
+    ],
+    [
+     "T",
+     1.82,
+     1.91
+    ],
+    [
+     "AE",
+     1.91,
+     2.01
+    ],
+    [
+     "P",
+     2.01,
+     2.09
+    ],
+    [
+     "AH",
+     2.09,
+     2.12
+    ],
+    [
+     "W",
+     2.12,
+     2.27
+    ],
+    [
+     "EY",
+     2.27,
+     2.514
+    ]
+   ],
+   "take": "E13_b",
+   "heard": "It feels like home is still one tap away.",
+   "duration": 2.7013333333333334,
+   "start": 0.09,
+   "stop": 2.514,
+   "id": "E13",
+   "frame": 5298,
+   "text": "It feels like home is still one tap away."
+  },
+  {
+   "words": [
+    [
+     "Then",
+     0.092,
+     0.34
+    ],
+    [
+     "keep",
+     0.34,
+     0.59
+    ],
+    [
+     "home.",
+     0.59,
+     1.065
+    ]
+   ],
+   "phon": [
+    [
+     "DH",
+     0.092,
+     0.16
+    ],
+    [
+     "EH",
+     0.16,
+     0.24
+    ],
+    [
+     "N",
+     0.24,
+     0.34
+    ],
+    [
+     "K",
+     0.34,
+     0.45
+    ],
+    [
+     "IY",
+     0.45,
+     0.53
+    ],
+    [
+     "P",
+     0.53,
+     0.59
+    ],
+    [
+     "HH",
+     0.59,
+     0.69
+    ],
+    [
+     "OW",
+     0.69,
+     0.84
+    ],
+    [
+     "M",
+     0.84,
+     1.065
+    ]
+   ],
+   "take": "M4_b",
+   "heard": "Then keep home.",
+   "duration": 1.2515208333333334,
+   "start": 0.092,
+   "stop": 1.065,
+   "id": "M4",
+   "frame": 5452,
+   "text": "Then keep home."
+  },
+  {
+   "words": [
+    [
+     "Okay,",
+     0.095,
+     0.35
+    ],
+    [
+     "Mom.",
+     0.35,
+     0.712
+    ]
+   ],
+   "phon": [
+    [
+     "OW",
+     0.095,
+     0.18
+    ],
+    [
+     "K",
+     0.18,
+     0.27
+    ],
+    [
+     "EY",
+     0.27,
+     0.35
+    ],
+    [
+     "M",
+     0.35,
+     0.45
+    ],
+    [
+     "AA",
+     0.45,
+     0.56
+    ],
+    [
+     "M",
+     0.56,
+     0.712
+    ]
+   ],
+   "take": "E14",
+   "heard": "Okay, Mom.",
+   "duration": 0.8323333333333334,
+   "start": 0.095,
+   "stop": 0.712,
+   "id": "E14",
+   "frame": 5528,
+   "text": "Okay, Mom."
+  },
+  {
+   "words": [
+    [
+     "Home.",
+     0.099,
+     0.565
+    ]
+   ],
+   "phon": [
+    [
+     "HH",
+     0.099,
+     0.17
+    ],
+    [
+     "OW",
+     0.17,
+     0.34
+    ],
+    [
+     "M",
+     0.34,
+     0.565
+    ]
+   ],
+   "take": "E15",
+   "heard": "Home.",
+   "duration": 0.7719791666666667,
+   "start": 0.099,
+   "stop": 0.565,
+   "id": "E15",
+   "frame": 5854,
+   "text": "Home."
+  },
+  {
+   "words": [
+    [
+     "Some",
+     0.091,
+     0.32
+    ],
+    [
+     "numbers",
+     0.32,
+     0.79
+    ],
+    [
+     "we",
+     0.79,
+     0.91
+    ],
+    [
+     "keep",
+     0.91,
+     1.33
+    ],
+    [
+     "not",
+     1.33,
+     1.64
+    ],
+    [
+     "to",
+     1.64,
+     1.75
+    ],
+    [
+     "call",
+     1.75,
+     2.02
+    ],
+    [
+     "someone.",
+     2.02,
+     2.573
+    ]
+   ],
+   "phon": [
+    [
+     "S",
+     0.091,
+     0.21
+    ],
+    [
+     "AH",
+     0.21,
+     0.26
+    ],
+    [
+     "M",
+     0.26,
+     0.32
+    ],
+    [
+     "N",
+     0.32,
+     0.41
+    ],
+    [
+     "AH",
+     0.41,
+     0.47
+    ],
+    [
+     "M",
+     0.47,
+     0.53
+    ],
+    [
+     "B",
+     0.53,
+     0.57
+    ],
+    [
+     "ER",
+     0.57,
+     0.68
+    ],
+    [
+     "Z",
+     0.68,
+     0.79
+    ],
+    [
+     "W",
+     0.79,
+     0.86
+    ],
+    [
+     "IY",
+     0.86,
+     0.91
+    ],
+    [
+     "K",
+     0.91,
+     1.06
+    ],
+    [
+     "IY",
+     1.06,
+     1.21
+    ],
+    [
+     "P",
+     1.21,
+     1.33
+    ],
+    [
+     "N",
+     1.33,
+     1.47
+    ],
+    [
+     "AA",
+     1.47,
+     1.58
+    ],
+    [
+     "T",
+     1.58,
+     1.64
+    ],
+    [
+     "T",
+     1.64,
+     1.7
+    ],
+    [
+     "IH",
+     1.7,
+     1.75
+    ],
+    [
+     "K",
+     1.75,
+     1.86
+    ],
+    [
+     "AO",
+     1.86,
+     1.98
+    ],
+    [
+     "L",
+     1.98,
+     2.02
+    ],
+    [
+     "S",
+     2.02,
+     2.15
+    ],
+    [
+     "AH",
+     2.15,
+     2.2
+    ],
+    [
+     "M",
+     2.2,
+     2.32
+    ],
+    [
+     "W",
+     2.32,
+     2.4
+    ],
+    [
+     "AH",
+     2.4,
+     2.45
+    ],
+    [
+     "N",
+     2.45,
+     2.573
+    ]
+   ],
+   "take": "N6",
+   "heard": "Some numbers we keep not to call someone.",
+   "duration": 2.7475625,
+   "start": 0.091,
+   "stop": 2.573,
+   "id": "N6",
+   "frame": 6156,
+   "text": "Some numbers we keep not to call someone."
+  },
+  {
+   "words": [
+    [
+     "We",
+     0.09,
+     0.2
+    ],
+    [
+     "keep",
+     0.2,
+     0.58
+    ],
+    [
+     "them",
+     0.58,
+     0.92
+    ],
+    [
+     "because",
+     0.92,
+     1.3
+    ],
+    [
+     "love",
+     1.3,
+     1.61
+    ],
+    [
+     "still",
+     1.61,
+     1.98
+    ],
+    [
+     "needs",
+     1.98,
+     2.28
+    ],
+    [
+     "an",
+     2.28,
+     2.39
+    ],
+    [
+     "address.",
+     2.39,
+     3.07
+    ]
+   ],
+   "phon": [
+    [
+     "W",
+     0.09,
+     0.14
+    ],
+    [
+     "IY",
+     0.14,
+     0.2
+    ],
+    [
+     "K",
+     0.2,
+     0.34
+    ],
+    [
+     "IY",
+     0.34,
+     0.46
+    ],
+    [
+     "P",
+     0.46,
+     0.58
+    ],
+    [
+     "DH",
+     0.58,
+     0.64
+    ],
+    [
+     "EH",
+     0.64,
+     0.79
+    ],
+    [
+     "M",
+     0.79,
+     0.92
+    ],
+    [
+     "B",
+     0.92,
+     0.96
+    ],
+    [
+     "IH",
+     0.96,
+     1.02
+    ],
+    [
+     "K",
+     1.02,
+     1.13
+    ],
+    [
+     "AH",
+     1.13,
+     1.2
+    ],
+    [
+     "Z",
+     1.2,
+     1.3
+    ],
+    [
+     "L",
+     1.3,
+     1.45
+    ],
+    [
+     "AH",
+     1.45,
+     1.53
+    ],
+    [
+     "V",
+     1.53,
+     1.61
+    ],
+    [
+     "S",
+     1.61,
+     1.73
+    ],
+    [
+     "T",
+     1.73,
+     1.79
+    ],
+    [
+     "IH",
+     1.79,
+     1.83
+    ],
+    [
+     "L",
+     1.83,
+     1.98
+    ],
+    [
+     "N",
+     1.98,
+     2.06
+    ],
+    [
+     "IY",
+     2.06,
+     2.17
+    ],
+    [
+     "D",
+     2.17,
+     2.21
+    ],
+    [
+     "Z",
+     2.21,
+     2.28
+    ],
+    [
+     "AH",
+     2.28,
+     2.31
+    ],
+    [
+     "N",
+     2.31,
+     2.39
+    ],
+    [
+     "AE",
+     2.39,
+     2.56
+    ],
+    [
+     "D",
+     2.56,
+     2.63
+    ],
+    [
+     "R",
+     2.63,
+     2.72
+    ],
+    [
+     "EH",
+     2.72,
+     2.85
+    ],
+    [
+     "S",
+     2.85,
+     3.07
+    ]
+   ],
+   "take": "N7",
+   "heard": "We keep them because love still needs an address.",
+   "duration": 3.25675,
+   "start": 0.09,
+   "stop": 3.07,
+   "id": "N7",
+   "frame": 6269,
+   "text": "We keep them because love still needs an address."
+  }
+ ],
+ "captions": [
+  [
+   [
+    "At",
+    1.493,
+    1.64
+   ],
+   [
+    "twenty-four,",
+    1.64,
+    2.44
+   ],
+   [
+    "Ethan",
+    2.7,
+    3.05
+   ]
+  ],
+  [
+   [
+    "had",
+    3.05,
+    3.19
+   ],
+   [
+    "gotten",
+    3.19,
+    3.54
+   ],
+   [
+    "pretty",
+    3.54,
+    3.83
+   ],
+   [
+    "good",
+    3.83,
+    4.11
+   ]
+  ],
+  [
+   [
+    "at",
+    4.11,
+    4.22
+   ],
+   [
+    "living",
+    4.22,
+    4.55
+   ],
+   [
+    "alone.",
+    4.55,
+    5.118
+   ]
+  ],
+  [
+   [
+    "He",
+    6.194,
+    6.3
+   ],
+   [
+    "worked.",
+    6.3,
+    6.82
+   ]
+  ],
+  [
+   [
+    "He",
+    7.08,
+    7.22
+   ],
+   [
+    "paid",
+    7.22,
+    7.48
+   ],
+   [
+    "his",
+    7.48,
+    7.66
+   ],
+   [
+    "bills.",
+    7.66,
+    8.22
+   ]
+  ],
+  [
+   [
+    "He",
+    8.56,
+    8.68
+   ],
+   [
+    "kept",
+    8.68,
+    8.94
+   ],
+   [
+    "moving.",
+    8.94,
+    9.523
+   ]
+  ],
+  [
+   [
+    "But",
+    10.89,
+    10.99
+   ],
+   [
+    "there",
+    10.99,
+    11.12
+   ],
+   [
+    "was",
+    11.12,
+    11.32
+   ],
+   [
+    "one",
+    11.32,
+    11.62
+   ],
+   [
+    "thing",
+    11.62,
+    11.91
+   ]
+  ],
+  [
+   [
+    "he",
+    11.91,
+    12.1
+   ],
+   [
+    "still",
+    12.1,
+    12.43
+   ],
+   [
+    "hadn't",
+    12.43,
+    12.72
+   ],
+   [
+    "figured",
+    12.72,
+    13.1
+   ],
+   [
+    "out",
+    13.1,
+    13.3
+   ]
+  ],
+  [
+   [
+    "how",
+    13.3,
+    13.49
+   ],
+   [
+    "to",
+    13.49,
+    13.55
+   ],
+   [
+    "let",
+    13.55,
+    13.85
+   ],
+   [
+    "go",
+    13.85,
+    14.22
+   ],
+   [
+    "of.",
+    14.22,
+    14.437
+   ]
+  ],
+  [
+   [
+    "Seriously?",
+    18.626,
+    19.247
+   ]
+  ],
+  [
+   [
+    "Dad...",
+    32.2,
+    32.789
+   ]
+  ],
+  [
+   [
+    "Pictures.",
+    34.357,
+    34.977
+   ]
+  ],
+  [
+   [
+    "Messages.",
+    35.437,
+    36.247
+   ]
+  ],
+  [
+   [
+    "Voice",
+    36.437,
+    36.797
+   ],
+   [
+    "notes.",
+    36.797,
+    37.297
+   ]
+  ],
+  [
+   [
+    "Every",
+    38.357,
+    38.627
+   ],
+   [
+    "little",
+    38.627,
+    38.877
+   ],
+   [
+    "thing",
+    38.877,
+    39.157
+   ],
+   [
+    "he'd",
+    39.157,
+    39.367
+   ],
+   [
+    "kept",
+    39.367,
+    39.777
+   ]
+  ],
+  [
+   [
+    "because",
+    39.777,
+    40.257
+   ],
+   [
+    "deleting",
+    40.257,
+    40.837
+   ],
+   [
+    "it",
+    40.837,
+    40.977
+   ],
+   [
+    "felt",
+    40.977,
+    41.277
+   ]
+  ],
+  [
+   [
+    "like",
+    41.277,
+    41.487
+   ],
+   [
+    "losing",
+    41.487,
+    41.937
+   ],
+   [
+    "him",
+    41.937,
+    42.147
+   ],
+   [
+    "twice.",
+    42.147,
+    42.772
+   ]
+  ],
+  [
+   [
+    "One",
+    48.29,
+    48.52
+   ],
+   [
+    "tap.",
+    48.52,
+    48.92
+   ]
+  ],
+  [
+   [
+    "Hey,",
+    51.29,
+    51.56
+   ],
+   [
+    "it's",
+    51.99,
+    52.18
+   ],
+   [
+    "Dad.",
+    52.18,
+    52.69
+   ]
+  ],
+  [
+   [
+    "Call",
+    53.42,
+    53.71
+   ],
+   [
+    "when",
+    53.71,
+    53.83
+   ],
+   [
+    "you're",
+    53.83,
+    53.93
+   ],
+   [
+    "free.",
+    53.93,
+    54.371
+   ]
+  ],
+  [
+   [
+    "I",
+    61.029,
+    61.113
+   ],
+   [
+    "can't.",
+    61.113,
+    61.627
+   ]
+  ],
+  [
+   [
+    "Good",
+    99.725,
+    99.817
+   ],
+   [
+    "work,",
+    99.817,
+    100.097
+   ],
+   [
+    "Ethan.",
+    100.097,
+    100.506
+   ]
+  ],
+  [
+   [
+    "Thanks.",
+    101.9,
+    102.348
+   ]
+  ],
+  [
+   [
+    "You",
+    110.224,
+    110.363
+   ],
+   [
+    "would've",
+    110.363,
+    110.653
+   ],
+   [
+    "liked",
+    110.653,
+    110.933
+   ],
+   [
+    "this.",
+    110.933,
+    111.387
+   ]
+  ],
+  [
+   [
+    "Tell",
+    116.407,
+    116.533
+   ],
+   [
+    "me",
+    116.533,
+    116.663
+   ],
+   [
+    "a",
+    116.663,
+    116.703
+   ],
+   [
+    "little",
+    116.703,
+    116.933
+   ]
+  ],
+  [
+   [
+    "about",
+    116.933,
+    117.213
+   ],
+   [
+    "your",
+    117.213,
+    117.353
+   ],
+   [
+    "recent",
+    117.353,
+    117.713
+   ],
+   [
+    "work.",
+    117.713,
+    118.075
+   ]
+  ],
+  [
+   [
+    "I've",
+    119.024,
+    119.153
+   ],
+   [
+    "been",
+    119.153,
+    119.273
+   ],
+   [
+    "working",
+    119.273,
+    119.643
+   ],
+   [
+    "on",
+    119.643,
+    119.783
+   ],
+   [
+    "small",
+    119.783,
+    120.113
+   ],
+   [
+    "projects",
+    120.113,
+    120.823
+   ]
+  ],
+  [
+   [
+    "and",
+    120.823,
+    120.923
+   ],
+   [
+    "handling",
+    120.923,
+    121.423
+   ],
+   [
+    "day-to-day",
+    121.423,
+    121.963
+   ],
+   [
+    "development",
+    121.963,
+    122.563
+   ],
+   [
+    "tasks.",
+    122.563,
+    123.158
+   ]
+  ],
+  [
+   [
+    "What",
+    124.227,
+    124.333
+   ],
+   [
+    "would",
+    124.333,
+    124.463
+   ],
+   [
+    "you",
+    124.463,
+    124.563
+   ],
+   [
+    "say",
+    124.563,
+    124.833
+   ]
+  ],
+  [
+   [
+    "is",
+    124.833,
+    124.963
+   ],
+   [
+    "your",
+    124.963,
+    125.063
+   ],
+   [
+    "biggest",
+    125.063,
+    125.403
+   ],
+   [
+    "strength?",
+    125.403,
+    125.903
+   ]
+  ],
+  [
+   [
+    "I",
+    126.906,
+    127.01
+   ],
+   [
+    "learn",
+    127.01,
+    127.22
+   ],
+   [
+    "quickly,",
+    127.22,
+    127.76
+   ]
+  ],
+  [
+   [
+    "and",
+    128.67,
+    128.81
+   ],
+   [
+    "I",
+    128.81,
+    128.86
+   ],
+   [
+    "like",
+    128.86,
+    129.14
+   ],
+   [
+    "figuring",
+    129.14,
+    129.56
+   ],
+   [
+    "things",
+    129.56,
+    129.93
+   ],
+   [
+    "out.",
+    129.93,
+    130.285
+   ]
+  ],
+  [
+   [
+    "Thanks",
+    131.293,
+    131.55
+   ],
+   [
+    "for",
+    131.55,
+    131.63
+   ],
+   [
+    "coming",
+    131.63,
+    131.94
+   ],
+   [
+    "in.",
+    131.94,
+    132.17
+   ]
+  ],
+  [
+   [
+    "We'll",
+    132.44,
+    132.58
+   ],
+   [
+    "be",
+    132.58,
+    132.71
+   ],
+   [
+    "in",
+    132.71,
+    132.84
+   ],
+   [
+    "touch.",
+    132.84,
+    133.246
+   ]
+  ],
+  [
+   [
+    "Thank",
+    134.123,
+    134.63
+   ],
+   [
+    "you",
+    134.63,
+    134.72
+   ],
+   [
+    "for",
+    134.72,
+    134.87
+   ],
+   [
+    "your",
+    134.87,
+    135.01
+   ],
+   [
+    "time.",
+    135.01,
+    135.535
+   ]
+  ],
+  [
+   [
+    "I",
+    153.957,
+    154.037
+   ],
+   [
+    "could've",
+    154.037,
+    154.317
+   ],
+   [
+    "used",
+    154.317,
+    154.577
+   ],
+   [
+    "your",
+    154.577,
+    154.717
+   ],
+   [
+    "advice.",
+    154.717,
+    155.269
+   ]
+  ],
+  [
+   [
+    "Hey,",
+    164.094,
+    164.31
+   ],
+   [
+    "honey.",
+    164.31,
+    164.745
+   ]
+  ],
+  [
+   [
+    "Hey,",
+    165.223,
+    165.363
+   ],
+   [
+    "Mom.",
+    165.363,
+    165.747
+   ]
+  ],
+  [
+   [
+    "Have",
+    166.358,
+    166.487
+   ],
+   [
+    "you",
+    166.487,
+    166.617
+   ],
+   [
+    "eaten",
+    166.617,
+    166.897
+   ],
+   [
+    "yet?",
+    166.897,
+    167.253
+   ]
+  ],
+  [
+   [
+    "Not",
+    167.823,
+    168.013
+   ],
+   [
+    "yet.",
+    168.013,
+    168.434
+   ]
+  ],
+  [
+   [
+    "You",
+    170.69,
+    170.82
+   ],
+   [
+    "still",
+    170.82,
+    171.11
+   ],
+   [
+    "keep",
+    171.11,
+    171.38
+   ],
+   [
+    "his",
+    171.38,
+    171.55
+   ],
+   [
+    "number?",
+    171.55,
+    171.997
+   ]
+  ],
+  [
+   [
+    "It",
+    176.69,
+    176.77
+   ],
+   [
+    "feels",
+    176.77,
+    177.13
+   ],
+   [
+    "like",
+    177.13,
+    177.34
+   ],
+   [
+    "home",
+    177.34,
+    177.66
+   ],
+   [
+    "is",
+    177.66,
+    177.76
+   ]
+  ],
+  [
+   [
+    "still",
+    177.76,
+    178.09
+   ],
+   [
+    "one",
+    178.09,
+    178.42
+   ],
+   [
+    "tap",
+    178.42,
+    178.69
+   ],
+   [
+    "away.",
+    178.69,
+    179.114
+   ]
+  ],
+  [
+   [
+    "Then",
+    181.825,
+    182.073
+   ],
+   [
+    "keep",
+    182.073,
+    182.323
+   ],
+   [
+    "home.",
+    182.323,
+    182.798
+   ]
+  ],
+  [
+   [
+    "Okay,",
+    184.362,
+    184.617
+   ],
+   [
+    "Mom.",
+    184.617,
+    184.979
+   ]
+  ],
+  [
+   [
+    "Home.",
+    195.232,
+    195.698
+   ]
+  ],
+  [
+   [
+    "Some",
+    205.291,
+    205.52
+   ],
+   [
+    "numbers",
+    205.52,
+    205.99
+   ],
+   [
+    "we",
+    205.99,
+    206.11
+   ],
+   [
+    "keep",
+    206.11,
+    206.53
+   ]
+  ],
+  [
+   [
+    "not",
+    206.53,
+    206.84
+   ],
+   [
+    "to",
+    206.84,
+    206.95
+   ],
+   [
+    "call",
+    206.95,
+    207.22
+   ],
+   [
+    "someone.",
+    207.22,
+    207.773
+   ]
+  ],
+  [
+   [
+    "We",
+    209.057,
+    209.167
+   ],
+   [
+    "keep",
+    209.167,
+    209.547
+   ],
+   [
+    "them",
+    209.547,
+    209.887
+   ],
+   [
+    "because",
+    209.887,
+    210.267
+   ]
+  ],
+  [
+   [
+    "love",
+    210.267,
+    210.577
+   ],
+   [
+    "still",
+    210.577,
+    210.947
+   ],
+   [
+    "needs",
+    210.947,
+    211.247
+   ],
+   [
+    "an",
+    211.247,
+    211.357
+   ],
+   [
+    "address.",
+    211.357,
+    212.037
+   ]
+  ]
+ ],
+ "wave": [
+  0.458,
+  0.793,
+  0.975,
+  1.0,
+  0.873,
+  0.722,
+  0.409,
+  0.186,
+  0.114,
+  0.092,
+  0.072,
+  0.055,
+  0.043,
+  0.031,
+  0.026,
+  0.022,
+  0.023,
+  0.024,
+  0.036,
+  0.065,
+  0.449,
+  0.453,
+  0.093,
+  0.282,
+  0.265,
+  0.144,
+  0.084,
+  0.597,
+  0.823,
+  0.856,
+  0.9,
+  0.75,
+  0.72,
+  0.632,
+  0.49,
+  0.242,
+  0.171,
+  0.183,
+  0.117,
+  0.056,
+  0.014,
+  0.013,
+  0.016,
+  0.023,
+  0.024,
+  0.026,
+  0.024,
+  0.024,
+  0.02,
+  0.017,
+  0.018,
+  0.017,
+  0.018,
+  0.016,
+  0.014,
+  0.012,
+  0.013,
+  0.013,
+  0.011,
+  0.012,
+  0.011,
+  0.012,
+  0.143,
+  0.337,
+  0.513,
+  0.537,
+  0.607,
+  0.666,
+  0.596,
+  0.622,
+  0.683,
+  0.632,
+  0.566,
+  0.599,
+  0.631,
+  0.42,
+  0.153,
+  0.174,
+  0.163,
+  0.595,
+  0.802,
+  0.833,
+  0.862,
+  0.752,
+  0.63,
+  0.446,
+  0.272,
+  0.139
+ ]
+}

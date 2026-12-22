@@ -1,0 +1,14 @@
+{
+  "key": "pillow",
+  "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+  "model": "mlx-community/flux2-klein-4b-4bit",
+  "mflux": "0.25.0",
+  "width": 1024,
+  "height": 576,
+  "steps": 4,
+  "prompt": "Overhead view looking straight down onto a bed at night. A dark smartphone lies face up and perfectly flat on a white pillow, upright portrait orientation, its blank dark navy screen facing straight up at the camera, all four corners visible, the phone occupying the right-center third of the frame. On the left side of the frame the top of a sleeping young man's head with tousled dark brown hair and his closed eyes rest on the same pillow, softly out of focus. Slate blue blanket at the bottom, soft stripes of cool window light, faint amber glow. The phone is in sharp focus. No symbols or graphics. Widescreen single hand-drawn 2D animated feature film frame, mature American independent drama, beautifully art-directed nocturne. Fine expressive tapered ink contours and rich deep indigo cel shadow shapes on characters, painterly gouache backgrounds, pools of amber practical light, desaturated petrol-blue night, atmospheric depth, faint paper tooth. Cinematic, understated, lived-in, no lettering, no borders.",
+  "seed": 4108,
+  "refs": [],
+  "seconds": 44.33,
+  "peak_mlx_gb": 5.59
+}

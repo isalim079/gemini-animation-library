@@ -1,0 +1,16 @@
+{
+  "key": "crosswalk",
+  "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+  "model": "mlx-community/flux2-klein-4b-4bit",
+  "mflux": "0.25.0",
+  "width": 1024,
+  "height": 576,
+  "steps": 4,
+  "prompt": "This exact young man stands waiting at a street corner on an ordinary American residential street in the morning, full figure, medium wide shot from across the street. Backpack straps over both shoulders, charcoal zip jacket over a grey T-shirt, dark jeans, white sneakers, both feet planted on the concrete curb. A pedestrian signal pole beside him, painted white crosswalk stripes on the asphalt, parked cars, two and three story brick and sided apartment buildings, street trees, a small corner coffee shop with blank awning, crisp low morning sun from the left casting long shadows to the right. Widescreen single hand-drawn 2D animated feature film frame, mature American independent drama, beautifully art-directed daylight. Fine expressive tapered ink contours and broad shaped cool cel shadow shapes on characters, painterly gouache backgrounds, soft natural daylight with one clear sun or window direction, gentle warm highlights and cool blue-grey shadows, atmospheric depth, faint paper tooth. Cinematic, understated, lived-in, no lettering, no readable signs, no logos, no borders.",
+  "seed": 5106,
+  "refs": [
+    "face"
+  ],
+  "seconds": 36.49,
+  "peak_mlx_gb": 5.59
+}

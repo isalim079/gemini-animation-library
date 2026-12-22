@@ -1,0 +1,16 @@
+{
+  "key": "mom_close",
+  "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+  "model": "mlx-community/flux2-klein-4b-4bit",
+  "mflux": "0.25.0",
+  "width": 1024,
+  "height": 576,
+  "steps": 4,
+  "prompt": "Close three-quarter rear view over this exact young man's right shoulder in his bedroom on a bright morning: we see the back and side of his head, his ear, the edge of his cheek and lowered eyelashes, his face mostly turned away from the camera. He holds a dark smartphone a little away from his ear in his left hand and looks down at its screen, quiet and thinking. Soft heather grey long-sleeve T-shirt. Soft daylight from the window blinds beyond him. Widescreen single hand-drawn 2D animated feature film frame, mature American independent drama, beautifully art-directed daylight. Fine expressive tapered ink contours and broad shaped cool cel shadow shapes on characters, painterly gouache backgrounds, soft natural daylight with one clear sun or window direction, gentle warm highlights and cool blue-grey shadows, atmospheric depth, faint paper tooth. Cinematic, understated, lived-in, no lettering, no readable signs, no logos, no borders.",
+  "seed": 5118,
+  "refs": [
+    "close_ref"
+  ],
+  "seconds": 40.69,
+  "peak_mlx_gb": 5.59
+}

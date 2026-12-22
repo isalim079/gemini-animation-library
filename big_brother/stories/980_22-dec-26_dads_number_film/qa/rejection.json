@@ -1,0 +1,16 @@
+{
+  "key": "rejection",
+  "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+  "model": "mlx-community/flux2-klein-4b-4bit",
+  "mflux": "0.25.0",
+  "width": 1024,
+  "height": 576,
+  "steps": 4,
+  "prompt": "Keep this exact young man and the same bedroom from the same camera position, but it is early evening at blue hour, the window behind the blinds is a fading deep blue with a last thin line of orange dusk, the amber desk lamp on the right is on. He sits on the edge of the bed, forearms resting on his knees, a dark smartphone held loosely in one hand low between his knees, looking down at the floor, jaw tight, disappointed but composed. Same navy T-shirt and dark jeans, both feet flat on the floor. Widescreen single hand-drawn 2D animated feature film frame, mature American independent drama, beautifully art-directed nocturne. Fine expressive tapered ink contours and rich deep indigo cel shadow shapes on characters, painterly gouache backgrounds, pools of amber practical light, desaturated petrol-blue night, atmospheric depth, faint paper tooth. Cinematic, understated, lived-in, no lettering, no borders.",
+  "seed": 4103,
+  "refs": [
+    "bed"
+  ],
+  "seconds": 61.58,
+  "peak_mlx_gb": 5.49
+}

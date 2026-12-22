@@ -1,0 +1,56 @@
+{
+  "meter": {
+    "duration": 216.0,
+    "lufs": -14.0,
+    "true_peak_dbtp": -2.6,
+    "clipped_samples": 0,
+    "lra_lu": 20.8,
+    "rms_dbfs": -20.7
+  },
+  "realness": {
+    "verdict": "real or pro-produced",
+    "p_real": 0.868,
+    "why": "3 of 54 windows lean synthesized (p_real < 0.5); mean CLAP head score +2.1"
+  },
+  "critique": {
+    "verdict": "needs work",
+    "summary": "Dads_Number_1080p_open.mp4 vs 7 reference films (bundled launch films): needs work - 16 of 23 scored metrics in range (weighted 67%), 1 critical and 4 major issues. Fix first: music is heard in only 9% of 5 s windows (refs 67% .. 100%); no music at 0:15.00-3:30.00, 3:35.00-3:36.00: run one continuous track under the whole film and duck it under VO instead of stopping it.",
+    "actions": [
+      {
+        "weight": "critical",
+        "metric": "music_frac",
+        "action": "music is heard in only 9% of 5 s windows (refs 67% .. 100%); no music at 0:15.00-3:30.00, 3:35.00-3:36.00: run one continuous track under the whole film and duck it under VO instead of stopping it"
+      },
+      {
+        "weight": "major",
+        "metric": "lra",
+        "action": "the loudness swings 20.8 LU (LRA; refs 1.7 LU .. 12.2 LU): the quietest body stretch is 1:14.30-1:17.30 at -57.0 LUFS short-term, the loudest 3 s sit around 0:12.30 (-11.1 LUFS); lift the quiet parts or compress the music bus 2-4 dB so the body holds"
+      },
+      {
+        "weight": "major",
+        "metric": "cuts_with_sound",
+        "action": "52 of 59 visual events have no onset (new attack) within +-100 ms (refs 50% .. 100%); no sound at all at 0:10.67, 0:15.27, 0:17.93, 0:20.27, 0:28.93, 0:34.00, 0:37.93, 0:55.87 (+21 more): add a whoosh into the transition (peak on the cut), a hit or a UI click there; 23 have sound playing through them (a swell, music or a level peak) but no new attack: add an accent on the ones that matter"
+      },
+      {
+        "weight": "major",
+        "metric": "max_gap_s",
+        "action": "silent holes inside the film (longest 3.5 s; refs 0.00 s .. 1.66 s): 1:10.70-1:11.88, 1:13.96-1:17.54, 1:17.54-1:18.72, 3:06.58-3:07.30; keep a music bed or room tone under them, or make each one a deliberate stop-down that ends on a hit"
+      },
+      {
+        "weight": "major",
+        "metric": "onset_rate",
+        "action": "sparse: 1.4 onsets/s (refs 2.46 /s .. 8.22 /s): use music with more rhythmic drive, or add UI foley (clicks, typing, ticks) on the on-screen actions"
+      },
+      {
+        "weight": "minor",
+        "metric": "band_sub",
+        "action": "thin bottom: add a sub layer (sub drop or kick) under reveals, or pick music with real low end (-30.5 dB share, refs -16.2 dB .. -4.1 dB)"
+      },
+      {
+        "weight": "minor",
+        "metric": "side_to_mid_db",
+        "action": "nearly mono (side -21.2 dB vs mid; refs -14.5 dB .. -5.0 dB): use stereo music and ambience, pan SFX with the motion"
+      }
+    ]
+  }
+}

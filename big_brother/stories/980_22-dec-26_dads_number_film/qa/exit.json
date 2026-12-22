@@ -1,0 +1,16 @@
+{
+  "key": "exit",
+  "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+  "model": "mlx-community/flux2-klein-4b-4bit",
+  "mflux": "0.25.0",
+  "width": 1024,
+  "height": 576,
+  "steps": 4,
+  "prompt": "This exact young man stands on the sidewalk outside the glass entrance of a mid-rise American office building in the late afternoon, medium wide shot, light blue pressed button-down shirt and navy chinos, holding a slim folder at his side in one hand, both feet planted, looking up the street with a quiet hopeful expression. Street trees, a crosswalk, parked cars, warm low sun from the right, long shadows to the left. No readable signs. Widescreen single hand-drawn 2D animated feature film frame, mature American independent drama, beautifully art-directed daylight. Fine expressive tapered ink contours and broad shaped cool cel shadow shapes on characters, painterly gouache backgrounds, soft natural daylight with one clear sun or window direction, gentle warm highlights and cool blue-grey shadows, atmospheric depth, faint paper tooth. Cinematic, understated, lived-in, no lettering, no readable signs, no logos, no borders.",
+  "seed": 5116,
+  "refs": [
+    "face"
+  ],
+  "seconds": 34.74,
+  "peak_mlx_gb": 5.59
+}

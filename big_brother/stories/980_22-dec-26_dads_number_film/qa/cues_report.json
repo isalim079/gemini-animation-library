@@ -1,0 +1,1874 @@
+{
+  "frames": 6480,
+  "fps": 30,
+  "duration_s": 216.0,
+  "stem_sum_peak_error": 3.5762786865234375e-07,
+  "audio_tracks_identical": true,
+  "masters": {
+    "Dads_Number_4K.mp4": {
+      "path": "/Volumes/Salim_EX/salim/production_house/output_video/big_brother/980_22-dec-26_dads_number_film/Dads_Number_4K.mp4",
+      "sha256": "3a836be83fecc5d9e89ef8045dce341823286843b373c43e3b88788a750b5083",
+      "format": {
+        "filename": "/Volumes/Salim_EX/salim/production_house/output_video/big_brother/980_22-dec-26_dads_number_film/Dads_Number_4K.mp4",
+        "nb_streams": 2,
+        "nb_programs": 0,
+        "nb_stream_groups": 0,
+        "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+        "format_long_name": "QuickTime / MOV",
+        "start_time": "0.000000",
+        "duration": "216.000000",
+        "size": "255458925",
+        "bit_rate": "9461441",
+        "probe_score": 100,
+        "tags": {
+          "major_brand": "isom",
+          "minor_version": "512",
+          "compatible_brands": "isomiso2avc1mp41",
+          "title": "Dad's Number",
+          "encoder": "Lavf63.1.102"
+        }
+      },
+      "video": {
+        "width": 3840,
+        "height": 2160,
+        "nb_frames": 6480,
+        "r_frame_rate": "30/1",
+        "pix_fmt": "yuv420p",
+        "codec": "h264"
+      },
+      "audio": {
+        "codec": "aac",
+        "sample_rate": 48000,
+        "channels": 2
+      },
+      "lufs": -14.0,
+      "true_peak_dbtp": -2.6,
+      "lra_lu": 20.9,
+      "audio_pcm_sha256": "e0f8e328d0f194619357255697080aafc99e88e6511be8c97cddeb5bff9f0a9f"
+    },
+    "Dads_Number_4K_open.mp4": {
+      "path": "/Volumes/Salim_EX/salim/production_house/output_video/big_brother/980_22-dec-26_dads_number_film/Dads_Number_4K_open.mp4",
+      "sha256": "42394025443287d1a6be5c3e042a4764a65557895285d890bd2d4453a6130b11",
+      "format": {
+        "filename": "/Volumes/Salim_EX/salim/production_house/output_video/big_brother/980_22-dec-26_dads_number_film/Dads_Number_4K_open.mp4",
+        "nb_streams": 2,
+        "nb_programs": 0,
+        "nb_stream_groups": 0,
+        "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+        "format_long_name": "QuickTime / MOV",
+        "start_time": "0.000000",
+        "duration": "216.000000",
+        "size": "257705567",
+        "bit_rate": "9544650",
+        "probe_score": 100,
+        "tags": {
+          "major_brand": "isom",
+          "minor_version": "512",
+          "compatible_brands": "isomiso2avc1mp41",
+          "title": "Dad's Number",
+          "encoder": "Lavf63.1.102"
+        }
+      },
+      "video": {
+        "width": 3840,
+        "height": 2160,
+        "nb_frames": 6480,
+        "r_frame_rate": "30/1",
+        "pix_fmt": "yuv420p",
+        "codec": "h264"
+      },
+      "audio": {
+        "codec": "aac",
+        "sample_rate": 48000,
+        "channels": 2
+      },
+      "lufs": -14.0,
+      "true_peak_dbtp": -2.6,
+      "lra_lu": 20.9,
+      "audio_pcm_sha256": "e0f8e328d0f194619357255697080aafc99e88e6511be8c97cddeb5bff9f0a9f"
+    },
+    "Dads_Number_1080p.mp4": {
+      "path": "/Volumes/Salim_EX/salim/production_house/output_video/big_brother/980_22-dec-26_dads_number_film/Dads_Number_1080p.mp4",
+      "sha256": "9569e3d68a99d657d9b1165ff04a1d8a29f86d5e18c7028e82ad80a8691da7cc",
+      "format": {
+        "filename": "/Volumes/Salim_EX/salim/production_house/output_video/big_brother/980_22-dec-26_dads_number_film/Dads_Number_1080p.mp4",
+        "nb_streams": 2,
+        "nb_programs": 0,
+        "nb_stream_groups": 0,
+        "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+        "format_long_name": "QuickTime / MOV",
+        "start_time": "0.000000",
+        "duration": "216.000000",
+        "size": "107229261",
+        "bit_rate": "3971454",
+        "probe_score": 100,
+        "tags": {
+          "major_brand": "isom",
+          "minor_version": "512",
+          "compatible_brands": "isomiso2avc1mp41",
+          "title": "Dad's Number",
+          "encoder": "Lavf63.1.102"
+        }
+      },
+      "video": {
+        "width": 1920,
+        "height": 1080,
+        "nb_frames": 6480,
+        "r_frame_rate": "30/1",
+        "pix_fmt": "yuv420p",
+        "codec": "h264"
+      },
+      "audio": {
+        "codec": "aac",
+        "sample_rate": 48000,
+        "channels": 2
+      },
+      "lufs": -14.0,
+      "true_peak_dbtp": -2.6,
+      "lra_lu": 20.9,
+      "audio_pcm_sha256": "e0f8e328d0f194619357255697080aafc99e88e6511be8c97cddeb5bff9f0a9f"
+    },
+    "Dads_Number_1080p_open.mp4": {
+      "path": "/Volumes/Salim_EX/salim/production_house/output_video/big_brother/980_22-dec-26_dads_number_film/Dads_Number_1080p_open.mp4",
+      "sha256": "d470e747f34934b47e7440cb42b33b8f0dec7f1b3d150b4956e4e9184890285b",
+      "format": {
+        "filename": "/Volumes/Salim_EX/salim/production_house/output_video/big_brother/980_22-dec-26_dads_number_film/Dads_Number_1080p_open.mp4",
+        "nb_streams": 2,
+        "nb_programs": 0,
+        "nb_stream_groups": 0,
+        "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+        "format_long_name": "QuickTime / MOV",
+        "start_time": "0.000000",
+        "duration": "216.000000",
+        "size": "107988143",
+        "bit_rate": "3999560",
+        "probe_score": 100,
+        "tags": {
+          "major_brand": "isom",
+          "minor_version": "512",
+          "compatible_brands": "isomiso2avc1mp41",
+          "title": "Dad's Number",
+          "encoder": "Lavf63.1.102"
+        }
+      },
+      "video": {
+        "width": 1920,
+        "height": 1080,
+        "nb_frames": 6480,
+        "r_frame_rate": "30/1",
+        "pix_fmt": "yuv420p",
+        "codec": "h264"
+      },
+      "audio": {
+        "codec": "aac",
+        "sample_rate": 48000,
+        "channels": 2
+      },
+      "lufs": -14.0,
+      "true_peak_dbtp": -2.6,
+      "lra_lu": 20.9,
+      "audio_pcm_sha256": "e0f8e328d0f194619357255697080aafc99e88e6511be8c97cddeb5bff9f0a9f"
+    }
+  },
+  "captions": {
+    "srt": "/Volumes/Salim_EX/salim/production_house/output_video/big_brother/980_22-dec-26_dads_number_film/Dads_Number.en-US.srt",
+    "vtt": "/Volumes/Salim_EX/salim/production_house/output_video/big_brother/980_22-dec-26_dads_number_film/Dads_Number.en-US.vtt",
+    "cue_count": 50
+  },
+  "earshot": {
+    "meter": {
+      "duration": 216.0,
+      "lufs": -14.0,
+      "true_peak_dbtp": -2.6,
+      "clipped_samples": 0,
+      "lra_lu": 20.8,
+      "rms_dbfs": -20.7
+    },
+    "realness": {
+      "verdict": "real or pro-produced",
+      "p_real": 0.868,
+      "why": "3 of 54 windows lean synthesized (p_real < 0.5); mean CLAP head score +2.1"
+    },
+    "critique": {
+      "verdict": "needs work",
+      "summary": "Dads_Number_1080p_open.mp4 vs 7 reference films (bundled launch films): needs work - 16 of 23 scored metrics in range (weighted 67%), 1 critical and 4 major issues. Fix first: music is heard in only 9% of 5 s windows (refs 67% .. 100%); no music at 0:15.00-3:30.00, 3:35.00-3:36.00: run one continuous track under the whole film and duck it under VO instead of stopping it.",
+      "actions": [
+        {
+          "weight": "critical",
+          "metric": "music_frac",
+          "action": "music is heard in only 9% of 5 s windows (refs 67% .. 100%); no music at 0:15.00-3:30.00, 3:35.00-3:36.00: run one continuous track under the whole film and duck it under VO instead of stopping it"
+        },
+        {
+          "weight": "major",
+          "metric": "lra",
+          "action": "the loudness swings 20.8 LU (LRA; refs 1.7 LU .. 12.2 LU): the quietest body stretch is 1:14.30-1:17.30 at -57.0 LUFS short-term, the loudest 3 s sit around 0:12.30 (-11.1 LUFS); lift the quiet parts or compress the music bus 2-4 dB so the body holds"
+        },
+        {
+          "weight": "major",
+          "metric": "cuts_with_sound",
+          "action": "52 of 59 visual events have no onset (new attack) within +-100 ms (refs 50% .. 100%); no sound at all at 0:10.67, 0:15.27, 0:17.93, 0:20.27, 0:28.93, 0:34.00, 0:37.93, 0:55.87 (+21 more): add a whoosh into the transition (peak on the cut), a hit or a UI click there; 23 have sound playing through them (a swell, music or a level peak) but no new attack: add an accent on the ones that matter"
+        },
+        {
+          "weight": "major",
+          "metric": "max_gap_s",
+          "action": "silent holes inside the film (longest 3.5 s; refs 0.00 s .. 1.66 s): 1:10.70-1:11.88, 1:13.96-1:17.54, 1:17.54-1:18.72, 3:06.58-3:07.30; keep a music bed or room tone under them, or make each one a deliberate stop-down that ends on a hit"
+        },
+        {
+          "weight": "major",
+          "metric": "onset_rate",
+          "action": "sparse: 1.4 onsets/s (refs 2.46 /s .. 8.22 /s): use music with more rhythmic drive, or add UI foley (clicks, typing, ticks) on the on-screen actions"
+        },
+        {
+          "weight": "minor",
+          "metric": "band_sub",
+          "action": "thin bottom: add a sub layer (sub drop or kick) under reveals, or pick music with real low end (-30.5 dB share, refs -16.2 dB .. -4.1 dB)"
+        },
+        {
+          "weight": "minor",
+          "metric": "side_to_mid_db",
+          "action": "nearly mono (side -21.2 dB vs mid; refs -14.5 dB .. -5.0 dB): use stereo music and ambience, pan SFX with the motion"
+        }
+      ]
+    }
+  },
+  "shots_timed": [
+    {
+      "name": "night",
+      "in_frame": 0,
+      "out_frame": 120,
+      "action": "Find the one warm window in a quiet American brick apartment building.",
+      "light": "One warm 2700K window against 6300K night."
+    },
+    {
+      "name": "bed",
+      "in_frame": 120,
+      "out_frame": 320,
+      "action": "Ethan sits on edge of bed at 2:14 AM with smartphone. Establish room and hands.",
+      "light": "East desk lamp 2700K warm practical right; north window 6300K cool night fill left; ceiling off."
+    },
+    {
+      "name": "profile",
+      "in_frame": 320,
+      "out_frame": 458,
+      "action": "Right side profile, eyes lowered toward phone.",
+      "light": "East desk lamp 2700K warm practical right; north window 6300K cool night fill left; ceiling off."
+    },
+    {
+      "name": "storage",
+      "in_frame": 458,
+      "out_frame": 538,
+      "action": "Phone displays Storage Full. Finger taps Manage Storage.",
+      "light": "Cool-neutral phone screen on hand; warm 2700K rim on right knuckles; cool shadows."
+    },
+    {
+      "name": "near_e1",
+      "in_frame": 538,
+      "out_frame": 608,
+      "action": "Ethan exhales quietly: Seriously?",
+      "light": "East desk lamp 2700K warm practical right; north window 6300K cool night fill left; ceiling off."
+    },
+    {
+      "name": "cleanup",
+      "in_frame": 608,
+      "out_frame": 868,
+      "action": "Ethan deletes five categories of files; Dad stays untouched.",
+      "light": "Cool-neutral phone screen on hand; warm 2700K rim on right knuckles; cool shadows."
+    },
+    {
+      "name": "phone_photo",
+      "in_frame": 868,
+      "out_frame": 944,
+      "action": "Ethan lands on a smiling photo of his father.",
+      "light": "Cool-neutral phone screen on hand; warm 2700K rim on right knuckles; cool shadows."
+    },
+    {
+      "name": "near_e2",
+      "in_frame": 944,
+      "out_frame": 1020,
+      "action": "Smallest warm smile: Dad...",
+      "light": "East desk lamp 2700K warm practical right; north window 6300K cool night fill left; ceiling off."
+    },
+    {
+      "name": "pictures",
+      "in_frame": 1020,
+      "out_frame": 1060,
+      "action": "Dad contact: Pictures highlighted.",
+      "light": "Cool-neutral phone screen on hand; warm 2700K rim on right knuckles; cool shadows."
+    },
+    {
+      "name": "messages",
+      "in_frame": 1060,
+      "out_frame": 1094,
+      "action": "Dad contact: Messages highlighted.",
+      "light": "Cool-neutral phone screen on hand; warm 2700K rim on right knuckles; cool shadows."
+    },
+    {
+      "name": "notes",
+      "in_frame": 1094,
+      "out_frame": 1138,
+      "action": "Dad contact: Voice notes highlighted.",
+      "light": "Cool-neutral phone screen on hand; warm 2700K rim on right knuckles; cool shadows."
+    },
+    {
+      "name": "memory_1",
+      "in_frame": 1138,
+      "out_frame": 1200,
+      "action": "Saved summer lake portrait of Dad.",
+      "light": "Warm late-afternoon sunlight in saved photo."
+    },
+    {
+      "name": "memory_2",
+      "in_frame": 1200,
+      "out_frame": 1254,
+      "action": "Saved backyard grill photo of Dad.",
+      "light": "Warm golden summer evening light in saved photo."
+    },
+    {
+      "name": "memory_3",
+      "in_frame": 1254,
+      "out_frame": 1308,
+      "action": "Saved fishing boat photo of Dad and young Ethan.",
+      "light": "Warm afternoon lake light in saved photo."
+    },
+    {
+      "name": "near_hesitate",
+      "in_frame": 1308,
+      "out_frame": 1392,
+      "action": "Ethan hesitates; drawn blink.",
+      "light": "East desk lamp 2700K warm practical right; north window 6300K cool night fill left; ceiling off."
+    },
+    {
+      "name": "hover_delete",
+      "in_frame": 1392,
+      "out_frame": 1554,
+      "action": "Thumb hovers over Delete, pulls back, approaches again; accidentally triggers Voicemail.",
+      "light": "Cool-neutral phone screen on hand; warm 2700K rim on right knuckles; cool shadows."
+    },
+    {
+      "name": "play_vm",
+      "in_frame": 1554,
+      "out_frame": 1612,
+      "action": "Voicemail waveform plays Dad voice.",
+      "light": "Cool-neutral phone screen on hand; warm 2700K rim on right knuckles; cool shadows."
+    },
+    {
+      "name": "freeze",
+      "in_frame": 1612,
+      "out_frame": 1676,
+      "action": "Ethan freezes completely as Dad finishes speaking. Hold 1s in silence.",
+      "light": "East desk lamp 2700K warm practical right; north window 6300K cool night fill left; ceiling off."
+    },
+    {
+      "name": "listen",
+      "in_frame": 1676,
+      "out_frame": 1756,
+      "action": "Close-up on Ethan; tear forms and catches the light.",
+      "light": "East desk lamp 2700K warm practical right; north window 6300K cool night fill left; ceiling off."
+    },
+    {
+      "name": "tear_drop",
+      "in_frame": 1756,
+      "out_frame": 1814,
+      "action": "A single tear lands on the phone screen.",
+      "light": "Cool-neutral phone screen on hand; warm 2700K rim on right knuckles; cool shadows."
+    },
+    {
+      "name": "cant",
+      "in_frame": 1814,
+      "out_frame": 1898,
+      "action": "Ethan whispers: I cant. Soft sniff, hold.",
+      "light": "East desk lamp 2700K warm practical right; north window 6300K cool night fill left; ceiling off."
+    },
+    {
+      "name": "cancel",
+      "in_frame": 1898,
+      "out_frame": 1988,
+      "action": "Finger taps Cancel on Delete sheet; Dad contact remains.",
+      "light": "Cool-neutral phone screen on hand; warm 2700K rim on right knuckles; cool shadows."
+    },
+    {
+      "name": "chest",
+      "in_frame": 1988,
+      "out_frame": 2144,
+      "action": "Ethan closes eyes and holds phone to his chest. Slow pull-back, fade to black.",
+      "light": "East desk lamp 2700K warm practical right; north window 6300K cool night fill left; ceiling off."
+    },
+    {
+      "name": "title",
+      "in_frame": 2144,
+      "out_frame": 2310,
+      "action": "Dad voicemail waveform resolves into gold rule under DAD’S NUMBER.",
+      "light": "Graphic on near-black #050709."
+    },
+    {
+      "name": "day_ext",
+      "in_frame": 2310,
+      "out_frame": 2394,
+      "action": "Same American brick apartment building in soft morning sunlight.",
+      "light": "Low golden morning sun from left, cool sky fill."
+    },
+    {
+      "name": "wake",
+      "in_frame": 2394,
+      "out_frame": 2472,
+      "action": "Ethan wakes in morning daylight, looks toward phone on bedside table.",
+      "light": "North window 5600K soft morning daylight left; east desk lamp off; warm floor bounce."
+    },
+    {
+      "name": "wake_check",
+      "in_frame": 2472,
+      "out_frame": 2536,
+      "action": "Phone in morning light: Dad contact still there.",
+      "light": "Soft daylight on hand and quilt; clean phone display."
+    },
+    {
+      "name": "wake_smile",
+      "in_frame": 2536,
+      "out_frame": 2606,
+      "action": "Small quiet morning smile on pillow.",
+      "light": "North window 5600K soft morning daylight left; east desk lamp off; warm floor bounce."
+    },
+    {
+      "name": "feet",
+      "in_frame": 2606,
+      "out_frame": 2678,
+      "action": "Both bare feet plant on the oak floor beside bed.",
+      "light": "Morning window stripes across floor."
+    },
+    {
+      "name": "bathroom",
+      "in_frame": 2678,
+      "out_frame": 2758,
+      "action": "Hallway view of running bathroom faucet.",
+      "light": "Soft morning daylight and warm bathroom fixture."
+    },
+    {
+      "name": "crosswalk",
+      "in_frame": 2758,
+      "out_frame": 2856,
+      "action": "Ethan waits at an ordinary American residential crosswalk.",
+      "light": "Crisp low morning sun from left, long shadows right."
+    },
+    {
+      "name": "bus",
+      "in_frame": 2856,
+      "out_frame": 2970,
+      "action": "Ethan rides an American city transit bus looking out the window.",
+      "light": "Bright daylight from bus window left."
+    },
+    {
+      "name": "office_sup",
+      "in_frame": 2970,
+      "out_frame": 3042,
+      "action": "Supervisor compliments Ethan at his desk.",
+      "light": "Soft daylight from office window; neutral overhead ceiling panels; short contact shadows."
+    },
+    {
+      "name": "office_e",
+      "in_frame": 3042,
+      "out_frame": 3106,
+      "action": "Ethan smiles modestly: Thanks.",
+      "light": "Soft daylight from office window; neutral overhead ceiling panels; short contact shadows."
+    },
+    {
+      "name": "office_desk",
+      "in_frame": 3106,
+      "out_frame": 3172,
+      "action": "Alone at desk, Ethan picks up his phone.",
+      "light": "Soft daylight from office window; neutral overhead ceiling panels; short contact shadows."
+    },
+    {
+      "name": "office_phone",
+      "in_frame": 3172,
+      "out_frame": 3290,
+      "action": "Dad contact: finger approaches Call button, stops and withdraws.",
+      "light": "Neutral office daylight on hand and desk; clean phone display."
+    },
+    {
+      "name": "office_liked",
+      "in_frame": 3290,
+      "out_frame": 3386,
+      "action": "Ethan quietly says: You wouldve liked this.",
+      "light": "Soft daylight from office window; neutral overhead ceiling panels; short contact shadows."
+    },
+    {
+      "name": "lobby",
+      "in_frame": 3386,
+      "out_frame": 3476,
+      "action": "Ethan waits in a quiet corporate lobby, takes a steady breath.",
+      "light": "Soft afternoon daylight from tall left windows."
+    },
+    {
+      "name": "int_q1",
+      "in_frame": 3476,
+      "out_frame": 3558,
+      "action": "Interviewer asks about Ethans recent work.",
+      "light": "Soft daylight from office window; neutral overhead ceiling panels; short contact shadows."
+    },
+    {
+      "name": "int_a1",
+      "in_frame": 3558,
+      "out_frame": 3714,
+      "action": "Ethan answers calmly about small projects and development tasks.",
+      "light": "Soft daylight from office window; neutral overhead ceiling panels; short contact shadows."
+    },
+    {
+      "name": "int_q2",
+      "in_frame": 3714,
+      "out_frame": 3794,
+      "action": "Interviewer asks about Ethans biggest strength.",
+      "light": "Soft daylight from office window; neutral overhead ceiling panels; short contact shadows."
+    },
+    {
+      "name": "int_a2",
+      "in_frame": 3794,
+      "out_frame": 3928,
+      "action": "Ethan answers: I learn quickly, and I like figuring things out.",
+      "light": "Soft daylight from office window; neutral overhead ceiling panels; short contact shadows."
+    },
+    {
+      "name": "int_q3",
+      "in_frame": 3928,
+      "out_frame": 4012,
+      "action": "Interviewer thanks him: Well be in touch.",
+      "light": "Soft daylight from office window; neutral overhead ceiling panels; short contact shadows."
+    },
+    {
+      "name": "int_a3",
+      "in_frame": 4012,
+      "out_frame": 4088,
+      "action": "Ethan thanks him: Thank you for your time.",
+      "light": "Soft daylight from office window; neutral overhead ceiling panels; short contact shadows."
+    },
+    {
+      "name": "exit",
+      "in_frame": 4088,
+      "out_frame": 4178,
+      "action": "Ethan stands outside the office building in late afternoon sun, hopeful.",
+      "light": "Low warm afternoon sun from right."
+    },
+    {
+      "name": "rejection",
+      "in_frame": 4178,
+      "out_frame": 4262,
+      "action": "Blue-hour bedroom; phone vibrates in Ethans hand.",
+      "light": "Fading blue dusk left; warm 2700K desk lamp right."
+    },
+    {
+      "name": "mail",
+      "in_frame": 4262,
+      "out_frame": 4390,
+      "action": "Email on phone: Weve decided to move forward with another candidate.",
+      "light": "Cool-neutral phone screen on hand; warm 2700K rim on right knuckles; cool shadows."
+    },
+    {
+      "name": "jaw",
+      "in_frame": 4390,
+      "out_frame": 4478,
+      "action": "Profile close-up: jaw tight, composed disappointment.",
+      "light": "East desk lamp 2700K warm practical right; north window 6300K cool night fill left; ceiling off."
+    },
+    {
+      "name": "loss_phone",
+      "in_frame": 4478,
+      "out_frame": 4602,
+      "action": "Dad contact: finger approaches Call button, stops and withdraws.",
+      "light": "Cool-neutral phone screen on hand; warm 2700K rim on right knuckles; cool shadows."
+    },
+    {
+      "name": "advice",
+      "in_frame": 4602,
+      "out_frame": 4712,
+      "action": "Ethan quietly says: I couldve used your advice.",
+      "light": "East desk lamp 2700K warm practical right; north window 6300K cool night fill left; ceiling off."
+    },
+    {
+      "name": "chair",
+      "in_frame": 4712,
+      "out_frame": 4812,
+      "action": "Quiet hold on the empty desk chair under the warm lamp.",
+      "light": "East desk lamp 2700K warm practical right; north window 6300K cool night fill left; ceiling off."
+    },
+    {
+      "name": "mom_ring",
+      "in_frame": 4812,
+      "out_frame": 4908,
+      "action": "Incoming call from Mom; finger taps Accept.",
+      "light": "Soft daylight on hand and quilt; clean phone display."
+    },
+    {
+      "name": "mom_wide",
+      "in_frame": 4908,
+      "out_frame": 5094,
+      "action": "Ethan sits on bed in weekend morning light talking with Mom.",
+      "light": "North window 5600K soft morning daylight left; east desk lamp off; warm floor bounce."
+    },
+    {
+      "name": "mom_ask",
+      "in_frame": 5094,
+      "out_frame": 5200,
+      "action": "Mom grows quieter and asks: You still keep his number?",
+      "light": "North window 5600K soft morning daylight left; east desk lamp off; warm floor bounce."
+    },
+    {
+      "name": "mom_dad",
+      "in_frame": 5200,
+      "out_frame": 5274,
+      "action": "Ethan looks at Dad contact while Mom stays on speaker.",
+      "light": "Soft daylight on hand and quilt; clean phone display."
+    },
+    {
+      "name": "mom_close",
+      "in_frame": 5274,
+      "out_frame": 5434,
+      "action": "Ethan answers: It feels like home is still one tap away. Silence.",
+      "light": "North window 5600K soft morning daylight left; east desk lamp off; warm floor bounce."
+    },
+    {
+      "name": "mom_smile",
+      "in_frame": 5434,
+      "out_frame": 5608,
+      "action": "Mom says softly: Then keep home. Ethan smiles: Okay, Mom.",
+      "light": "North window 5600K soft morning daylight left; east desk lamp off; warm floor bounce."
+    },
+    {
+      "name": "open_edit",
+      "in_frame": 5608,
+      "out_frame": 5672,
+      "action": "Night: Ethan opens Dad contact and taps Edit.",
+      "light": "Cool-neutral phone screen on hand; warm 2700K rim on right knuckles; cool shadows."
+    },
+    {
+      "name": "edit_name",
+      "in_frame": 5672,
+      "out_frame": 5832,
+      "action": "Ethan edits Dad to Dad — Home and adds a small house icon.",
+      "light": "Cool-neutral phone screen on hand; warm 2700K rim on right knuckles; cool shadows."
+    },
+    {
+      "name": "home_smile",
+      "in_frame": 5832,
+      "out_frame": 5912,
+      "action": "Ethan looks at the name with a peaceful smile: Home.",
+      "light": "East desk lamp 2700K warm practical right; north window 6300K cool night fill left; ceiling off."
+    },
+    {
+      "name": "save_home",
+      "in_frame": 5912,
+      "out_frame": 6002,
+      "action": "Ethan taps Save; contact confirms Dad — Home.",
+      "light": "Cool-neutral phone screen on hand; warm 2700K rim on right knuckles; cool shadows."
+    },
+    {
+      "name": "rest",
+      "in_frame": 6002,
+      "out_frame": 6138,
+      "action": "Ethan lies down beside the glowing phone and closes his eyes.",
+      "light": "East desk lamp 2700K warm practical right; north window 6300K cool night fill left; ceiling off."
+    },
+    {
+      "name": "pillow",
+      "in_frame": 6138,
+      "out_frame": 6480,
+      "action": "Overhead bedside phone reading Dad — Home. Final narration and fade to black.",
+      "light": "East desk lamp 2700K warm practical right; north window 6300K cool night fill left; ceiling off."
+    }
+  ],
+  "events": [
+    {
+      "frame": 0,
+      "action": "Night exterior street",
+      "stem": "Ambience",
+      "source": "street",
+      "onset_ms": 63.69,
+      "sample": 0
+    },
+    {
+      "frame": 0,
+      "action": "Opening piano",
+      "stem": "Music",
+      "source": "resolve",
+      "onset_ms": 16.88,
+      "sample": 0
+    },
+    {
+      "frame": 110,
+      "action": "Night window street #1",
+      "stem": "Ambience",
+      "source": "street",
+      "onset_ms": 403.12,
+      "sample": 176000
+    },
+    {
+      "frame": 110,
+      "action": "Night room tone #1",
+      "stem": "Ambience",
+      "source": "room",
+      "onset_ms": 271.96,
+      "sample": 176000
+    },
+    {
+      "frame": 376,
+      "action": "Night room tone #2",
+      "stem": "Ambience",
+      "source": "room",
+      "onset_ms": 223.65,
+      "sample": 601600
+    },
+    {
+      "frame": 514,
+      "action": "Tap Manage Storage",
+      "stem": "Foley_SFX",
+      "source": "pick",
+      "onset_ms": 11.25,
+      "sample": 822400
+    },
+    {
+      "frame": 540,
+      "action": "Tired exhale",
+      "stem": "Foley_SFX",
+      "source": "breath",
+      "onset_ms": 28.56,
+      "sample": 864000
+    },
+    {
+      "frame": 630,
+      "action": "Night window street #2",
+      "stem": "Ambience",
+      "source": "street",
+      "onset_ms": 331.06,
+      "sample": 1008000
+    },
+    {
+      "frame": 638,
+      "action": "Cleanup tap 1",
+      "stem": "Foley_SFX",
+      "source": "tap",
+      "onset_ms": 0.69,
+      "sample": 1020800
+    },
+    {
+      "frame": 642,
+      "action": "Night room tone #3",
+      "stem": "Ambience",
+      "source": "room",
+      "onset_ms": 223.65,
+      "sample": 1027200
+    },
+    {
+      "frame": 686,
+      "action": "Cleanup tap 2",
+      "stem": "Foley_SFX",
+      "source": "tap",
+      "onset_ms": 0.38,
+      "sample": 1097600
+    },
+    {
+      "frame": 734,
+      "action": "Cleanup tap 3",
+      "stem": "Foley_SFX",
+      "source": "tap",
+      "onset_ms": 0.69,
+      "sample": 1174400
+    },
+    {
+      "frame": 782,
+      "action": "Cleanup tap 4",
+      "stem": "Foley_SFX",
+      "source": "tap",
+      "onset_ms": 1.06,
+      "sample": 1251200
+    },
+    {
+      "frame": 830,
+      "action": "Cleanup tap 5",
+      "stem": "Foley_SFX",
+      "source": "tap",
+      "onset_ms": 64.69,
+      "sample": 1328000
+    },
+    {
+      "frame": 908,
+      "action": "Night room tone #4",
+      "stem": "Ambience",
+      "source": "room",
+      "onset_ms": 223.65,
+      "sample": 1452800
+    },
+    {
+      "frame": 1150,
+      "action": "Night window street #3",
+      "stem": "Ambience",
+      "source": "street",
+      "onset_ms": 331.06,
+      "sample": 1840000
+    },
+    {
+      "frame": 1174,
+      "action": "Night room tone #5",
+      "stem": "Ambience",
+      "source": "room",
+      "onset_ms": 223.65,
+      "sample": 1878400
+    },
+    {
+      "frame": 1440,
+      "action": "Night room tone #6",
+      "stem": "Ambience",
+      "source": "room",
+      "onset_ms": 223.65,
+      "sample": 2304000
+    },
+    {
+      "frame": 1536,
+      "action": "Accidental voicemail tap",
+      "stem": "Foley_SFX",
+      "source": "pick",
+      "onset_ms": 11.25,
+      "sample": 2457600
+    },
+    {
+      "frame": 1670,
+      "action": "Night window street #4",
+      "stem": "Ambience",
+      "source": "street",
+      "onset_ms": 331.06,
+      "sample": 2672000
+    },
+    {
+      "frame": 1695,
+      "action": "Quiet breath on tear",
+      "stem": "Foley_SFX",
+      "source": "breath",
+      "onset_ms": 28.56,
+      "sample": 2712000
+    },
+    {
+      "frame": 1706,
+      "action": "Night room tone #7",
+      "stem": "Ambience",
+      "source": "room",
+      "onset_ms": 223.65,
+      "sample": 2729600
+    },
+    {
+      "frame": 1860,
+      "action": "Soft sniff",
+      "stem": "Foley_SFX",
+      "source": "sniff",
+      "onset_ms": 8.5,
+      "sample": 2976000
+    },
+    {
+      "frame": 1938,
+      "action": "Tap Cancel",
+      "stem": "Foley_SFX",
+      "source": "pick",
+      "onset_ms": 11.25,
+      "sample": 3100800
+    },
+    {
+      "frame": 1972,
+      "action": "Night room tone #8",
+      "stem": "Ambience",
+      "source": "room",
+      "onset_ms": 223.65,
+      "sample": 3155200
+    },
+    {
+      "frame": 2004,
+      "action": "Phone to chest cloth",
+      "stem": "Foley_SFX",
+      "source": "cloth",
+      "onset_ms": 15.69,
+      "sample": 3206400
+    },
+    {
+      "frame": 2045,
+      "action": "Long breath",
+      "stem": "Foley_SFX",
+      "source": "breath",
+      "onset_ms": 28.58,
+      "sample": 3272000
+    },
+    {
+      "frame": 2156,
+      "action": "Title single piano note",
+      "stem": "Music",
+      "source": "note",
+      "onset_ms": 13.21,
+      "sample": 3449600
+    },
+    {
+      "frame": 2310,
+      "action": "Morning birds exterior/room",
+      "stem": "Ambience",
+      "source": "bird",
+      "onset_ms": 384.25,
+      "sample": 3696000
+    },
+    {
+      "frame": 2310,
+      "action": "Morning distant street",
+      "stem": "Ambience",
+      "source": "street",
+      "onset_ms": 346.21,
+      "sample": 3696000
+    },
+    {
+      "frame": 2394,
+      "action": "Morning room tone #1",
+      "stem": "Ambience",
+      "source": "room",
+      "onset_ms": 271.96,
+      "sample": 3830400
+    },
+    {
+      "frame": 2415,
+      "action": "Morning sheet rustle",
+      "stem": "Foley_SFX",
+      "source": "cloth",
+      "onset_ms": 33.12,
+      "sample": 3864000
+    },
+    {
+      "frame": 2615,
+      "action": "Getting out of bed",
+      "stem": "Foley_SFX",
+      "source": "cloth",
+      "onset_ms": 220.38,
+      "sample": 4184000
+    },
+    {
+      "frame": 2642,
+      "action": "Step 1",
+      "stem": "Foley_SFX",
+      "source": "step0",
+      "onset_ms": 0.52,
+      "sample": 4227200
+    },
+    {
+      "frame": 2644,
+      "action": "Morning room tone #2",
+      "stem": "Ambience",
+      "source": "room",
+      "onset_ms": 223.62,
+      "sample": 4230400
+    },
+    {
+      "frame": 2662,
+      "action": "Step 2",
+      "stem": "Foley_SFX",
+      "source": "step1",
+      "onset_ms": 0.5,
+      "sample": 4259200
+    },
+    {
+      "frame": 2682,
+      "action": "Step 3",
+      "stem": "Foley_SFX",
+      "source": "step2",
+      "onset_ms": 0.5,
+      "sample": 4291200
+    },
+    {
+      "frame": 2694,
+      "action": "Bathroom faucet water",
+      "stem": "Foley_SFX",
+      "source": "water",
+      "onset_ms": 554.38,
+      "sample": 4310400
+    },
+    {
+      "frame": 2700,
+      "action": "Step 4",
+      "stem": "Foley_SFX",
+      "source": "step3",
+      "onset_ms": 0.48,
+      "sample": 4320000
+    },
+    {
+      "frame": 2758,
+      "action": "Crosswalk traffic",
+      "stem": "Ambience",
+      "source": "street",
+      "onset_ms": 90.9,
+      "sample": 4412800
+    },
+    {
+      "frame": 2780,
+      "action": "Passing car",
+      "stem": "Ambience",
+      "source": "car",
+      "onset_ms": 74.75,
+      "sample": 4448000
+    },
+    {
+      "frame": 2856,
+      "action": "City bus engine",
+      "stem": "Ambience",
+      "source": "car",
+      "onset_ms": 70.12,
+      "sample": 4569600
+    },
+    {
+      "frame": 2858,
+      "action": "Bus brake hiss",
+      "stem": "Foley_SFX",
+      "source": "water",
+      "onset_ms": 12.04,
+      "sample": 4572800
+    },
+    {
+      "frame": 2912,
+      "action": "Bus turn signal",
+      "stem": "Foley_SFX",
+      "source": "turn",
+      "onset_ms": 202.33,
+      "sample": 4659200
+    },
+    {
+      "frame": 2970,
+      "action": "Office HVAC bed #1",
+      "stem": "Ambience",
+      "source": "fan",
+      "onset_ms": 218.29,
+      "sample": 4752000
+    },
+    {
+      "frame": 2970,
+      "action": "Office room tone #1",
+      "stem": "Ambience",
+      "source": "room",
+      "onset_ms": 235.02,
+      "sample": 4752000
+    },
+    {
+      "frame": 3120,
+      "action": "Pick up phone at desk",
+      "stem": "Foley_SFX",
+      "source": "cloth",
+      "onset_ms": 19.67,
+      "sample": 4992000
+    },
+    {
+      "frame": 3220,
+      "action": "Office room tone #2",
+      "stem": "Ambience",
+      "source": "room",
+      "onset_ms": 223.65,
+      "sample": 5152000
+    },
+    {
+      "frame": 3352,
+      "action": "Office quiet exhale",
+      "stem": "Foley_SFX",
+      "source": "breath",
+      "onset_ms": 28.58,
+      "sample": 5363200
+    },
+    {
+      "frame": 3370,
+      "action": "Office HVAC bed #2",
+      "stem": "Ambience",
+      "source": "fan",
+      "onset_ms": 73.29,
+      "sample": 5392000
+    },
+    {
+      "frame": 3386,
+      "action": "Interview room tone #1",
+      "stem": "Ambience",
+      "source": "room",
+      "onset_ms": 235.02,
+      "sample": 5417600
+    },
+    {
+      "frame": 3386,
+      "action": "Interview HVAC #1",
+      "stem": "Ambience",
+      "source": "fan",
+      "onset_ms": 226.62,
+      "sample": 5417600
+    },
+    {
+      "frame": 3408,
+      "action": "Straighten shirt",
+      "stem": "Foley_SFX",
+      "source": "cloth",
+      "onset_ms": 24.54,
+      "sample": 5452800
+    },
+    {
+      "frame": 3426,
+      "action": "Pre-interview breath",
+      "stem": "Foley_SFX",
+      "source": "breath",
+      "onset_ms": 28.58,
+      "sample": 5481600
+    },
+    {
+      "frame": 3652,
+      "action": "Interview room tone #2",
+      "stem": "Ambience",
+      "source": "room",
+      "onset_ms": 223.65,
+      "sample": 5843200
+    },
+    {
+      "frame": 3786,
+      "action": "Interview HVAC #2",
+      "stem": "Ambience",
+      "source": "fan",
+      "onset_ms": 154.27,
+      "sample": 6057600
+    },
+    {
+      "frame": 3918,
+      "action": "Interview room tone #3",
+      "stem": "Ambience",
+      "source": "room",
+      "onset_ms": 223.65,
+      "sample": 6268800
+    },
+    {
+      "frame": 4088,
+      "action": "Afternoon street exit",
+      "stem": "Ambience",
+      "source": "street",
+      "onset_ms": 82.62,
+      "sample": 6540800
+    },
+    {
+      "frame": 4096,
+      "action": "Office exit door",
+      "stem": "Foley_SFX",
+      "source": "door",
+      "onset_ms": 153.08,
+      "sample": 6553600
+    },
+    {
+      "frame": 4178,
+      "action": "Evening room tone #1",
+      "stem": "Ambience",
+      "source": "room",
+      "onset_ms": 271.96,
+      "sample": 6684800
+    },
+    {
+      "frame": 4178,
+      "action": "Evening window street #1",
+      "stem": "Ambience",
+      "source": "street",
+      "onset_ms": 291.75,
+      "sample": 6684800
+    },
+    {
+      "frame": 4206,
+      "action": "Phone vibration email",
+      "stem": "Foley_SFX",
+      "source": "buzz",
+      "onset_ms": 4.31,
+      "sample": 6729600
+    },
+    {
+      "frame": 4444,
+      "action": "Evening room tone #2",
+      "stem": "Ambience",
+      "source": "room",
+      "onset_ms": 223.65,
+      "sample": 7110400
+    },
+    {
+      "frame": 4608,
+      "action": "Evening window street #2",
+      "stem": "Ambience",
+      "source": "street",
+      "onset_ms": 279.85,
+      "sample": 7372800
+    },
+    {
+      "frame": 4668,
+      "action": "Quiet breath after advice",
+      "stem": "Foley_SFX",
+      "source": "breath",
+      "onset_ms": 28.58,
+      "sample": 7468800
+    },
+    {
+      "frame": 4710,
+      "action": "Evening room tone #3",
+      "stem": "Ambience",
+      "source": "room",
+      "onset_ms": 223.62,
+      "sample": 7536000
+    },
+    {
+      "frame": 4812,
+      "action": "Weekend morning birds",
+      "stem": "Ambience",
+      "source": "bird",
+      "onset_ms": 201.33,
+      "sample": 7699200
+    },
+    {
+      "frame": 4812,
+      "action": "Weekend room tone #1",
+      "stem": "Ambience",
+      "source": "room",
+      "onset_ms": 271.96,
+      "sample": 7699200
+    },
+    {
+      "frame": 4818,
+      "action": "Mom incoming ring 1",
+      "stem": "Foley_SFX",
+      "source": "ring",
+      "onset_ms": 1.31,
+      "sample": 7708800
+    },
+    {
+      "frame": 4852,
+      "action": "Mom incoming ring 2",
+      "stem": "Foley_SFX",
+      "source": "ring",
+      "onset_ms": 1.31,
+      "sample": 7763200
+    },
+    {
+      "frame": 4882,
+      "action": "Tap Accept Mom call",
+      "stem": "Foley_SFX",
+      "source": "pick",
+      "onset_ms": 11.25,
+      "sample": 7811200
+    },
+    {
+      "frame": 5078,
+      "action": "Weekend room tone #2",
+      "stem": "Ambience",
+      "source": "room",
+      "onset_ms": 223.65,
+      "sample": 8124800
+    },
+    {
+      "frame": 5344,
+      "action": "Weekend room tone #3",
+      "stem": "Ambience",
+      "source": "room",
+      "onset_ms": 223.65,
+      "sample": 8550400
+    },
+    {
+      "frame": 5384,
+      "action": "Quiet breath after away",
+      "stem": "Foley_SFX",
+      "source": "breath",
+      "onset_ms": 28.58,
+      "sample": 8614400
+    },
+    {
+      "frame": 5608,
+      "action": "Final night room tone #1",
+      "stem": "Ambience",
+      "source": "room",
+      "onset_ms": 271.96,
+      "sample": 8972800
+    },
+    {
+      "frame": 5608,
+      "action": "Final night window street #1",
+      "stem": "Ambience",
+      "source": "street",
+      "onset_ms": 463.21,
+      "sample": 8972800
+    },
+    {
+      "frame": 5646,
+      "action": "Tap Edit contact",
+      "stem": "Foley_SFX",
+      "source": "pick",
+      "onset_ms": 11.25,
+      "sample": 9033600
+    },
+    {
+      "frame": 5698,
+      "action": "Edit keystroke 1",
+      "stem": "Foley_SFX",
+      "source": "tap",
+      "onset_ms": 1.6,
+      "sample": 9116800
+    },
+    {
+      "frame": 5718,
+      "action": "Edit keystroke 2",
+      "stem": "Foley_SFX",
+      "source": "tap",
+      "onset_ms": 0.67,
+      "sample": 9148800
+    },
+    {
+      "frame": 5736,
+      "action": "Edit keystroke 3",
+      "stem": "Foley_SFX",
+      "source": "tap",
+      "onset_ms": 35.19,
+      "sample": 9177600
+    },
+    {
+      "frame": 5754,
+      "action": "Edit keystroke 4",
+      "stem": "Foley_SFX",
+      "source": "tap",
+      "onset_ms": 1.67,
+      "sample": 9206400
+    },
+    {
+      "frame": 5772,
+      "action": "Edit keystroke 5",
+      "stem": "Foley_SFX",
+      "source": "tap",
+      "onset_ms": 1.58,
+      "sample": 9235200
+    },
+    {
+      "frame": 5796,
+      "action": "Edit keystroke 6",
+      "stem": "Foley_SFX",
+      "source": "tap",
+      "onset_ms": 55.85,
+      "sample": 9273600
+    },
+    {
+      "frame": 5874,
+      "action": "Final night room tone #2",
+      "stem": "Ambience",
+      "source": "room",
+      "onset_ms": 223.65,
+      "sample": 9398400
+    },
+    {
+      "frame": 5942,
+      "action": "Tap Save Dad — Home",
+      "stem": "Foley_SFX",
+      "source": "pick",
+      "onset_ms": 11.25,
+      "sample": 9507200
+    },
+    {
+      "frame": 6018,
+      "action": "Pillow settle",
+      "stem": "Foley_SFX",
+      "source": "cloth",
+      "onset_ms": 17.42,
+      "sample": 9628800
+    },
+    {
+      "frame": 6068,
+      "action": "Final night window street #2",
+      "stem": "Ambience",
+      "source": "street",
+      "onset_ms": 304.58,
+      "sample": 9708800
+    },
+    {
+      "frame": 6068,
+      "action": "Peaceful breath",
+      "stem": "Foley_SFX",
+      "source": "breath",
+      "onset_ms": 28.58,
+      "sample": 9708800
+    },
+    {
+      "frame": 6140,
+      "action": "Final night room tone #3",
+      "stem": "Ambience",
+      "source": "room",
+      "onset_ms": 223.65,
+      "sample": 9824000
+    },
+    {
+      "frame": 6342,
+      "action": "Final piano resolution",
+      "stem": "Music",
+      "source": "resolve",
+      "onset_ms": 43.77,
+      "sample": 10147200
+    },
+    {
+      "frame": 6406,
+      "action": "Final night room tone #4",
+      "stem": "Ambience",
+      "source": "room",
+      "onset_ms": 223.5,
+      "sample": 10249600
+    }
+  ],
+  "source_project": "/Volumes/Salim_EX/salim/production_house/big_brother/stories/980_22-dec-26_dads_number_film",
+  "native_art_px": [
+    1024,
+    576
+  ],
+  "delivery_px": [
+    3840,
+    2160
+  ],
+  "hd_copy_px": [
+    1920,
+    1080
+  ],
+  "generation": [
+    {
+      "key": "freeze",
+      "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+      "model": "mlx-community/flux2-klein-4b-4bit",
+      "mflux": "0.25.0",
+      "width": 1024,
+      "height": 576,
+      "steps": 4,
+      "prompt": "Keep this exact young man, same room, same camera, same framing and same lighting. Only change his expression: he has frozen completely, eyes open and fixed on the phone below frame, eyebrows lifted very slightly, lips pressed together, holding his breath. Dry eyes, no tears. Same tousled dark brown hair, light stubble, navy T-shirt, blue window blinds on the left and amber desk lamp on the right. Widescreen single hand-drawn 2D animated feature film frame, mature American independent drama, beautifully art-directed nocturne. Fine expressive tapered ink contours and rich deep indigo cel shadow shapes on characters, painterly gouache backgrounds, pools of amber practical light, desaturated petrol-blue night, atmospheric depth, faint paper tooth. Cinematic, understated, lived-in, no lettering, no borders.",
+      "seed": 4101,
+      "refs": [
+        "near"
+      ],
+      "seconds": 716.28,
+      "peak_mlx_gb": 5.49
+    },
+    {
+      "key": "chest",
+      "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+      "model": "mlx-community/flux2-klein-4b-4bit",
+      "mflux": "0.25.0",
+      "width": 1024,
+      "height": 576,
+      "steps": 4,
+      "prompt": "Keep this exact young man, the same bedroom, same camera position and same lighting. Change his pose: he sits on the edge of the bed with his eyes closed, holding the dark smartphone flat against the middle of his chest with both hands, one hand over the other, five fingers on each hand, head bowed slightly, shoulders lowered after a long breath, both bare feet flat on the floor. Same navy T-shirt and dark jeans, blinds on the left, amber desk lamp and books on the right. Widescreen single hand-drawn 2D animated feature film frame, mature American independent drama, beautifully art-directed nocturne. Fine expressive tapered ink contours and rich deep indigo cel shadow shapes on characters, painterly gouache backgrounds, pools of amber practical light, desaturated petrol-blue night, atmospheric depth, faint paper tooth. Cinematic, understated, lived-in, no lettering, no borders.",
+      "seed": 4102,
+      "refs": [
+        "bed"
+      ],
+      "seconds": 151.89,
+      "peak_mlx_gb": 5.59
+    },
+    {
+      "key": "rejection",
+      "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+      "model": "mlx-community/flux2-klein-4b-4bit",
+      "mflux": "0.25.0",
+      "width": 1024,
+      "height": 576,
+      "steps": 4,
+      "prompt": "Keep this exact young man and the same bedroom from the same camera position, but it is early evening at blue hour, the window behind the blinds is a fading deep blue with a last thin line of orange dusk, the amber desk lamp on the right is on. He sits on the edge of the bed, forearms resting on his knees, a dark smartphone held loosely in one hand low between his knees, looking down at the floor, jaw tight, disappointed but composed. Same navy T-shirt and dark jeans, both feet flat on the floor. Widescreen single hand-drawn 2D animated feature film frame, mature American independent drama, beautifully art-directed nocturne. Fine expressive tapered ink contours and rich deep indigo cel shadow shapes on characters, painterly gouache backgrounds, pools of amber practical light, desaturated petrol-blue night, atmospheric depth, faint paper tooth. Cinematic, understated, lived-in, no lettering, no borders.",
+      "seed": 4103,
+      "refs": [
+        "bed"
+      ],
+      "seconds": 61.58,
+      "peak_mlx_gb": 5.49
+    },
+    {
+      "key": "jaw",
+      "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+      "model": "mlx-community/flux2-klein-4b-4bit",
+      "mflux": "0.25.0",
+      "width": 1024,
+      "height": 576,
+      "steps": 4,
+      "prompt": "Keep this exact young man in the same true right side profile, same framing and same room. Change only the moment: early evening, his jaw is set and tight, lips closed in a thin line, eyes lowered, a muscle tense along the jaw, disappointed but holding it in. Same hair, light stubble and navy T-shirt, deep blue window on the left, warm lamp rim on the right. Widescreen single hand-drawn 2D animated feature film frame, mature American independent drama, beautifully art-directed nocturne. Fine expressive tapered ink contours and rich deep indigo cel shadow shapes on characters, painterly gouache backgrounds, pools of amber practical light, desaturated petrol-blue night, atmospheric depth, faint paper tooth. Cinematic, understated, lived-in, no lettering, no borders.",
+      "seed": 4104,
+      "refs": [
+        "profile"
+      ],
+      "seconds": 59.5,
+      "peak_mlx_gb": 5.59
+    },
+    {
+      "key": "chair",
+      "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+      "model": "mlx-community/flux2-klein-4b-4bit",
+      "mflux": "0.25.0",
+      "width": 1024,
+      "height": 576,
+      "steps": 4,
+      "prompt": "Quiet small American apartment bedroom at night seen from the bed. An empty simple wooden desk chair stands pushed slightly away from a small wooden desk against the wall. A closed laptop, a few books and a water bottle on the desk, a black metal arm desk lamp casting a warm amber pool of light onto the desk and the empty chair seat, a grey jacket hanging on the chair back. Painted drywall with a white baseboard, a wall outlet, cool blue night light from blinds on the left edge. The empty chair is the subject. No people. Widescreen single hand-drawn 2D animated feature film frame, mature American independent drama, beautifully art-directed nocturne. Fine expressive tapered ink contours and rich deep indigo cel shadow shapes on characters, painterly gouache backgrounds, pools of amber practical light, desaturated petrol-blue night, atmospheric depth, faint paper tooth. Cinematic, understated, lived-in, no lettering, no borders.",
+      "seed": 4105,
+      "refs": [],
+      "seconds": 45.97,
+      "peak_mlx_gb": 5.59
+    },
+    {
+      "key": "home_smile",
+      "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+      "model": "mlx-community/flux2-klein-4b-4bit",
+      "mflux": "0.25.0",
+      "width": 1024,
+      "height": 576,
+      "steps": 4,
+      "prompt": "Keep this exact young man, same room, same camera, same framing and same lighting. Only change his expression: a small peaceful smile with closed lips, eyes calm and soft, gazing down at the warm glow of his phone below frame, relief on his face, no tears. Same tousled dark brown hair, light stubble, navy T-shirt, blue window blinds on the left and amber desk lamp on the right. Widescreen single hand-drawn 2D animated feature film frame, mature American independent drama, beautifully art-directed nocturne. Fine expressive tapered ink contours and rich deep indigo cel shadow shapes on characters, painterly gouache backgrounds, pools of amber practical light, desaturated petrol-blue night, atmospheric depth, faint paper tooth. Cinematic, understated, lived-in, no lettering, no borders.",
+      "seed": 4106,
+      "refs": [
+        "near"
+      ],
+      "seconds": 79.65,
+      "peak_mlx_gb": 5.59
+    },
+    {
+      "key": "rest",
+      "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+      "model": "mlx-community/flux2-klein-4b-4bit",
+      "mflux": "0.25.0",
+      "width": 1024,
+      "height": 576,
+      "steps": 4,
+      "prompt": "This exact young man now lies in bed at night on his side facing the camera, his head resting on a white pillow, eyes gently closed, a calm faint smile, a slate blue blanket pulled up over his shoulder. On the pillow beside his face lies a dark smartphone whose screen glows softly, lighting his cheek with a gentle cool light. The rest of the room is dark petrol blue with stripes of window light from blinds behind, a faint amber glow from a desk lamp far on the right. Medium close shot, only one person. Widescreen single hand-drawn 2D animated feature film frame, mature American independent drama, beautifully art-directed nocturne. Fine expressive tapered ink contours and rich deep indigo cel shadow shapes on characters, painterly gouache backgrounds, pools of amber practical light, desaturated petrol-blue night, atmospheric depth, faint paper tooth. Cinematic, understated, lived-in, no lettering, no borders.",
+      "seed": 4107,
+      "refs": [
+        "close_ref"
+      ],
+      "seconds": 65.9,
+      "peak_mlx_gb": 5.59
+    },
+    {
+      "key": "pillow",
+      "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+      "model": "mlx-community/flux2-klein-4b-4bit",
+      "mflux": "0.25.0",
+      "width": 1024,
+      "height": 576,
+      "steps": 4,
+      "prompt": "Overhead view looking straight down onto a bed at night. A dark smartphone lies face up and perfectly flat on a white pillow, upright portrait orientation, its blank dark navy screen facing straight up at the camera, all four corners visible, the phone occupying the right-center third of the frame. On the left side of the frame the top of a sleeping young man's head with tousled dark brown hair and his closed eyes rest on the same pillow, softly out of focus. Slate blue blanket at the bottom, soft stripes of cool window light, faint amber glow. The phone is in sharp focus. No symbols or graphics. Widescreen single hand-drawn 2D animated feature film frame, mature American independent drama, beautifully art-directed nocturne. Fine expressive tapered ink contours and rich deep indigo cel shadow shapes on characters, painterly gouache backgrounds, pools of amber practical light, desaturated petrol-blue night, atmospheric depth, faint paper tooth. Cinematic, understated, lived-in, no lettering, no borders.",
+      "seed": 4108,
+      "refs": [],
+      "seconds": 44.33,
+      "peak_mlx_gb": 5.59
+    },
+    {
+      "key": "day_ext",
+      "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+      "model": "mlx-community/flux2-klein-4b-4bit",
+      "mflux": "0.25.0",
+      "width": 1024,
+      "height": 576,
+      "steps": 4,
+      "prompt": "Keep this exact street view, the same red brick apartment building, fire escape, branches, utility wires and camera angle, but change the time to early morning: low soft golden sunlight from the left, pale blue sky with light haze, the windows reflect the sky, the third floor window on the right has its blinds half open, a parked sedan on the street below, the street dry. No people. Widescreen single hand-drawn 2D animated feature film frame, mature American independent drama, beautifully art-directed daylight. Fine expressive tapered ink contours and broad shaped cool cel shadow shapes on characters, painterly gouache backgrounds, soft natural daylight with one clear sun or window direction, gentle warm highlights and cool blue-grey shadows, atmospheric depth, faint paper tooth. Cinematic, understated, lived-in, no lettering, no readable signs, no logos, no borders.",
+      "seed": 5101,
+      "refs": [
+        "night"
+      ],
+      "seconds": 72.36,
+      "peak_mlx_gb": 5.49
+    },
+    {
+      "key": "wake",
+      "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+      "model": "mlx-community/flux2-klein-4b-4bit",
+      "mflux": "0.25.0",
+      "width": 1024,
+      "height": 576,
+      "steps": 4,
+      "prompt": "The same small bedroom from the same camera position, now in the morning: cool soft daylight through the window blinds on the left throws gentle stripes across the room, the desk lamp on the right is switched off. This exact young man lies in the bed under a slate blue blanket, head on the white pillow, eyes just opened, turned toward the small bedside table where his dark smartphone rests beside a glass of water. Navy T-shirt, tousled dark brown hair, sleepy, calm. Widescreen single hand-drawn 2D animated feature film frame, mature American independent drama, beautifully art-directed daylight. Fine expressive tapered ink contours and broad shaped cool cel shadow shapes on characters, painterly gouache backgrounds, soft natural daylight with one clear sun or window direction, gentle warm highlights and cool blue-grey shadows, atmospheric depth, faint paper tooth. Cinematic, understated, lived-in, no lettering, no readable signs, no logos, no borders.",
+      "seed": 5102,
+      "refs": [
+        "bed"
+      ],
+      "seconds": 61.47,
+      "peak_mlx_gb": 5.59
+    },
+    {
+      "key": "wake_smile",
+      "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+      "model": "mlx-community/flux2-klein-4b-4bit",
+      "mflux": "0.25.0",
+      "width": 1024,
+      "height": 576,
+      "steps": 4,
+      "prompt": "This exact young man lying in bed in the morning, close shot, his head on a white pillow, soft cool daylight from the window and a little warm bounce on his cheek, he looks at something just off frame with the smallest quiet smile, lips closed, sleepy eyes. Navy T-shirt, tousled dark brown hair, light stubble. Only one person. Widescreen single hand-drawn 2D animated feature film frame, mature American independent drama, beautifully art-directed daylight. Fine expressive tapered ink contours and broad shaped cool cel shadow shapes on characters, painterly gouache backgrounds, soft natural daylight with one clear sun or window direction, gentle warm highlights and cool blue-grey shadows, atmospheric depth, faint paper tooth. Cinematic, understated, lived-in, no lettering, no readable signs, no logos, no borders.",
+      "seed": 5103,
+      "refs": [
+        "close_ref"
+      ],
+      "seconds": 42.9,
+      "peak_mlx_gb": 5.59
+    },
+    {
+      "key": "feet",
+      "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+      "model": "mlx-community/flux2-klein-4b-4bit",
+      "mflux": "0.25.0",
+      "width": 1024,
+      "height": 576,
+      "steps": 4,
+      "prompt": "Low close view at floor level beside a bed in a small American apartment in the morning: a young man's two bare feet have just stepped down flat onto a worn light oak laminate floor, five toes on each foot, ankles and the cuffs of navy sweatpants visible, the edge of a slate blue blanket hanging from the bed frame, warm morning sunlight stripes from blinds across the floor, a white baseboard and a wall outlet in the background. Natural adult anatomy. Widescreen single hand-drawn 2D animated feature film frame, mature American independent drama, beautifully art-directed daylight. Fine expressive tapered ink contours and broad shaped cool cel shadow shapes on characters, painterly gouache backgrounds, soft natural daylight with one clear sun or window direction, gentle warm highlights and cool blue-grey shadows, atmospheric depth, faint paper tooth. Cinematic, understated, lived-in, no lettering, no readable signs, no logos, no borders.",
+      "seed": 5104,
+      "refs": [],
+      "seconds": 34.03,
+      "peak_mlx_gb": 5.59
+    },
+    {
+      "key": "bathroom",
+      "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+      "model": "mlx-community/flux2-klein-4b-4bit",
+      "mflux": "0.25.0",
+      "width": 1024,
+      "height": 576,
+      "steps": 4,
+      "prompt": "Inside a small American apartment in the morning, view down a short hallway to an open bathroom doorway, the bathroom light is on, a white pedestal sink with a chrome faucet running water, a mirror cabinet, a blue towel on a hook, white tiles, a light switch beside the door frame, painted drywall and baseboards, soft daylight from the left. No people. Widescreen single hand-drawn 2D animated feature film frame, mature American independent drama, beautifully art-directed daylight. Fine expressive tapered ink contours and broad shaped cool cel shadow shapes on characters, painterly gouache backgrounds, soft natural daylight with one clear sun or window direction, gentle warm highlights and cool blue-grey shadows, atmospheric depth, faint paper tooth. Cinematic, understated, lived-in, no lettering, no readable signs, no logos, no borders.",
+      "seed": 5105,
+      "refs": [],
+      "seconds": 30.5,
+      "peak_mlx_gb": 5.59
+    },
+    {
+      "key": "crosswalk",
+      "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+      "model": "mlx-community/flux2-klein-4b-4bit",
+      "mflux": "0.25.0",
+      "width": 1024,
+      "height": 576,
+      "steps": 4,
+      "prompt": "This exact young man stands waiting at a street corner on an ordinary American residential street in the morning, full figure, medium wide shot from across the street. Backpack straps over both shoulders, charcoal zip jacket over a grey T-shirt, dark jeans, white sneakers, both feet planted on the concrete curb. A pedestrian signal pole beside him, painted white crosswalk stripes on the asphalt, parked cars, two and three story brick and sided apartment buildings, street trees, a small corner coffee shop with blank awning, crisp low morning sun from the left casting long shadows to the right. Widescreen single hand-drawn 2D animated feature film frame, mature American independent drama, beautifully art-directed daylight. Fine expressive tapered ink contours and broad shaped cool cel shadow shapes on characters, painterly gouache backgrounds, soft natural daylight with one clear sun or window direction, gentle warm highlights and cool blue-grey shadows, atmospheric depth, faint paper tooth. Cinematic, understated, lived-in, no lettering, no readable signs, no logos, no borders.",
+      "seed": 5106,
+      "refs": [
+        "face"
+      ],
+      "seconds": 36.49,
+      "peak_mlx_gb": 5.59
+    },
+    {
+      "key": "bus",
+      "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+      "model": "mlx-community/flux2-klein-4b-4bit",
+      "mflux": "0.25.0",
+      "width": 1024,
+      "height": 576,
+      "steps": 4,
+      "prompt": "Inside an American city transit bus in the morning. This exact young man sits in a window seat, side view facing left, a backpack on his lap with both hands resting on top of it, looking out of the window at the passing street. Charcoal zip jacket over a grey T-shirt. Blue patterned fabric seats, yellow grab poles, plain dark grey metal window sill with no stickers, no signs and no lettering, bright window daylight on the left side of his face, softly blurred apartment buildings and trees outside. Only a few other passengers far behind, faces not visible. Widescreen single hand-drawn 2D animated feature film frame, mature American independent drama, beautifully art-directed daylight. Fine expressive tapered ink contours and broad shaped cool cel shadow shapes on characters, painterly gouache backgrounds, soft natural daylight with one clear sun or window direction, gentle warm highlights and cool blue-grey shadows, atmospheric depth, faint paper tooth. Cinematic, understated, lived-in, no lettering, no readable signs, no logos, no borders.",
+      "seed": 5207,
+      "refs": [
+        "face"
+      ],
+      "seconds": 38.24,
+      "peak_mlx_gb": 5.14
+    },
+    {
+      "key": "office_a",
+      "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+      "model": "mlx-community/flux2-klein-4b-4bit",
+      "mflux": "0.25.0",
+      "width": 1024,
+      "height": 576,
+      "steps": 4,
+      "prompt": "A small ordinary American office in daytime. Over the shoulder shot from behind a woman supervisor standing in the left foreground with her back to the camera, dark shoulder length hair, navy blouse, holding a printed report. Across the desk, this exact young man sits at his computer desk, turned toward her and looking up at her with a modest surprised smile, lips closed. He wears a heather grey crewneck sweater. Two monitors, a mug, desk plants, ceiling panel lights, daylight from a window on the right. Widescreen single hand-drawn 2D animated feature film frame, mature American independent drama, beautifully art-directed daylight. Fine expressive tapered ink contours and broad shaped cool cel shadow shapes on characters, painterly gouache backgrounds, soft natural daylight with one clear sun or window direction, gentle warm highlights and cool blue-grey shadows, atmospheric depth, faint paper tooth. Cinematic, understated, lived-in, no lettering, no readable signs, no logos, no borders.",
+      "seed": 5108,
+      "refs": [
+        "face"
+      ],
+      "seconds": 34.15,
+      "peak_mlx_gb": 5.59
+    },
+    {
+      "key": "office_b",
+      "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+      "model": "mlx-community/flux2-klein-4b-4bit",
+      "mflux": "0.25.0",
+      "width": 1024,
+      "height": 576,
+      "steps": 4,
+      "prompt": "A small ordinary American office in daytime. Over the shoulder shot from behind a young man seated at his desk in the right foreground, only the back of his head with tousled dark brown hair and the shoulder of his heather grey sweater visible. Facing the camera, a woman supervisor in her forties with warm brown skin and dark shoulder length hair, navy blouse, stands beside the desk holding a printed report, giving a kind approving smile with closed lips. Daylight from a window on the left, monitors, desk plants, ceiling panel lights. Widescreen single hand-drawn 2D animated feature film frame, mature American independent drama, beautifully art-directed daylight. Fine expressive tapered ink contours and broad shaped cool cel shadow shapes on characters, painterly gouache backgrounds, soft natural daylight with one clear sun or window direction, gentle warm highlights and cool blue-grey shadows, atmospheric depth, faint paper tooth. Cinematic, understated, lived-in, no lettering, no readable signs, no logos, no borders.",
+      "seed": 5109,
+      "refs": [],
+      "seconds": 30.4,
+      "peak_mlx_gb": 5.59
+    },
+    {
+      "key": "office_desk",
+      "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+      "model": "mlx-community/flux2-klein-4b-4bit",
+      "mflux": "0.25.0",
+      "width": 1024,
+      "height": 576,
+      "steps": 4,
+      "prompt": "This exact young man sits alone at his office desk, three-quarter side view, holding a dark smartphone in his right hand at chest height, five fingers wrapping the phone, looking down at it with a faint wistful smile, lips closed. Heather grey crewneck sweater. Two monitors with soft blank screens, a mug, a desk plant, daylight from a window on the right, quiet office behind him softly blurred, colleagues far away. Widescreen single hand-drawn 2D animated feature film frame, mature American independent drama, beautifully art-directed daylight. Fine expressive tapered ink contours and broad shaped cool cel shadow shapes on characters, painterly gouache backgrounds, soft natural daylight with one clear sun or window direction, gentle warm highlights and cool blue-grey shadows, atmospheric depth, faint paper tooth. Cinematic, understated, lived-in, no lettering, no readable signs, no logos, no borders.",
+      "seed": 5110,
+      "refs": [
+        "face"
+      ],
+      "seconds": 34.06,
+      "peak_mlx_gb": 5.59
+    },
+    {
+      "key": "phone_day",
+      "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+      "model": "mlx-community/flux2-klein-4b-4bit",
+      "mflux": "0.25.0",
+      "width": 1024,
+      "height": 576,
+      "steps": 4,
+      "prompt": "Keep this exact hand, the exact same phone position, size, angle and framing, the screen still completely blank dark navy. Change only the light: soft cool morning daylight from a window, the rumpled quilt behind is light slate blue and grey in daylight, gentle warm highlight on the knuckles. No symbols or graphics on the screen. Widescreen single hand-drawn 2D animated feature film frame, mature American independent drama, beautifully art-directed daylight. Fine expressive tapered ink contours and broad shaped cool cel shadow shapes on characters, painterly gouache backgrounds, soft natural daylight with one clear sun or window direction, gentle warm highlights and cool blue-grey shadows, atmospheric depth, faint paper tooth. Cinematic, understated, lived-in, no lettering, no readable signs, no logos, no borders.",
+      "seed": 5111,
+      "refs": [
+        "phone"
+      ],
+      "seconds": 54.82,
+      "peak_mlx_gb": 5.59
+    },
+    {
+      "key": "phone_office",
+      "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+      "model": "mlx-community/flux2-klein-4b-4bit",
+      "mflux": "0.25.0",
+      "width": 1024,
+      "height": 576,
+      "steps": 4,
+      "prompt": "Keep this exact hand, the exact same phone position, size, angle and framing, the screen still completely blank dark navy. Change only the background and light: behind the hand is now a softly blurred light wooden office desk with a keyboard edge and a mug, bright neutral office daylight, a gentle highlight on the knuckles. No symbols or graphics on the screen. Widescreen single hand-drawn 2D animated feature film frame, mature American independent drama, beautifully art-directed daylight. Fine expressive tapered ink contours and broad shaped cool cel shadow shapes on characters, painterly gouache backgrounds, soft natural daylight with one clear sun or window direction, gentle warm highlights and cool blue-grey shadows, atmospheric depth, faint paper tooth. Cinematic, understated, lived-in, no lettering, no readable signs, no logos, no borders.",
+      "seed": 5112,
+      "refs": [
+        "phone"
+      ],
+      "seconds": 55.37,
+      "peak_mlx_gb": 5.59
+    },
+    {
+      "key": "lobby",
+      "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+      "model": "mlx-community/flux2-klein-4b-4bit",
+      "mflux": "0.25.0",
+      "width": 1024,
+      "height": 576,
+      "steps": 4,
+      "prompt": "This exact young man sits waiting on a chair in a quiet corporate lobby in the afternoon, full figure, medium wide shot from the side. Light blue pressed button-down shirt, navy chinos, brown shoes, both feet flat on the floor, a slim folder resting on his knees under his two hands, back straight, he takes a breath, nervous but hopeful. Glass wall, a potted plant, a low table, blank wall art, neutral grey carpet, soft daylight from tall windows on the left. Widescreen single hand-drawn 2D animated feature film frame, mature American independent drama, beautifully art-directed daylight. Fine expressive tapered ink contours and broad shaped cool cel shadow shapes on characters, painterly gouache backgrounds, soft natural daylight with one clear sun or window direction, gentle warm highlights and cool blue-grey shadows, atmospheric depth, faint paper tooth. Cinematic, understated, lived-in, no lettering, no readable signs, no logos, no borders.",
+      "seed": 5113,
+      "refs": [
+        "face"
+      ],
+      "seconds": 34.41,
+      "peak_mlx_gb": 5.59
+    },
+    {
+      "key": "int_e",
+      "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+      "model": "mlx-community/flux2-klein-4b-4bit",
+      "mflux": "0.25.0",
+      "width": 1024,
+      "height": 576,
+      "steps": 4,
+      "prompt": "A job interview in a small American office meeting room. Over the shoulder shot from behind a male interviewer in the left foreground, his back to the camera, short brown hair, dark grey shirt with a white collar. Across a light wooden table, this exact young man in a light blue pressed button-down shirt sits upright, attentive, listening with closed lips, his two hands folded on the table beside a glass of water. Daylight from a large window on the right, a whiteboard with no writing behind him. Widescreen single hand-drawn 2D animated feature film frame, mature American independent drama, beautifully art-directed daylight. Fine expressive tapered ink contours and broad shaped cool cel shadow shapes on characters, painterly gouache backgrounds, soft natural daylight with one clear sun or window direction, gentle warm highlights and cool blue-grey shadows, atmospheric depth, faint paper tooth. Cinematic, understated, lived-in, no lettering, no readable signs, no logos, no borders.",
+      "seed": 5114,
+      "refs": [
+        "face"
+      ],
+      "seconds": 34.61,
+      "peak_mlx_gb": 5.59
+    },
+    {
+      "key": "int_i",
+      "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+      "model": "mlx-community/flux2-klein-4b-4bit",
+      "mflux": "0.25.0",
+      "width": 1024,
+      "height": 576,
+      "steps": 4,
+      "prompt": "A job interview in a small American office meeting room. Over the shoulder shot from behind a young man in the right foreground, only the back of his head with tousled dark brown hair and the shoulder of his light blue pressed shirt visible. Facing the camera across a light wooden table, a male interviewer in his late forties with short brown hair greying at the temples, dark grey button shirt with a white collar, listening attentively with closed lips, a notepad and pen in front of him. Daylight from a large window on the left, a plant, neutral walls. Widescreen single hand-drawn 2D animated feature film frame, mature American independent drama, beautifully art-directed daylight. Fine expressive tapered ink contours and broad shaped cool cel shadow shapes on characters, painterly gouache backgrounds, soft natural daylight with one clear sun or window direction, gentle warm highlights and cool blue-grey shadows, atmospheric depth, faint paper tooth. Cinematic, understated, lived-in, no lettering, no readable signs, no logos, no borders.",
+      "seed": 5115,
+      "refs": [],
+      "seconds": 30.59,
+      "peak_mlx_gb": 5.59
+    },
+    {
+      "key": "exit",
+      "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+      "model": "mlx-community/flux2-klein-4b-4bit",
+      "mflux": "0.25.0",
+      "width": 1024,
+      "height": 576,
+      "steps": 4,
+      "prompt": "This exact young man stands on the sidewalk outside the glass entrance of a mid-rise American office building in the late afternoon, medium wide shot, light blue pressed button-down shirt and navy chinos, holding a slim folder at his side in one hand, both feet planted, looking up the street with a quiet hopeful expression. Street trees, a crosswalk, parked cars, warm low sun from the right, long shadows to the left. No readable signs. Widescreen single hand-drawn 2D animated feature film frame, mature American independent drama, beautifully art-directed daylight. Fine expressive tapered ink contours and broad shaped cool cel shadow shapes on characters, painterly gouache backgrounds, soft natural daylight with one clear sun or window direction, gentle warm highlights and cool blue-grey shadows, atmospheric depth, faint paper tooth. Cinematic, understated, lived-in, no lettering, no readable signs, no logos, no borders.",
+      "seed": 5116,
+      "refs": [
+        "face"
+      ],
+      "seconds": 34.74,
+      "peak_mlx_gb": 5.59
+    },
+    {
+      "key": "mom_wide",
+      "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+      "model": "mlx-community/flux2-klein-4b-4bit",
+      "mflux": "0.25.0",
+      "width": 1024,
+      "height": 576,
+      "steps": 4,
+      "prompt": "The same small bedroom from the same camera position, on a bright weekend morning: soft daylight through the blinds of the window on the left, the desk lamp on the right switched off. This exact young man sits on the edge of the bed, three-quarter side view, holding one dark smartphone up to his ear with his right hand while listening calmly, his left hand completely empty resting flat on his knee, both feet on the floor. Soft heather grey long-sleeve T-shirt, dark sweatpants. Only one phone in the room. Widescreen single hand-drawn 2D animated feature film frame, mature American independent drama, beautifully art-directed daylight. Fine expressive tapered ink contours and broad shaped cool cel shadow shapes on characters, painterly gouache backgrounds, soft natural daylight with one clear sun or window direction, gentle warm highlights and cool blue-grey shadows, atmospheric depth, faint paper tooth. Cinematic, understated, lived-in, no lettering, no readable signs, no logos, no borders.",
+      "seed": 5217,
+      "refs": [
+        "bed"
+      ],
+      "seconds": 57.54,
+      "peak_mlx_gb": 5.59
+    },
+    {
+      "key": "mom_close",
+      "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+      "model": "mlx-community/flux2-klein-4b-4bit",
+      "mflux": "0.25.0",
+      "width": 1024,
+      "height": 576,
+      "steps": 4,
+      "prompt": "Close three-quarter rear view over this exact young man's right shoulder in his bedroom on a bright morning: we see the back and side of his head, his ear, the edge of his cheek and lowered eyelashes, his face mostly turned away from the camera. He holds a dark smartphone a little away from his ear in his left hand and looks down at its screen, quiet and thinking. Soft heather grey long-sleeve T-shirt. Soft daylight from the window blinds beyond him. Widescreen single hand-drawn 2D animated feature film frame, mature American independent drama, beautifully art-directed daylight. Fine expressive tapered ink contours and broad shaped cool cel shadow shapes on characters, painterly gouache backgrounds, soft natural daylight with one clear sun or window direction, gentle warm highlights and cool blue-grey shadows, atmospheric depth, faint paper tooth. Cinematic, understated, lived-in, no lettering, no readable signs, no logos, no borders.",
+      "seed": 5118,
+      "refs": [
+        "close_ref"
+      ],
+      "seconds": 40.69,
+      "peak_mlx_gb": 5.59
+    },
+    {
+      "key": "mom_smile",
+      "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+      "model": "mlx-community/flux2-klein-4b-4bit",
+      "mflux": "0.25.0",
+      "width": 1024,
+      "height": 576,
+      "steps": 4,
+      "prompt": "Keep this exact young man and the same three-quarter close framing, but it is a bright morning: soft cool daylight from the window blinds on the left, the lamp switched off. He wears a soft heather grey long-sleeve T-shirt. He gives a small relieved smile with closed lips, eyes slightly glistening but no tears falling, looking down. Tousled dark brown hair, light stubble. Widescreen single hand-drawn 2D animated feature film frame, mature American independent drama, beautifully art-directed daylight. Fine expressive tapered ink contours and broad shaped cool cel shadow shapes on characters, painterly gouache backgrounds, soft natural daylight with one clear sun or window direction, gentle warm highlights and cool blue-grey shadows, atmospheric depth, faint paper tooth. Cinematic, understated, lived-in, no lettering, no readable signs, no logos, no borders.",
+      "seed": 5119,
+      "refs": [
+        "near"
+      ],
+      "seconds": 56.99,
+      "peak_mlx_gb": 5.59
+    },
+    {
+      "key": "dad2",
+      "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+      "model": "mlx-community/flux2-klein-4b-4bit",
+      "mflux": "0.25.0",
+      "width": 1024,
+      "height": 576,
+      "steps": 4,
+      "prompt": "A warm fictional family snapshot: this same smiling middle-aged father with a dark mustache, wearing a red plaid shirt and a canvas apron, stands at a backyard charcoal grill on a summer evening holding tongs and laughing toward the camera, a wooden fence and green trees behind him, golden late sunlight. Waist-up, natural adult anatomy, five fingers. Widescreen single hand-drawn 2D animated feature film frame, mature American independent drama, beautifully art-directed daylight. Fine expressive tapered ink contours and broad shaped cool cel shadow shapes on characters, painterly gouache backgrounds, soft natural daylight with one clear sun or window direction, gentle warm highlights and cool blue-grey shadows, atmospheric depth, faint paper tooth. Cinematic, understated, lived-in, no lettering, no readable signs, no logos, no borders.",
+      "seed": 5120,
+      "refs": [
+        "father"
+      ],
+      "seconds": 35.01,
+      "peak_mlx_gb": 5.59
+    },
+    {
+      "key": "dad3",
+      "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+      "model": "mlx-community/flux2-klein-4b-4bit",
+      "mflux": "0.25.0",
+      "width": 1024,
+      "height": 576,
+      "steps": 4,
+      "prompt": "A warm fictional family snapshot: this same middle-aged father with a dark mustache sits in a small aluminum fishing boat on a calm lake with a smiling young boy of about eight with dark brown hair in an orange life vest beside him, the father holds a fishing rod, both smile at the camera, late afternoon light, pine trees on the shore. Widescreen single hand-drawn 2D animated feature film frame, mature American independent drama, beautifully art-directed daylight. Fine expressive tapered ink contours and broad shaped cool cel shadow shapes on characters, painterly gouache backgrounds, soft natural daylight with one clear sun or window direction, gentle warm highlights and cool blue-grey shadows, atmospheric depth, faint paper tooth. Cinematic, understated, lived-in, no lettering, no readable signs, no logos, no borders.",
+      "seed": 5121,
+      "refs": [
+        "father"
+      ],
+      "seconds": 35.11,
+      "peak_mlx_gb": 5.59
+    }
+  ]
+}

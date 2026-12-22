@@ -1,0 +1,16 @@
+{
+  "key": "lobby",
+  "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+  "model": "mlx-community/flux2-klein-4b-4bit",
+  "mflux": "0.25.0",
+  "width": 1024,
+  "height": 576,
+  "steps": 4,
+  "prompt": "This exact young man sits waiting on a chair in a quiet corporate lobby in the afternoon, full figure, medium wide shot from the side. Light blue pressed button-down shirt, navy chinos, brown shoes, both feet flat on the floor, a slim folder resting on his knees under his two hands, back straight, he takes a breath, nervous but hopeful. Glass wall, a potted plant, a low table, blank wall art, neutral grey carpet, soft daylight from tall windows on the left. Widescreen single hand-drawn 2D animated feature film frame, mature American independent drama, beautifully art-directed daylight. Fine expressive tapered ink contours and broad shaped cool cel shadow shapes on characters, painterly gouache backgrounds, soft natural daylight with one clear sun or window direction, gentle warm highlights and cool blue-grey shadows, atmospheric depth, faint paper tooth. Cinematic, understated, lived-in, no lettering, no readable signs, no logos, no borders.",
+  "seed": 5113,
+  "refs": [
+    "face"
+  ],
+  "seconds": 34.41,
+  "peak_mlx_gb": 5.59
+}

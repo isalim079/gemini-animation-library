@@ -1,0 +1,16 @@
+{
+  "key": "rest",
+  "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+  "model": "mlx-community/flux2-klein-4b-4bit",
+  "mflux": "0.25.0",
+  "width": 1024,
+  "height": 576,
+  "steps": 4,
+  "prompt": "This exact young man now lies in bed at night on his side facing the camera, his head resting on a white pillow, eyes gently closed, a calm faint smile, a slate blue blanket pulled up over his shoulder. On the pillow beside his face lies a dark smartphone whose screen glows softly, lighting his cheek with a gentle cool light. The rest of the room is dark petrol blue with stripes of window light from blinds behind, a faint amber glow from a desk lamp far on the right. Medium close shot, only one person. Widescreen single hand-drawn 2D animated feature film frame, mature American independent drama, beautifully art-directed nocturne. Fine expressive tapered ink contours and rich deep indigo cel shadow shapes on characters, painterly gouache backgrounds, pools of amber practical light, desaturated petrol-blue night, atmospheric depth, faint paper tooth. Cinematic, understated, lived-in, no lettering, no borders.",
+  "seed": 4107,
+  "refs": [
+    "close_ref"
+  ],
+  "seconds": 65.9,
+  "peak_mlx_gb": 5.59
+}

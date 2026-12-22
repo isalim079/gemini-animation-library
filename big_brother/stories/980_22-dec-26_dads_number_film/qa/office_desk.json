@@ -1,0 +1,16 @@
+{
+  "key": "office_desk",
+  "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+  "model": "mlx-community/flux2-klein-4b-4bit",
+  "mflux": "0.25.0",
+  "width": 1024,
+  "height": 576,
+  "steps": 4,
+  "prompt": "This exact young man sits alone at his office desk, three-quarter side view, holding a dark smartphone in his right hand at chest height, five fingers wrapping the phone, looking down at it with a faint wistful smile, lips closed. Heather grey crewneck sweater. Two monitors with soft blank screens, a mug, a desk plant, daylight from a window on the right, quiet office behind him softly blurred, colleagues far away. Widescreen single hand-drawn 2D animated feature film frame, mature American independent drama, beautifully art-directed daylight. Fine expressive tapered ink contours and broad shaped cool cel shadow shapes on characters, painterly gouache backgrounds, soft natural daylight with one clear sun or window direction, gentle warm highlights and cool blue-grey shadows, atmospheric depth, faint paper tooth. Cinematic, understated, lived-in, no lettering, no readable signs, no logos, no borders.",
+  "seed": 5110,
+  "refs": [
+    "face"
+  ],
+  "seconds": 34.06,
+  "peak_mlx_gb": 5.59
+}

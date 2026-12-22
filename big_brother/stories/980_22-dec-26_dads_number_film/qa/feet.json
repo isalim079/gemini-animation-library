@@ -1,0 +1,14 @@
+{
+  "key": "feet",
+  "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+  "model": "mlx-community/flux2-klein-4b-4bit",
+  "mflux": "0.25.0",
+  "width": 1024,
+  "height": 576,
+  "steps": 4,
+  "prompt": "Low close view at floor level beside a bed in a small American apartment in the morning: a young man's two bare feet have just stepped down flat onto a worn light oak laminate floor, five toes on each foot, ankles and the cuffs of navy sweatpants visible, the edge of a slate blue blanket hanging from the bed frame, warm morning sunlight stripes from blinds across the floor, a white baseboard and a wall outlet in the background. Natural adult anatomy. Widescreen single hand-drawn 2D animated feature film frame, mature American independent drama, beautifully art-directed daylight. Fine expressive tapered ink contours and broad shaped cool cel shadow shapes on characters, painterly gouache backgrounds, soft natural daylight with one clear sun or window direction, gentle warm highlights and cool blue-grey shadows, atmospheric depth, faint paper tooth. Cinematic, understated, lived-in, no lettering, no readable signs, no logos, no borders.",
+  "seed": 5104,
+  "refs": [],
+  "seconds": 34.03,
+  "peak_mlx_gb": 5.59
+}

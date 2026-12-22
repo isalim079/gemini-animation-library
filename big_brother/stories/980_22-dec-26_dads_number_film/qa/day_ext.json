@@ -1,0 +1,16 @@
+{
+  "key": "day_ext",
+  "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+  "model": "mlx-community/flux2-klein-4b-4bit",
+  "mflux": "0.25.0",
+  "width": 1024,
+  "height": 576,
+  "steps": 4,
+  "prompt": "Keep this exact street view, the same red brick apartment building, fire escape, branches, utility wires and camera angle, but change the time to early morning: low soft golden sunlight from the left, pale blue sky with light haze, the windows reflect the sky, the third floor window on the right has its blinds half open, a parked sedan on the street below, the street dry. No people. Widescreen single hand-drawn 2D animated feature film frame, mature American independent drama, beautifully art-directed daylight. Fine expressive tapered ink contours and broad shaped cool cel shadow shapes on characters, painterly gouache backgrounds, soft natural daylight with one clear sun or window direction, gentle warm highlights and cool blue-grey shadows, atmospheric depth, faint paper tooth. Cinematic, understated, lived-in, no lettering, no readable signs, no logos, no borders.",
+  "seed": 5101,
+  "refs": [
+    "night"
+  ],
+  "seconds": 72.36,
+  "peak_mlx_gb": 5.49
+}

@@ -1,0 +1,16 @@
+{
+  "key": "chest",
+  "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+  "model": "mlx-community/flux2-klein-4b-4bit",
+  "mflux": "0.25.0",
+  "width": 1024,
+  "height": 576,
+  "steps": 4,
+  "prompt": "Keep this exact young man, the same bedroom, same camera position and same lighting. Change his pose: he sits on the edge of the bed with his eyes closed, holding the dark smartphone flat against the middle of his chest with both hands, one hand over the other, five fingers on each hand, head bowed slightly, shoulders lowered after a long breath, both bare feet flat on the floor. Same navy T-shirt and dark jeans, blinds on the left, amber desk lamp and books on the right. Widescreen single hand-drawn 2D animated feature film frame, mature American independent drama, beautifully art-directed nocturne. Fine expressive tapered ink contours and rich deep indigo cel shadow shapes on characters, painterly gouache backgrounds, pools of amber practical light, desaturated petrol-blue night, atmospheric depth, faint paper tooth. Cinematic, understated, lived-in, no lettering, no borders.",
+  "seed": 4102,
+  "refs": [
+    "bed"
+  ],
+  "seconds": 151.89,
+  "peak_mlx_gb": 5.59
+}

@@ -1,0 +1,16 @@
+{
+  "key": "wake_smile",
+  "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+  "model": "mlx-community/flux2-klein-4b-4bit",
+  "mflux": "0.25.0",
+  "width": 1024,
+  "height": 576,
+  "steps": 4,
+  "prompt": "This exact young man lying in bed in the morning, close shot, his head on a white pillow, soft cool daylight from the window and a little warm bounce on his cheek, he looks at something just off frame with the smallest quiet smile, lips closed, sleepy eyes. Navy T-shirt, tousled dark brown hair, light stubble. Only one person. Widescreen single hand-drawn 2D animated feature film frame, mature American independent drama, beautifully art-directed daylight. Fine expressive tapered ink contours and broad shaped cool cel shadow shapes on characters, painterly gouache backgrounds, soft natural daylight with one clear sun or window direction, gentle warm highlights and cool blue-grey shadows, atmospheric depth, faint paper tooth. Cinematic, understated, lived-in, no lettering, no readable signs, no logos, no borders.",
+  "seed": 5103,
+  "refs": [
+    "close_ref"
+  ],
+  "seconds": 42.9,
+  "peak_mlx_gb": 5.59
+}

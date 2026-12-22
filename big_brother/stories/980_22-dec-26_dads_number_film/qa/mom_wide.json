@@ -1,0 +1,16 @@
+{
+  "key": "mom_wide",
+  "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+  "model": "mlx-community/flux2-klein-4b-4bit",
+  "mflux": "0.25.0",
+  "width": 1024,
+  "height": 576,
+  "steps": 4,
+  "prompt": "The same small bedroom from the same camera position, on a bright weekend morning: soft daylight through the blinds of the window on the left, the desk lamp on the right switched off. This exact young man sits on the edge of the bed, three-quarter side view, holding one dark smartphone up to his ear with his right hand while listening calmly, his left hand completely empty resting flat on his knee, both feet on the floor. Soft heather grey long-sleeve T-shirt, dark sweatpants. Only one phone in the room. Widescreen single hand-drawn 2D animated feature film frame, mature American independent drama, beautifully art-directed daylight. Fine expressive tapered ink contours and broad shaped cool cel shadow shapes on characters, painterly gouache backgrounds, soft natural daylight with one clear sun or window direction, gentle warm highlights and cool blue-grey shadows, atmospheric depth, faint paper tooth. Cinematic, understated, lived-in, no lettering, no readable signs, no logos, no borders.",
+  "seed": 5217,
+  "refs": [
+    "bed"
+  ],
+  "seconds": 57.54,
+  "peak_mlx_gb": 5.59
+}

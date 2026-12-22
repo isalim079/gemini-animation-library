@@ -1,0 +1,16 @@
+{
+  "key": "mom_smile",
+  "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+  "model": "mlx-community/flux2-klein-4b-4bit",
+  "mflux": "0.25.0",
+  "width": 1024,
+  "height": 576,
+  "steps": 4,
+  "prompt": "Keep this exact young man and the same three-quarter close framing, but it is a bright morning: soft cool daylight from the window blinds on the left, the lamp switched off. He wears a soft heather grey long-sleeve T-shirt. He gives a small relieved smile with closed lips, eyes slightly glistening but no tears falling, looking down. Tousled dark brown hair, light stubble. Widescreen single hand-drawn 2D animated feature film frame, mature American independent drama, beautifully art-directed daylight. Fine expressive tapered ink contours and broad shaped cool cel shadow shapes on characters, painterly gouache backgrounds, soft natural daylight with one clear sun or window direction, gentle warm highlights and cool blue-grey shadows, atmospheric depth, faint paper tooth. Cinematic, understated, lived-in, no lettering, no readable signs, no logos, no borders.",
+  "seed": 5119,
+  "refs": [
+    "near"
+  ],
+  "seconds": 56.99,
+  "peak_mlx_gb": 5.59
+}

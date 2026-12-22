@@ -1,0 +1,44 @@
+{
+  "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+  "style": "Widescreen single hand-drawn 2D animated feature film frame, mature American independent drama, beautifully art-directed nocturne. Fine expressive tapered ink contours and rich deep indigo cel shadow shapes on characters, painterly gouache backgrounds, pools of amber practical light, desaturated petrol-blue night, atmospheric depth, faint paper tooth. Cinematic, understated, lived-in, no lettering, no borders.",
+  "shots": {
+    "freeze": {
+      "seed": 4101,
+      "refs": ["near"],
+      "text": "Keep this exact young man, same room, same camera, same framing and same lighting. Only change his expression: he has frozen completely, eyes open and fixed on the phone below frame, eyebrows lifted very slightly, lips pressed together, holding his breath. Dry eyes, no tears. Same tousled dark brown hair, light stubble, navy T-shirt, blue window blinds on the left and amber desk lamp on the right."
+    },
+    "chest": {
+      "seed": 4102,
+      "refs": ["bed"],
+      "text": "Keep this exact young man, the same bedroom, same camera position and same lighting. Change his pose: he sits on the edge of the bed with his eyes closed, holding the dark smartphone flat against the middle of his chest with both hands, one hand over the other, five fingers on each hand, head bowed slightly, shoulders lowered after a long breath, both bare feet flat on the floor. Same navy T-shirt and dark jeans, blinds on the left, amber desk lamp and books on the right."
+    },
+    "rejection": {
+      "seed": 4103,
+      "refs": ["bed"],
+      "text": "Keep this exact young man and the same bedroom from the same camera position, but it is early evening at blue hour, the window behind the blinds is a fading deep blue with a last thin line of orange dusk, the amber desk lamp on the right is on. He sits on the edge of the bed, forearms resting on his knees, a dark smartphone held loosely in one hand low between his knees, looking down at the floor, jaw tight, disappointed but composed. Same navy T-shirt and dark jeans, both feet flat on the floor."
+    },
+    "jaw": {
+      "seed": 4104,
+      "refs": ["profile"],
+      "text": "Keep this exact young man in the same true right side profile, same framing and same room. Change only the moment: early evening, his jaw is set and tight, lips closed in a thin line, eyes lowered, a muscle tense along the jaw, disappointed but holding it in. Same hair, light stubble and navy T-shirt, deep blue window on the left, warm lamp rim on the right."
+    },
+    "chair": {
+      "seed": 4105,
+      "text": "Quiet small American apartment bedroom at night seen from the bed. An empty simple wooden desk chair stands pushed slightly away from a small wooden desk against the wall. A closed laptop, a few books and a water bottle on the desk, a black metal arm desk lamp casting a warm amber pool of light onto the desk and the empty chair seat, a grey jacket hanging on the chair back. Painted drywall with a white baseboard, a wall outlet, cool blue night light from blinds on the left edge. The empty chair is the subject. No people."
+    },
+    "home_smile": {
+      "seed": 4106,
+      "refs": ["near"],
+      "text": "Keep this exact young man, same room, same camera, same framing and same lighting. Only change his expression: a small peaceful smile with closed lips, eyes calm and soft, gazing down at the warm glow of his phone below frame, relief on his face, no tears. Same tousled dark brown hair, light stubble, navy T-shirt, blue window blinds on the left and amber desk lamp on the right."
+    },
+    "rest": {
+      "seed": 4107,
+      "refs": ["close_ref"],
+      "text": "This exact young man now lies in bed at night on his side facing the camera, his head resting on a white pillow, eyes gently closed, a calm faint smile, a slate blue blanket pulled up over his shoulder. On the pillow beside his face lies a dark smartphone whose screen glows softly, lighting his cheek with a gentle cool light. The rest of the room is dark petrol blue with stripes of window light from blinds behind, a faint amber glow from a desk lamp far on the right. Medium close shot, only one person."
+    },
+    "pillow": {
+      "seed": 4108,
+      "text": "Overhead view looking straight down onto a bed at night. A dark smartphone lies face up and perfectly flat on a white pillow, upright portrait orientation, its blank dark navy screen facing straight up at the camera, all four corners visible, the phone occupying the right-center third of the frame. On the left side of the frame the top of a sleeping young man's head with tousled dark brown hair and his closed eyes rest on the same pillow, softly out of focus. Slate blue blanket at the bottom, soft stripes of cool window light, faint amber glow. The phone is in sharp focus. No symbols or graphics."
+    }
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "frames": 6480,
+  "fps": 30,
+  "duration_s": 216.0,
+  "stem_sum_peak_error": 3.5762786865234375e-07,
+  "audio_tracks_identical": true,
+  "masters": {
+    "Dads_Number_4K.mp4": {
+      "path": "/Volumes/Salim_EX/salim/production_house/output_video/big_brother/980_22-dec-26_dads_number_film/Dads_Number_4K.mp4",
+      "sha256": "3a836be83fecc5d9e89ef8045dce341823286843b373c43e3b88788a750b5083",
+      "format": {
+        "filename": "/Volumes/Salim_EX/salim/production_house/output_video/big_brother/980_22-dec-26_dads_number_film/Dads_Number_4K.mp4",
+        "nb_streams": 2,
+        "nb_programs": 0,
+        "nb_stream_groups": 0,
+        "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+        "format_long_name": "QuickTime / MOV",
+        "start_time": "0.000000",
+        "duration": "216.000000",
+        "size": "255458925",
+        "bit_rate": "9461441",
+        "probe_score": 100,
+        "tags": {
+          "major_brand": "isom",
+          "minor_version": "512",
+          "compatible_brands": "isomiso2avc1mp41",
+          "title": "Dad's Number",
+          "encoder": "Lavf63.1.102"
+        }
+      },
+      "video": {
+        "width": 3840,
+        "height": 2160,
+        "nb_frames": 6480,
+        "r_frame_rate": "30/1",
+        "pix_fmt": "yuv420p",
+        "codec": "h264"
+      },
+      "audio": {
+        "codec": "aac",
+        "sample_rate": 48000,
+        "channels": 2
+      },
+      "lufs": -14.0,
+      "true_peak_dbtp": -2.6,
+      "lra_lu": 20.9,
+      "audio_pcm_sha256": "e0f8e328d0f194619357255697080aafc99e88e6511be8c97cddeb5bff9f0a9f"
+    },
+    "Dads_Number_4K_open.mp4": {
+      "path": "/Volumes/Salim_EX/salim/production_house/output_video/big_brother/980_22-dec-26_dads_number_film/Dads_Number_4K_open.mp4",
+      "sha256": "42394025443287d1a6be5c3e042a4764a65557895285d890bd2d4453a6130b11",
+      "format": {
+        "filename": "/Volumes/Salim_EX/salim/production_house/output_video/big_brother/980_22-dec-26_dads_number_film/Dads_Number_4K_open.mp4",
+        "nb_streams": 2,
+        "nb_programs": 0,
+        "nb_stream_groups": 0,
+        "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+        "format_long_name": "QuickTime / MOV",
+        "start_time": "0.000000",
+        "duration": "216.000000",
+        "size": "257705567",
+        "bit_rate": "9544650",
+        "probe_score": 100,
+        "tags": {
+          "major_brand": "isom",
+          "minor_version": "512",
+          "compatible_brands": "isomiso2avc1mp41",
+          "title": "Dad's Number",
+          "encoder": "Lavf63.1.102"
+        }
+      },
+      "video": {
+        "width": 3840,
+        "height": 2160,
+        "nb_frames": 6480,
+        "r_frame_rate": "30/1",
+        "pix_fmt": "yuv420p",
+        "codec": "h264"
+      },
+      "audio": {
+        "codec": "aac",
+        "sample_rate": 48000,
+        "channels": 2
+      },
+      "lufs": -14.0,
+      "true_peak_dbtp": -2.6,
+      "lra_lu": 20.9,
+      "audio_pcm_sha256": "e0f8e328d0f194619357255697080aafc99e88e6511be8c97cddeb5bff9f0a9f"
+    },
+    "Dads_Number_1080p.mp4": {
+      "path": "/Volumes/Salim_EX/salim/production_house/output_video/big_brother/980_22-dec-26_dads_number_film/Dads_Number_1080p.mp4",
+      "sha256": "9569e3d68a99d657d9b1165ff04a1d8a29f86d5e18c7028e82ad80a8691da7cc",
+      "format": {
+        "filename": "/Volumes/Salim_EX/salim/production_house/output_video/big_brother/980_22-dec-26_dads_number_film/Dads_Number_1080p.mp4",
+        "nb_streams": 2,
+        "nb_programs": 0,
+        "nb_stream_groups": 0,
+        "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+        "format_long_name": "QuickTime / MOV",
+        "start_time": "0.000000",
+        "duration": "216.000000",
+        "size": "107229261",
+        "bit_rate": "3971454",
+        "probe_score": 100,
+        "tags": {
+          "major_brand": "isom",
+          "minor_version": "512",
+          "compatible_brands": "isomiso2avc1mp41",
+          "title": "Dad's Number",
+          "encoder": "Lavf63.1.102"
+        }
+      },
+      "video": {
+        "width": 1920,
+        "height": 1080,
+        "nb_frames": 6480,
+        "r_frame_rate": "30/1",
+        "pix_fmt": "yuv420p",
+        "codec": "h264"
+      },
+      "audio": {
+        "codec": "aac",
+        "sample_rate": 48000,
+        "channels": 2
+      },
+      "lufs": -14.0,
+      "true_peak_dbtp": -2.6,
+      "lra_lu": 20.9,
+      "audio_pcm_sha256": "e0f8e328d0f194619357255697080aafc99e88e6511be8c97cddeb5bff9f0a9f"
+    },
+    "Dads_Number_1080p_open.mp4": {
+      "path": "/Volumes/Salim_EX/salim/production_house/output_video/big_brother/980_22-dec-26_dads_number_film/Dads_Number_1080p_open.mp4",
+      "sha256": "d470e747f34934b47e7440cb42b33b8f0dec7f1b3d150b4956e4e9184890285b",
+      "format": {
+        "filename": "/Volumes/Salim_EX/salim/production_house/output_video/big_brother/980_22-dec-26_dads_number_film/Dads_Number_1080p_open.mp4",
+        "nb_streams": 2,
+        "nb_programs": 0,
+        "nb_stream_groups": 0,
+        "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+        "format_long_name": "QuickTime / MOV",
+        "start_time": "0.000000",
+        "duration": "216.000000",
+        "size": "107988143",
+        "bit_rate": "3999560",
+        "probe_score": 100,
+        "tags": {
+          "major_brand": "isom",
+          "minor_version": "512",
+          "compatible_brands": "isomiso2avc1mp41",
+          "title": "Dad's Number",
+          "encoder": "Lavf63.1.102"
+        }
+      },
+      "video": {
+        "width": 1920,
+        "height": 1080,
+        "nb_frames": 6480,
+        "r_frame_rate": "30/1",
+        "pix_fmt": "yuv420p",
+        "codec": "h264"
+      },
+      "audio": {
+        "codec": "aac",
+        "sample_rate": 48000,
+        "channels": 2
+      },
+      "lufs": -14.0,
+      "true_peak_dbtp": -2.6,
+      "lra_lu": 20.9,
+      "audio_pcm_sha256": "e0f8e328d0f194619357255697080aafc99e88e6511be8c97cddeb5bff9f0a9f"
+    }
+  },
+  "captions": {
+    "srt": "/Volumes/Salim_EX/salim/production_house/output_video/big_brother/980_22-dec-26_dads_number_film/Dads_Number.en-US.srt",
+    "vtt": "/Volumes/Salim_EX/salim/production_house/output_video/big_brother/980_22-dec-26_dads_number_film/Dads_Number.en-US.vtt",
+    "cue_count": 50
+  }
+}

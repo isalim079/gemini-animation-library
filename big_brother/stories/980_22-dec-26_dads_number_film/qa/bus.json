@@ -1,0 +1,16 @@
+{
+  "key": "bus",
+  "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+  "model": "mlx-community/flux2-klein-4b-4bit",
+  "mflux": "0.25.0",
+  "width": 1024,
+  "height": 576,
+  "steps": 4,
+  "prompt": "Inside an American city transit bus in the morning. This exact young man sits in a window seat, side view facing left, a backpack on his lap with both hands resting on top of it, looking out of the window at the passing street. Charcoal zip jacket over a grey T-shirt. Blue patterned fabric seats, yellow grab poles, plain dark grey metal window sill with no stickers, no signs and no lettering, bright window daylight on the left side of his face, softly blurred apartment buildings and trees outside. Only a few other passengers far behind, faces not visible. Widescreen single hand-drawn 2D animated feature film frame, mature American independent drama, beautifully art-directed daylight. Fine expressive tapered ink contours and broad shaped cool cel shadow shapes on characters, painterly gouache backgrounds, soft natural daylight with one clear sun or window direction, gentle warm highlights and cool blue-grey shadows, atmospheric depth, faint paper tooth. Cinematic, understated, lived-in, no lettering, no readable signs, no logos, no borders.",
+  "seed": 5207,
+  "refs": [
+    "face"
+  ],
+  "seconds": 38.24,
+  "peak_mlx_gb": 5.14
+}

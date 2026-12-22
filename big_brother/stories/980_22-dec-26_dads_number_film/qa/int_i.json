@@ -1,0 +1,14 @@
+{
+  "key": "int_i",
+  "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+  "model": "mlx-community/flux2-klein-4b-4bit",
+  "mflux": "0.25.0",
+  "width": 1024,
+  "height": 576,
+  "steps": 4,
+  "prompt": "A job interview in a small American office meeting room. Over the shoulder shot from behind a young man in the right foreground, only the back of his head with tousled dark brown hair and the shoulder of his light blue pressed shirt visible. Facing the camera across a light wooden table, a male interviewer in his late forties with short brown hair greying at the temples, dark grey button shirt with a white collar, listening attentively with closed lips, a notepad and pen in front of him. Daylight from a large window on the left, a plant, neutral walls. Widescreen single hand-drawn 2D animated feature film frame, mature American independent drama, beautifully art-directed daylight. Fine expressive tapered ink contours and broad shaped cool cel shadow shapes on characters, painterly gouache backgrounds, soft natural daylight with one clear sun or window direction, gentle warm highlights and cool blue-grey shadows, atmospheric depth, faint paper tooth. Cinematic, understated, lived-in, no lettering, no readable signs, no logos, no borders.",
+  "seed": 5115,
+  "refs": [],
+  "seconds": 30.59,
+  "peak_mlx_gb": 5.59
+}

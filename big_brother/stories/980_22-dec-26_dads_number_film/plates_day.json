@@ -1,0 +1,112 @@
+{
+  "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+  "style": "Widescreen single hand-drawn 2D animated feature film frame, mature American independent drama, beautifully art-directed daylight. Fine expressive tapered ink contours and broad shaped cool cel shadow shapes on characters, painterly gouache backgrounds, soft natural daylight with one clear sun or window direction, gentle warm highlights and cool blue-grey shadows, atmospheric depth, faint paper tooth. Cinematic, understated, lived-in, no lettering, no readable signs, no logos, no borders.",
+  "shots": {
+    "day_ext": {
+      "seed": 5101,
+      "refs": ["night"],
+      "text": "Keep this exact street view, the same red brick apartment building, fire escape, branches, utility wires and camera angle, but change the time to early morning: low soft golden sunlight from the left, pale blue sky with light haze, the windows reflect the sky, the third floor window on the right has its blinds half open, a parked sedan on the street below, the street dry. No people."
+    },
+    "wake": {
+      "seed": 5102,
+      "refs": ["bed"],
+      "text": "The same small bedroom from the same camera position, now in the morning: cool soft daylight through the window blinds on the left throws gentle stripes across the room, the desk lamp on the right is switched off. This exact young man lies in the bed under a slate blue blanket, head on the white pillow, eyes just opened, turned toward the small bedside table where his dark smartphone rests beside a glass of water. Navy T-shirt, tousled dark brown hair, sleepy, calm."
+    },
+    "wake_smile": {
+      "seed": 5103,
+      "refs": ["close_ref"],
+      "text": "This exact young man lying in bed in the morning, close shot, his head on a white pillow, soft cool daylight from the window and a little warm bounce on his cheek, he looks at something just off frame with the smallest quiet smile, lips closed, sleepy eyes. Navy T-shirt, tousled dark brown hair, light stubble. Only one person."
+    },
+    "feet": {
+      "seed": 5104,
+      "text": "Low close view at floor level beside a bed in a small American apartment in the morning: a young man's two bare feet have just stepped down flat onto a worn light oak laminate floor, five toes on each foot, ankles and the cuffs of navy sweatpants visible, the edge of a slate blue blanket hanging from the bed frame, warm morning sunlight stripes from blinds across the floor, a white baseboard and a wall outlet in the background. Natural adult anatomy."
+    },
+    "bathroom": {
+      "seed": 5105,
+      "text": "Inside a small American apartment in the morning, view down a short hallway to an open bathroom doorway, the bathroom light is on, a white pedestal sink with a chrome faucet running water, a mirror cabinet, a blue towel on a hook, white tiles, a light switch beside the door frame, painted drywall and baseboards, soft daylight from the left. No people."
+    },
+    "crosswalk": {
+      "seed": 5106,
+      "refs": ["face"],
+      "text": "This exact young man stands waiting at a street corner on an ordinary American residential street in the morning, full figure, medium wide shot from across the street. Backpack straps over both shoulders, charcoal zip jacket over a grey T-shirt, dark jeans, white sneakers, both feet planted on the concrete curb. A pedestrian signal pole beside him, painted white crosswalk stripes on the asphalt, parked cars, two and three story brick and sided apartment buildings, street trees, a small corner coffee shop with blank awning, crisp low morning sun from the left casting long shadows to the right."
+    },
+    "bus": {
+      "seed": 5207,
+      "refs": ["face"],
+      "text": "Inside an American city transit bus in the morning. This exact young man sits in a window seat, side view facing left, a backpack on his lap with both hands resting on top of it, looking out of the window at the passing street. Charcoal zip jacket over a grey T-shirt. Blue patterned fabric seats, yellow grab poles, plain dark grey metal window sill with no stickers, no signs and no lettering, bright window daylight on the left side of his face, softly blurred apartment buildings and trees outside. Only a few other passengers far behind, faces not visible."
+    },
+    "office_a": {
+      "seed": 5108,
+      "refs": ["face"],
+      "text": "A small ordinary American office in daytime. Over the shoulder shot from behind a woman supervisor standing in the left foreground with her back to the camera, dark shoulder length hair, navy blouse, holding a printed report. Across the desk, this exact young man sits at his computer desk, turned toward her and looking up at her with a modest surprised smile, lips closed. He wears a heather grey crewneck sweater. Two monitors, a mug, desk plants, ceiling panel lights, daylight from a window on the right."
+    },
+    "office_b": {
+      "seed": 5109,
+      "text": "A small ordinary American office in daytime. Over the shoulder shot from behind a young man seated at his desk in the right foreground, only the back of his head with tousled dark brown hair and the shoulder of his heather grey sweater visible. Facing the camera, a woman supervisor in her forties with warm brown skin and dark shoulder length hair, navy blouse, stands beside the desk holding a printed report, giving a kind approving smile with closed lips. Daylight from a window on the left, monitors, desk plants, ceiling panel lights."
+    },
+    "office_desk": {
+      "seed": 5110,
+      "refs": ["face"],
+      "text": "This exact young man sits alone at his office desk, three-quarter side view, holding a dark smartphone in his right hand at chest height, five fingers wrapping the phone, looking down at it with a faint wistful smile, lips closed. Heather grey crewneck sweater. Two monitors with soft blank screens, a mug, a desk plant, daylight from a window on the right, quiet office behind him softly blurred, colleagues far away."
+    },
+    "phone_day": {
+      "seed": 5111,
+      "refs": ["phone"],
+      "text": "Keep this exact hand, the exact same phone position, size, angle and framing, the screen still completely blank dark navy. Change only the light: soft cool morning daylight from a window, the rumpled quilt behind is light slate blue and grey in daylight, gentle warm highlight on the knuckles. No symbols or graphics on the screen."
+    },
+    "phone_office": {
+      "seed": 5112,
+      "refs": ["phone"],
+      "text": "Keep this exact hand, the exact same phone position, size, angle and framing, the screen still completely blank dark navy. Change only the background and light: behind the hand is now a softly blurred light wooden office desk with a keyboard edge and a mug, bright neutral office daylight, a gentle highlight on the knuckles. No symbols or graphics on the screen."
+    },
+    "lobby": {
+      "seed": 5113,
+      "refs": ["face"],
+      "text": "This exact young man sits waiting on a chair in a quiet corporate lobby in the afternoon, full figure, medium wide shot from the side. Light blue pressed button-down shirt, navy chinos, brown shoes, both feet flat on the floor, a slim folder resting on his knees under his two hands, back straight, he takes a breath, nervous but hopeful. Glass wall, a potted plant, a low table, blank wall art, neutral grey carpet, soft daylight from tall windows on the left."
+    },
+    "int_e": {
+      "seed": 5114,
+      "refs": ["face"],
+      "text": "A job interview in a small American office meeting room. Over the shoulder shot from behind a male interviewer in the left foreground, his back to the camera, short brown hair, dark grey shirt with a white collar. Across a light wooden table, this exact young man in a light blue pressed button-down shirt sits upright, attentive, listening with closed lips, his two hands folded on the table beside a glass of water. Daylight from a large window on the right, a whiteboard with no writing behind him."
+    },
+    "int_i": {
+      "seed": 5115,
+      "text": "A job interview in a small American office meeting room. Over the shoulder shot from behind a young man in the right foreground, only the back of his head with tousled dark brown hair and the shoulder of his light blue pressed shirt visible. Facing the camera across a light wooden table, a male interviewer in his late forties with short brown hair greying at the temples, dark grey button shirt with a white collar, listening attentively with closed lips, a notepad and pen in front of him. Daylight from a large window on the left, a plant, neutral walls."
+    },
+    "exit": {
+      "seed": 5116,
+      "refs": ["face"],
+      "text": "This exact young man stands on the sidewalk outside the glass entrance of a mid-rise American office building in the late afternoon, medium wide shot, light blue pressed button-down shirt and navy chinos, holding a slim folder at his side in one hand, both feet planted, looking up the street with a quiet hopeful expression. Street trees, a crosswalk, parked cars, warm low sun from the right, long shadows to the left. No readable signs."
+    },
+    "mom_wide": {
+      "seed": 5217,
+      "refs": ["bed"],
+      "text": "The same small bedroom from the same camera position, on a bright weekend morning: soft daylight through the blinds of the window on the left, the desk lamp on the right switched off. This exact young man sits on the edge of the bed, three-quarter side view, holding one dark smartphone up to his ear with his right hand while listening calmly, his left hand completely empty resting flat on his knee, both feet on the floor. Soft heather grey long-sleeve T-shirt, dark sweatpants. Only one phone in the room."
+    },
+    "mom_close": {
+      "seed": 5118,
+      "refs": ["close_ref"],
+      "text": "Close three-quarter rear view over this exact young man's right shoulder in his bedroom on a bright morning: we see the back and side of his head, his ear, the edge of his cheek and lowered eyelashes, his face mostly turned away from the camera. He holds a dark smartphone a little away from his ear in his left hand and looks down at its screen, quiet and thinking. Soft heather grey long-sleeve T-shirt. Soft daylight from the window blinds beyond him."
+    },
+    "mom_smile": {
+      "seed": 5119,
+      "refs": ["near"],
+      "text": "Keep this exact young man and the same three-quarter close framing, but it is a bright morning: soft cool daylight from the window blinds on the left, the lamp switched off. He wears a soft heather grey long-sleeve T-shirt. He gives a small relieved smile with closed lips, eyes slightly glistening but no tears falling, looking down. Tousled dark brown hair, light stubble."
+    },
+    "dad2": {
+      "seed": 5120,
+      "refs": ["father"],
+      "text": "A warm fictional family snapshot: this same smiling middle-aged father with a dark mustache, wearing a red plaid shirt and a canvas apron, stands at a backyard charcoal grill on a summer evening holding tongs and laughing toward the camera, a wooden fence and green trees behind him, golden late sunlight. Waist-up, natural adult anatomy, five fingers."
+    },
+    "dad3": {
+      "seed": 5121,
+      "refs": ["father"],
+      "text": "A warm fictional family snapshot: this same middle-aged father with a dark mustache sits in a small aluminum fishing boat on a calm lake with a smiling young boy of about eight with dark brown hair in an orange life vest beside him, the father holds a fishing rod, both smile at the camera, late afternoon light, pine trees on the shore."
+    },
+    "dad4": {
+      "seed": 5122,
+      "refs": ["father"],
+      "text": "A warm fictional family snapshot: this same smiling middle-aged father with a dark mustache sits at a kitchen table in the morning holding a white coffee mug in both hands, reading glasses pushed up on his head, a newspaper beside him, soft window light, ordinary American kitchen."
+    }
+  }
+}

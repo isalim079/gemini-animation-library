@@ -1,0 +1,16 @@
+{
+  "key": "phone_office",
+  "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+  "model": "mlx-community/flux2-klein-4b-4bit",
+  "mflux": "0.25.0",
+  "width": 1024,
+  "height": 576,
+  "steps": 4,
+  "prompt": "Keep this exact hand, the exact same phone position, size, angle and framing, the screen still completely blank dark navy. Change only the background and light: behind the hand is now a softly blurred light wooden office desk with a keyboard edge and a mug, bright neutral office daylight, a gentle highlight on the knuckles. No symbols or graphics on the screen. Widescreen single hand-drawn 2D animated feature film frame, mature American independent drama, beautifully art-directed daylight. Fine expressive tapered ink contours and broad shaped cool cel shadow shapes on characters, painterly gouache backgrounds, soft natural daylight with one clear sun or window direction, gentle warm highlights and cool blue-grey shadows, atmospheric depth, faint paper tooth. Cinematic, understated, lived-in, no lettering, no readable signs, no logos, no borders.",
+  "seed": 5112,
+  "refs": [
+    "phone"
+  ],
+  "seconds": 55.37,
+  "peak_mlx_gb": 5.59
+}
