@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 600" font-family="Arial" fill="#fcf1d9">
+<rect width="1000" height="600" fill="#131c30"/>
+<text x="38" y="48" font-size="26">Dad’s Number   /   Bedroom blocking</text>
+<g transform="translate(42 106)" font-size="17">
+<path d="M182 417H0V0H516V417H270" stroke="#c3cbdc" stroke-width="5" fill="#263049"/>
+<rect x="60" y="-5" width="217" height="11" fill="#9fcfed"/>
+<text x="63" y="-16">NORTH   /   Blinds</text>
+<rect x="14" y="157" width="214" height="148" rx="8" fill="#657598"/>
+<rect x="25" y="175" width="53" height="104" rx="8" fill="#afbad3"/>
+<text x="94" y="277">Bed</text>
+<rect x="385" y="71" width="124" height="212" rx="6" fill="#935e49"/>
+<text x="410" y="258">Desk</text>
+<path d="M60 8H276L331 373H12Z" fill="#98cfff" opacity=".13"/>
+<path d="M443 121L102 171L244 321Z" fill="#ffa356" opacity=".24"/>
+<circle cx="443" cy="121" r="20" fill="#ffd488"/>
+<circle cx="218" cy="221" r="28" fill="#252031" stroke="#ffce8b" stroke-width="4"/>
+<rect x="166" y="240" width="14" height="27" rx="4" fill="#c3ebf9" transform="rotate(-16 173 253)"/>
+<path d="M101 24V116L92 99M101 116L109 99M232 24V116L223 99M232 116L241 99" stroke="#9fcfed" stroke-width="3" fill="none"/>
+<path d="M415 134L264 201L278 183M264 201L287 203" fill="none" stroke="#ffc986" stroke-width="4"/>
+<path d="M200 245L103 301" stroke="#131c30" stroke-width="4" stroke-dasharray="5 6"/>
+<rect x="340" y="349" width="167" height="59" fill="#39405a"/><text x="388" y="384">Closet</text>
+<text x="169" y="449">Door   /   South camera</text>
+</g>
+<g font-size="18" transform="translate(610 129)">
+<text fill="#ffd488">A   /   East desk light</text>
+<text y="31">2700 K · 0.82 m above desk</text><text y="58">Down and west · crisp cel edge</text>
+<text y="119" fill="#9fcfed">B   /   North window</text>
+<text y="150">6300 K · 1.55 m midpoint</text><text y="177">South fill · wide, soft edge</text>
+<text y="238" fill="#cff6ff">C   /   Phone</text>
+<text y="269">5600 K · below eye line</text><text y="296">Local light on eyes and fingertips</text>
+<text y="357">Ceiling off · westward shadows</text><text y="388">Morning uses the window key.</text>
+</g></svg>

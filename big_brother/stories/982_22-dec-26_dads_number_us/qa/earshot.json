@@ -1,0 +1,66 @@
+{
+  "meter": {
+    "duration": 239.733,
+    "lufs": -14.0,
+    "true_peak_dbtp": -2.2,
+    "clipped_samples": 0,
+    "lra_lu": 20.3,
+    "rms_dbfs": -20.2
+  },
+  "realness": {
+    "verdict": "real or pro-produced",
+    "p_real": 0.899,
+    "why": "0 of 60 windows lean synthesized (p_real < 0.5); mean CLAP head score +2.2"
+  },
+  "critique": {
+    "verdict": "needs work",
+    "summary": "Dads_Number_1080p_open.mp4 vs 7 reference films (bundled launch films): needs work - 14 of 23 scored metrics in range (weighted 56%), 1 critical and 6 major issues. Fix first: music is heard in only 2% of 5 s windows (refs 67% .. 100%); no music at 0:00.00-3:55.00: run one continuous track under the whole film and duck it under VO instead of stopping it.",
+    "actions": [
+      {
+        "weight": "critical",
+        "metric": "music_frac",
+        "action": "music is heard in only 2% of 5 s windows (refs 67% .. 100%); no music at 0:00.00-3:55.00: run one continuous track under the whole film and duck it under VO instead of stopping it"
+      },
+      {
+        "weight": "major",
+        "metric": "max_gap_s",
+        "action": "silent holes inside the film (longest 3.8 s; refs 0.00 s .. 1.66 s): 1:18.06-1:21.98; keep a music bed or room tone under them, or make each one a deliberate stop-down that ends on a hit"
+      },
+      {
+        "weight": "major",
+        "metric": "lra",
+        "action": "the loudness swings 20.3 LU (LRA; refs 1.7 LU .. 12.2 LU): the quietest body stretch is 1:18.80-1:21.80 at -61.0 LUFS short-term, the loudest 3 s sit around 0:12.10 (-10.5 LUFS); lift the quiet parts or compress the music bus 2-4 dB so the body holds"
+      },
+      {
+        "weight": "major",
+        "metric": "cuts_with_sound",
+        "action": "59 of 66 visual events have no onset (new attack) within +-100 ms (refs 50% .. 100%); no sound at all at 0:22.20, 0:24.03, 0:31.97, 0:35.27, 0:56.10, 1:00.17, 1:02.03, 1:08.33 (+24 more): add a whoosh into the transition (peak on the cut), a hit or a UI click there; 27 have sound playing through them (a swell, music or a level peak) but no new attack: add an accent on the ones that matter"
+      },
+      {
+        "weight": "major",
+        "metric": "onset_rate",
+        "action": "sparse: 1.2 onsets/s (refs 2.46 /s .. 8.22 /s): use music with more rhythmic drive, or add UI foley (clicks, typing, ticks) on the on-screen actions"
+      },
+      {
+        "weight": "major",
+        "metric": "first_sound_s",
+        "action": "nothing reaches body level until 0:00.72 (before that the sound sits around -38 LUFS, 24 LU under the body; refs 0.04 s .. 0.48 s): raise the opening or start the music at 0:00"
+      },
+      {
+        "weight": "major",
+        "metric": "final_lu",
+        "action": "the final moment sits 4.2 LU below the body: end on a logo sting / hit at the last visual event (3:43.93) instead of fading away (refs -2.2 LU .. 5.6 LU)"
+      },
+      {
+        "weight": "minor",
+        "metric": "band_sub",
+        "action": "thin bottom: add a sub layer (sub drop or kick) under reveals, or pick music with real low end (-26.8 dB share, refs -16.2 dB .. -4.1 dB)"
+      },
+      {
+        "weight": "minor",
+        "metric": "side_to_mid_db",
+        "action": "nearly mono (side -19.9 dB vs mid; refs -14.5 dB .. -5.0 dB): use stereo music and ambience, pan SFX with the motion"
+      }
+    ]
+  }
+}

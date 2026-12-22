@@ -1,0 +1,31 @@
+N1|At twenty-four, Ethan had gotten pretty good at living [gentle emphasis] alone.
+N2|He worked. [breath] He paid his bills. He kept moving.
+N3|But there was one thing he still hadn't figured out how to [slower] let go of.
+E1|[tired exhale] Seriously?
+E2|[smile in voice] Dad...
+N4|Pictures. Messages. [lower volume] Voice notes.
+N5|Every little thing he'd kept because deleting it felt like losing him [gentle emphasis] twice.
+E3|[whisper] One [hesitation] tap.
+D1|Hey, it's [smile in voice] Dad. Call when you're free.
+E4|I [breath catches slightly] can't. [sniff]
+S1|Good work, [smile in voice] Ethan.
+E5|[smile in voice] Thanks.
+E6|You would've [smile in voice] liked this. [quiet exhale]
+I1|Tell me a little about your recent work.
+E7|I've been working on small projects and handling [gentle emphasis] day-to-day development tasks.
+I2|What would you say is your [gentle emphasis] biggest strength?
+E8|I learn quickly, and I like [smile in voice] figuring things out.
+I3|Thanks for coming in. [breath] We'll be in touch.
+E9|Thank you for your time.
+E10|[lower volume] I could've used your advice. [breath]
+M1|[smile in voice] Hey, honey.
+E11|[smile in voice] Hey, Mom.
+M2|Have you eaten yet?
+E12|Not yet.
+M3|[hesitation] You still keep his number?
+E13|It feels like [gentle emphasis] home is still one tap away. [breath]
+M4|[lower volume] Then keep home. [exhale]
+E14|[smile in voice] Okay, Mom.
+E15|[whisper] Home.
+N6|Some numbers we keep not to call someone.
+N7|[slower] We keep them because love still needs an [lower volume] address.

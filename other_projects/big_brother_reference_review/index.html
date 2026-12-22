@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dad’s Number • Shot review</title>
+<style>
+*{box-sizing:border-box}body{background:#14181e;color:#f1ebde;font:17px/1.55 system-ui;margin:0}main{max-width:1130px;margin:auto;padding:42px 5vw 84px}header,nav,.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header,section{border-bottom:1px solid #454446;padding-bottom:24px}header,small{font:600 12px system-ui;letter-spacing:2px;text-transform:uppercase;color:#f7c481}h1,h2{font:400 clamp(38px,5vw,66px)/1.1 Georgia;margin:28px 0 16px}h2{font-size:32px}p{max-width:78ch;color:#d4d5d8}nav{justify-content:start;margin:24px 0 12px}button,a{color:#facd94;font:inherit}button{background:transparent;border:1px solid #555960;border-radius:6px;cursor:pointer;padding:7px 12px;font-size:15px}button[aria-pressed=true]{background:#f6cf9a;color:#231e1a;border-color:#f6cf9a}figure{margin:0;background:#0e1118;border-radius:10px;padding:14px}figure img{display:block;margin:auto;width:100%;height:clamp(220px,41vw,475px);object-fit:contain}input{flex:1;accent-color:#facd94;min-width:60px}output{font-variant-numeric:tabular-nums;font-size:15px}strong{color:white}details{border-top:1px solid #46484d;margin:8px 0;padding:12px 0}summary{cursor:pointer}details img{display:block;width:100%;margin-top:12px}ol{padding-left:20px;color:#d4d5d8}li{margin:10px 0}small{display:block;margin-top:32px}
+</style>
+<main>
+<header>Big Brother &nbsp; / &nbsp; Film review <span>Dad’s Number &nbsp; · &nbsp; 30 fps</span></header>
+<h1>Let the stillness do some work.</h1>
+<p>Keep Ethan’s face and hands on model. Give movement to the instant his decision changes. Let Dad’s ordinary voice carry the pause.</p>
+<section>
+<nav id="tabs" aria-label="Review shot"></nav>
+<figure><img id="image" alt="Selected frame crop"><div class="bar"><button id="prev" aria-label="Previous frame">←</button><input id="range" type="range" aria-label="Review frame"><button id="next" aria-label="Next frame">→</button><output id="clock"></output></div></figure>
+<h2 id="beat"></h2><p id="finding"></p><a id="link">Inspect this sequence at 1:1 →</a>
+</section>
+<section>
+<small>Next motion test &nbsp; / &nbsp; 12 seconds</small>
+<h2>One choice, four drawings</h2>
+<ol>
+<li><strong>0–3 s</strong> &nbsp; A close view of Ethan with the phone below his chin. Hold the pose. Let his gaze drop.</li>
+<li><strong>3–5 s</strong> &nbsp; A stable insert of the thumb hovering between two controls. Draw contact separately. Start playback only after contact.</li>
+<li><strong>5–9 s</strong> &nbsp; Cut to his face on “Hey.” Let the brows lift slightly on “Dad.” Keep the mouth still while he listens.</li>
+<li><strong>9–12 s</strong> &nbsp; Hold on the lit screen as playback stops. Leave one quiet breath before the cut.</li>
+</ol>
+<p>Compare this with the current sequence using identical voice and sound. Watch once muted for comprehension and once with audio for pacing. Only expand the approach after the profile, grip and release read clearly.</p>
+</section>
+<small>Private study &nbsp; / &nbsp; Reference frames</small>
+<h2>What each example teaches</h2>
+<p>The local short is sampled every 25 seconds. The four online examples use selected YouTube seek thumbnails. These samples show framing and visual continuity. They cannot establish exact frame cadence or voice quality.</p>
+<details><summary>Pumpkin and the Cat &nbsp; · &nbsp; Silhouette, reflections and changes in light</summary><img loading="lazy" src="pumpkin.jpg" alt="Scenes from the supplied film"></details>
+<details><summary>Henry &nbsp; · &nbsp; Bedside objects, room scale and an expressive face</summary><img loading="lazy" src="3AG3vlVJ65E.jpg" alt="Henry reference thumbnails"></details>
+<details><summary>Finance Expl. &nbsp; · &nbsp; Simple faces against detailed environments</summary><img loading="lazy" src="xsrNxK6GHZg.jpg" alt="Day trader reference thumbnails"></details>
+<details><summary>POV Finance &nbsp; · &nbsp; Everyday objects as story beats</summary><img loading="lazy" src="avWK82b0fUU.jpg" alt="POV reference thumbnails"></details>
+<details><summary>Kali &nbsp; · &nbsp; Establishing views, footsteps, phone and reaction</summary><img loading="lazy" src="6s9pwv_tI6A.jpg" alt="Kali reference thumbnails"></details>
+</main>
+<script>
+const shots=[
+['hug','Arms',2050,2130,2093,'Keep the elbow readable','The forearm overlaps the sleeve and the second hand crosses it like a flat cutout. Draw a new silhouette with both hands already around the phone. Cut to that pose after his eyes close.'],
+['cancel','Thumb',1970,2002,1987,'Move the grip with the thumb','The thumb stretches toward Cancel while the palm stays fixed. Rotate the wrist slightly or use an insert with a second hand. Draw separate approach, pressure and release poses.'],
+['profile','Profile',2974,3006,2999,'Check the face in profile','The nose projects into a sharp triangle and the features lose the softness of the three-quarter view. Compare the two silhouettes before approving a walking shot.'],
+['place','Release',6654,6718,6688,'Let the fingers uncurl','The hand slides away with parallel fingers. Draw a soft release with one fingertip leaving last. The phone and its shadow should settle first.'],
+['title','Title',2269,2466,2376,'Give the title a connection to Dad','The existing title fades and the letters spread. Try a single voicemail progress line that comes to rest beneath the title on the piano note. Hold the lettering still before morning.']
+];
+const el=id=>document.getElementById(id),r=el('range');
+let selected;
+function show(n){r.value=n;const f=Number(r.value);el('image').src=selected[0]+'/'+String(f).padStart(8,'0')+'.jpg';el('clock').textContent='F '+f+' · '+Math.floor(f/1800)+':'+(f/30%60).toFixed(2).padStart(5,'0')}
+function pick(s){selected=s;r.min=s[2];r.max=s[3]-1;show(s[4]);el('beat').textContent=s[5];el('finding').textContent=s[6];el('link').href=s[0]+'/index.html';[...el('tabs').children].forEach(b=>b.setAttribute('aria-pressed',b.textContent===s[1]))}
+for(const s of shots){const b=document.createElement('button');b.textContent=s[1];b.onclick=()=>pick(s);el('tabs').append(b)}
+r.oninput=()=>show(r.value);el('prev').onclick=()=>show(+r.value-1);el('next').onclick=()=>show(+r.value+1);pick(shots[0]);
+</script></html>
