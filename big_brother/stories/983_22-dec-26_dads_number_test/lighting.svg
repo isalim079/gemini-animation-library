@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1150 660">
+<defs><marker id="tip" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10" fill="#ffdfb0"/></marker></defs>
+<rect width="1150" height="660" fill="#172032"/>
+<g font-family="sans-serif" font-size="20" fill="#fff4e2">
+<text x="47" y="56" font-weight="bold" font-size="26">DAD’S NUMBER   /   02:14     •     S1 + S2</text>
+<text x="47" y="102">PLAN   /   north up</text><text x="620" y="102">ELEVATION   /   facing north</text>
+<path d="M48 142H538V535H48Z M622 142H1100V535H622Z" fill="none" stroke="#778399" stroke-width="3"/>
+<path d="M92 142H309M640 242H828" stroke="#77bdef" stroke-width="12"/>
+<path d="M95 153L380 330 308 153M640 251L879 343 828 251" fill="#659dcb" opacity=".35"/>
+<path d="M63 270H406V404H63Z M634 450H965V530H634Z" fill="#475675"/>
+<path d="M492 291L324 296 319 439Z M1050 300L876 320 904 450Z" fill="#e6995a" opacity=".4"/>
+<g fill="#ffb15f"><circle cx="492" cy="291" r="14"/><circle cx="1050" cy="300" r="14"/></g>
+<g fill="#e99570"><circle cx="374" cy="354" r="34"/><circle cx="901" cy="344" r="35"/></g>
+<path d="M332 408l-23 26M843 425l28 -8" stroke="#edfcff" stroke-width="12"/>
+<g fill="none" stroke="#ffdfb0" stroke-width="4" marker-end="url(#tip)">
+<path d="M480 295L409 337"/><path d="M336 403L358 386"/><path d="M343 365L206 435" stroke-dasharray="7 5"/>
+<path d="M1036 301L946 336"/><path d="M853 409L888 382"/><path d="M859 367L693 444" stroke-dasharray="7 5"/>
+</g>
+<text x="98" y="182">Window</text><text x="79" y="348">Bed</text><text x="429" y="252">Lamp</text><text x="311" y="470">Phone</text>
+<text x="643" y="210">1.65 m</text><text x="980" y="271">1.40 m</text><text x="766" y="412">0.82 m</text><text x="820" y="500">Seat 0.46 m</text>
+<text x="48" y="583">Warm key 2700 K    /    cool window 8200 K    /    phone 6500 K    /    ceiling off</text>
+<text x="48" y="620">Solid arrows show incident light. Dashed arrows show cast shadow direction.</text></g></svg>

@@ -49,13 +49,15 @@ REA Video ran locally on the polished test and on about **03:10–03:22** of *Sn
 
 ## 3. Local pipeline, formats, and files
 
+For YouTube long-form, design in 16:9 at 3840×2160, render native 30 fps progressive Rec.709 SDR, deliver clean UHD and 1080p masters with 48 kHz stereo and audio-aligned en-US SRT and WebVTT, and use static lower-safe subtitles.
+
 | Format | Starting specification |
 | --- | --- |
-| Long-form YouTube | 1920×1080, native 24 fps, 16:9, progressive, SDR Rec.709. Start a new production pipeline with a 60–90 second pilot, then a 3–5 minute repeatable episode. Produce a requested 15–30 minute story scene by scene and preserve the intended runtime. |
+| YouTube long-form | 3840×2160, 30 fps progressive, 16:9, Rec.709 SDR. Deliver a 1920×1080 copy. Use the requested test length or the complete story’s natural runtime. |
 | Shorts or Reels | 1080×1920, native 60 fps, 9:16, progressive, SDR Rec.709. Recompose for the vertical frame and preview platform overlays. |
 | Both | Render at delivery resolution. Use one frame rate per master. Export 48 kHz stereo audio. Save clean picture, captioned versions as specified in Section 10, and editable project sources. |
 
-**Format precedence.** Long-form is 1920×1080 at native 24 fps. Shorts and Reels are 1080×1920 at native 60 fps. A story file or director script that asks for another frame rate, true-peak value or lip-sync tolerance is overruled by this sheet unless the owner says otherwise. The three.js 60 fps rule in AGENTS.md applies to vertical Shorts. Rewrite live-action language in a script (lens millimetres, skin gradients, lens reflections of a light source) into this sheet's drawn language: FOV or orthographic scale, cel shadow, small lens highlights.
+**Format precedence.** YouTube long-form uses native 30 fps at UHD, with 1080p as the minimum. Shorts and Reels are 1080×1920 at native 60 fps. A story file or director script that asks for another frame rate, true-peak value or lip-sync tolerance is overruled by this sheet unless the owner says otherwise. The three.js 60 fps rule in AGENTS.md applies to vertical Shorts. Rewrite live-action language in a script (lens millimetres, skin gradients, lens reflections of a light source) into this sheet's drawn language: FOV or orthographic scale, cel shadow, small lens highlights.
 
 - Draw character and set layers in **Krita** or **Blender Grease Pencil**. Use **Blender** for the 2D character setup, prop/camera depth, compositing and shot render. Use editable artwork and keyed controls. Use hand-drawn replacement poses when the silhouette turns or a grip changes. Blender MCP can automate scene setup and repetitive operations.
 - For the studio's **three.js** vertical workflow, reuse its renderer and make window.render(t) deterministic. Start only when fonts and assets are ready, set pixel ratio to 1 and fix seeds. Carry per-shot Blender renders or transparent layers into the template when the episode uses Blender for acting. Use a native export cadence.

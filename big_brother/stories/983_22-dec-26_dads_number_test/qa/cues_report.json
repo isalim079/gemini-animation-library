@@ -1,0 +1,147 @@
+{
+  "timeline": {
+    "fps": 30,
+    "frames": 300,
+    "shots": [
+      {
+        "id": "S1",
+        "in_frame": 0,
+        "out_frame": 60,
+        "screen": "Storage Full"
+      },
+      {
+        "id": "S2",
+        "in_frame": 60,
+        "out_frame": 300,
+        "camera": [
+          [
+            60,
+            1.116
+          ],
+          [
+            299,
+            1
+          ]
+        ]
+      }
+    ],
+    "gesture": {
+      "lift": 80,
+      "touch": 111,
+      "release": 157,
+      "settle": 203
+    },
+    "voices": [
+      {
+        "id": "A01",
+        "frame": 30,
+        "text": "Seriously?"
+      },
+      {
+        "id": "N01",
+        "frame": 68,
+        "text": "Arif was twenty-four. He lived in a small rented room in Dhaka, trying to build a life of his own."
+      }
+    ]
+  },
+  "masters": {
+    "Dads_Number_1080p.mp4": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080,
+          "pix_fmt": "yuv420p",
+          "color_space": "bt709",
+          "color_transfer": "bt709",
+          "color_primaries": "bt709",
+          "field_order": "progressive",
+          "r_frame_rate": "30/1",
+          "duration": "10.000000",
+          "nb_frames": "300"
+        },
+        {
+          "codec_name": "aac",
+          "sample_rate": "48000",
+          "channels": 2,
+          "r_frame_rate": "0/0",
+          "duration": "10.000000",
+          "nb_frames": "470"
+        }
+      ],
+      "format": {
+        "duration": "10.000000",
+        "size": "5905679"
+      },
+      "audio": {
+        "lufs": -13.7,
+        "true_peak_dbtp": -2.5,
+        "clipped_samples": 0
+      }
+    },
+    "Dads_Number_4K.mp4": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 3840,
+          "height": 2160,
+          "pix_fmt": "yuv420p",
+          "color_space": "bt709",
+          "color_transfer": "bt709",
+          "color_primaries": "bt709",
+          "field_order": "progressive",
+          "r_frame_rate": "30/1",
+          "duration": "10.000000",
+          "nb_frames": "300"
+        },
+        {
+          "codec_name": "aac",
+          "sample_rate": "48000",
+          "channels": 2,
+          "r_frame_rate": "0/0",
+          "duration": "10.000000",
+          "nb_frames": "470"
+        }
+      ],
+      "format": {
+        "duration": "10.000000",
+        "size": "13110877"
+      },
+      "audio": {
+        "lufs": -13.7,
+        "true_peak_dbtp": -2.5,
+        "clipped_samples": 0
+      }
+    }
+  },
+  "realness": {
+    "p_real": 0.676,
+    "verdict": "uncertain",
+    "why": "0 of 3 windows lean synthesized (p_real < 0.5); mean CLAP head score +0.8"
+  },
+  "critique": {
+    "verdict": "needs work",
+    "summary": "Dads_Number_4K.mp4 vs 7 reference films (bundled launch films): needs work - 18 of 22 scored metrics in range (weighted 83%), 1 critical and 0 major issues. Fix first: music is heard in only 0% of 5 s windows (refs 67% .. 100%); no music at 0:00.00-0:10.00: run one continuous track under the whole film and duck it under VO instead of stopping it. Not measured: cuts_with_sound (fewer than 3 visual events).",
+    "actions": [
+      {
+        "weight": "critical",
+        "metric": "music_frac",
+        "action": "music is heard in only 0% of 5 s windows (refs 67% .. 100%); no music at 0:00.00-0:10.00: run one continuous track under the whole film and duck it under VO instead of stopping it"
+      },
+      {
+        "weight": "minor",
+        "metric": "side_to_mid_db",
+        "action": "nearly mono (side -27.8 dB vs mid; refs -14.5 dB .. -5.0 dB): use stereo music and ambience, pan SFX with the motion"
+      },
+      {
+        "weight": "minor",
+        "metric": "band_sub",
+        "action": "thin bottom: add a sub layer (sub drop or kick) under reveals, or pick music with real low end (-22.7 dB share, refs -16.2 dB .. -4.1 dB)"
+      }
+    ]
+  }
+}
