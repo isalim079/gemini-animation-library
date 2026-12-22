@@ -4,7 +4,9 @@
 
 This file is the shared craft for **MindFable**, **Tiny Transistor** and **Big Brother**.
 It tells you *how a professional director and animator thinks*, in numbers you can copy.
-Each channel's `STYLE_SHEET.md` (in `tiny_transistor/`, `mind_fable/`, `big_brother/`) sets the channel's own values and its **medium**: Tiny Transistor is full 3D, MindFable is 2D on a multiplane camera, Big Brother is 2D characters in a toon-shaded 3D room. **When the two differ, the channel sheet wins.**
+Each channel's `STYLE_SHEET.md` (in `tiny_transistor/`, `mind_fable/`, `big_brother/`) sets the channel's own values and its **medium**: Tiny Transistor is full 3D, MindFable is 2D on a multiplane camera, Big Brother uses illustrated scenes with selective drawn motion. **When the two differ, the channel sheet wins.**
+
+**Big Brother** follows [the dedicated prompt](../../big_brother/MASTER_PROMPT.md) and study 981. For that channel use the sheet’s rendering, timing, holds, gesture, voice, type, mix and QA rules in place of generic Shorts or three.js requirements below. A held illustration can carry a line. Sync audible contacts within one delivery frame and use phonemes for visible speech. A blink can be silent.
 
 ---
 
@@ -150,7 +152,7 @@ Each channel sheet gives its exact table.
 | Push-in cut | Cut from MS to CU on the same axis (move ≥ 30% closer, or it reads as a jump cut) | — |
 | Light dip | Exposure dips 25–40% over 0.25 s, cut at the bottom, rise over 0.35 s | Soft air whoosh that ends on the cut |
 | Whip | At most 1 per Short | Whoosh peaking on the cut frame |
-| Memory slate | (Big Brother) a Polaroid flip or a warm vignette dissolve, 0.5–0.8 s | Paper slide |
+| Memory slate | (Big Brother) cut to a meaningful detail or a motivated change of light | Carry room tone or a story cue |
 | Mind dive | (MindFable) push into Zico's head into the Mind Room, at most 1 per Short | Low swell plus idea tick |
 
 **Never:** star wipes, spins, page curls, glitch, zoom-blur stacks, or any transition preset from a template editor.
@@ -253,7 +255,7 @@ Drive the mouth from the voice line's RMS at 60 fps, mapped to 3–4 mouth shape
 | Layer | Level (pre-master) | Rule |
 |---|---|---|
 | Room tone / ambience | −24 to −20 dB | Always on, stereo, decorrelated L/R. **Never digital silence.** |
-| Music | Channel rule | MindFable: under voice by 12–16 dB. Big Brother: continuous bed ducked 8–12 dB under voice. Tiny Transistor: **no music**. |
+| Music | Channel rule | MindFable: under voice by 12–16 dB. Big Brother uses restrained cues and deliberate gaps around dialogue and reactions. Tiny Transistor: **no music**. |
 | Foley (steps, cloth, hands) | −20 to −12 dB | Real recordings, no repeats within 4 s, alternate step samples |
 | Hard SFX (switches, impacts) | −12 to −5 dB | On the exact frame of the visual event |
 | Whooshes | −14 to −11 dB | Only on real camera travel or a cut; the whoosh *ends* on the cut |

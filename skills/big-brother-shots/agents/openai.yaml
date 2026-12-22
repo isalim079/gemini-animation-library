@@ -1,0 +1,4 @@
+interface:
+  display_name: "Big Brother Illustrated Films"
+  short_description: "Use study 981 to plan and check illustrated Big Brother scenes"
+  default_prompt: "Use $big-brother-shots and the Big Brother master prompt to follow study 981, check the cast and inspect gestures in the requested story."

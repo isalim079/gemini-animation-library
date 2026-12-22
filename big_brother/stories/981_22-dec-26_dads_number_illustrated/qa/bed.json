@@ -1,0 +1,16 @@
+{
+  "key": "bed",
+  "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+  "model": "mlx-community/flux2-klein-4b-4bit",
+  "mflux": "0.25.0",
+  "width": 1024,
+  "height": 576,
+  "steps": 4,
+  "prompt": "Reimagine this exact young man in a new full landscape composition. Medium wide side view, he sits on the edge of an unmade bed at 2 AM in his small rented apartment bedroom. He occupies the right half of the frame, leaning forward quietly with his elbows resting naturally on his knees, head bowed towards a small charcoal smartphone held in both hands. He is 24, shaggy short dark brown hair, brown eyes, light stubble, navy crewneck T-shirt, dark jeans. Left half a deep blue window with horizontal blinds overlooking city lights. On the far right a single amber desk lamp pools light onto books, framing his hair with a fine honey rim. Rumpled slate blue sheets, shadows, ordinary personal details, restrained emotion. Widescreen single hand-drawn 2D animated feature film frame, mature American independent drama, beautifully art-directed nocturne. Fine expressive tapered ink contours and rich deep indigo cel shadow shapes on characters, painterly gouache backgrounds, pools of amber practical light, desaturated petrol-blue night, atmospheric depth, faint paper tooth. Cinematic, understated, lived-in, no lettering, no borders.",
+  "seed": 777,
+  "refs": [
+    "face"
+  ],
+  "seconds": 41.27,
+  "peak_mlx_gb": 5.14
+}

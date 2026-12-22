@@ -1,0 +1,16 @@
+{
+  "key": "near",
+  "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+  "model": "mlx-community/flux2-klein-4b-4bit",
+  "mflux": "0.25.0",
+  "width": 1024,
+  "height": 576,
+  "steps": 4,
+  "prompt": "Redraw this very same 24-year-old man as a richly detailed animation close-up, three-quarter view from slightly below eye level. Head tilted down looking toward his phone out of frame on lower left, lips closed, thoughtful and tired. His slightly tousled dark brown hair, light chin stubble and navy T-shirt are unchanged. Subtle cool light under his eyes, thin amber rim from the desk lamp on his right. He fills the right half of frame. Background is out of focus, a nighttime blue bedroom window with horizontal blinds and blurry city lights on left. Compose from his shoulders up, only one person. Widescreen single hand-drawn 2D animated feature film frame, mature American independent drama, beautifully art-directed nocturne. Fine expressive tapered ink contours and rich deep indigo cel shadow shapes on characters, painterly gouache backgrounds, pools of amber practical light, desaturated petrol-blue night, atmospheric depth, faint paper tooth. Cinematic, understated, lived-in, no lettering, no borders.",
+  "seed": 327,
+  "refs": [
+    "face"
+  ],
+  "seconds": 34.93,
+  "peak_mlx_gb": 5.24
+}

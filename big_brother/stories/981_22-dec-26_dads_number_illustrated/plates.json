@@ -1,0 +1,49 @@
+{
+  "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+  "style": "Widescreen single hand-drawn 2D animated feature film frame, mature American independent drama, beautifully art-directed nocturne. Fine expressive tapered ink contours and rich deep indigo cel shadow shapes on characters, painterly gouache backgrounds, pools of amber practical light, desaturated petrol-blue night, atmospheric depth, faint paper tooth. Cinematic, understated, lived-in, no lettering, no borders.",
+  "shots": {
+    "night": {
+      "seed": 249,
+      "text": "Late night in a leafy American neighborhood. View diagonally across the street through dark framing branches toward the third floor of a modest red brick apartment building. Only one window on the right glows warmly through half-open blinds. Weathered iron fire escape, crossing utility wires and distant pinpricks of city light, wet glass glinting, empty deep blue street below. Everyone is asleep. No people."
+    },
+    "bed": {
+      "seed": 777,
+      "refs": [
+        "face"
+      ],
+      "text": "Reimagine this exact young man in a new full landscape composition. Medium wide side view, he sits on the edge of an unmade bed at 2 AM in his small rented apartment bedroom. He occupies the right half of the frame, leaning forward quietly with his elbows resting naturally on his knees, head bowed towards a small charcoal smartphone held in both hands. He is 24, shaggy short dark brown hair, brown eyes, light stubble, navy crewneck T-shirt, dark jeans. Left half a deep blue window with horizontal blinds overlooking city lights. On the far right a single amber desk lamp pools light onto books, framing his hair with a fine honey rim. Rumpled slate blue sheets, shadows, ordinary personal details, restrained emotion."
+    },
+    "near": {
+      "seed": 327,
+      "refs": [
+        "face"
+      ],
+      "text": "Redraw this very same 24-year-old man as a richly detailed animation close-up, three-quarter view from slightly below eye level. Head tilted down looking toward his phone out of frame on lower left, lips closed, thoughtful and tired. His slightly tousled dark brown hair, light chin stubble and navy T-shirt are unchanged. Subtle cool light under his eyes, thin amber rim from the desk lamp on his right. He fills the right half of frame. Background is out of focus, a nighttime blue bedroom window with horizontal blinds and blurry city lights on left. Compose from his shoulders up, only one person."
+    },
+    "phone": {
+      "seed": 137,
+      "text": "First-person extreme closeup looking down at a slender black smartphone held upright by a young adult man's right hand. The phone is centered in the picture, portrait orientation and viewed straight on, with a large completely blank flat dark navy glass display facing the viewer, all four corners visible, screen fills almost entire picture height. The thumb rests naturally along the outside right edge. Fingers wrap behind the device. Background out of focus rumpled navy bed quilt, thin warm amber lamplight from right on knuckles, deep blue night shadows. No symbols or graphics."
+    },
+    "dad": {
+      "seed": 185,
+      "refs": [
+        "father"
+      ],
+      "text": "A bright warm summer memory. Redraw this same 55 year old American father in a faded brick red shirt, short salt and pepper brown hair and a little moustache, in a candid vacation snapshot laughing gently at the camera on a lakeshore. Close portrait of him from the shoulders up. Sunlit green trees, distant mountain ridges, sparkling blue lake, late afternoon amber sunlight. The mood of an ordinary happy day."
+    },
+    "profile": {
+      "seed": 1108,
+      "refs": [
+        "close_ref"
+      ],
+      "text": "Change only the camera angle to show this exact young man from his right side in a true side profile, facing left and looking down. An intimate closeup from his shoulders up, a delicate natural nose and soft jaw with the same stubble. Retain hair silhouette and navy T-shirt and the blue and warm night lighting of the reference. Moody amber lamp bokeh at far right, cool blue window to his left. He is lost in thought, eyes down, relaxed lips. Preserve this exact quality of line and paint."
+    },
+    "listen": {
+      "seed": 713,
+      "refs": [
+        "close_ref"
+      ],
+      "text": "Intimate extreme close-up from just above eye level of exactly this same young man listening to the voice from his phone. Same lighting, clothes and eyes. Frame his eyes and cheek very closely from brow to jaw, lips shut. A single small bead of moisture gathers in the lower eyelid of his right eye. A private moment of quiet grief. Two tiny reflected lights from a phone in his dark irises. Thin golden rim light on the right, soft blue shapes of distant city on the left. Match the reference's drawing style exactly."
+    }
+  }
+}

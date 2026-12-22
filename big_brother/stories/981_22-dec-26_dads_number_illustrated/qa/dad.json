@@ -1,0 +1,16 @@
+{
+  "key": "dad",
+  "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+  "model": "mlx-community/flux2-klein-4b-4bit",
+  "mflux": "0.25.0",
+  "width": 1024,
+  "height": 576,
+  "steps": 4,
+  "prompt": "A bright warm summer memory. Redraw this same 55 year old American father in a faded brick red shirt, short salt and pepper brown hair and a little moustache, in a candid vacation snapshot laughing gently at the camera on a lakeshore. Close portrait of him from the shoulders up. Sunlit green trees, distant mountain ridges, sparkling blue lake, late afternoon amber sunlight. The mood of an ordinary happy day. Widescreen single hand-drawn 2D animated feature film frame, mature American independent drama, beautifully art-directed nocturne. Fine expressive tapered ink contours and rich deep indigo cel shadow shapes on characters, painterly gouache backgrounds, pools of amber practical light, desaturated petrol-blue night, atmospheric depth, faint paper tooth. Cinematic, understated, lived-in, no lettering, no borders.",
+  "seed": 185,
+  "refs": [
+    "father"
+  ],
+  "seconds": 40.56,
+  "peak_mlx_gb": 5.14
+}

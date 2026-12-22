@@ -1,0 +1,14 @@
+{
+  "key": "night",
+  "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+  "model": "mlx-community/flux2-klein-4b-4bit",
+  "mflux": "0.25.0",
+  "width": 1024,
+  "height": 576,
+  "steps": 4,
+  "prompt": "Late night in a leafy American neighborhood. View diagonally across the street through dark framing branches toward the third floor of a modest red brick apartment building. Only one window on the right glows warmly through half-open blinds. Weathered iron fire escape, crossing utility wires and distant pinpricks of city light, wet glass glinting, empty deep blue street below. Everyone is asleep. No people. Widescreen single hand-drawn 2D animated feature film frame, mature American independent drama, beautifully art-directed nocturne. Fine expressive tapered ink contours and rich deep indigo cel shadow shapes on characters, painterly gouache backgrounds, pools of amber practical light, desaturated petrol-blue night, atmospheric depth, faint paper tooth. Cinematic, understated, lived-in, no lettering, no borders.",
+  "seed": 249,
+  "refs": [],
+  "seconds": 31.11,
+  "peak_mlx_gb": 5.03
+}

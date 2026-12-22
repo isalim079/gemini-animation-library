@@ -1,0 +1,16 @@
+{
+  "key": "profile",
+  "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+  "model": "mlx-community/flux2-klein-4b-4bit",
+  "mflux": "0.25.0",
+  "width": 1024,
+  "height": 576,
+  "steps": 4,
+  "prompt": "Change only the camera angle to show this exact young man from his right side in a true side profile, facing left and looking down. An intimate closeup from his shoulders up, a delicate natural nose and soft jaw with the same stubble. Retain hair silhouette and navy T-shirt and the blue and warm night lighting of the reference. Moody amber lamp bokeh at far right, cool blue window to his left. He is lost in thought, eyes down, relaxed lips. Preserve this exact quality of line and paint. Widescreen single hand-drawn 2D animated feature film frame, mature American independent drama, beautifully art-directed nocturne. Fine expressive tapered ink contours and rich deep indigo cel shadow shapes on characters, painterly gouache backgrounds, pools of amber practical light, desaturated petrol-blue night, atmospheric depth, faint paper tooth. Cinematic, understated, lived-in, no lettering, no borders.",
+  "seed": 1108,
+  "refs": [
+    "close_ref"
+  ],
+  "seconds": 42.66,
+  "peak_mlx_gb": 5.27
+}

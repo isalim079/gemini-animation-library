@@ -1,0 +1,16 @@
+{
+  "key": "listen",
+  "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+  "model": "mlx-community/flux2-klein-4b-4bit",
+  "mflux": "0.25.0",
+  "width": 1024,
+  "height": 576,
+  "steps": 4,
+  "prompt": "Intimate extreme close-up from just above eye level of exactly this same young man listening to the voice from his phone. Same lighting, clothes and eyes. Frame his eyes and cheek very closely from brow to jaw, lips shut. A single small bead of moisture gathers in the lower eyelid of his right eye. A private moment of quiet grief. Two tiny reflected lights from a phone in his dark irises. Thin golden rim light on the right, soft blue shapes of distant city on the left. Match the reference's drawing style exactly. Widescreen single hand-drawn 2D animated feature film frame, mature American independent drama, beautifully art-directed nocturne. Fine expressive tapered ink contours and rich deep indigo cel shadow shapes on characters, painterly gouache backgrounds, pools of amber practical light, desaturated petrol-blue night, atmospheric depth, faint paper tooth. Cinematic, understated, lived-in, no lettering, no borders.",
+  "seed": 713,
+  "refs": [
+    "close_ref"
+  ],
+  "seconds": 42.7,
+  "peak_mlx_gb": 5.27
+}

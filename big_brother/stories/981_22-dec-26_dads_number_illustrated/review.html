@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dad’s Number | Big Brother screening room</title>
+<style>
+*{box-sizing:border-box}body{background:#0b111c;color:#f5ead7;font:16px/1.5 system-ui;margin:0}main{max-width:1100px;margin:auto;padding:24px 4% 70px}
+header,nav,section{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
+header{border-bottom:1px solid #364052;padding-bottom:14px;color:#edbf83;text-transform:uppercase;font-size:12px;letter-spacing:.16em}
+h1,h2{font:normal clamp(34px,4.8vw,60px)/1.1 Baskerville,serif;margin:.45em 0}h2{font-size:32px}
+a,button{color:#facb8d}a{text-underline-offset:4px}a+a{margin-left:15px}
+button{font:500 14px system-ui;padding:9px 13px;cursor:pointer;background:#121e2e;border:1px solid #445165;border-radius:5px}
+button:hover,button[aria-pressed=true]{color:#101722;background:#ffce8f}
+nav{justify-content:start;gap:7px;margin:16px 0}video,img{display:block;background:#030509;width:100%}video{aspect-ratio:16/9}
+p{color:#cbd3de;max-width:75ch}article{margin-top:32px;padding-top:16px;border-top:1px solid #364052}small{letter-spacing:.08em;color:#edbf83}
+</style>
+<main>
+<header><b>Big Brother</b><span>Private screening &nbsp; / &nbsp; 30 seconds</span></header>
+<section><h1>Dad’s Number</h1><div><a href="Dads_Number_Study_4K_open.mp4">4K captioned</a><a href="Dads_Number_Study_4K.mp4">4K clean</a></div></section>
+<video controls playsinline preload="metadata" poster="Cover.jpg" src="Dads_Number_Study_1080p_open.mp4"></video>
+<nav aria-label="Playback options"><button id="subs" aria-pressed="true">Word highlights on</button><button id="speed" aria-pressed="false">Half speed</button></nav>
+<nav aria-label="Jump to shot"><button data-frame="0">Opening</button><button data-frame="162">Profile</button><button data-frame="471">Blink</button><button data-frame="535">Phone tap</button><button data-frame="594">Reaction</button><button data-frame="743">Title</button></nav>
+<p>Listen for the gap after Dad says “free.” The line beneath the title comes from the very same recording.</p>
+<article><small>01 &nbsp; / &nbsp; CHARACTER</small><h2>Four views of Ethan</h2>
+<img src="Consistency.jpg" alt="Ethan sitting on his bed, looking down in profile and in three-quarter view, and listening in close-up.">
+<p>The light from the blinds stays on the left. The lamp stays on the right. Look at the bridge of Ethan’s nose and the lamp shade as the camera angle changes.</p></article>
+<article><small>02 &nbsp; / &nbsp; GESTURE</small><h2>Playing the message</h2>
+<img src="contact/sheet.jpg" alt="A finger approaches, presses the play button and lifts away.">
+<p><a href="contact/index.html">Step through the tap</a><a href="blink/index.html">Step through the blink</a></p>
+<p>In either viewer, use the left and right arrow keys to move one frame at a time. Frame 562 is the tap.</p></article>
+</main>
+<script>
+const video=document.querySelector('video'),captions=document.querySelector('#subs'),speed=document.querySelector('#speed')
+function play(){video.play().catch(()=>{})}
+for(const button of document.querySelectorAll('[data-frame]'))button.onclick=()=>{video.currentTime=Number(button.dataset.frame)/30;play()}
+captions.onclick=()=>{
+ const time=video.currentTime,paused=video.paused,enabled=captions.getAttribute('aria-pressed')!=='true',rate=video.playbackRate
+ captions.setAttribute('aria-pressed',String(enabled))
+ captions.textContent='Word highlights '+(enabled?'on':'off')
+ video.onloadedmetadata=()=>{video.currentTime=time;video.playbackRate=rate;if(!paused)play()}
+ video.src='Dads_Number_Study_1080p'+(enabled?'_open':'')+'.mp4'
+}
+speed.onclick=()=>{const slow=video.playbackRate===1;video.playbackRate=slow?.5:1;speed.setAttribute('aria-pressed',String(slow))}
+</script></html>

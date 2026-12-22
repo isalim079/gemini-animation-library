@@ -1,0 +1,31 @@
+{
+  "meter": {
+    "duration": 30.0,
+    "lufs": -14.0,
+    "true_peak_dbtp": -2.8,
+    "clipped_samples": 0,
+    "lra_lu": 6.8,
+    "rms_dbfs": -17.6
+  },
+  "realness": {
+    "verdict": "real or pro-produced",
+    "p_real": 0.785,
+    "why": "1 of 8 windows lean synthesized (p_real < 0.5); mean CLAP head score +1.4"
+  },
+  "critique": {
+    "verdict": "launch-grade",
+    "summary": "Dads_Number_Study_1080p_open.mp4 vs 7 reference films (bundled launch films): launch-grade - 21 of 23 scored metrics in range (weighted 95%), 0 critical and 0 major issues. Fix first: thin bottom: add a sub layer (sub drop or kick) under reveals, or pick music with real low end (-36.2 dB share, refs -16.2 dB .. -4.1 dB).",
+    "actions": [
+      {
+        "weight": "minor",
+        "metric": "band_sub",
+        "action": "thin bottom: add a sub layer (sub drop or kick) under reveals, or pick music with real low end (-36.2 dB share, refs -16.2 dB .. -4.1 dB)"
+      },
+      {
+        "weight": "minor",
+        "metric": "side_to_mid_db",
+        "action": "nearly mono (side -18.0 dB vs mid; refs -14.5 dB .. -5.0 dB): use stereo music and ambience, pan SFX with the motion"
+      }
+    ]
+  }
+}

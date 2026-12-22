@@ -1,0 +1,378 @@
+{
+  "frames": 900,
+  "shots": 12,
+  "clock": 30,
+  "voices": 6,
+  "events": [
+    {
+      "frame": 0,
+      "action": "street",
+      "stem": "Ambience",
+      "source": "street",
+      "onset_ms": 51.58,
+      "sample": 0
+    },
+    {
+      "frame": 0,
+      "action": "Opening piano",
+      "stem": "Music",
+      "source": "resolve",
+      "onset_ms": 15.83,
+      "sample": 0
+    },
+    {
+      "frame": 56,
+      "action": "street",
+      "stem": "Ambience",
+      "source": "street",
+      "onset_ms": 415.12,
+      "sample": 89600
+    },
+    {
+      "frame": 57,
+      "action": "room",
+      "stem": "Ambience",
+      "source": "room",
+      "onset_ms": 271.96,
+      "sample": 91200
+    },
+    {
+      "frame": 316,
+      "action": "room",
+      "stem": "Ambience",
+      "source": "room",
+      "onset_ms": 271.96,
+      "sample": 505600
+    },
+    {
+      "frame": 562,
+      "action": "Play button",
+      "stem": "Foley_SFX",
+      "source": "pick",
+      "onset_ms": 11.25,
+      "sample": 899200
+    },
+    {
+      "frame": 576,
+      "action": "room",
+      "stem": "Ambience",
+      "source": "room",
+      "onset_ms": 271.96,
+      "sample": 921600
+    },
+    {
+      "frame": 669,
+      "action": "breath",
+      "stem": "Foley_SFX",
+      "source": "breath",
+      "onset_ms": 28.56,
+      "sample": 1070400
+    },
+    {
+      "frame": 760,
+      "action": "Piano reprise",
+      "stem": "Music",
+      "source": "resolve",
+      "onset_ms": 17.71,
+      "sample": 1216000
+    }
+  ],
+  "masters": {
+    "Dads_Number_Study_1080p_open.mp4": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080,
+          "pix_fmt": "yuv420p",
+          "color_space": "bt709",
+          "color_transfer": "bt709",
+          "color_primaries": "bt709",
+          "field_order": "progressive",
+          "r_frame_rate": "30/1",
+          "start_time": "0.000000",
+          "duration": "30.000000",
+          "nb_frames": "900"
+        },
+        {
+          "codec_name": "aac",
+          "sample_rate": "48000",
+          "channels": 2,
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "duration": "30.000000",
+          "nb_frames": "1408"
+        }
+      ],
+      "format": {
+        "duration": "30.000000",
+        "size": "15676017"
+      },
+      "decoded_audio_sha256": "77ccc81944c36d4da71a023cd4b88df9d91932bad6e55f44b3f75153997cebe8",
+      "clip_count": 0,
+      "decoded_frames": 900,
+      "identical_adjacent_at_256px": 4,
+      "near_black_frames": 159,
+      "first_black": [
+        741,
+        742
+      ],
+      "last_black": [
+        898,
+        899
+      ]
+    },
+    "Dads_Number_Study_1080p.mp4": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080,
+          "pix_fmt": "yuv420p",
+          "color_space": "bt709",
+          "color_transfer": "bt709",
+          "color_primaries": "bt709",
+          "field_order": "progressive",
+          "r_frame_rate": "30/1",
+          "start_time": "0.000000",
+          "duration": "30.000000",
+          "nb_frames": "900"
+        },
+        {
+          "codec_name": "aac",
+          "sample_rate": "48000",
+          "channels": 2,
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "duration": "30.000000",
+          "nb_frames": "1408"
+        }
+      ],
+      "format": {
+        "duration": "30.000000",
+        "size": "15380183"
+      },
+      "decoded_audio_sha256": "77ccc81944c36d4da71a023cd4b88df9d91932bad6e55f44b3f75153997cebe8",
+      "clip_count": 0,
+      "decoded_frames": 900,
+      "identical_adjacent_at_256px": 4,
+      "near_black_frames": 159,
+      "first_black": [
+        741,
+        742
+      ],
+      "last_black": [
+        898,
+        899
+      ]
+    },
+    "Dads_Number_Study_4K.mp4": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 3840,
+          "height": 2160,
+          "pix_fmt": "yuv420p",
+          "color_space": "bt709",
+          "color_transfer": "bt709",
+          "color_primaries": "bt709",
+          "field_order": "progressive",
+          "r_frame_rate": "30/1",
+          "start_time": "0.000000",
+          "duration": "30.000000",
+          "nb_frames": "900"
+        },
+        {
+          "codec_name": "aac",
+          "sample_rate": "48000",
+          "channels": 2,
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "duration": "30.000000",
+          "nb_frames": "1408"
+        }
+      ],
+      "format": {
+        "duration": "30.000000",
+        "size": "39025687"
+      },
+      "decoded_audio_sha256": "77ccc81944c36d4da71a023cd4b88df9d91932bad6e55f44b3f75153997cebe8",
+      "clip_count": 0,
+      "decoded_frames": 900,
+      "identical_adjacent_at_256px": 5,
+      "near_black_frames": 158,
+      "first_black": [
+        742,
+        743
+      ],
+      "last_black": [
+        898,
+        899
+      ]
+    },
+    "Dads_Number_Study_4K_open.mp4": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 3840,
+          "height": 2160,
+          "pix_fmt": "yuv420p",
+          "color_space": "bt709",
+          "color_transfer": "bt709",
+          "color_primaries": "bt709",
+          "field_order": "progressive",
+          "r_frame_rate": "30/1",
+          "start_time": "0.000000",
+          "duration": "30.000000",
+          "nb_frames": "900"
+        },
+        {
+          "codec_name": "aac",
+          "sample_rate": "48000",
+          "channels": 2,
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "duration": "30.000000",
+          "nb_frames": "1408"
+        }
+      ],
+      "format": {
+        "duration": "30.000000",
+        "size": "39772355"
+      },
+      "decoded_audio_sha256": "77ccc81944c36d4da71a023cd4b88df9d91932bad6e55f44b3f75153997cebe8",
+      "clip_count": 0,
+      "decoded_frames": 900,
+      "identical_adjacent_at_256px": 5,
+      "near_black_frames": 158,
+      "first_black": [
+        742,
+        743
+      ],
+      "last_black": [
+        898,
+        899
+      ]
+    }
+  },
+  "captions": {
+    "words": 51,
+    "groups": 15,
+    "max_first_frame_error_ms": 33.0,
+    "1080p_open_amber_pixels_at_word_start_256px": [
+      22,
+      100,
+      70,
+      54,
+      256,
+      260,
+      242,
+      219,
+      263,
+      254,
+      259,
+      281,
+      263,
+      49,
+      74,
+      48,
+      44,
+      66,
+      74,
+      47,
+      55,
+      30,
+      39,
+      36,
+      32,
+      72,
+      80,
+      41,
+      41,
+      344,
+      343,
+      359,
+      332,
+      334,
+      363,
+      111,
+      43,
+      61,
+      68,
+      93,
+      78,
+      83,
+      94,
+      60,
+      78,
+      145,
+      136,
+      136,
+      112,
+      15,
+      52
+    ],
+    "4K_open_amber_pixels_at_word_start_256px": [
+      27,
+      101,
+      78,
+      56,
+      269,
+      264,
+      256,
+      226,
+      276,
+      282,
+      264,
+      287,
+      277,
+      57,
+      76,
+      50,
+      49,
+      72,
+      79,
+      47,
+      56,
+      34,
+      41,
+      41,
+      36,
+      75,
+      85,
+      42,
+      41,
+      345,
+      341,
+      358,
+      344,
+      336,
+      372,
+      107,
+      38,
+      59,
+      61,
+      83,
+      75,
+      82,
+      97,
+      65,
+      80,
+      146,
+      140,
+      138,
+      107,
+      15,
+      57
+    ]
+  },
+  "stem_sum_peak_error": 3.5762786865234375e-07
+}

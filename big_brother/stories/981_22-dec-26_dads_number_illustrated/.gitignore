@@ -1,0 +1,10 @@
+/node_modules/
+/out/
+/fonts/
+/qa/*.png
+/qa/b.jpg
+/qa/show.jpg
+/qa/cover_small.jpg
+/qa/testgrip.jpg
+/qa/blinks.jpg
+/qa/all.jpg

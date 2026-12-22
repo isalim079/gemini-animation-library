@@ -1,0 +1,9 @@
+# Keep study checksums and shell scripts stable on Windows checkouts.
+stories/981_22-dec-26_dads_number_illustrated/*.mjs text eol=lf
+stories/981_22-dec-26_dads_number_illustrated/*.py text eol=lf
+stories/981_22-dec-26_dads_number_illustrated/**/*.json text eol=lf
+stories/983_22-dec-26_dads_number_test/timeline.json text eol=lf
+*.sh text eol=lf
+*.png binary
+*.jpg binary
+*.wav binary

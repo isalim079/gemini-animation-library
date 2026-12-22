@@ -1,0 +1,14 @@
+{
+  "key": "phone",
+  "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+  "model": "mlx-community/flux2-klein-4b-4bit",
+  "mflux": "0.25.0",
+  "width": 1024,
+  "height": 576,
+  "steps": 4,
+  "prompt": "First-person extreme closeup looking down at a slender black smartphone held upright by a young adult man's right hand. The phone is centered in the picture, portrait orientation and viewed straight on, with a large completely blank flat dark navy glass display facing the viewer, all four corners visible, screen fills almost entire picture height. The thumb rests naturally along the outside right edge. Fingers wrap behind the device. Background out of focus rumpled navy bed quilt, thin warm amber lamplight from right on knuckles, deep blue night shadows. No symbols or graphics. Widescreen single hand-drawn 2D animated feature film frame, mature American independent drama, beautifully art-directed nocturne. Fine expressive tapered ink contours and rich deep indigo cel shadow shapes on characters, painterly gouache backgrounds, pools of amber practical light, desaturated petrol-blue night, atmospheric depth, faint paper tooth. Cinematic, understated, lived-in, no lettering, no borders.",
+  "seed": 137,
+  "refs": [],
+  "seconds": 34.78,
+  "peak_mlx_gb": 4.93
+}

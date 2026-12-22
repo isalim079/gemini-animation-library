@@ -1,26 +1,18 @@
 # Big Brother production style sheet
 
-**Channel** @bigBrother079 · **Medium** Original drawn 2D characters in layered, dimensional environments
+**@bigBrother079 · Approved 22 December 2026 · Illustrated 2D drama with selective drawn motion**
 
-**Edition** December 2026 (rev. 2) · **Master reference** [Owner-supplied character sheet](<characters/Big Brother Character Sheet(2).png>)
+**Production reference** [Dad’s Number, study 981](stories/981_22-dec-26_dads_number_illustrated/qa/frames.jpg) · [Character comparison](stories/981_22-dec-26_dads_number_illustrated/qa/plates.jpg) · [Hand contact](stories/981_22-dec-26_dads_number_illustrated/qa/tap.jpg) · [Host design](<characters/Big Brother Character Sheet(2).png>)
 
 > **Protected. Ask the owner before changing, moving, or deleting this sheet or the canonical character artwork.**
 
 ## 1. Instructions for the production agent
 
-Read the owner's request and the complete story first. Then read [AGENTS.md](../AGENTS.md), the [studio canon index](../docs/canon/README.md), this sheet, the [Director Bible](../docs/canon/DIRECTOR_BIBLE.md), the [Workspace Guide](../docs/canon/WORKSPACE_GUIDE.md), and the phases in the [Master Prompt](../docs/canon/MASTER_PROMPT.md). The long-form and voice specifications are in this sheet. The owner's explicit instructions take precedence.
+Use Dad’s Number study 981 as Big Brother’s approved production reference. Make original illustrated scenes with consistent cast and sets, selective drawn motion, intimate story-led voices, restrained music, timed word highlights and a story-specific title. Follow the local workflow and check identity, gestures, sound and delivery against the study. Default to 16:9 UHD at 30 fps with clean and captioned UHD and HD exports.
 
-Give a new agent this instruction with the story path:
+Read the current brief, [AGENTS.md](../AGENTS.md), [the canon index](../docs/canon/README.md), this sheet, [Director Bible](../docs/canon/DIRECTOR_BIBLE.md) and [Workspace Guide](../docs/canon/WORKSPACE_GUIDE.md). Use [the channel master prompt](MASTER_PROMPT.md) to run production. [The film guide](BigBrother-Film-Style.md) gives examples and [channel.json](channel.json) mirrors the numeric defaults. Section 8 is the voice profile. Agents without skill discovery can read [Big Brother Shots](../skills/big-brother-shots/SKILL.md) directly.
 
-    Produce the complete Big Brother episode from the supplied story.
-    Follow big_brother/STYLE_SHEET.md. Use the owner’s current character sheet.
-    Work locally with zero paid generation credits. Preserve every required story beat.
-    Make the storyboard, directed voice takes and timed animatic. Then prove the
-    hardest action in an 8–12 second motion test, fix failures, and build the rest.
-    Review and fix the shots, render the full cut, mix the audio, apply and verify
-    the captions, then play the exported MP4. All review gates are internal
-    checkpoints unless the owner asks to pause. Deliver the sources, masters,
-    captions, cover and QA. Report measured results and any concrete blocker.
+The owner’s brief controls scope. This sheet controls Big Brother defaults where shared or historic directions differ. Inspect the three boards above. The illustrated study supersedes earlier vector, glasses and reference-film tests for the overall look. Keep its sources unchanged. The approval covers the production approach. Preserve the new story’s people, language, location, mood and duration.
 
 **Priority when a shot is hard.** Keep the story meaning, character identity, readable physical contact, intelligible acting, and scene geography. Simplify the camera, background, lighting effects, or visible scope of an action first. Use an insert with bespoke artwork if it makes the action clearer. Keep a failed shot in the animatic and repair it before exporting the episode.
 
@@ -28,11 +20,16 @@ Give a new agent this instruction with the story path:
 
 ## 2. Style and evidence
 
+**What must carry across episodes.** Use expressive tapered ink around the silhouette, finer internal contours, broad shaped cel shadows and painterly gouache-like settings. Keep texture fine, matte and fixed to the surface. Reserve the sharpest contrast for a pupil, hand or meaningful object. Soften distant planes. Give light a physical source and place short shadows where bodies and props touch. Let an intentional hold make a sentence land. A change in gaze, a button responding or a held breath can be the entire action.
+
+**What may change.** At night, study 981 balances indigo or petrol-blue fill against a small amber practical. In daylight translate the same value hierarchy into the local light. Decide the palette from the story. Avoid putting every character in Ethan’s shirt, forcing a tear or repeating his apartment. Keep camera movement subordinate to the action. Reject glossy skin, stiff cutout joints, constant zoom, animated noise, random blinking and a new generated face on each frame.
+
 Big Brother is warm, observant, supportive, and expressive. Start on an action or reaction that makes the viewer curious. Let a specific gesture, object, sound, or choice carry the story. Match the setting and amount of dialogue to the supplied story. Start a room with a few details that belong to the characters and their situation. Avoid generic scenery, exposition that repeats the image, and a narrator added to fill silence.
 
 | Reference | What to apply |
 | --- | --- |
-| Owner's character sheet | Exact identity, proportions, five-view silhouettes, expressions, glasses, watch, and approved outfit variants. |
+| Study 981 | Default drawing, lighting, pacing, caption and sound reference. Its original contact portrait is reused in the memory shot. The visible grip and the moving finger have separate roles. |
+| Owner's character sheet, when the recurring host appears | Exact identity, proportions, five-view silhouettes, expressions, glasses, watch, and approved outfit variants. |
 | [Polished glasses test](../other_projects/big_brother_glasses_test/Big_Brother_Glasses_Test.mp4) and [editable Blender scene](../other_projects/big_brother_glasses_test/Big_Brother_Glasses_Test.blend) | Local production proof for the yellow lenses, same eyes showing through glass, steady two-handed hinge grip, and clear release. The shot is a silent test with simplified fingers. For close episode action, draw the extra hand poses the shot needs. |
 | [Snow Bear](https://www.youtube.com/watch?v=xOXolSQcEb4) and [Aaron Blaise's making-of](https://www.youtube.com/watch?v=opH7FSFR6z0) | Study changing silhouettes, anticipation and release, held compositions, contact inserts, and painted light. Use Big Brother's own art, layouts, performance, story, and soundtrack. |
 
@@ -49,7 +46,21 @@ REA Video ran locally on the polished test and on about **03:10–03:22** of *Sn
 
 ## 3. Local pipeline, formats, and files
 
-For YouTube long-form, design in 16:9 at 3840×2160, render native 30 fps progressive Rec.709 SDR, deliver clean UHD and 1080p masters with 48 kHz stereo and audio-aligned en-US SRT and WebVTT, and use static lower-safe subtitles.
+### Install missing tools before making the film
+
+Before production, detect the operating system, architecture, GPU, memory and free storage. Check installed tools and model caches first. Install missing compatible free local dependencies for macOS, Windows or Linux, then verify them with a small test. Use Metal/MLX on supported Apple Silicon, a compatible local GPU backend on Windows or Linux, or a CPU fallback where supported. Respect permissions and licenses. Never silently use a paid or cloud service. If blocked, explain the exact gap and continue independent work.
+
+1. **Inspect first.** Identify the OS release, CPU architecture, available RAM, GPU and usable graphics memory, acceleration support, writable project location and free disk space. Check versions and actual imports in the selected environment. Reuse working installations and local checkpoints. Install only components needed for this request. Avoid replacing a working driver, global Python or unrelated environment.
+2. **Install for the host.** Use trusted packages and a project-local environment where possible. On macOS use available native packages or Homebrew. On Windows use a supported package manager such as WinGet or official installers, PowerShell and the virtual environment’s `Scripts/python.exe`. On Linux use the distribution’s package manager and the environment’s `bin/python`. Check required system permissions. Use the actual repository root and platform-native paths. Translate shell wrappers when needed.
+3. **Prepare each required stage.** Check Python and its package tools, Node and npm, FFmpeg with ffprobe and the needed codecs, the Canvas dependency from the project lockfile, licensed fonts, audio processing and alignment libraries, Earshot and the review player. Install missing image and speech runtimes with compatible local weights when generation is required. Verify source, license, revision, storage and device support before downloads. Keep private story material and inference on the machine.
+4. **Choose a supported backend.** The bundled MFLUX illustration script and MLX checkpoint are specific to supported Apple Silicon. On Windows or Linux select a compatible local runtime and matching weights with image reference support. Use CUDA, ROCm or another backend only where the hardware, OS and model actually support it. Check acceleration inside the selected runtime. If local generation is impractical, reuse approved art, local drawing tools or supplied recordings as appropriate. Preserve the channel style and disclose substitutions.
+5. **Prove readiness.** In the new story folder test one representative drawing or reference-conditioned shot, one authorized voice line when needed, correct font shaping and a short picture-and-sound encode. Decode with ffprobe and FFmpeg, verify audio measurement and compare the picture with the approved boards. Record tool versions, model revisions, device, substitutions and results in the project’s progress record. Repair failures before committing to a long render. Ask only when a real permission, license acceptance or missing input requires the owner.
+
+### Picture and delivery
+
+For US dramatic films, follow the story’s cast and setting. Draw in 2D with shaped cel shadows and contact shadows. Use a restrained title reveal, intimate narration and, in the open-caption cut, bold phrases with a smooth highlight on the current spoken word from the locked alignment.
+
+For YouTube long-form, design in 16:9 at 3840×2160, render native 30 fps progressive Rec.709 SDR, deliver clean UHD and 1080p masters with 48 kHz stereo and audio-aligned en-US SRT and WebVTT, and keep selectable subtitles separate from the highlighted open-caption picture. Use the actual speech language for other locales.
 
 | Format | Starting specification |
 | --- | --- |
@@ -57,11 +68,12 @@ For YouTube long-form, design in 16:9 at 3840×2160, render native 30 fps progre
 | Shorts or Reels | 1080×1920, native 60 fps, 9:16, progressive, SDR Rec.709. Recompose for the vertical frame and preview platform overlays. |
 | Both | Render at delivery resolution. Use one frame rate per master. Export 48 kHz stereo audio. Save clean picture, captioned versions as specified in Section 10, and editable project sources. |
 
-**Format precedence.** YouTube long-form uses native 30 fps at UHD, with 1080p as the minimum. Shorts and Reels are 1080×1920 at native 60 fps. A story file or director script that asks for another frame rate, true-peak value or lip-sync tolerance is overruled by this sheet unless the owner says otherwise. The three.js 60 fps rule in AGENTS.md applies to vertical Shorts. Rewrite live-action language in a script (lens millimetres, skin gradients, lens reflections of a light source) into this sheet's drawn language: FOV or orthographic scale, cel shadow, small lens highlights.
+**Format precedence.** For YouTube long-form render at UHD 30 fps and derive the HD copies. Report an HD-only fallback as incomplete unless requested. Shorts and Reels are 1080×1920 at native 60 fps. A story file or director script that asks for another frame rate, true-peak value or lip-sync tolerance is overruled by this sheet unless the owner says otherwise. The three.js 60 fps rule in AGENTS.md applies to vertical Shorts. Rewrite live-action language in a script (lens millimetres, skin gradients, lens reflections of a light source) into this sheet's drawn language: FOV or orthographic scale, cel shadow, small lens highlights.
 
-- Draw character and set layers in **Krita** or **Blender Grease Pencil**. Use **Blender** for the 2D character setup, prop/camera depth, compositing and shot render. Use editable artwork and keyed controls. Use hand-drawn replacement poses when the silhouette turns or a grip changes. Blender MCP can automate scene setup and repetitive operations.
-- For the studio's **three.js** vertical workflow, reuse its renderer and make window.render(t) deterministic. Start only when fonts and assets are ready, set pixel ratio to 1 and fix seeds. Carry per-shot Blender renders or transparent layers into the template when the episode uses Blender for acting. Use a native export cadence.
-- Edit locally with **Kdenlive or Blender VSE**, mix with **Audacity/FFmpeg** as needed, and review audio with **earshot**. REA Video analyzes reference footage. Use local **Qwen3-TTS** for directed synthetic dialogue. Render and export without paid generations or a required cloud service.
+- **Local illustrated route.** Use original art and reference-conditioned stills. Study 981 used MFLUX 0.25.0, FLUX.2 Klein 4B at 4-bit precision and four steps, with 1024×576 drawings. Match the visible result with the approved reference art on other hardware. Keep the chosen PNG files, generation records, editable overlays and exact crops. Draw repairs or replacement views locally in Krita or Grease Pencil where helpful. Report the drawing size separately from the 4K film size.
+- **Composite deterministically.** The reference uses Node, @napi-rs/canvas and FFmpeg. Resolve each image from its integer frame and fixed inputs. Hold the painting, evaluate camera and effects each frame, and draw text directly at delivery resolution. Blender or three.js can help when genuine depth or the vertical workflow calls for them. Never stretch a flat face, bend a painted limb or synthesize intermediate faces to fill time.
+- **Local sound.** Use selected recordings or directed local Qwen3-TTS, aligned WAVs, recorded effects, FFmpeg and Earshot. No paid generation, hosted inference or external upload is part of the default pipeline. On a small unified-memory Mac run voice and image inference sequentially.
+
 - Put the project at **big_brother/stories/<reverse-index>_<dd-mmm-yy>_<slug>/**. Keep story.md, timeline.json, shot list, assets/, shots/, voice/, audio/, captions/, qa/, and out/ there as applicable. Final files go under **output_video/big_brother/<episode>/**. Save reusable scenes and performance beats under big_brother/library/scenes/ and big_brother/library/beats/ with version, source episode, dependencies, and motion preview. Keep an episode tied to the asset version it used.
 - **One clock.** timeline.json stores master FPS and integer ranges with inclusive in_frame and exclusive out_frame. Master frame 0 equals scene frame 1 in Blender for a shot starting at the beginning. For later shots, store their timeline in-point and add their shot-relative frame offset. Keep cut, contact, sound cue, and caption references on the master clock. For sample placement, convert seconds to the nearest sample at 48,000 Hz. Preserve actual word times from the final spoken take.
 
@@ -84,6 +96,10 @@ For YouTube long-form, design in 16:9 at 3840×2160, render native 30 fps progre
 
 ## 5. Character design and treatment
 
+**Every cast member.** Identify who appears in the story before choosing art. Follow section 13. Compare the approved views side by side at a common head height. Track hairline, brows, eye spacing, nose bridge and tip, chin, ear height, facial hair, complexion, shoulder width, sleeve length and jewelry. Show the correct side of each asymmetric feature. Compare the same actor at the start, middle and end of the episode. Carry a stable set drawing and palette in the same review. Correct any change viewers might read as a different person, age or room.
+
+**Recurring Big Brother host only.** Apply the following design traits when the host appears. For a story-specific lead, match that character’s own approved design. Never transfer the host’s beard, glasses or watch by default.
+
 - **Identity.** Use the matching front, three-quarter, profile, three-quarter rear, or back view on the supplied sheet. Draw the bold asymmetric hair sweep as distinct rounded curls, a broad curly beard with a connected moustache, warm skin, rounded ears, and tall eyes with readable dark pupils. Work from large silhouette masses first, then add tapered internal curl lines and a restrained cel shadow. Keep hair and beard volume consistent when the head turns.
 - **Glasses.** Dark, softly squared frames, translucent yellow tint, fitting bridge and temples. Keep the same eyes behind the tinted glass. Use small highlights off the pupils. Check the frames folded, lifted, opened, held against the face, and seated. Keep lens size and hinge positions consistent at every angle.
 - **Wardrobe.** Default cream rolled-sleeve shirt, dark trousers, light sneakers, and black smartwatch on his **left wrist**. Match the outfit variants on the source sheet. Story-specified sleepwear, barefoot dressing, or a costume change takes priority. Record switch points. The watch follows the forearm when the wrist rotates and stays on the anatomical left when screen direction reverses.
@@ -93,7 +109,7 @@ For YouTube long-form, design in 16:9 at 3840×2160, render native 30 fps progre
 
 ## 6. Animation, contact, and acting
 
-- **Pose order.** Starting pose → anticipation → action → contact → follow-through → settle. Check the outline at each key. Use stepped drawings on twos for ordinary 24 fps acting where they read, and on ones for variable hand contact, fast change, or an acting close-up that needs them. In a 60 fps Short, 12 fps drawings hold for five frames. Evaluate camera, ambient effects, and continuous motion at 60 fps. Use deliberate holds and arcs so a higher frame rate preserves movement the animator actually designed.
+- **Pose order.** Starting pose → anticipation → action → contact → follow-through → settle. Check the outline at each key. At 30 fps hold a settled pose as long as the performance needs. For a moving passage try two frames per new drawing when it reads, with individual frames for quick contact, eyelids or a change of pressure. In a requested 60 fps Short, 12 fps drawings hold for five frames. Evaluate camera, ambient effects and continuous motion at the delivery rate. Use deliberate holds and arcs so a higher frame rate preserves movement the animator actually designed.
 - **Rounded hands.** Keep consistent hand size and the thumb readable. Draw open, approaching, cupped, pinching, gripping, release, palm, edge and back-of-hand forms when the shot requires them. Use a replacement drawing at the wrist turn where the visible side changes. Keep cuffs overlapping the skin, elbows bending in a consistent direction, and shoulders following the wrist with a small delay where appropriate. Check that the watch travels with the forearm.
 - **Prop ownership.** Put named grip targets on the object. A prop has one authoritative transform. Lock each hand to its target during the shared grip, keep the prop independent during approach and release, and animate the object's final settling. Keep finger overlap and pressure readable. During a held grip, inspect the rendered alignment and keep measured anchor drift within **2 px at 1080-line review size**. Marker accuracy still needs a visual check for finger placement and layer order.
 - **Weight.** Plant the support foot in world space and transfer the hips over it before lifting the other foot. Draw a clear bend and level change for a seat, rise or crouch. The torso follows and contact shadows help the audience read the surface. For a small prop, show weight in the receiving fingers, wrists, and shoulders.
@@ -108,7 +124,7 @@ For YouTube long-form, design in 16:9 at 3840×2160, render native 30 fps progre
 | Medium action | 28–34° vertical FOV or matched orthographic scale. Keep both hands and the object in frame when their relationship matters. |
 | Close-up / insert | 20–27° vertical FOV or orthographic equivalent. Give the viewer a clear eyeline or object landmark on the cut. |
 
-Record camera position, target, FOV or orthographic scale at the start and end and at any necessary intermediate key. Keep one main move per shot. A thoughtful push can close around 1.5–2.5% of its starting distance per second at fixed FOV. Cut on new information, continued action, or a meaningful reaction. Preserve screen direction and the dialogue axis. Match hand, nose, eye and prop positions across related frames. In an insert where the story is in the fingertips, hold the camera. Use a dissolve only for a motivated passage of time or shift in point of view.
+Record camera position, target, FOV or orthographic scale at the start and end and at any necessary intermediate key. Keep one main move per shot. A thoughtful push can close around 1.5–2.5% of its starting distance per second at fixed FOV. Cut on new information, continued action, or a meaningful reaction. Preserve screen direction and the dialogue axis. Match hand, nose, eye and prop positions across related frames. For a contact insert, lock the camera for the first test. A small push is acceptable when hand, object and shadow share the same camera and the contact still reads. Use a dissolve only for a motivated passage of time or shift in point of view.
 
 - **Stage in layers.** Give foreground, action, midground, and background separate layers or depth. Establish a ground plane and soft contact shadows. Keep background edges from splitting faces, hands, or props. Add parallax where a real camera move would create it and keep background contrast below the action.
 - **Motivated key.** Name one dominant source per scene, such as a window, practical lamp, or outdoor sky. Define its side, height, softness and temperature. Give the fill a lower value and its own color. Around one stop of face contrast is a starting point. Use a grayscale review to confirm the face and hands separate from the set. Maintain the same light direction on reverses and inserts.
@@ -117,6 +133,10 @@ Record camera position, target, FOV or orthographic scale at the start and end a
 - **Specific sets.** Use a small set of identifiable details that belong to the story and location. Reuse the floor plan and primary landmarks. Change the relevant light, weather, props or set dressing between scenes. Track where each object was last seen. Maintain window positions, character scale, and travel directions between views.
 
 ## 8. Dialogue and Qwen3-TTS voice direction
+
+**English narration.** For narration-led stories use the smooth, close and conversational delivery of [study 981’s selected takes](stories/981_22-dec-26_dads_number_illustrated/assets/audio/voices.json). Address one listener. Carry each thought through its last consonant. Pause before a decision, keep the father’s everyday ease distinct from the listener’s restraint, and let room tone carry the reaction. Do not perform grief on every syllable. Preserve intentional silence in dialogue-only or wordless stories.
+
+**Reproduce the narrator.** With the appropriate permission, use local Qwen3-TTS 1.7B Base with [the synthetic N01 reference](stories/983_22-dec-26_dads_number_test/assets/N01.wav) and the exact text of the entry whose id is N01 in [its timeline](stories/983_22-dec-26_dads_number_test/timeline.json). The reference transcript belongs in ref_text. Put only the new story line in text. Do not read reference words into the new story. The approved comparison takes in study 981 are N1, N3_b, N4 and N5. Keep the reference and language constant within a voice. A voice audition or a model name alone cannot reproduce this performance. Keep private source audio local. Confirm likeness rights for the intended release. When the reference is unavailable or unauthorized, use a supplied authorized recording or identify a temporary voice and report the difference.
 
 **Big Brother's screen voice.** Warm mid-low register, clear natural English, calm and unhurried when reassuring someone. Smile can lift the placement slightly. Questions can rise on the intended word, while a sincere promise often falls. Use the range that fits the line and keep an identifiable speaker across the episode. For characters with an accent, audition respectful, natural pronunciation against an agreed reference. A real person’s voice can be recorded directly if the owner wants human performance. Qwen takes are synthetic performances directed toward natural speech.
 
@@ -201,25 +221,28 @@ Keep model ID/revision, speaker or reference authorization, seed when available,
 
 ## 10. Captions and on-screen text
 
-Open the [local caption and voice demo](examples/caption_and_voice/index.html) and press Play to see the effect with the Qwen audition. The demo uses 1080×1920 design coordinates and includes a reusable window.render(seconds) function. Headless Chrome verification checked the local font and WAV, first-frame opacity, phrase gaps, timed emphasis, and safe bounds. The YouTube examples demonstrate word highlighting, phrase timing, and animated emphasis. Big Brother uses the stable phrase layout and a small emphasis from those techniques. Long-form dialogue defaults to restrained subtitles. The Shorts preset adds a brief phrase entrance and optional keyword emphasis. [Premiere word-by-word caption reference](https://www.youtube.com/watch?v=SKtlEbfZPMc) · [After Effects word-highlight reference](https://www.youtube.com/watch?v=GR7KmgVWXZw)
+Use [study 981’s type module](stories/981_22-dec-26_dads_number_illustrated/type.mjs) and [the shot board](stories/981_22-dec-26_dads_number_illustrated/qa/frames.jpg). Use one aligned transcript for the clean film’s SRT and WebVTT and the highlighted film’s editable overlay. Preserve real pauses. Omit invented speech during silent passages. Titles and meaningful on-screen props remain in both cuts.
 
-| Rule | Long-form 1920×1080 | Short 1080×1920 |
+| Rule | Landscape at 1920×1080 design size | Requested Short at 1080×1920 |
 | --- | --- | --- |
-| Deliver | Clean picture and timed SRT by default. Provide a burned-caption version on request. | Captioned MP4, clean MP4 and timed SRT. |
-| Font and contrast | Nunito bold/extra-bold, start 52 px at native resolution. Warm white #FFF8EC with #241916 outline, normally 4–5 px. | Nunito ExtraBold, start 64 px at native resolution. Same colors, 5–7 px dark stroke. |
-| Type placement | Center in the lower safe area, width ≤78% of frame. Baseline of the lower line near y=970. | Keep text inside x=90–900. Center around x=495. Text block stays within y=1250–1450, with the lower baseline near y=1415. |
-| Structure | Up to 2 lines. Aim ≤38 characters per line. | Up to 2 lines. Aim ≤26 characters per line. Keep groups short and syntactically complete. |
-| Timing | Start with the actual first audible word. Prefer 0.9–4.0 s per block and around 15–18 characters/sec. | Same readability target. Extend the edit or break a phrase at a natural boundary when necessary. |
-| Movement | Static subtitle blocks or a two-frame opacity transition in a burned version. | Phrase appears all at once and settles once. Optional emphasis on one meaningful word, synced to its audible onset. |
+| Delivery | Clean and highlighted at UHD and HD. Double design coordinates for UHD. | Clean and captioned vertical MP4 with timed text. |
+| Type | Avenir Next 700, 54 px, #FFF9EC. Active word #FFD16A. Dark backing rgba(6,12,21,0.81). | Nunito ExtraBold 64 px. Warm white #FFF8EC with #241916 stroke 5–7 px. |
+| Placement | Center x=960, baseline y=966. Backing extends 26 px each side, 62 above and 28 below baseline, radius 17. | Keep inside x=90–900 and y=1250–1450. Lower baseline near y=1415. |
+| Layout | Prefer one complete short phrase. Keep width within 78% of frame. Split at natural boundaries. At most two lines with backing resized to fit. | At most two short lines of roughly 26 characters each. |
+| Motion | Show the phrase together. Highlight only the currently spoken word. Keep the rest in place. | Use the entrance below. |
 
-- Use a licensed local font file and include the license. Embed it into the caption renderer or package it with the project. Fix the line breaks and reserved text width before rendering. Use sentence case, appropriate punctuation, and a compact 1.12× line height. Keep a baseline and line breaks fixed while the phrase is on screen. If a bright or patterned frame beats the outline, add a dark backing behind the whole block and keep adequate padding.
+- **Landscape timing.** Use the first frame at or after word onset. Treat the end as exclusive. During gaps leave words neutral. Ease phrase opacity from 80% to 100% over 55 ms. Reserve each word’s measured width and 15 px spaces. Lift the active word up to 1.75 px over 70 ms, capped by its duration. Grow a 3 px #FFBD4F underline at baseline +12 from 40% to 100% of its width. No whole-phrase bounce. Check emphasis in the encoded video against the clean frame and the audio.
+- **Fonts and language.** Use installed licensed fonts. If Avenir Next or Baskerville is missing, choose a licensed local face with similar weight and metrics, remeasure all breaks, inspect at phone size and record the substitution. For Bangla use a properly shaped Bengali face such as Noto Sans Bengali Bold and verify conjuncts, vowel signs and punctuation. Never distribute restricted font files.
+
 - **Exact Shorts animation.** At cue start place the block at its final x with y offset **+10 px**, scale **0.98**, opacity **0.80**. Over **6 frames at 60 fps** ease out to y offset 0, scale 1.00 and opacity 1.00. Hold the position. On the chosen stressed word, change its color to **#FFC400** at its actual spoken onset. If a scale accent is appropriate, use **1.04** for 4 frames and ease back to **1.00** over the next 4 frames around its fixed center. Reserve spacing at the 1.04 size. Keep the whole phrase readable. Replace the block on the next cue. Use a 4-frame fade at an isolated end only if it still reads.
 - **Timing and placement.** Start visible text within 80 ms of the actual first word. Set a highlight within one delivery frame of the reviewed word timing when a highlight is used. Read each block aloud while it is displayed. Preserve names and clauses at line breaks. Frame the action to protect the caption region. If a layout must move, change at a clean shot boundary and recheck the block for hand, face and title overlap with platform UI visible.
 - **Accessibility.** The SRT is complete and verbatim where practical. Include meaningful offscreen sounds or speaker IDs when the source would otherwise be unclear. Use accurate timing from the finished cut and no dependence on color to convey meaning. Keep the styled open-caption export and selectable SRT separate. Upload the SRT with timing to YouTube when authorized to publish. Avoid showing duplicate subtitle tracks over an already-captioned cut. [YouTube supported caption files](https://support.google.com/youtube/answer/2734698) · [YouTube caption upload instructions](https://support.google.com/youtube/answer/2734796) · [Ofcom accessibility guidelines](https://www.ofcom.org.uk/siteassets/resources/documents/tv-radio-and-on-demand/broadcast-codes/other-codes/ofcoms-guidelines-on-providing-tv-and-on-demand-access-services.pdf)
-- **Local build.** Keep timed cues, split lines, word ranges and emphasis in one caption source linked to timeline.json. Generate the plain SRT and the styled overlay from it. Use Blender VSE, a browser overlay with the local font embedded, or ASS for the static/fade variant with FFmpeg/libass. Review the style in the actual MP4. An animated web preview alone does not establish final caption behavior.
-- **Titles and end cards.** Use the owner's requested title and timing. Keep a clear separation from captions. Use a controlled opacity or small position change only if the title helps orient the viewer. Keep intentional quiet moments free of decorative text, stickers and repeated punch-in captions.
+- **Local build.** Keep timed cues, split lines, word ranges and emphasis in one caption source linked to timeline.json. Generate the plain SRT and the styled overlay from it. Use the Canvas overlay for the reference treatment. An equivalent local renderer must preserve word timing, layout and the separation of editions. Review the style in the actual MP4. An animated web preview alone does not establish final caption behavior.
+- **Titles and end cards.** Animate a detail of the current story into a quiet title on #050709. For study 981 an amber #F1B263 waveform from Dad’s actual recording settles into a thin line. Use warm ivory #FFF4DD Baskerville regular at 149 px around baseline 526 in the HD design space. Adjust size and tracking for the real title. A small spaced Avenir Next credit can follow. Allow a readable hold and a restrained exit. Use the worked timing in the film guide. Keep title, captions and credits clear of one another.
 
 ## 11. Quality checks, render, and delivery
+
+For each new gesture, inspect the face in profile, shoulder, elbow, wrist and fingertips through the full motion. Review the approach, contact and release at full size. If a joint breaks or the face drifts, redraw the pose or cut to a stable insert before rendering the episode.
 
 ### Review gates
 
@@ -240,7 +263,7 @@ Defaults for delivery are H.264 MP4, yuv420p, SDR Rec.709, AAC stereo 48 kHz, an
 
 ### Deliverable checklist
 
-- Final clean MP4 and the styled-caption cut where required, plus final SRT. Deliver separate reframed aspect versions only when requested.
+- For landscape delivery supply clean and highlighted UHD and HD MP4s, plus final SRT and WebVTT. Deliver separate reframed aspect versions only when requested.
 - Cover art from an on-model shot, composed for the actual upload format. For landscape use a readable 1280×720 or higher cover. Make a vertical cover for the vertical release.
 - Editable episode project, linked assets, timeline, caption source, voice choices and stems, and a short rebuild note with versions or command.
 - publish_guide.md with title, description, credits, content language, caption file and upload details. Add chapter times for a long story when it has meaningful chapter breaks. CREDITS.md with source provenance and rights.
@@ -254,12 +277,12 @@ Run the internal gates in order and finish the whole requested story once the ow
 - **Anonymise.** Use new names and an invented face. Show no real employer, address, school, library, licence plate, city skyline or readable sign. End card for true-story episodes: "Inspired by a true story reported by [source]. Names and dialogue changed." Hold it long enough to read, with no logo animation or subscribe prompt.
 - **Dignity.** The lead is competent, observant and loved. No character laughs at them or plays their struggle for comedy. A witness reacts with confusion, then understanding, then tenderness. Pity, miracle endings and "fixed" outcomes are failures. The ending shows continuing effort.
 - **Invented documents.** Letters, forms and private messages that the story invents are not read aloud or shown legibly unless the owner supplies the exact wording. Draw handwriting as shapes, show the folded paper and the reader's face, and let the reaction carry it.
-- **Quiet register.** Use the sheet's neutral, serious, sad and thinking expressions as the base. Keep laugh and surprise for real release. Let hands, breath, eyelids and holds carry feeling. No narrator and no spoken theme statement.
+- **Quiet register.** Use the sheet's neutral, serious, sad and thinking expressions as the base. Keep laugh and surprise for real release. Let hands, breath, eyelids and holds carry feeling. Honor the story’s narrative form. Keep supplied narration and the approved narration-led format where appropriate. For observational scenes, let the action speak. Avoid adding a spoken moral.
 - **Fail gates.** Any real identifier on screen, a legible invented letter, a mocked lead, or an ending that claims a cure fails the episode regardless of other scores.
 
 ## 13. Story cast and ageing
 
-- **Cast sheets.** Every speaking story character needs an approved sheet before the animatic: five views, key expressions, outfit variants, palette, and height relative to the others (for example, head to shoulder). Use the same line weights and palette rules as Big Brother. Character sheets are protected; ask the owner before adding or changing one.
+- **Cast sheets.** Every depicted speaking character needs an approved sheet before the animatic with five views, key expressions, outfit variants, palette, and height relative to the others (for example, head to shoulder). Use the same line weights and palette rules as Big Brother. Character sheets are protected. Ask the owner before adding or changing one. A purely offscreen voice needs an approved voice reference. Visual turnaround checks apply when the character is depicted.
 - **Canon traits.** If a story needs a character whose traits contradict Big Brother's canon notes on the master sheet, make that person a separate character with their own sheet. Do not dress Big Brother as them.
 - **Ageing.** Define the age stages in the story. Each stage gets an approved variant: grey amount in hair and beard as an overlay on the same masses, posture, and clothing tone. Change stage only at a marked time passage. Glasses frame, hair silhouette, watch side and body proportions stay constant. Record the stage per shot in timeline.json.
 - **Wardrobe and props.** Track a per-shot table of wardrobe, hand-held props, and where each prop was last seen.
@@ -267,6 +290,6 @@ Run the internal gates in order and finish the whole requested story once the ow
 ## 14. Phone, paper and screen props
 
 - **Phone.** One authoritative transform, with face-up/face-down state recorded for every shot. Silent phones vibrate on the table; use a short wooden buzz, not a musical ringtone. Place the buzz on the frame the phone visibly moves, within ±1 delivery frame.
-- **Screen text.** Draw it as a separate layer: white on dark translucent grey, sender bold, message regular. In an insert, the phone occupies at least 45% of frame height and its text stays readable at phone size. Use no brand UI, logos, carrier names, profile photos or emoji. Keep reflections off the text. Store screen text IDs in timeline.json.
+- **Screen text.** Draw it as a separate layer: white on dark translucent grey, sender bold, message regular. In an insert, the phone occupies at least 45% of frame height and its text stays readable at phone size. Keep brand UI, logos, carrier names, unrelated photos and decorative emoji out. A story-relevant fictional contact portrait may reuse the same approved character drawing seen elsewhere, as in study 981. Keep reflections off the text. Store screen text IDs in timeline.json.
 - **Paper, maps and letters.** Record the orientation (degrees rotated) and fold state per shot. A map turn needs the approved hand pose at the grip and a clear before/after, so the audience reads the change with the sound off. Place paper sounds on contact frames.
-- **Hands.** Draw the hand poses a shot needs, from the correct side, with the watch on the anatomical left. Keep anchor drift within 2 px at 1080-line review size, as in Section 6.
+- **Hands.** Draw the hand poses a shot needs, from the correct side, with the recurring host’s watch on his anatomical left when present. Keep anchor drift within 2 px at 1080-line review size, as in Section 6.

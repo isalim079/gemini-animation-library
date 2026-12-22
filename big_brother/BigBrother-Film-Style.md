@@ -1,41 +1,60 @@
-# Big Brother • 2D animation style sheet
+# Big Brother • How to direct an illustrated scene
 
-*The character comes from the turnaround. The entire world and performance come from Pumpkin and the Cat.*
+**Approved reference · Dad’s Number, study 981 · 22 December 2026**
 
-## Use this in the local project
+Follow [the production prompt](MASTER_PROMPT.md) and [the channel sheet](STYLE_SHEET.md). The current story supplies the people, choices and world. Study 981 supplies the visual and performance standard. Refer to the [illustrations](stories/981_22-dec-26_dads_number_illustrated/qa/plates.jpg), [cut sequence](stories/981_22-dec-26_dads_number_illustrated/qa/frames.jpg) and [gesture](stories/981_22-dec-26_dads_number_illustrated/qa/tap.jpg). The local [screening page](../output_video/big_brother/981_22-dec-26_dads_number_illustrated/review.html) also has a clean cut and frame stepping.
 
-Place this file and `Pumpkin-Frame-Map.csv` together in `/Volumes/Salim_EX/salim/production_house/big_brother/` if that is the project root. If the repository is nested, use its actual `big_brother` folder. Keep the project’s existing files untouched. Include this sheet as the sole art-direction document in a new project session. Disable previously appended channel style prompts and default visual references for this job. If a tool loads an older look automatically, start a separate clean scene and explicitly point it to the sources below.
+## Decide where the viewer looks
 
-| Input | Use |
-|---|---|
-| [Big Brother Character Sheet(2).png](https://github.com/isalim079/gemini-animation-library/blob/main/big_brother/characters/Big%20Brother%20Character%20Sheet%282%29.png) or its current local copy in `characters/` | Identity and wardrobe only. Use the appropriate view, without the design board around it. |
-| Local copy of `Pumpkin and the Cat ..animated short film [YZSIcq5qrWs](1).mp4` | Every visual decision. Supply the corresponding short passage or first, action, contact and last reference frames to the tool creating each shot. |
-| `Pumpkin-Frame-Map.csv` | Numerical comparison. Use the selected rows for the corresponding shot. |
-| Your story or voice recording | Events, wording and dialogue timing. |
-| `Window-Caption-Test.mp4` | Optional type demonstration over the original film. Text is illustrative. |
+Watch the clean cut first. In the exterior, the one warm window identifies a particular home. Inside, the empty blue half of the frame gives Ethan space. A cut to his profile shows the downward gaze. The next shot answers it. A summer portrait gives Dad a life outside the device. Later his ordinary greeting carries more weight than a speech about grief would. The camera stays with the listener. On the reply, the phone is back in view. The episode earns its title by using the voice the audience just heard.
 
-### Paste into your animation agent
+For a different story, write the equivalent sequence of discoveries. For example, someone waiting outside a classroom might rub a folded permission slip flat when a teacher opens the door. Establish the corridor, isolate the crease under a thumb, let the latch sound precede the reaction, then show the face. Use the crease as the title line if the slip matters at the end. Keep the subject and staging original.
 
-> For this production use BigBrother-Film-Style.md as the sole direction sheet. Load only the person from characters/Big Brother Character Sheet(2).png. Take all painting, animation, lighting, shadow, camera, staging and transition decisions from the supplied Pumpkin and the Cat film. Start with no other visual references. Use my story below. Match each shot to specific source frames. Give me a shot table, camera values, drawing exposures, light and shadow directions, layer order and cut frame. Build the hardest passage first at 30 fps. Compare the still poses and motion with the film, correct mismatches, then continue. Make the human move with human anatomy. Keep editable layers. Render a clean master and a separate version with the animated captions in this sheet. Use free local tools. State which files were actually rendered and checked.
->
-> Story — [paste the story here]
+## Study 981 shot by shot
 
-### First production test
+Frame numbers begin at zero and the end is excluded. Coordinates refer to the 1024×576 illustration. Scale values are the keyed targets in [lenses.json](stories/981_22-dec-26_dads_number_illustrated/lenses.json). The renderer eases between them. The timings describe this performance only.
 
-Use a silent 370-frame scene. A paper boat sits in a window after the rain. Big Brother enters from the left, recognizes the boat, pauses and hurries behind the hedge. He rises to see it. Cut behind his shoulder to reveal the tiny folded sail. The first shot uses source frames [5248,5514). The second uses [5514,5618). The paper boat and human acting are new. The camera, silhouette timing, value grouping and edit points come from the film.
+| Frames at 30 fps | Picture and keyed scale | What changes |
+|---|---|---|
+| 0–69 | Street, 1.02 → 1.11 | A small reflection and headlights lead to the warm window. |
+| 69–162 | Bed, 1.00 → 1.052 | Establish the hands, phone, blinds, lamp, books and negative space. |
+| 162–271 | Profile, 1.08 → 1.013 | Keep the nose silhouette clear and the eyes lowered. |
+| 271–308 | Phone, 1.00 → 1.01 | Pictures becomes active. Establish the left grip and portrait. |
+| 308–339 | Same plate, 1.01 → 1.02 | Change the row to Messages. Preserve every finger. |
+| 339–383 | Same plate, 1.02 → 1.04 | Voice notes becomes active. Let the word finish. |
+| 383–437 | Saved portrait, 1.12 → 1.03 | Show the same father in warm daylight. Preserve the face and shirt from the avatar. |
+| 437–535 | Three-quarter view, 1.00 → 1.09 | A drawn blink closes and opens across frames 486–496. |
+| 535–594 | Playback insert, 1.06 → 1.12 | The finger enters, makes contact at 562 and withdraws. The button responds. |
+| 594–692 | Listener, 1.00 → 1.088 | Give the line to Dad and the screen to Ethan. Catch a little light on the existing tear. |
+| 692–748 | Phone, 1.04 → 1.012 | The reply is offscreen. The control returns to Play. Fade toward the title. |
+| 748–900 | Title | The recorded voice becomes a gold line beneath the name. Hold and fade. |
 
-For the second shot, use local frames [266,370). Place his head at x 0.38 and the boat at x 0.53. Hold the glass frame perfectly still. Keep the interior softly painted. Draw a warm sliver on the sail fold and let it reflect into one lens only when the angle permits. Keep the viewer’s attention on the sail. Optional cues are “There.” at [34,94), “A little closer.” at [132,181) above the crossing, and “My boat.” at [274,349). For a spoken version retime to the voice.
+## Keep one person and one place across cuts
 
+1. **Choose the identity before the angle.** Match the approved cast. In study 981 the existing face crop informed both bed and near. A 640×360 reduction of near, named close_ref, informed profile and listen. The father had a separate source. For a new story replace each source with the correct cast member. Begin every new angle from a trusted anchor. Repeatedly feeding the newest attempt into the next one can accumulate changes.
+2. **Hold fixed details.** Record proportions at a common head height, hair part and volume, eye separation, bridge angle, nose tip, ear line, jaw, stubble, skin, clothing seams and accessories. Compare profile and three-quarter images at equal scale. Inspect the face and both hands before accepting an otherwise beautiful drawing.
+3. **Keep a set plan.** Mark the relative positions of windows, doors, practical lights, furniture and props. For each camera side specify what must be visible, hidden or reversed. In this room the blind stripes are cool on frame left and the warm lamp is on the right. A reverse view must respect world positions. Keep the shade shape and book stack consistent. The sample has minor lamp and nose variation to improve.
+4. **Distinguish the input from the result.** Study 981’s phone prompt asked for a right-hand grip. The accepted plate shows the left holding the phone and the other index finger operating it. Follow the inspected image and record corrections. If handedness is required by the story, redraw a mismatched result. Never mirror a watch, asymmetric face or screen text.
+5. **Check a return after a gap.** Render the first, middle and last appearance of each actor and each repeated setting together. Compare the original anchor and neighboring shots. Allow motivation for changed age, clothes, light or position. Mark its exact boundary. Reject unexplained drift, even if each frame looks good separately.
 
-## Reference roles
+## Build the drawing locally
 
-Take the person from **Big Brother Character Sheet(2).png**. Take the painting, animation, staging, camera, light, cuts and atmosphere exclusively from **Pumpkin and the Cat** (YZSIcq5qrWs). Begin with a fresh scene. Leave every earlier channel look, example, style prompt, palette, brush preset, camera default and caption template outside the generation context. The only additional treatment is the requested bold overlay, kept separate.
+The approved [manifest](stories/981_22-dec-26_dads_number_illustrated/plates.json) and files under its qa directory contain the actual prompts, seeds, crops referenced by name, timings and model revision. The seven study seeds were night 249, bed 777, near 327, profile 1108, listen 713, phone 137 and dad 185. They reproduce setup choices. They cannot guarantee identity. Keep the selected files.
 
-Read the character's five views. Retain the large swept wavy hair mass with asymmetrical tips, full rounded curly beard joined to the moustache, high brows, tall eyes visible through yellow softly rectangular glasses, warm complexion and compact body proportions. In the standing front view the hair-to-chin span is about a quarter of total height. Check against the actual sheet for each angle. Default to cream rolled sleeves, dark trousers and light shoes, dark watch on anatomical left, screen right when he faces us. Turn him with a new drawing. In profile compress the far lens, keep the near hinge anchored to his ear. In rear view let the hair, ear, beard edge, cuff and watch identify him. Preserve the chosen outfit and local colors under changing light. Ignore sheet border art, lettering, background, comic marks, studio highlights and ink treatment.
+A useful prompt for each new drawing has this order.
 
-## Working coordinates
+```text
+Use the attached approved [actor and angle] as the identity reference.
+[Shot size and camera side]. [Where the actor is, what has just happened,
+what the eyes attend to and how the pose ends]. Keep [identity details].
+[Visible hand, grip, sleeve and prop state]. [Room landmarks and depth].
+[Key side and light source, bounce, contact shadow, quiet area for type].
+Original widescreen 2D illustration. Fine tapered ink, broad colored cel
+shadows, painterly gouache setting, matte paper texture, controlled contrast.
+[Local palette and one point of attention]. Leave the image free of lettering.
+```
 
-The uploaded master contains 9,108 frames, 3840 × 2160, 16:9, 30 fps, 303.6 s. Index from zero. [a,b) includes a and stops before b. Divide frame number by 30 for seconds. Screen x grows right and y down from the upper left, both normalized to 0–1. For a 1:1 timing study use 30 fps, no frame synthesis. A drawing can last many delivery frames. A new story may use another order. Keep the selected internal timing unless explicitly adapting it.
+For a night sequence inspect the actual paintings, especially [the close view](stories/981_22-dec-26_dads_number_illustrated/assets/near.png). For another time or location adapt the palette while preserving the drawing and lighting logic. Generate the clean artwork first. Composite exact text, readable interface elements and captions separately.
 
 ## How the frame is painted
 
@@ -45,11 +64,52 @@ The uploaded master contains 9,108 frames, 3840 × 2160, 16:9, 30 fps, 303.6 s. 
 4. **Control the eye.** Keep the nearest contact, pupil or story prop sharp. Let other planes lose contrast, especially leaves near the lens and objects behind glass. Paint softness locally. Keep texture anchored to the surface through a hold. Do not regenerate the room on every exposure.
 5. **Composite back to front.** Sky and set → distant weather → ground color and broken reflection → contact and cast shadows → rear limbs → body and face → near hands and props → foreground occluders → selective wet sparks and front rain → optional type. Split an occluder when a hand passes in front of it.
 
-## Shot library
+## Animate a choice
+
+**Performance.** List what remains still and what changes. In a settled shot keep the jaw, shoulders, elbows and palm attached to the painted pose. Give a blink a drawn closed lid following the eye curve. Cover the original lashes fully and match the neighboring ink, grain and shadow. Step through each partial closure for double edges. Let the pupil lead a new look. A large turn needs newly drawn planes of cheek, ear, nose and hair. Never rotate one flat head across the face.
+
+**Contact.** In the sample, the phone and gripping hand form one stable drawing. The application screen and reflected light sit inside the glass. The tapping finger and its contact shadow pass in front. At 539 the approach begins, at 562 the control switches, pressure eases after 565 and the finger clears by 580. Compare [acting.mjs](stories/981_22-dec-26_dads_number_illustrated/acting.mjs) with [screen.mjs](stories/981_22-dec-26_dads_number_illustrated/screen.mjs). The finger is an insert with the wrist out of frame. For an exposed arm draw the shoulder rotation, elbow bend, cuff overlap and changing palm angle. Check the whole chain on every frame of the gesture.
+
+**Measure the grip.** Mark the contact point in prop coordinates. Project it through the same camera as the hand. Track the matching fingertip point in the rendered grip and compare their relative separation to first contact, in 1080-line pixels. Investigate drift above 2 px during a locked hold. Keep intentional compression and release in their own ranges. Check front and back overlap visually even if coordinates match.
+
+**Camera.** Match the active point from shot to shot. For Canvas place the image under a 1920×1080 design transform, translate to the chosen pivot, apply uniform scale, translate back and draw the image, attached graphics and gesture together. Restore the transform before adding captions. Example bed pivot (639,228), playback pivot (516,309). A locked camera is useful for contact. Retain room geography when reframing. A genuinely new angle requires another drawing.
+
+## Hear the story before adding a title
+
+The approved [edit](stories/981_22-dec-26_dads_number_illustrated/cut.py) places N1, N3, N4, N5, D1 and E4 at frames 16, 149, 278, 390, 562 and 701. Take starts include lead-in. The first spoken word of Dad’s line is audible around 18.823 seconds. His last word ends near 21.904. Ethan’s reply begins around 23.463. The breath and room occupy the gap. The score recedes before the message and returns at frame 760. Use the new performances to determine these boundaries.
+
+In the example a high-pass at 195 Hz and low-pass at 4850 Hz give the message its phone perspective. The drawing uses 88 amplitude samples from that actual take. The title graphic uses the same data. Preserve natural bandwidth on the narrator. Recheck clarity on small speakers.
+
+**Title timing in seconds relative to the card.** Study 981 reveals the motif from 0.12 to 1.08, eases the waveform into a line from 0.77 to 1.99 and brings in the first letter at 0.42. Subsequent letters follow 0.04 seconds apart over 0.82 seconds each with up to 13 design pixels of settle. The small credit appears from 1.93 to 2.78. Hold for reading, then fade from 4.18 to 5.00. Fit timing to the actual title. Shorten staggering or extend the hold for a long name. Reveal whole shaped words or grapheme clusters when individual letters would break the script.
+
+## Local implementation and review
+
+Use the [skill](../skills/big-brother-shots/SKILL.md) for model and frame extraction commands. [REBUILD.md](stories/981_22-dec-26_dads_number_illustrated/REBUILD.md) describes the original study environment. A new story needs its own render paths and QA measurements.
+
+| Symptom | Repair and repeat the check |
+|---|---|
+| Different face after a cut | Reopen the accepted anchor, compare at equal scale, redraw the affected angle and recheck the preceding and following cut. |
+| Broken wrist or finger through glass | Isolate the contact, correct pivot, occlusion and shadow. Draw a new hand pose when its visible side changes. Step through the full gesture again. |
+| Lamp or wall drifts | Reuse the accepted room drawing or correct the new angle against a fixed set plan. |
+| Life comes only from the zoom | Remove the move and test the beat. Change staging, gaze, voice timing or a meaningful prop state. Preserve a purposeful pause. |
+| Caption hides an action | Shorten the group or move the entire cue between shots. Check all word starts on the encoded small-screen version. |
+| Voice changes or loses syllables | Check speaker reference, exact transcript and language. Retake that thought. Realign the words, retime visible lips and review adjacent lines. |
+
+The original study proves a seated scene, a single tap, voice playback and graphic timing. It does not validate a walk, a two-person handoff or visible lip sync. Test those actions in the new story. A successful test makes the choice legible with sound muted and lets the performances carry the emotion with captions hidden.
+
+## Optional reference appendix • Pumpkin and the Cat
+
+The remaining measurements are historical craft observations for studying staging, light, timing and camera movement. They refer exclusively to the supplied reference film and [its frame map](Pumpkin-Frame-Map.csv). Use them only when useful. They do not set the channel’s cast, style, shot order, dialogue, typography or runtime. A new production requires no copy of that film. Keep all reference footage and sound out of the new work.
+
+### Working coordinates
+
+The optional Pumpkin reference contains 9,108 frames, 3840 × 2160, 16:9, 30 fps, 303.6 s. Index from zero. [a,b) includes a and stops before b. Divide frame number by 30 for seconds. Screen x grows right and y down from the upper left, both normalized to 0–1. For a 1:1 timing study use 30 fps, no frame synthesis. A drawing can last many delivery frames. A new story may use another order. Keep the selected internal timing unless explicitly adapting it.
+
+### Shot library
 
 These are observation windows in the supplied copy. A window may contain several edits. Use the indicated staging for analogous actions in the new story.
 
-| Source frames | What to copy | Big Brother application |
+| Source frames | Observed craft | Big Brother application |
 |---|---|---|
 | [0,293) | Orange form just left of center, reflection below, cool sky above. Slow centered withdrawal. Rain crosses near and far. | Introduce the object he will notice. Leave the upper field quiet. |
 | [293,878) | Low wide shelter. Dark overhead slab, warm floor wedge, black resting shape right of center. At 20 s the eyes carry the beat. Title appears later in this span. | Frame him below a porch or awning. Keep most of him still and lift his gaze before his head. |
@@ -66,7 +126,7 @@ These are observation windows in the supplied copy. A window may contain several
 | Around 230–236 s | Blue night yard and lantern porch. Amber pool on steps. Dark leaves clip the upper frame around the moon. | Lead him from cool exterior into a finite patch of warm light. |
 | Around 249, 256 and 262 s | Two profiles, almost black hiding place with bright eyes, then a warm isolated object. | Alternate a two-shot, a held reaction and a payoff. Make the eyes visible with minimal fill. |
 
-## Camera and exposure
+### Camera and exposure
 
 **Rain opening.** Screen registration on the central subject over a 384 × 216 proxy gives 1.000 at frame 0, about 0.955 at 60, 0.907 at 120, 0.860 at 180, 0.812 at 240 and 0.773 at 292. A fitted guide for frames 0–292 follows. Small corrections suppress compression and rain noise.
 
@@ -96,7 +156,7 @@ Use this as an apparent-size target for the camera. For an orthographic painted 
 
 During the moving sections, alternating two and three 30 fps frames per drawing gives about 12 changes per second. Preserve the observed exceptions and long holds. Use the original onsets for a timing match. In new gestures, draw the anticipation, extreme, contact, recoil and settle separately. Check the pose volumes, negative space, arcs and planted foot at every exposure. Keep the hand and its prop on one contact path. Do not interpolate between unrelated silhouettes.
 
-## Lighting and ground
+### Lighting and ground
 
 Use these measured display colors and value ranges as checks. Values are 9 × 9 patch medians on the 384 × 216 proxy. Y columns are whole-frame dark, middle and bright percentiles on an 8-bit display scale. They guide separation across comparable compositions. They do not specify physical light power or a universal color grade.
 
@@ -120,30 +180,13 @@ Use these measured display colors and value ranges as checks. Values are 9 × 9 
 
 **Night.** Separate the cool blue open sky from the short amber reach of the door and lanterns. A step riser interrupts the pool. When he enters it, light the source-facing cheek, lens and sleeve first. Keep the far side dark. Occlude light on the wall when a hand passes in front of the lantern. Keep highlights sparse and tied to the actual light direction. Shadow directions here are reconstruction guidance inferred from the painting.
 
-## Transitions and review
+### Transitions and review
 
 Match attention across the cut. The rain wide → wet detail → wide at 1170 and 1295 uses direct edits. The window approach uses foliage for occlusion, a hold and a hard cut at 5514. Keep the viewer looking toward the same target. Use the rose haze only for a motivated dream or time shift. Avoid automatic crossfades, digital whip zooms, constant camera floats and optical-flow in-betweens.
 
 Compare the first, middle, last, contact and occlusion frames side by side with the source, then inspect every exposure at the transitions. For a camera study, aim for apparent-size error under 1% and anchor drift below 1% of frame width or height. These are review tolerances. Recheck without type and at thumbnail size. If the actor feels pasted on, fix the contact, occlusion and lit side before adding any effects.
 
-## Bold caption overlay
-
-The film's hand-lettered title is the starting point for the warmth of the overlay. The following typography and animation are an added treatment requested for Big Brother. Leave all lettering out of painted frames. Save both a clean master and a captioned version.
-
-- In a 1920 × 1080 design space, use Fraunces Bold at 84 units, cream #F9F6E1, warm dark outline #362015 at 6 units, 3-unit soft dark offset and one amber accent #FFB549. Double dimensions at 4K. For Bangla use a bold Bengali font with verified shaping, such as Noto Sans Bengali Bold. Inspect marks and conjuncts.
-- Set the bottom center at (960,972). Use (960,300) for the entire cue when action crosses the lower frame. Keep 8% side margins and at most two short lines. Break at a phrase boundary. Move between cues only.
-- Scale the whole phrase around its bottom center at entry frames 0 → 3 → 7 using 92% → 104% → 100%. Fade in for 55 ms. Change just one word from cream to amber over 75 ms on its beat. Hold the layout and fade out over the last 100 ms. Export plain timed SRT as well.
-- The silent caption test shows source frames [5248,5618) rebased to zero. Its sample captions are separate from the story test above. Use the following editable timing if reproducing the demo.
-
-```json
-{"fps":30,"font":"Fraunces","cues":[
-  {"start":34,"end":111,"text":"There. In the window.","accent":"window","on":61},
-  {"start":132,"end":181,"text":"One little leap.","accent":"leap","on":165,"bottom":300},
-  {"start":274,"end":349,"text":"An old friend.","accent":"friend","on":297}
-]}
-```
-
-## How to use the frame map
+### How to use the frame map
 
 Filter the CSV by the source frame interval. Subtract its first frame to obtain local frame numbers. Use local frame 0 for the first drawing. For software that starts at 1, add 1 only when assigning editor frame numbers.
 
@@ -156,20 +199,3 @@ Filter the CSV by the source frame interval. Subtract its first frame to obtain 
 | measured_scale | Opening scale estimated from painted subject registration. Window shot is rounded to 1. Other shots blank. |
 | guide_scale, guide_dx, guide_dy | Smoothed camera target in normalized screen coordinates. Use guide_scale about frame center then add the offsets. Only the opening and yard wide have tracks. |
 | near_black_x, near_black_y, near_black_area_fraction | Centroid and frame fraction for pixels with all RGB channels below 15 in the yard wide. A staging cue for the dark figure. No position during full occlusion. This is neither a skeleton nor an eye tracker. |
-
-### Produce a shot record for every cut
-
-```text
-Shot ID and story event
-Source frames [in,out) / timeline frames [in,out)
-Actor view / eye target / hand or foot contact / prop state
-Foreground occlusion / action plane / far painting
-Camera anchors and scale at entry, contact and exit
-Key source position / lit planes / blocker / shadow receiver / bounce
-Drawing IDs and frame spans for body, eyes, hands, cloth, effects
-Cut frame and continuing screen direction
-Optional caption phrase / onset / accent / end / placement
-Review findings and corrections
-```
-
-Before starting the complete story, review the test at normal speed with the captions hidden. A successful test keeps the man recognizable with the sound off, makes his destination clear before he moves, preserves the long pause and holds the house fixed through the crossing. Match screen appearance with the supplied film. The measurements do not recover hidden animation files, an exact 3D camera or the original lighting rig.

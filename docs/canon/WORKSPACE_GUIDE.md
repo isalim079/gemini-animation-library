@@ -22,7 +22,7 @@ Root: `/Volumes/Salim_EX/salim/2D_animation_test` (APFS external drive).
 │   └── master_prompt.md                ← legacy Timber prompt (superseded)
 ├── mind_fable/        (@mindFable079)  STYLE_SHEET.md (2D)  characters/ stories/ voice_profile/ research/ output_video→
 ├── tiny_transistor/                    STYLE_SHEET.md (3D)  characters/ stories/ output_video→
-├── big_brother/       (@bigBrother079) STYLE_SHEET.md (2D in a drawn 3D room)  characters/ stories/ voice_profile/ research/ output_video→
+├── big_brother/       (@bigBrother079) STYLE_SHEET.md  MASTER_PROMPT.md  BigBrother-Film-Style.md  channel.json  characters/  stories/
 ├── other_projects/                     standalone projects, references, archive
 ├── output_video/<channel>/<rev>_<dd-mmm-yy>_<slug>/   ← final deliverables (git-ignored)
 └── skills/
@@ -61,6 +61,8 @@ Never put files in the repo root. Never edit another story's folder to make a ne
 
 ## 4. Commands that work here
 
+**Big Brother** uses the actual repository root containing `AGENTS.md`, independent of the legacy path above. Run `python3 skills/big-brother-shots/scripts/check_reference.py` there. Read [the channel prompt](../../big_brother/MASTER_PROMPT.md) for study 981, its Canvas workflow and delivery commands. The general Shorts commands below belong to the vertical template. Use `output_video/big_brother/<story-folder>/` directly.
+
 ```bash
 export PATH="/opt/homebrew/bin:/usr/local/bin:$PATH"      # ffmpeg 9 lives in /opt/homebrew/bin
 PY=skills/lemo-opuscar/.venv/bin/python                   # Python with qwen-tts, librosa, numpy, pillow, soundfile
@@ -78,7 +80,7 @@ ffmpeg -i out/final_short.mp4 -af ebur128=peak=true -f null - 2>&1 | grep -E "I:
 python3 skills/tools/openverse.py --help             # search CC0 / CC BY sounds
 ```
 
-**Voices:** see `mind_fable/voice_profile/VOICE_PROFILE.md` and `big_brother/voice_profile/VOICE_PROFILE.md`.
+**Voices:** see `mind_fable/voice_profile/VOICE_PROFILE.md` and [Big Brother section 8](../../big_brother/STYLE_SHEET.md#8-dialogue-and-qwen3-tts-voice-direction). For Big Brother use the documented reference and transcript instead of the example presets below.
 On Apple `mps`: `dtype=torch.float32`, `language="english"`, lower-case speaker names `ryan` / `aiden`.
 
 **Headless Chrome:** `/Applications/Google Chrome.app`, flags `--use-angle=metal --enable-gpu --ignore-gpu-blocklist`. Pages must be served over HTTP (the render scripts do this).

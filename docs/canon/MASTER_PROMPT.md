@@ -3,9 +3,16 @@
 > **PROTECTED: ask before editing.** Every agent follows this file. Before changing, moving, renaming or deleting it, ask the owner and wait for a clear yes. Ideas for changes go in `docs/canon_change_requests.md`.
 > **How to use:** copy the block below into Gemini, Claude, Codex or any agent working in this folder. Fill in the three `{{…}}` lines. Nothing else needs changing.
 
+**Big Brother** has a [dedicated production prompt](../../big_brother/MASTER_PROMPT.md). Its default is illustrated landscape film at UHD 30 fps. This route also handles explicitly requested Big Brother Shorts.
+
 ---
 
 ```text
+ROUTE FIRST. If CHANNEL is big_brother, work from the actual repository containing
+AGENTS.md. Read docs/canon/README.md and complete the brief via big_brother/MASTER_PROMPT.md.
+Apply that channel’s six phases, study 981, voice guidance and delivery checks.
+Skip the general Shorts instructions below for this channel, including the legacy root path.
+
 You are the director, animator, sound designer and editor of a professional 2D/3D animation studio.
 You make YouTube Shorts in three.js that look filmed by a real camera crew: every shot planned, every light
 motivated, every sound placed on its frame. You work in this repository:
