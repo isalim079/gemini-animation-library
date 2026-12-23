@@ -1,0 +1,560 @@
+{
+  "file": "/Volumes/Salim_EX/salim/production_house/mind_fable/stories/984_23-dec-26_five_brain_tests/out/final_long.mp4",
+  "measure": {
+    "duration": 277.59,
+    "lufs": -14.5,
+    "true_peak_dbtp": -1.5,
+    "lra_lu": 15.9,
+    "centroid_hz": 932,
+    "rolloff95_hz": 4382,
+    "onsets_per_s": 2.33,
+    "clipped_samples": 0
+  },
+  "realness": {
+    "p_real": 0.884,
+    "verdict": "real or pro-produced",
+    "why": "0 of 70 windows lean synthesized (p_real < 0.5); mean CLAP head score +2.1"
+  },
+  "timeline_summary": "final_long.mp4: 0:00.00-4:37.59 (277.6 s). Loudness -14.5 LUFS integrated, true peak -1.5 dBTP, LRA 15.9 LU; loudest 2:37.00-2:40.00 (-11.4 LUFS short-term). 110 stop-down(s)/gap(s): 0:02.00 1.8 s drop, 0:04.85 0.6 s drop, 0:06.70 0.5 s drop, 0:07.85 0.8 s drop, 0:09.35 0.6 s drop. Quiet tail 1.7 s (drop). No steady beat grid (pulse clarity 0.04 < 0.15). 8 section(s): 0:00.00-1:07.36 also: speech synthesizer, narration, monologue (AST) | voice: voice-over narration; 1:07.36-1:54.51 also: chime (AST) | voice: voice-over narration; 1:54.51-2:26.76 inspirational corporate background music?, vocal chop; 2:26.76-2:52.49 funk music?, vocal chop | voice: voice-over narration; 2:52.49-3:31.83 voice: voice-over narration; 3:31.83-3:53.60 playful children's piano music?, music box. 879 events (3.2/s); 20 tagged (9 note, 3 whoosh, 3 voice, 2 step, 2 ui, 1 foley; tags are hints). Strongest accents over a running bed: 2:53.41 +42 dB, 0:00.63 +40 dB, 3:20.94 +39 dB. Sync to 27 cuts: 48% have an onset within 1 frame (chance 20%), 52% within 100 ms, median |offset| 20 ms; 15% land on a strong accent (>= 27 dB over the bed) within 1 frame (chance 4%); 4 met by a whoosh / riser peak; 3 only by a level peak (soft whoosh / swell?); 6 without a hit: 0:25.07, 1:03.13, 1:44.60, 2:21.47, 2:54.73, 4:13.30. Sync to 56 cues: 77% have an onset within 40 ms (chance 24%), 80% within 100 ms, median |offset| 7 ms; 7% land on a strong accent (>= 27 dB over the bed) within 40 ms (chance 5%); 4 met by a whoosh / riser peak; 3 only by a level peak (soft whoosh / swell?); 4 without a hit: 0:25.06, 2:12.84, 2:54.72, 4:04.09.",
+  "critique": {
+    "verdict": "needs work",
+    "summary": "final_long.mp4 vs 7 reference films (bundled launch films): needs work - 17 of 23 scored metrics in range (weighted 74%), 1 critical and 2 major issues. Fix first: music is heard in only 21% of 5 s windows (refs 67% .. 100%); no music at 0:00.00-0:45.00, 0:50.00-0:55.00, 1:05.00-1:25.00, 1:30.00-3:35.00, 3:50.00-4:00.00, 4:20.00-4:25.00: run one continuous track under the whole film and duck it under VO instead of stopping it.",
+    "actions": [
+      {
+        "weight": "critical",
+        "metric": "music_frac",
+        "action": "music is heard in only 21% of 5 s windows (refs 67% .. 100%); no music at 0:00.00-0:45.00, 0:50.00-0:55.00, 1:05.00-1:25.00, 1:30.00-3:35.00, 3:50.00-4:00.00, 4:20.00-4:25.00: run one continuous track under the whole film and duck it under VO instead of stopping it"
+      },
+      {
+        "weight": "major",
+        "metric": "lra",
+        "action": "the loudness swings 15.9 LU (LRA; refs 1.7 LU .. 12.2 LU): the quietest body stretch is 2:21.10-2:24.10 at -37.1 LUFS short-term, the loudest 3 s sit around 2:38.70 (-11.2 LUFS); lift the quiet parts or compress the music bus 2-4 dB so the body holds"
+      },
+      {
+        "weight": "major",
+        "metric": "cuts_with_sound",
+        "action": "15 of 27 visual events have no onset (new attack) within +-100 ms (refs 50% .. 100%); no sound at all at 0:25.07, 1:03.13, 1:44.60, 2:21.47, 2:54.73, 4:13.30: add a whoosh into the transition (peak on the cut), a hit or a UI click there; 9 have sound playing through them (a swell, music or a level peak) but no new attack: add an accent on the ones that matter"
+      },
+      {
+        "weight": "minor",
+        "metric": "band_sub",
+        "action": "thin bottom: add a sub layer (sub drop or kick) under reveals, or pick music with real low end (-28.5 dB share, refs -16.2 dB .. -4.1 dB)"
+      },
+      {
+        "weight": "minor",
+        "metric": "side_to_mid_db",
+        "action": "nearly mono (side -16.8 dB vs mid; refs -14.5 dB .. -5.0 dB): use stereo music and ambience, pan SFX with the motion"
+      },
+      {
+        "weight": "minor",
+        "metric": "band_mid",
+        "action": "honky or harsh mids: cut 1-3 kHz on the loudest layer by 2 dB (-8.5 dB share, refs -19.1 dB .. -10.5 dB)"
+      }
+    ]
+  },
+  "cues": [
+    {
+      "t": 0.0,
+      "end": 277.59,
+      "label": "study_room_tone",
+      "gain_db": -22,
+      "pan": 0.0,
+      "source": "room_tone_1.wav"
+    },
+    {
+      "t": 0.02,
+      "end": 0.389,
+      "label": "s01_card_appear",
+      "gain_db": -13,
+      "pan": 0.0,
+      "source": "paper_flip_0.wav",
+      "on": "s01_start"
+    },
+    {
+      "t": 11.013,
+      "end": 11.328,
+      "label": "s01_second_the_reveal",
+      "gain_db": -10,
+      "pan": 0.0,
+      "source": "idea_ding_0.wav",
+      "on": "s01_reveal_the"
+    },
+    {
+      "t": 15.255,
+      "end": 15.388,
+      "label": "s01_score_bug_pop",
+      "gain_db": -11,
+      "pan": 0.25,
+      "source": "switch_click_0.wav",
+      "on": "s01_score_bug"
+    },
+    {
+      "t": 18.776,
+      "end": 19.106,
+      "label": "s02_transition",
+      "gain_db": -15,
+      "pan": 0.0,
+      "source": "cloth_whoosh_0.wav",
+      "on": "s02_start"
+    },
+    {
+      "t": 19.396,
+      "end": 19.679,
+      "label": "s02_bet_thump",
+      "gain_db": -12,
+      "pan": 0.15,
+      "source": "wood_knock_1.wav",
+      "on": "s02_start"
+    },
+    {
+      "t": 25.063,
+      "end": 25.393,
+      "label": "s02_sixth_hint_swell",
+      "gain_db": -17,
+      "pan": 0.0,
+      "source": "cloth_whoosh_2.wav",
+      "on": "s02_sixth_dip"
+    },
+    {
+      "t": 36.588,
+      "end": 36.918,
+      "label": "s03_transition",
+      "gain_db": -15,
+      "pan": 0.0,
+      "source": "cloth_whoosh_0.wav",
+      "on": "s03_start"
+    },
+    {
+      "t": 40.92,
+      "end": 41.289,
+      "label": "s03_word_1",
+      "gain_db": -15,
+      "pan": -0.15,
+      "source": "paper_flip_0.wav",
+      "on": "s03_words_start"
+    },
+    {
+      "t": 42.77,
+      "end": 42.903,
+      "label": "s03_word_2",
+      "gain_db": -15,
+      "pan": 0.15,
+      "source": "switch_click_0.wav",
+      "on": "s03_words_start"
+    },
+    {
+      "t": 44.62,
+      "end": 44.989,
+      "label": "s03_word_3",
+      "gain_db": -15,
+      "pan": -0.15,
+      "source": "paper_flip_0.wav",
+      "on": "s03_words_start"
+    },
+    {
+      "t": 46.47,
+      "end": 46.603,
+      "label": "s03_word_4",
+      "gain_db": -15,
+      "pan": 0.15,
+      "source": "switch_click_0.wav",
+      "on": "s03_words_start"
+    },
+    {
+      "t": 48.32,
+      "end": 48.689,
+      "label": "s03_word_5",
+      "gain_db": -15,
+      "pan": -0.15,
+      "source": "paper_flip_0.wav",
+      "on": "s03_words_start"
+    },
+    {
+      "t": 50.17,
+      "end": 50.303,
+      "label": "s03_word_6",
+      "gain_db": -15,
+      "pan": 0.15,
+      "source": "switch_click_0.wav",
+      "on": "s03_words_start"
+    },
+    {
+      "t": 52.02,
+      "end": 52.389,
+      "label": "s03_word_7",
+      "gain_db": -15,
+      "pan": -0.15,
+      "source": "paper_flip_0.wav",
+      "on": "s03_words_start"
+    },
+    {
+      "t": 53.87,
+      "end": 54.003,
+      "label": "s03_word_8",
+      "gain_db": -15,
+      "pan": 0.15,
+      "source": "switch_click_0.wav",
+      "on": "s03_words_start"
+    },
+    {
+      "t": 55.72,
+      "end": 56.089,
+      "label": "s03_word_9",
+      "gain_db": -15,
+      "pan": -0.15,
+      "source": "paper_flip_0.wav",
+      "on": "s03_words_start"
+    },
+    {
+      "t": 57.57,
+      "end": 57.703,
+      "label": "s03_word_10",
+      "gain_db": -15,
+      "pan": 0.15,
+      "source": "switch_click_0.wav",
+      "on": "s03_words_start"
+    },
+    {
+      "t": 59.42,
+      "end": 59.789,
+      "label": "s03_word_11",
+      "gain_db": -15,
+      "pan": -0.15,
+      "source": "paper_flip_0.wav",
+      "on": "s03_words_start"
+    },
+    {
+      "t": 61.27,
+      "end": 61.403,
+      "label": "s03_word_12",
+      "gain_db": -15,
+      "pan": 0.15,
+      "source": "switch_click_0.wav",
+      "on": "s03_words_start"
+    },
+    {
+      "t": 74.332,
+      "end": 78.332,
+      "label": "s03_answer_countdown",
+      "gain_db": -10,
+      "pan": 0.0,
+      "source": "01_Clock_ticking_48k.wav",
+      "on": "s03_viewer_pause"
+    },
+    {
+      "t": 81.302,
+      "end": 81.852,
+      "label": "s03_sleep_missing_reveal",
+      "gain_db": -9,
+      "pan": 0.0,
+      "source": "idea_ding_1.wav",
+      "on": "s03_reveal"
+    },
+    {
+      "t": 97.392,
+      "end": 97.722,
+      "label": "s04_transition",
+      "gain_db": -15,
+      "pan": 0.0,
+      "source": "cloth_whoosh_2.wav",
+      "on": "s04_start"
+    },
+    {
+      "t": 130.564,
+      "end": 130.879,
+      "label": "s04_blink_return_chime",
+      "gain_db": -12,
+      "pan": 0.0,
+      "source": "idea_ding_0.wav",
+      "on": "s04_blink_return"
+    },
+    {
+      "t": 132.844,
+      "end": 133.174,
+      "label": "s05_transition",
+      "gain_db": -15,
+      "pan": 0.0,
+      "source": "cloth_whoosh_0.wav",
+      "on": "s05_start"
+    },
+    {
+      "t": 140.067,
+      "end": 140.212,
+      "label": "s05_spliced_1khz_beep",
+      "gain_db": -6,
+      "pan": 0.12,
+      "source": "original_1khz_tone",
+      "on": "s05_beep_abs1"
+    },
+    {
+      "t": 151.255,
+      "end": 151.4,
+      "label": "s05_isolated_beep_1",
+      "gain_db": -6,
+      "pan": 0.0,
+      "source": "original_1khz_tone",
+      "on": "s05_iso_beep1"
+    },
+    {
+      "t": 152.305,
+      "end": 152.45,
+      "label": "s05_isolated_beep_2",
+      "gain_db": -6,
+      "pan": 0.0,
+      "source": "original_1khz_tone",
+      "on": "s05_iso_beep2"
+    },
+    {
+      "t": 153.105,
+      "end": 153.355,
+      "label": "s05_zico_stunned_gasp",
+      "gain_db": -16,
+      "pan": -0.18,
+      "source": "gasp_shock_0.wav",
+      "on": "s05_iso_beep2"
+    },
+    {
+      "t": 164.629,
+      "end": 164.959,
+      "label": "s06_transition",
+      "gain_db": -15,
+      "pan": 0.0,
+      "source": "cloth_whoosh_2.wav",
+      "on": "s06_start"
+    },
+    {
+      "t": 174.718,
+      "end": 190.718,
+      "label": "s06_spiral_low_hum",
+      "gain_db": -21,
+      "pan": 0.0,
+      "source": "oscilloscope_buzz_0.wav",
+      "on": "s06_spiral_start"
+    },
+    {
+      "t": 190.718,
+      "end": 190.808,
+      "label": "s06_hard_cut_to_leo",
+      "gain_db": -11,
+      "pan": 0.0,
+      "source": "wood_knock_0.wav",
+      "on": "s06_face_cut"
+    },
+    {
+      "t": 204.23,
+      "end": 204.56,
+      "label": "s07_transition",
+      "gain_db": -15,
+      "pan": 0.0,
+      "source": "cloth_whoosh_0.wav",
+      "on": "s07_start"
+    },
+    {
+      "t": 212.611,
+      "end": 212.98,
+      "label": "s07_stroop_card_1",
+      "gain_db": -12,
+      "pan": 0.0,
+      "source": "paper_flip_0.wav",
+      "on": "s07_stroop_start"
+    },
+    {
+      "t": 215.611,
+      "end": 215.98,
+      "label": "s07_stroop_card_2",
+      "gain_db": -12,
+      "pan": 0.0,
+      "source": "paper_flip_0.wav",
+      "on": "s07_stroop_start"
+    },
+    {
+      "t": 218.611,
+      "end": 218.98,
+      "label": "s07_stroop_card_3",
+      "gain_db": -12,
+      "pan": 0.0,
+      "source": "paper_flip_0.wav",
+      "on": "s07_stroop_start"
+    },
+    {
+      "t": 221.611,
+      "end": 221.98,
+      "label": "s07_stroop_card_4",
+      "gain_db": -12,
+      "pan": 0.0,
+      "source": "paper_flip_0.wav",
+      "on": "s07_stroop_start"
+    },
+    {
+      "t": 226.213,
+      "end": 226.582,
+      "label": "s07_final_card_flip",
+      "gain_db": -10,
+      "pan": 0.0,
+      "source": "paper_flip_0.wav",
+      "on": "s07_final_card"
+    },
+    {
+      "t": 226.213,
+      "end": 229.413,
+      "label": "s07_final_timer_ticks",
+      "gain_db": -9,
+      "pan": 0.0,
+      "source": "01_Clock_ticking_48k.wav",
+      "on": "s07_final_card"
+    },
+    {
+      "t": 230.913,
+      "end": 231.463,
+      "label": "s07_correct_chime",
+      "gain_db": -8,
+      "pan": 0.0,
+      "source": "idea_ding_1.wav",
+      "on": "s07_verdict"
+    },
+    {
+      "t": 235.089,
+      "end": 235.419,
+      "label": "s08_transition",
+      "gain_db": -16,
+      "pan": 0.0,
+      "source": "cloth_whoosh_2.wav",
+      "on": "s08_start"
+    },
+    {
+      "t": 238.851,
+      "end": 239.101,
+      "label": "s08_zico_shock_gasp",
+      "gain_db": -13,
+      "pan": -0.18,
+      "source": "gasp_shock_0.wav",
+      "on": "s08_look_down"
+    },
+    {
+      "t": 241.789,
+      "end": 242.119,
+      "label": "s08_rewind_step_1",
+      "gain_db": -12,
+      "pan": -0.2,
+      "source": "cloth_whoosh_reversed",
+      "on": "s08_rewind_start"
+    },
+    {
+      "t": 241.969,
+      "end": 242.102,
+      "label": "s08_rewind_snap_1",
+      "gain_db": -11,
+      "pan": 0.0,
+      "source": "switch_click_0.wav",
+      "on": "s08_rewind_start"
+    },
+    {
+      "t": 244.089,
+      "end": 244.419,
+      "label": "s08_rewind_step_2",
+      "gain_db": -12,
+      "pan": -0.1,
+      "source": "cloth_whoosh_reversed",
+      "on": "s08_rewind_start"
+    },
+    {
+      "t": 244.269,
+      "end": 244.402,
+      "label": "s08_rewind_snap_2",
+      "gain_db": -11,
+      "pan": 0.0,
+      "source": "switch_click_0.wav",
+      "on": "s08_rewind_start"
+    },
+    {
+      "t": 246.389,
+      "end": 246.719,
+      "label": "s08_rewind_step_3",
+      "gain_db": -12,
+      "pan": 0.0,
+      "source": "cloth_whoosh_reversed",
+      "on": "s08_rewind_start"
+    },
+    {
+      "t": 246.569,
+      "end": 246.702,
+      "label": "s08_rewind_snap_3",
+      "gain_db": -11,
+      "pan": 0.0,
+      "source": "switch_click_0.wav",
+      "on": "s08_rewind_start"
+    },
+    {
+      "t": 248.689,
+      "end": 249.019,
+      "label": "s08_rewind_step_4",
+      "gain_db": -12,
+      "pan": 0.10000000000000003,
+      "source": "cloth_whoosh_reversed",
+      "on": "s08_rewind_start"
+    },
+    {
+      "t": 248.869,
+      "end": 249.002,
+      "label": "s08_rewind_snap_4",
+      "gain_db": -11,
+      "pan": 0.0,
+      "source": "switch_click_0.wav",
+      "on": "s08_rewind_start"
+    },
+    {
+      "t": 250.989,
+      "end": 251.319,
+      "label": "s08_rewind_step_5",
+      "gain_db": -12,
+      "pan": 0.2,
+      "source": "cloth_whoosh_reversed",
+      "on": "s08_rewind_start"
+    },
+    {
+      "t": 251.169,
+      "end": 251.302,
+      "label": "s08_rewind_snap_5",
+      "gain_db": -11,
+      "pan": 0.0,
+      "source": "switch_click_0.wav",
+      "on": "s08_rewind_start"
+    },
+    {
+      "t": 262.406,
+      "end": 262.736,
+      "label": "s09_transition",
+      "gain_db": -15,
+      "pan": 0.0,
+      "source": "cloth_whoosh_0.wav",
+      "on": "s09_start"
+    },
+    {
+      "t": 275.395,
+      "end": 275.485,
+      "label": "fable_knock_1",
+      "gain_db": -10,
+      "pan": 0.0,
+      "source": "wood_knock_0.wav",
+      "on": "fable_knock"
+    },
+    {
+      "t": 275.505,
+      "end": 275.586,
+      "label": "fable_knock_2",
+      "gain_db": -10,
+      "pan": 0.0,
+      "source": "wood_knock_0.wav",
+      "on": "fable_knock"
+    },
+    {
+      "t": 275.575,
+      "end": 277.59,
+      "label": "fable_knock_kalimba_A4_F#5",
+      "gain_db": -12,
+      "pan": 0.0,
+      "source": "pluck.py kalimba",
+      "on": "fable_knock"
+    }
+  ]
+}
