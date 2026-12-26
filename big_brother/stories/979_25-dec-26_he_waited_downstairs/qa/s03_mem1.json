@@ -1,0 +1,17 @@
+{
+  "key": "s03_mem1",
+  "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+  "model": "mlx-community/flux2-klein-4b-4bit",
+  "mflux": "0.25.0",
+  "width": 576,
+  "height": 1024,
+  "steps": 4,
+  "prompt": "Warm nostalgic American kitchen on Christmas morning five years ago. Locked medium-wide vertical composition: on the left side of a wooden kitchen table sits a very young 3-year-old boy with messy dark hair in red Christmas pajamas eating beside this exact mother Sarah (brown hair in loose morning bun, cream knitted sweater) smiling gently. Warm glowing Christmas tree bokeh lights in the cozy background. On the right side of the wooden table sits a clearly empty wooden chair, half in cool window shadow, with one untouched empty ceramic plate set in front of it. Warm golden practical light from the right, long cool shadow falling left from the empty chair. Vertical 9:16 single hand-drawn 2D animated feature film frame, mature American independent drama, study 981 illustrated animation style. Fine expressive tapered dark ink contours and broad shaped cel shadows on characters, painterly gouache backgrounds, rich contrast between cold blue snowy Christmas dawn (#2A3F6F) outdoors and warm golden practical light (#F4B400) indoors, atmospheric depth, fine matte paper tooth. Cinematic, understated, emotionally honest, small-town Ohio USA winter morning. No lettering, no text, no watermarks, no borders.",
+  "seed": 603,
+  "refs": [
+    "sarah_ref",
+    "eli_ref"
+  ],
+  "seconds": 91.01,
+  "peak_mlx_gb": 6.1
+}

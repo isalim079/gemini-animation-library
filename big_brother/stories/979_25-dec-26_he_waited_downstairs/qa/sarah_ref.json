@@ -1,0 +1,14 @@
+{
+  "key": "sarah_ref",
+  "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+  "model": "mlx-community/flux2-klein-4b-4bit",
+  "mflux": "0.25.0",
+  "width": 576,
+  "height": 1024,
+  "steps": 4,
+  "prompt": "Character portrait of a 36-year-old American mother named Sarah on Christmas morning. Warm brown hair tied up in a loose morning bun, tired kind hazel-brown eyes, gentle guarded expression, wearing a cozy cream knitted sweater and jeans, holding a ceramic mug. Three-quarter shoulders-up portrait in warm golden indoor kitchen light with soft Christmas tree bokeh behind her. Clean expressive tapered ink lines, shaped cel shadows. Vertical 9:16 single hand-drawn 2D animated feature film frame, mature American independent drama, study 981 illustrated animation style. Fine expressive tapered dark ink contours and broad shaped cel shadows on characters, painterly gouache backgrounds, rich contrast between cold blue snowy Christmas dawn (#2A3F6F) outdoors and warm golden practical light (#F4B400) indoors, atmospheric depth, fine matte paper tooth. Cinematic, understated, emotionally honest, small-town Ohio USA winter morning. No lettering, no text, no watermarks, no borders.",
+  "seed": 402,
+  "refs": [],
+  "seconds": 28.92,
+  "peak_mlx_gb": 5.03
+}

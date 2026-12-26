@@ -1,0 +1,18 @@
+{
+  "key": "s10_hug_sarah",
+  "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+  "model": "mlx-community/flux2-klein-4b-4bit",
+  "mflux": "0.25.0",
+  "width": 576,
+  "height": 1024,
+  "steps": 4,
+  "prompt": "Tender peak emotional vertical shot on the snowy wooden porch outside the warm glowing Christmas doorway. In the lower foreground, bearded dad Mark in his dark green winter coat and dark gloves kneels holding 8-year-old Eli (red pajamas) in a long warm hug, Eli's small hand resting tenderly on his dad's back. Standing over them in the warm doorway light, this exact mother Sarah (loose brown bun, cream knitted sweater, jeans, socks on the threshold) lifts the wooden tray with two steaming pancake plates off the porch ledge with both hands, looking down at Mark and Eli with a gentle real smile and warm softening eyes. Warm golden doorway light illuminates all three faces, golden steam curling from the plates, soft Christmas tree bokeh glowing behind Sarah. Vertical 9:16 single hand-drawn 2D animated feature film frame, mature American independent drama, study 981 illustrated animation style. Fine expressive tapered dark ink contours and broad shaped cel shadows on characters, painterly gouache backgrounds, rich contrast between cold blue snowy Christmas dawn (#2A3F6F) outdoors and warm golden practical light (#F4B400) indoors, atmospheric depth, fine matte paper tooth. Cinematic, understated, emotionally honest, small-town Ohio USA winter morning. No lettering, no text, no watermarks, no borders.",
+  "seed": 615,
+  "refs": [
+    "mark_ref",
+    "eli_ref",
+    "sarah_ref"
+  ],
+  "seconds": 97.04,
+  "peak_mlx_gb": 6.15
+}

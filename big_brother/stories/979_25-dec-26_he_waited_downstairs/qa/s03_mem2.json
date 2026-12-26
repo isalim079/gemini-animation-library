@@ -1,0 +1,16 @@
+{
+  "key": "s03_mem2",
+  "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+  "model": "mlx-community/flux2-klein-4b-4bit",
+  "mflux": "0.25.0",
+  "width": 576,
+  "height": 1024,
+  "steps": 4,
+  "prompt": "Exact same American kitchen table composition, camera angle, and warm background Christmas tree bokeh as the reference, one year later. On the left side of the table, the boy Eli is slightly taller (age 4, messy dark hair, red pajamas) beside Sarah in her cream sweater smiling softly. On the right side of the table, the exact same empty wooden chair sits in cool shadow with one untouched plate set in front of it. Vertical 9:16 single hand-drawn 2D animated feature film frame, mature American independent drama, study 981 illustrated animation style. Fine expressive tapered dark ink contours and broad shaped cel shadows on characters, painterly gouache backgrounds, rich contrast between cold blue snowy Christmas dawn (#2A3F6F) outdoors and warm golden practical light (#F4B400) indoors, atmospheric depth, fine matte paper tooth. Cinematic, understated, emotionally honest, small-town Ohio USA winter morning. No lettering, no text, no watermarks, no borders.",
+  "seed": 604,
+  "refs": [
+    "s03_mem1"
+  ],
+  "seconds": 59.05,
+  "peak_mlx_gb": 6.1
+}

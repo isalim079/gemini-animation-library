@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Tiny Transistor — The Transistor Who Stopped Working</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #070b12; overflow: hidden; }
+  #stage { position: relative; width: 1920px; height: 1080px; overflow: hidden; }
+  #gl { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; display: block; }
+  #caps { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; pointer-events: none; }
+  .cap { position: absolute; left: 160px; width: 1600px; text-align: center; }
+  .line { display: block; white-space: normal; font-family: "Avenir Next", "Helvetica Neue", Arial, sans-serif;
+          font-weight: 800; font-size: 48px; line-height: 60px; color: #F5FAFF; letter-spacing: -0.3px;
+          text-shadow: 0 0 3px #0A101B, 0 3px 0 rgba(10,16,27,.92), 0 8px 26px rgba(4,8,16,.75); }
+  .w { display: inline-block; transform-origin: 50% 70%; margin: 0 5px; }
+  .cap:before { content: ""; position: absolute; left: -60px; right: -60px; top: -24px; bottom: -24px; z-index: -1;
+                background: radial-gradient(ellipse at center, rgba(6,12,24,.62) 0%, rgba(6,12,24,.28) 52%, rgba(6,12,24,0) 76%); }
+  .k { color: #FFC400; }
+  .spk-t1 .k { color: #FFC400; }
+  .spk-c1 .k { color: #56D4FF; }
+  .spk-r1 .k { color: #FF9E66; }
+  .spk-cpu .k { color: #FF5566; }
+  .spk-narrator .k { color: #5CF2B8; }
+  .speaker-pill { display: inline-block; margin-bottom: 8px; padding: 3px 18px; border-radius: 16px;
+                  font: 900 24px/30px "Avenir Next", Arial, sans-serif; letter-spacing: 2px;
+                  border: 3px solid #151820; color: #151820; box-shadow: 0 4px 14px rgba(0,0,0,.45); }
+  .pill-t1 { background: #FFC400; }
+  .pill-c1 { background: #56D4FF; }
+  .pill-r1 { background: #E3A76E; }
+  .pill-cpu { background: #FF5566; color: #FFFFFF; }
+  .pill-narrator { display: none; }
+  .title-card { position: absolute; left: 160px; width: 1600px; text-align: center; }
+  .title-card .line { font-size: 74px; line-height: 92px; color: #FFF8EC; }
+  .title-card .k { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-weight: 700; font-size: 80px; color: #FFC400; }
+  .badge { position: absolute; left: 0; width: 1920px; text-align: center; font: 800 30px/40px "Avenir Next", Arial, sans-serif;
+           letter-spacing: 9px; color: #151820; }
+  .badge span { background: #FFC400; border: 5px solid #151820; border-radius: 14px; padding: 7px 26px 7px 34px; display: inline-block; box-shadow: 0 8px 24px rgba(0,0,0,.45); }
+  .cover-wrap { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
+  .cover-vignette { position: absolute; inset: 0;
+                    background: radial-gradient(ellipse at 62% 54%, rgba(0,0,0,0) 28%, rgba(4,8,16,.58) 78%, rgba(2,4,10,.88) 100%); }
+  .cover-hook { position: absolute; left: 72px; top: 56px; text-align: left; transform: rotate(-2.5deg); }
+  .cover-hook .h1 { display: block; font-family: "Avenir Next", "Impact", "Helvetica Neue", sans-serif;
+                    font-weight: 900; font-size: 138px; line-height: 124px; letter-spacing: -2px; color: #FFFFFF;
+                    -webkit-text-stroke: 8px #0D111A; paint-order: stroke fill;
+                    text-shadow: 0 12px 0 #0D111A, 0 22px 46px rgba(0,0,0,.92); }
+  .cover-hook .h2 { display: block; font-family: "Avenir Next", "Impact", "Helvetica Neue", sans-serif;
+                    font-weight: 900; font-size: 146px; line-height: 132px; letter-spacing: -2px; color: #FFC400;
+                    -webkit-text-stroke: 8px #0D111A; paint-order: stroke fill;
+                    text-shadow: 0 12px 0 #0D111A, 0 0 42px rgba(255,196,0,.45), 0 22px 46px rgba(0,0,0,.92); }
+  .cover-callout { position: absolute; left: 74px; bottom: 78px; display: inline-flex; align-items: center; gap: 18px;
+                   background: #FF2E43; color: #FFFFFF; border: 7px solid #0D111A; border-radius: 26px;
+                   padding: 16px 34px; font: 900 56px/62px "Avenir Next", Arial, sans-serif; letter-spacing: 0.5px;
+                   box-shadow: 0 12px 0 #0D111A, 0 18px 40px rgba(255,46,67,.52); transform: rotate(-1.5deg); }
+  .cover-arrow { position: absolute; left: 610px; bottom: 82px; width: 460px; height: 170px; }
+  .cover-chip-tag { position: absolute; right: 56px; top: 48px; background: rgba(13,17,26,.86); color: #FFC400;
+                    border: 5px solid #FFC400; border-radius: 16px; padding: 10px 26px;
+                    font: 900 30px/34px "Avenir Next", Arial, sans-serif; letter-spacing: 6px;
+                    box-shadow: 0 8px 24px rgba(0,0,0,.65); }
+</style>
+<script type="importmap">
+{ "imports": { "three": "./three/build/three.module.js", "three/addons/": "./three/examples/jsm/" } }
+</script>
+</head>
+<body>
+<div id="stage"><canvas id="gl" width="1920" height="1080"></canvas><div id="caps"></div></div>
+<script type="module" src="./film.js"></script>
+</body>
+</html>

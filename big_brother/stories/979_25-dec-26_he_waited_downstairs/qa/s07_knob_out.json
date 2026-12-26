@@ -1,0 +1,16 @@
+{
+  "key": "s07_knob_out",
+  "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+  "model": "mlx-community/flux2-klein-4b-4bit",
+  "mflux": "0.25.0",
+  "width": 576,
+  "height": 1024,
+  "steps": 4,
+  "prompt": "Intimate close-up outside in the snow at Christmas dawn of this exact bearded man with thick wavy dark hair, full curly dark beard flecked with snow, yellow-tinted glasses, dark green winter coat, and dark gloves. He lifts his head with glistening emotional eyes, holding himself still and restrained as the front door begins to crack open just off camera to the right. Cold blue dawn light on the left side of his face, while the first bright beam of warm golden indoor light from the opening door crosses his right cheek and glasses rim. Vertical 9:16 single hand-drawn 2D animated feature film frame, mature American independent drama, study 981 illustrated animation style. Fine expressive tapered dark ink contours and broad shaped cel shadows on characters, painterly gouache backgrounds, rich contrast between cold blue snowy Christmas dawn (#2A3F6F) outdoors and warm golden practical light (#F4B400) indoors, atmospheric depth, fine matte paper tooth. Cinematic, understated, emotionally honest, small-town Ohio USA winter morning. No lettering, no text, no watermarks, no borders.",
+  "seed": 612,
+  "refs": [
+    "mark_ref"
+  ],
+  "seconds": 36.86,
+  "peak_mlx_gb": 6.1
+}

@@ -1,0 +1,16 @@
+{
+  "key": "s04_watch",
+  "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+  "model": "mlx-community/flux2-klein-4b-4bit",
+  "mflux": "0.25.0",
+  "width": 576,
+  "height": 1024,
+  "steps": 4,
+  "prompt": "Extreme close-up vertical shot on a snowy Ohio porch at early Christmas dawn. Center-left foreground: a man's left wrist extending from a dark green winter coat cuff wearing a sleek black rounded-square smartwatch, with BOTH hands wearing dark winter gloves, his right gloved hand gently steadying his left wrist. The smartwatch display is completely blank flat dark black glass facing the viewer, no numbers or hands drawn on it. Background out of focus: the wide snowy porch ledge on the right with a wooden tray of cooling pancake plates and faint wisps of steam, and the glowing warm golden vertical light seam of the front door beyond. Cold blue dawn light from the left. Vertical 9:16 single hand-drawn 2D animated feature film frame, mature American independent drama, study 981 illustrated animation style. Fine expressive tapered dark ink contours and broad shaped cel shadows on characters, painterly gouache backgrounds, rich contrast between cold blue snowy Christmas dawn (#2A3F6F) outdoors and warm golden practical light (#F4B400) indoors, atmospheric depth, fine matte paper tooth. Cinematic, understated, emotionally honest, small-town Ohio USA winter morning. No lettering, no text, no watermarks, no borders.",
+  "seed": 608,
+  "refs": [
+    "mark_ref"
+  ],
+  "seconds": 36.87,
+  "peak_mlx_gb": 5.59
+}

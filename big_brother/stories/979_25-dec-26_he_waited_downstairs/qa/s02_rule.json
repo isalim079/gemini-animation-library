@@ -1,0 +1,16 @@
+{
+  "key": "s02_rule",
+  "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+  "model": "mlx-community/flux2-klein-4b-4bit",
+  "mflux": "0.25.0",
+  "width": 576,
+  "height": 1024,
+  "steps": 4,
+  "prompt": "Close-up vertical shot on a snowy wooden porch at cold blue Christmas dawn. Center frame: a slender dark smartphone held upright in a man's hands \u2014 left hand wearing a dark winter glove holding the removed right glove, right hand bare and slightly red from cold winter air holding the phone \u2014 with a completely blank solid dark charcoal glass screen facing straight at the camera, no text or icons on the screen. Just above the phone in soft focus: this exact bearded man's worried eyes behind yellow-tinted glasses and snow-flecked wavy dark hair looking down at the screen, wearing a dark green winter coat. Lower background out of focus: a wooden tray with two steaming pancake plates resting untouched on the wide snowy porch ledge. Cool white uplight from the phone screen on his chin and beard, cold blue dawn fill from left, warm gold rim light from right. Vertical 9:16 single hand-drawn 2D animated feature film frame, mature American independent drama, study 981 illustrated animation style. Fine expressive tapered dark ink contours and broad shaped cel shadows on characters, painterly gouache backgrounds, rich contrast between cold blue snowy Christmas dawn (#2A3F6F) outdoors and warm golden practical light (#F4B400) indoors, atmospheric depth, fine matte paper tooth. Cinematic, understated, emotionally honest, small-town Ohio USA winter morning. No lettering, no text, no watermarks, no borders.",
+  "seed": 602,
+  "refs": [
+    "mark_ref"
+  ],
+  "seconds": 37.65,
+  "peak_mlx_gb": 5.28
+}

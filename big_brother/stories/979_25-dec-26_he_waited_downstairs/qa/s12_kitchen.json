@@ -1,0 +1,17 @@
+{
+  "key": "s12_kitchen",
+  "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+  "model": "mlx-community/flux2-klein-4b-4bit",
+  "mflux": "0.25.0",
+  "width": 576,
+  "height": 1024,
+  "steps": 4,
+  "prompt": "Exact same American kitchen table composition and camera angle as the kitchen reference, now healed and filled with warm golden Christmas morning light. On the left side of the table sits 8-year-old Eli in red pajamas grinning with a drop of syrup on his chin. On the right side of the table \u2014 sitting in the wooden chair that was empty in the memories \u2014 sits this exact bearded dad Mark (thick wavy dark hair, full curly beard with no snow, clear yellow-tinted glasses, wearing his cream rolled-sleeve shirt with black smartwatch on left wrist, his dark green winter coat and dark gloves draped over the back of his chair), smiling warmly with happy tired eyes. Mother Sarah in her cream sweater leans in setting a third pancake plate beside the two plates, with three steaming hot chocolate mugs and a small gingerbread house at the center. Warm golden light fills Mark's chair, glowing Christmas tree bokeh behind. Vertical 9:16 single hand-drawn 2D animated feature film frame, mature American independent drama, study 981 illustrated animation style. Fine expressive tapered dark ink contours and broad shaped cel shadows on characters, painterly gouache backgrounds, rich contrast between cold blue snowy Christmas dawn (#2A3F6F) outdoors and warm golden practical light (#F4B400) indoors, atmospheric depth, fine matte paper tooth. Cinematic, understated, emotionally honest, small-town Ohio USA winter morning. No lettering, no text, no watermarks, no borders.",
+  "seed": 617,
+  "refs": [
+    "s03_mem1",
+    "mark_ref"
+  ],
+  "seconds": 64.59,
+  "peak_mlx_gb": 6.15
+}

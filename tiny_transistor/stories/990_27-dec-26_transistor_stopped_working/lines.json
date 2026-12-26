@@ -1,0 +1,353 @@
+[
+  {
+    "id": "S01_01_NAR",
+    "scene": 1,
+    "speaker": "narrator",
+    "tts": "Deep inside every computer chip, millions of tiny components work together to keep everything running.",
+    "caption": "Deep inside every *chip*, millions of components work together.",
+    "instruct": "Warm, cinematic documentary storyteller, clear and wondrous, steady engaging pace.",
+    "gap_after": 0.45
+  },
+  {
+    "id": "S01_02_T1",
+    "scene": 1,
+    "speaker": "t1",
+    "tts": "Another signal! Another successful switch!",
+    "caption": "Another *signal!* Another successful *switch!*",
+    "instruct": "Proud, energetic, upbeat, taking real joy in a job well done.",
+    "gap_after": 0.65
+  },
+  {
+    "id": "S01_03_T1",
+    "scene": 1,
+    "speaker": "t1",
+    "tts": "That's how we do it!",
+    "caption": "That's how we *do* it!",
+    "instruct": "Cocky, cheerful, celebratory punch.",
+    "gap_after": 0.80
+  },
+  {
+    "id": "S02_01_T1",
+    "scene": 2,
+    "speaker": "t1",
+    "tts": "Huh?",
+    "caption": "*Huh?*",
+    "instruct": "Short, puzzled, mildly confused blink after nothing happens.",
+    "gap_after": 1.35
+  },
+  {
+    "id": "S02_02_T1",
+    "scene": 2,
+    "speaker": "t1",
+    "tts": "Come on... ON!",
+    "caption": "Come on... *ON!*",
+    "instruct": "Straining with effort, urgent and frustrated, pushing hard on the word ON.",
+    "gap_after": 1.40
+  },
+  {
+    "id": "S02_03_T1",
+    "scene": 2,
+    "speaker": "t1",
+    "tts": "Uh... guys?",
+    "caption": "Uh... *guys?*",
+    "instruct": "Small, worried, nervous voice as lights go dark around him.",
+    "gap_after": 0.65
+  },
+  {
+    "id": "S03_01_CPU",
+    "scene": 3,
+    "speaker": "cpu",
+    "tts": "Warning! Signal interruption detected!",
+    "caption": "*WARNING!* Signal interruption detected!",
+    "instruct": "Deep, authoritative, urgent computer system alert, crisp and commanding.",
+    "gap_after": 0.60
+  },
+  {
+    "id": "S03_02_C1",
+    "scene": 3,
+    "speaker": "c1",
+    "tts": "T1! What happened?",
+    "caption": "*T1!* What happened?",
+    "instruct": "Fast, breathless, alarmed and rushing in.",
+    "gap_after": 0.25
+  },
+  {
+    "id": "S03_03_T1",
+    "scene": 3,
+    "speaker": "t1",
+    "tts": "I don't know! I'm trying to switch, but nothing's happening!",
+    "caption": "I'm trying to *switch*, but nothing's happening!",
+    "instruct": "Panicked, defensive, fast and flustered.",
+    "gap_after": 0.25
+  },
+  {
+    "id": "S03_04_C1",
+    "scene": 3,
+    "speaker": "c1",
+    "tts": "You're a transistor! Switching is literally your job!",
+    "caption": "Switching is literally your *job!*",
+    "instruct": "Exasperated, incredulous, impatient comedic delivery.",
+    "gap_after": 0.20
+  },
+  {
+    "id": "S03_05_T1",
+    "scene": 3,
+    "speaker": "t1",
+    "tts": "I know!",
+    "caption": "I *KNOW!*",
+    "instruct": "Sharp, defensive, stressed outburst.",
+    "gap_after": 0.55
+  },
+  {
+    "id": "S03_06_C1",
+    "scene": 3,
+    "speaker": "c1",
+    "tts": "This is bad.",
+    "caption": "This is *bad.*",
+    "instruct": "Quiet, tense, worried realization staring at a dark circuit.",
+    "gap_after": 0.65
+  },
+  {
+    "id": "S04_01_R1",
+    "scene": 4,
+    "speaker": "r1",
+    "tts": "What's going on here?",
+    "caption": "What's going on here?",
+    "instruct": "Calm, dry, measured, arriving at a chaotic scene.",
+    "gap_after": 0.25
+  },
+  {
+    "id": "S04_02_C1",
+    "scene": 4,
+    "speaker": "c1",
+    "tts": "T1 stopped working!",
+    "caption": "*T1* stopped working!",
+    "instruct": "Urgent, pointing and tattling excitedly.",
+    "gap_after": 0.25
+  },
+  {
+    "id": "S04_03_R1",
+    "scene": 4,
+    "speaker": "r1",
+    "tts": "Did you burn out?",
+    "caption": "Did you *burn out?*",
+    "instruct": "Calm, deadpan, slightly sarcastic eyebrow raise.",
+    "gap_after": 0.20
+  },
+  {
+    "id": "S04_04_T1",
+    "scene": 4,
+    "speaker": "t1",
+    "tts": "Excuse me? I am perfectly fine!",
+    "caption": "Excuse me? I am *perfectly fine!*",
+    "instruct": "Indignant, offended, proud protest.",
+    "gap_after": 0.20
+  },
+  {
+    "id": "S04_05_C1",
+    "scene": 4,
+    "speaker": "c1",
+    "tts": "Then why aren't you switching?",
+    "caption": "Then why aren't you *switching?*",
+    "instruct": "Skeptical, impatient, hands-on-hips questioning.",
+    "gap_after": 0.20
+  },
+  {
+    "id": "S04_06_T1",
+    "scene": 4,
+    "speaker": "t1",
+    "tts": "Maybe the signal is broken!",
+    "caption": "Maybe the *signal* is broken!",
+    "instruct": "Defensive, deflecting blame quickly.",
+    "gap_after": 1.40
+  },
+  {
+    "id": "S04_07_R1",
+    "scene": 4,
+    "speaker": "r1",
+    "tts": "Wait a second...",
+    "caption": "Wait a *second...*",
+    "instruct": "Intrigued, thoughtful, noticing an important clue on a meter.",
+    "gap_after": 0.25
+  },
+  {
+    "id": "S04_08_C1",
+    "scene": 4,
+    "speaker": "c1",
+    "tts": "What?",
+    "caption": "What?",
+    "instruct": "Quick, curious, eager.",
+    "gap_after": 0.25
+  },
+  {
+    "id": "S04_09_R1",
+    "scene": 4,
+    "speaker": "r1",
+    "tts": "T1 isn't broken. He's not getting enough voltage at his control input!",
+    "caption": "Not enough *voltage* at his control input!",
+    "instruct": "Clear, confident, analytical eureka moment.",
+    "gap_after": 0.30
+  },
+  {
+    "id": "S04_10_T1",
+    "scene": 4,
+    "speaker": "t1",
+    "tts": "So... it's not my fault?",
+    "caption": "So... it's *not* my fault?",
+    "instruct": "Hopeful, relieved, slightly sheepish.",
+    "gap_after": 0.25
+  },
+  {
+    "id": "S04_11_R1",
+    "scene": 4,
+    "speaker": "r1",
+    "tts": "Not this time.",
+    "caption": "*Not* this time.",
+    "instruct": "Dry, amused, deadpan sarcasm.",
+    "gap_after": 0.65
+  },
+  {
+    "id": "S05_01_R1",
+    "scene": 5,
+    "speaker": "r1",
+    "tts": "A transistor needs the correct control voltage to switch. If the voltage isn't high enough, it may not turn on.",
+    "caption": "Needs the right *gate voltage* to turn ON.",
+    "instruct": "Clear, calm, articulate science explainer voice-over, friendly and easy to follow.",
+    "gap_after": 1.60
+  },
+  {
+    "id": "S05_02_C1",
+    "scene": 5,
+    "speaker": "c1",
+    "tts": "So how do we fix it?",
+    "caption": "So how do we *fix* it?",
+    "instruct": "Eager, optimistic, ready to jump into action.",
+    "gap_after": 0.25
+  },
+  {
+    "id": "S05_03_R1",
+    "scene": 5,
+    "speaker": "r1",
+    "tts": "We need to restore the correct control signal!",
+    "caption": "Restore the *control signal!*",
+    "instruct": "Decisive, focused, confident team leader.",
+    "gap_after": 0.25
+  },
+  {
+    "id": "S05_04_T1",
+    "scene": 5,
+    "speaker": "t1",
+    "tts": "Finally! Someone understands me!",
+    "caption": "Finally! Someone *understands* me!",
+    "instruct": "Dramatic relief, theatrical and vindicated.",
+    "gap_after": 0.65
+  },
+  {
+    "id": "S06_01_R1",
+    "scene": 6,
+    "speaker": "r1",
+    "tts": "C1, help stabilize the supply!",
+    "caption": "*C1*, stabilize the supply!",
+    "instruct": "Crisp, commanding, focused action callout.",
+    "gap_after": 0.20
+  },
+  {
+    "id": "S06_02_C1",
+    "scene": 6,
+    "speaker": "c1",
+    "tts": "On it!",
+    "caption": "*On it!*",
+    "instruct": "Enthusiastic, heroic, energetic leap into action.",
+    "gap_after": 1.80
+  },
+  {
+    "id": "S06_03_R1",
+    "scene": 6,
+    "speaker": "r1",
+    "tts": "Signal restored! T1, get ready!",
+    "caption": "Signal *restored!* T1, get ready!",
+    "instruct": "Excited, triumphant callout as the circuit recovers.",
+    "gap_after": 0.50
+  },
+  {
+    "id": "S06_04_T1",
+    "scene": 6,
+    "speaker": "t1",
+    "tts": "Come on... I can do this!",
+    "caption": "Come on... I can *do* this!",
+    "instruct": "Determined, deep breath, focused heroic anticipation.",
+    "gap_after": 0.90
+  },
+  {
+    "id": "S06_05_T1",
+    "scene": 6,
+    "speaker": "t1",
+    "tts": "Switching ON!",
+    "caption": "*SWITCHING ON!*",
+    "instruct": "Triumphant, ecstatic heroic shout as power surges through him.",
+    "gap_after": 1.60
+  },
+  {
+    "id": "S07_01_CPU",
+    "scene": 7,
+    "speaker": "cpu",
+    "tts": "System restored. All operations normal.",
+    "caption": "System *restored.* All operations normal.",
+    "instruct": "Deep, calm, authoritative system confirmation, steady and composed.",
+    "gap_after": 0.55
+  },
+  {
+    "id": "S07_02_T1",
+    "scene": 7,
+    "speaker": "t1",
+    "tts": "Did you see that? I saved the entire computer!",
+    "caption": "I saved the *entire computer!*",
+    "instruct": "Boastful, overjoyed, chest-puffed hero bragging.",
+    "gap_after": 0.35
+  },
+  {
+    "id": "S07_03_C1",
+    "scene": 7,
+    "speaker": "c1",
+    "tts": "Well... we helped a little.",
+    "caption": "Well... we *helped* a little.",
+    "instruct": "Playful, amused, teasing reminder.",
+    "gap_after": 0.25
+  },
+  {
+    "id": "S07_04_T1",
+    "scene": 7,
+    "speaker": "t1",
+    "tts": "A little? I was the main event!",
+    "caption": "I was the *main event!*",
+    "instruct": "Playfully dramatic, proud, big grin.",
+    "gap_after": 0.85
+  },
+  {
+    "id": "S08_01_T1",
+    "scene": 8,
+    "speaker": "t1",
+    "tts": "See? The whole computer needs me!",
+    "caption": "The whole computer needs *ME!*",
+    "instruct": "Triumphant, super proud, dramatic emphasis on ME.",
+    "gap_after": 0.85
+  },
+  {
+    "id": "S08_02_CPU",
+    "scene": 8,
+    "speaker": "cpu",
+    "tts": "Actually... there are billions of you.",
+    "caption": "Actually... there are *billions* of you.",
+    "instruct": "Calm, deadpan, dryly sarcastic, deep robotic delivery with a beat after Actually.",
+    "gap_after": 1.50
+  },
+  {
+    "id": "S08_03_T1",
+    "scene": 8,
+    "speaker": "t1",
+    "tts": "Well... I'm still important.",
+    "caption": "Well... I'm still *important.*",
+    "instruct": "Quiet, deflated, small sheepish mutter trying to save face.",
+    "gap_after": 3.50
+  }
+]

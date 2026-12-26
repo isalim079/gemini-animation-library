@@ -1,0 +1,233 @@
+[
+  {
+    "t": 0.15,
+    "clip": "whoosh_dive",
+    "label": "chip_dive_whoosh",
+    "gain_db": -13.0,
+    "pan": 0.0
+  },
+  {
+    "t": 1.1,
+    "clip": "chime_soft",
+    "label": "city_pulse_1",
+    "gain_db": -16.0,
+    "pan": -0.2
+  },
+  {
+    "t": 2.4,
+    "clip": "ui_click",
+    "label": "city_pulse_2",
+    "gain_db": -17.0,
+    "pan": 0.25
+  },
+  {
+    "t": 13.438,
+    "clip": "switch_on",
+    "label": "s1_t1_switch_on",
+    "gain_db": -8.5,
+    "pan": 0.0
+  },
+  {
+    "t": 13.498,
+    "clip": "chime_high",
+    "label": "s1_signal_sent",
+    "gain_db": -12.0,
+    "pan": 0.1
+  },
+  {
+    "t": 17.968,
+    "clip": "switch_fail",
+    "label": "s2_sig1_fail",
+    "gain_db": -12.0,
+    "pan": 0.0
+  },
+  {
+    "t": 22.468,
+    "clip": "switch_fail",
+    "label": "s2_sig2_fail",
+    "gain_db": -9.5,
+    "pan": 0.0
+  },
+  {
+    "t": 22.968,
+    "clip": "alarm_buzz",
+    "label": "s2_red_alarm",
+    "gain_db": -11.0,
+    "pan": 0.0
+  },
+  {
+    "t": 23.668,
+    "clip": "zap_small",
+    "label": "s2_lights_out",
+    "gain_db": -12.0,
+    "pan": -0.25
+  },
+  {
+    "t": 28.77,
+    "clip": "glitch_static",
+    "label": "s3_cpu_glitch",
+    "gain_db": -10.5,
+    "pan": 0.0
+  },
+  {
+    "t": 29.22,
+    "clip": "alarm_buzz",
+    "label": "s3_alarm",
+    "gain_db": -13.0,
+    "pan": 0.15
+  },
+  {
+    "t": 33.016,
+    "clip": "zap_small",
+    "label": "s3_cpu_freeze",
+    "gain_db": -11.5,
+    "pan": 0.0
+  },
+  {
+    "t": 33.666,
+    "clip": "steps_rush",
+    "label": "s3_c1_rush",
+    "gain_db": -12.0,
+    "pan": -0.35
+  },
+  {
+    "t": 47.985,
+    "clip": "steps_rush",
+    "label": "s4_r1_arrive",
+    "gain_db": -14.5,
+    "pan": 0.35
+  },
+  {
+    "t": 59.868,
+    "clip": "scanner",
+    "label": "s4_r1_scanner",
+    "gain_db": -14.0,
+    "pan": 0.15
+  },
+  {
+    "t": 62.068,
+    "clip": "chime_soft",
+    "label": "s4_low_volt_reveal",
+    "gain_db": -11.5,
+    "pan": -0.2
+  },
+  {
+    "t": 73.471,
+    "clip": "whoosh_fast",
+    "label": "s5_mosfet_cut",
+    "gain_db": -13.5,
+    "pan": 0.0
+  },
+  {
+    "t": 77.471,
+    "clip": "ui_click",
+    "label": "s5_split_demo",
+    "gain_db": -12.5,
+    "pan": 0.0
+  },
+  {
+    "t": 77.821,
+    "clip": "chime_high",
+    "label": "s5_on_demo",
+    "gain_db": -15.0,
+    "pan": 0.25
+  },
+  {
+    "t": 84.094,
+    "clip": "whoosh_fast",
+    "label": "s5_return_chars",
+    "gain_db": -14.0,
+    "pan": 0.0
+  },
+  {
+    "t": 95.845,
+    "clip": "discharge",
+    "label": "s6_c1_discharge",
+    "gain_db": -10.0,
+    "pan": -0.35
+  },
+  {
+    "t": 96.895,
+    "clip": "chime_soft",
+    "label": "s6_signal_recover",
+    "gain_db": -12.5,
+    "pan": -0.15
+  },
+  {
+    "t": 103.797,
+    "clip": "whoosh_fast",
+    "label": "s6_signal_travel",
+    "gain_db": -13.0,
+    "pan": -0.2
+  },
+  {
+    "t": 105.227,
+    "clip": "switch_lock",
+    "label": "s6_t1_ignite",
+    "gain_db": -7.5,
+    "pan": 0.0
+  },
+  {
+    "t": 105.697,
+    "clip": "zap_big",
+    "label": "s6_mega_zap",
+    "gain_db": -8.5,
+    "pan": 0.0
+  },
+  {
+    "t": 105.737,
+    "clip": "mega_impact",
+    "label": "s6_mega_impact",
+    "gain_db": -10.5,
+    "pan": 0.0
+  },
+  {
+    "t": 108.247,
+    "clip": "whoosh_dive",
+    "label": "s7_city_wave",
+    "gain_db": -11.5,
+    "pan": 0.0
+  },
+  {
+    "t": 109.797,
+    "clip": "chime_high",
+    "label": "s7_cpu_normal",
+    "gain_db": -11.0,
+    "pan": 0.0
+  },
+  {
+    "t": 118.371,
+    "clip": "ui_click",
+    "label": "s7_c1_clap_1",
+    "gain_db": -15.0,
+    "pan": -0.25
+  },
+  {
+    "t": 118.591,
+    "clip": "ui_click",
+    "label": "s7_c1_clap_2",
+    "gain_db": -15.0,
+    "pan": -0.25
+  },
+  {
+    "t": 131.96,
+    "clip": "comic_hit",
+    "label": "s8_comedic_impact",
+    "gain_db": -9.5,
+    "pan": 0.0
+  },
+  {
+    "t": 132.36,
+    "clip": "laugh_c1",
+    "label": "s8_c1_laugh",
+    "gain_db": -11.0,
+    "pan": -0.3
+  },
+  {
+    "t": 138.725,
+    "clip": "whoosh_dive",
+    "label": "s8_zoom_out",
+    "gain_db": -13.0,
+    "pan": 0.0
+  }
+]

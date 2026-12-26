@@ -1,0 +1,16 @@
+{
+  "key": "s01_incident",
+  "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+  "model": "mlx-community/flux2-klein-4b-4bit",
+  "mflux": "0.25.0",
+  "width": 576,
+  "height": 1024,
+  "steps": 4,
+  "prompt": "Reimagine this exact bearded man with thick wavy dark hair, full curly dark beard, and yellow-tinted glasses as a 38-year-old American dad standing outside on a snowy Ohio front porch at cold blue Christmas dawn. Foreground left-third: he is in three-quarter view wearing a dark green winter coat over a cream shirt, dark winter gloves on both hands, snow flecks on his shoulders and beard, yellow glasses lightly fogged at the edges, brows raised with quiet restraint looking at the front door, his right gloved hand raised mid-air stopping just short of the wooden door with fingers curling back as he stops himself from knocking. Lower-right midground on a wide snowy wooden porch ledge: a wooden tray holding two steaming pancake plates is already safely set down untouched. Center-right: painted wooden front door with a glowing warm golden frosted glass upper panel and a bright warm vertical light seam along the door edge; the frosted glass glows empty warm gold with NO person, NO silhouette, and NO hand visible inside. Porch light is off. Soft snow falling in cold blue dawn light from the left, warm gold rim light from the door seam on his coat, raised gloved hand, and tray steam. Clean open dark blue sky in upper area. Vertical 9:16 single hand-drawn 2D animated feature film frame, mature American independent drama, study 981 illustrated animation style. Fine expressive tapered dark ink contours and broad shaped cel shadows on characters, painterly gouache backgrounds, rich contrast between cold blue snowy Christmas dawn (#2A3F6F) outdoors and warm golden practical light (#F4B400) indoors, atmospheric depth, fine matte paper tooth. Cinematic, understated, emotionally honest, small-town Ohio USA winter morning. No lettering, no text, no watermarks, no borders.",
+  "seed": 601,
+  "refs": [
+    "mark_ref"
+  ],
+  "seconds": 40.81,
+  "peak_mlx_gb": 5.18
+}

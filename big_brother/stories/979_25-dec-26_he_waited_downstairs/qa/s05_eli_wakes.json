@@ -1,0 +1,17 @@
+{
+  "key": "s05_eli_wakes",
+  "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+  "model": "mlx-community/flux2-klein-4b-4bit",
+  "mflux": "0.25.0",
+  "width": 576,
+  "height": 1024,
+  "steps": 4,
+  "prompt": "Warm American child's upstairs bedroom at Christmas dawn. Foreground lower-center: this exact 8-year-old boy Eli with messy dark brown hair in red Christmas pajamas with white cuffs sitting up on the edge of his rumpled bed, rubbing one sleepy eye and tilting his head to listen, bare feet dangling toward warm wooden floorboards. Background through the open bedroom doorway: warm Christmas tree lights glow in the hall and this exact mother Sarah (loose brown bun, cream sweater, jeans) stands quietly in the doorway holding a ceramic mug with both hands, watching Eli with nervous silent anticipation. Warm gold key light from the right, cool blue winter window rim from the left. Vertical 9:16 single hand-drawn 2D animated feature film frame, mature American independent drama, study 981 illustrated animation style. Fine expressive tapered dark ink contours and broad shaped cel shadows on characters, painterly gouache backgrounds, rich contrast between cold blue snowy Christmas dawn (#2A3F6F) outdoors and warm golden practical light (#F4B400) indoors, atmospheric depth, fine matte paper tooth. Cinematic, understated, emotionally honest, small-town Ohio USA winter morning. No lettering, no text, no watermarks, no borders.",
+  "seed": 609,
+  "refs": [
+    "eli_ref",
+    "sarah_ref"
+  ],
+  "seconds": 89.4,
+  "peak_mlx_gb": 6.02
+}

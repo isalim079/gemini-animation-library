@@ -1,0 +1,17 @@
+{
+  "key": "s06_title",
+  "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+  "model": "mlx-community/flux2-klein-4b-4bit",
+  "mflux": "0.25.0",
+  "width": 576,
+  "height": 1024,
+  "steps": 4,
+  "prompt": "Vertical cinematic shot from behind and slightly beside this 8-year-old boy Eli in red Christmas pajamas with messy dark hair walking barefoot down a warm wooden American hallway toward the front door at Christmas dawn. Just behind him on the side, mother Sarah in her cream sweater sets her ceramic mug gently onto a small hall table. Ahead in the upper-center frame is the wooden front door with a glowing golden frosted glass panel and bright warm light seam; visible through the frosted glass is the tall, quiet, soft dark silhouette of his dad waiting patiently outside in the blue snow with his hands down at his sides. Eli's small hand begins to rise toward the brass doorknob. Warm golden hallway light behind, clean quiet shadowed wooden floor in the lower third of the frame. Vertical 9:16 single hand-drawn 2D animated feature film frame, mature American independent drama, study 981 illustrated animation style. Fine expressive tapered dark ink contours and broad shaped cel shadows on characters, painterly gouache backgrounds, rich contrast between cold blue snowy Christmas dawn (#2A3F6F) outdoors and warm golden practical light (#F4B400) indoors, atmospheric depth, fine matte paper tooth. Cinematic, understated, emotionally honest, small-town Ohio USA winter morning. No lettering, no text, no watermarks, no borders.",
+  "seed": 610,
+  "refs": [
+    "eli_ref",
+    "sarah_ref"
+  ],
+  "seconds": 90.4,
+  "peak_mlx_gb": 6.1
+}

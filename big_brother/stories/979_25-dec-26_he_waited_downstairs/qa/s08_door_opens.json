@@ -1,0 +1,18 @@
+{
+  "key": "s08_door_opens",
+  "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+  "model": "mlx-community/flux2-klein-4b-4bit",
+  "mflux": "0.25.0",
+  "width": 576,
+  "height": 1024,
+  "steps": 4,
+  "prompt": "Wide vertical shot from inside a warm American hallway looking straight at the wide-open front door at snowy Christmas dawn. Cold blue winter light and drifting snowflakes flood into the warm doorway. Framed in the open doorway stands this exact bearded dad Mark (wavy dark hair, full curly beard with snow flecks, yellow-tinted glasses slightly fogged, dark green winter coat with snow on shoulders) with BOTH dark-gloved hands empty and free at his sides \u2014 he is NOT holding any tray \u2014 smiling gently with wet eyes, his face split half cold blue dawn on left and half warm golden hall light on right. Outside on the porch ledge beside the doorway sits the wooden tray with two steaming pancake plates. In lower foreground looking up in wonder: 8-year-old Eli in red pajamas from three-quarter back view. Behind Eli on the right: Sarah in her cream sweater, loose brown bun, one hand rising softly to her mouth, shoulders dropping. Vertical 9:16 single hand-drawn 2D animated feature film frame, mature American independent drama, study 981 illustrated animation style. Fine expressive tapered dark ink contours and broad shaped cel shadows on characters, painterly gouache backgrounds, rich contrast between cold blue snowy Christmas dawn (#2A3F6F) outdoors and warm golden practical light (#F4B400) indoors, atmospheric depth, fine matte paper tooth. Cinematic, understated, emotionally honest, small-town Ohio USA winter morning. No lettering, no text, no watermarks, no borders.",
+  "seed": 613,
+  "refs": [
+    "mark_ref",
+    "eli_ref",
+    "sarah_ref"
+  ],
+  "seconds": 97.13,
+  "peak_mlx_gb": 6.15
+}

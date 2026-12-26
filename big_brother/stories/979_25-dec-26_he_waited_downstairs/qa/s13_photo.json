@@ -1,0 +1,17 @@
+{
+  "key": "s13_photo",
+  "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+  "model": "mlx-community/flux2-klein-4b-4bit",
+  "mflux": "0.25.0",
+  "width": 576,
+  "height": 1024,
+  "steps": 4,
+  "prompt": "Tight candid close-up Christmas morning family photograph of ONLY TWO PEOPLE sitting side by side at a warm wooden kitchen table: on the right is this exact bearded dad Mark (thick wavy dark hair, full curly dark beard, clear yellow-tinted glasses, cream rolled-sleeve shirt) smiling with a joyful surprised grin with his arm around his son; on the left is this exact 8-year-old boy Eli (messy dark brown hair, red Christmas pajamas with white cuffs) giving a big happy grin and thumbs-up with a dab of syrup on his chin. Foreground table edge shows steaming pancake plates and mugs. Warm glowing Christmas tree bokeh lights fill the background. Only one dad and one boy in the frame. Vertical 9:16 single hand-drawn 2D animated feature film frame, mature American independent drama, study 981 illustrated animation style. Fine expressive tapered dark ink contours and broad shaped cel shadows on characters, painterly gouache backgrounds, rich contrast between cold blue snowy Christmas dawn (#2A3F6F) outdoors and warm golden practical light (#F4B400) indoors, atmospheric depth, fine matte paper tooth. Cinematic, understated, emotionally honest, small-town Ohio USA winter morning. No lettering, no text, no watermarks, no borders.",
+  "seed": 718,
+  "refs": [
+    "mark_ref",
+    "eli_ref"
+  ],
+  "seconds": 67.01,
+  "peak_mlx_gb": 5.64
+}

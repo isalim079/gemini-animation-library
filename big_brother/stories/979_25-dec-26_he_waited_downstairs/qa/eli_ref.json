@@ -1,0 +1,14 @@
+{
+  "key": "eli_ref",
+  "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+  "model": "mlx-community/flux2-klein-4b-4bit",
+  "mflux": "0.25.0",
+  "width": 576,
+  "height": 1024,
+  "steps": 4,
+  "prompt": "Character portrait of an 8-year-old American boy named Eli on Christmas morning. Messy dark brown wavy hair, big warm brown eyes, gentle sleepy-bright face, wearing red Christmas pajamas with white cuffs. Three-quarter shoulders-up portrait in warm golden indoor morning light with soft Christmas tree lights blurred behind him. Clean expressive tapered ink lines, shaped cel shadows, painterly gouache background. Vertical 9:16 single hand-drawn 2D animated feature film frame, mature American independent drama, study 981 illustrated animation style. Fine expressive tapered dark ink contours and broad shaped cel shadows on characters, painterly gouache backgrounds, rich contrast between cold blue snowy Christmas dawn (#2A3F6F) outdoors and warm golden practical light (#F4B400) indoors, atmospheric depth, fine matte paper tooth. Cinematic, understated, emotionally honest, small-town Ohio USA winter morning. No lettering, no text, no watermarks, no borders.",
+  "seed": 401,
+  "refs": [],
+  "seconds": 36.35,
+  "peak_mlx_gb": 4.93
+}

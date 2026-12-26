@@ -1,0 +1,17 @@
+{
+  "key": "s09_bare_feet",
+  "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+  "model": "mlx-community/flux2-klein-4b-4bit",
+  "mflux": "0.25.0",
+  "width": 576,
+  "height": 1024,
+  "steps": 4,
+  "prompt": "Deeply emotional vertical medium shot on a snowy wooden front porch just outside an open glowing doorway at Christmas dawn. This exact bearded dad Mark (dark green winter coat, wavy dark hair, curly beard, yellow-tinted glasses, wearing dark winter gloves on both hands) drops to one knee in the snow and catches this exact 8-year-old boy Eli (messy dark hair, red Christmas pajamas with white cuffs) in a tight joyful embrace with both gloved hands, lifting Eli's bare pink feet off the cold snowy porch boards onto his coat. Untouched on the wide porch ledge to the side rests the wooden tray with two steaming pancake plates. Mother Sarah watches softly from the warm doorway threshold. Warm golden light from the open doorway on the right floods fully across both Mark's and Eli's emotional smiling faces. Vertical 9:16 single hand-drawn 2D animated feature film frame, mature American independent drama, study 981 illustrated animation style. Fine expressive tapered dark ink contours and broad shaped cel shadows on characters, painterly gouache backgrounds, rich contrast between cold blue snowy Christmas dawn (#2A3F6F) outdoors and warm golden practical light (#F4B400) indoors, atmospheric depth, fine matte paper tooth. Cinematic, understated, emotionally honest, small-town Ohio USA winter morning. No lettering, no text, no watermarks, no borders.",
+  "seed": 614,
+  "refs": [
+    "mark_ref",
+    "eli_ref"
+  ],
+  "seconds": 65.25,
+  "peak_mlx_gb": 6.15
+}

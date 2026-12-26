@@ -1,0 +1,129 @@
+{
+  "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+  "style": "Vertical 9:16 single hand-drawn 2D animated feature film frame, mature American independent drama, study 981 illustrated animation style. Fine expressive tapered dark ink contours and broad shaped cel shadows on characters, painterly gouache backgrounds, rich contrast between cold blue snowy Christmas dawn (#2A3F6F) outdoors and warm golden practical light (#F4B400) indoors, atmospheric depth, fine matte paper tooth. Cinematic, understated, emotionally honest, small-town Ohio USA winter morning. No lettering, no text, no watermarks, no borders.",
+  "shots": {
+    "eli_ref": {
+      "seed": 401,
+      "size": [576, 1024],
+      "text": "Character portrait of an 8-year-old American boy named Eli on Christmas morning. Messy dark brown wavy hair, big warm brown eyes, gentle sleepy-bright face, wearing red Christmas pajamas with white cuffs. Three-quarter shoulders-up portrait in warm golden indoor morning light with soft Christmas tree lights blurred behind him. Clean expressive tapered ink lines, shaped cel shadows, painterly gouache background."
+    },
+    "sarah_ref": {
+      "seed": 402,
+      "size": [576, 1024],
+      "text": "Character portrait of a 36-year-old American mother named Sarah on Christmas morning. Warm brown hair tied up in a loose morning bun, tired kind hazel-brown eyes, gentle guarded expression, wearing a cozy cream knitted sweater and jeans, holding a ceramic mug. Three-quarter shoulders-up portrait in warm golden indoor kitchen light with soft Christmas tree bokeh behind her. Clean expressive tapered ink lines, shaped cel shadows."
+    },
+    "s01_incident": {
+      "seed": 601,
+      "size": [576, 1024],
+      "refs": ["mark_ref"],
+      "text": "Reimagine this exact bearded man with thick wavy dark hair, full curly dark beard, and yellow-tinted glasses as a 38-year-old American dad standing outside on a snowy Ohio front porch at cold blue Christmas dawn. Foreground left-third: he is in three-quarter view wearing a dark green winter coat over a cream shirt, dark winter gloves on both hands, snow flecks on his shoulders and beard, yellow glasses lightly fogged at the edges, brows raised with quiet restraint looking at the front door, his right gloved hand raised mid-air stopping just short of the wooden door with fingers curling back as he stops himself from knocking. Lower-right midground on a wide snowy wooden porch ledge: a wooden tray holding two steaming pancake plates is already safely set down untouched. Center-right: painted wooden front door with a glowing warm golden frosted glass upper panel and a bright warm vertical light seam along the door edge; the frosted glass glows empty warm gold with NO person, NO silhouette, and NO hand visible inside. Porch light is off. Soft snow falling in cold blue dawn light from the left, warm gold rim light from the door seam on his coat, raised gloved hand, and tray steam. Clean open dark blue sky in upper area."
+    },
+    "s02_rule": {
+      "seed": 602,
+      "size": [576, 1024],
+      "refs": ["mark_ref"],
+      "text": "Close-up vertical shot on a snowy wooden porch at cold blue Christmas dawn. Center frame: a slender dark smartphone held upright in a man's hands — left hand wearing a dark winter glove holding the removed right glove, right hand bare and slightly red from cold winter air holding the phone — with a completely blank solid dark charcoal glass screen facing straight at the camera, no text or icons on the screen. Just above the phone in soft focus: this exact bearded man's worried eyes behind yellow-tinted glasses and snow-flecked wavy dark hair looking down at the screen, wearing a dark green winter coat. Lower background out of focus: a wooden tray with two steaming pancake plates resting untouched on the wide snowy porch ledge. Cool white uplight from the phone screen on his chin and beard, cold blue dawn fill from left, warm gold rim light from right."
+    },
+    "s03_mem1": {
+      "seed": 603,
+      "size": [576, 1024],
+      "refs": ["sarah_ref", "eli_ref"],
+      "text": "Warm nostalgic American kitchen on Christmas morning five years ago. Locked medium-wide vertical composition: on the left side of a wooden kitchen table sits a very young 3-year-old boy with messy dark hair in red Christmas pajamas eating beside this exact mother Sarah (brown hair in loose morning bun, cream knitted sweater) smiling gently. Warm glowing Christmas tree bokeh lights in the cozy background. On the right side of the wooden table sits a clearly empty wooden chair, half in cool window shadow, with one untouched empty ceramic plate set in front of it. Warm golden practical light from the right, long cool shadow falling left from the empty chair."
+    },
+    "s03_mem2": {
+      "seed": 604,
+      "size": [576, 1024],
+      "refs": ["s03_mem1"],
+      "text": "Exact same American kitchen table composition, camera angle, and warm background Christmas tree bokeh as the reference, one year later. On the left side of the table, the boy Eli is slightly taller (age 4, messy dark hair, red pajamas) beside Sarah in her cream sweater smiling softly. On the right side of the table, the exact same empty wooden chair sits in cool shadow with one untouched plate set in front of it."
+    },
+    "s03_mem3": {
+      "seed": 605,
+      "size": [576, 1024],
+      "refs": ["s03_mem1"],
+      "text": "Exact same American kitchen table composition, camera angle, and warm background Christmas tree bokeh as the reference, two years later. On the left side of the table, the boy Eli is noticeably taller (age 5, messy dark hair, red pajamas) beside Sarah in her cream sweater whose smile is quieter. On the right side of the table, the exact same empty wooden chair sits in deeper cool shadow with NO plate set in front of it anymore."
+    },
+    "s03_mem4": {
+      "seed": 606,
+      "size": [576, 1024],
+      "refs": ["s03_mem1"],
+      "text": "Exact same American kitchen table composition, camera angle, and warm background Christmas tree bokeh as the reference, three years later. On the left side of the table, the boy Eli is taller (age 6, messy dark hair, red pajamas) beside Sarah in her cream sweater looking quiet and steady. On the right side of the table, the exact same empty wooden chair sits in cool shadow with no plate."
+    },
+    "s03_mem5": {
+      "seed": 607,
+      "size": [576, 1024],
+      "refs": ["s03_mem1"],
+      "text": "Exact same American kitchen table composition, camera angle, and warm background Christmas tree lights as the reference, four years later. On the left side of the table, the boy Eli is taller (age 7, messy dark hair, red pajamas) beside Sarah in her cream sweater looking steady and quiet. On the right side of the table, the exact same empty wooden chair is pushed all the way in under the table, no plate, casting a long cool blue-grey shadow across the wooden floorboards."
+    },
+    "s04_watch": {
+      "seed": 608,
+      "size": [576, 1024],
+      "refs": ["mark_ref"],
+      "text": "Extreme close-up vertical shot on a snowy Ohio porch at early Christmas dawn. Center-left foreground: a man's left wrist extending from a dark green winter coat cuff wearing a sleek black rounded-square smartwatch, with BOTH hands wearing dark winter gloves, his right gloved hand gently steadying his left wrist. The smartwatch display is completely blank flat dark black glass facing the viewer, no numbers or hands drawn on it. Background out of focus: the wide snowy porch ledge on the right with a wooden tray of cooling pancake plates and faint wisps of steam, and the glowing warm golden vertical light seam of the front door beyond. Cold blue dawn light from the left."
+    },
+    "s05_eli_wakes": {
+      "seed": 609,
+      "size": [576, 1024],
+      "refs": ["eli_ref", "sarah_ref"],
+      "text": "Warm American child's upstairs bedroom at Christmas dawn. Foreground lower-center: this exact 8-year-old boy Eli with messy dark brown hair in red Christmas pajamas with white cuffs sitting up on the edge of his rumpled bed, rubbing one sleepy eye and tilting his head to listen, bare feet dangling toward warm wooden floorboards. Background through the open bedroom doorway: warm Christmas tree lights glow in the hall and this exact mother Sarah (loose brown bun, cream sweater, jeans) stands quietly in the doorway holding a ceramic mug with both hands, watching Eli with nervous silent anticipation. Warm gold key light from the right, cool blue winter window rim from the left."
+    },
+    "s06_title": {
+      "seed": 610,
+      "size": [576, 1024],
+      "refs": ["eli_ref", "sarah_ref"],
+      "text": "Vertical cinematic shot from behind and slightly beside this 8-year-old boy Eli in red Christmas pajamas with messy dark hair walking barefoot down a warm wooden American hallway toward the front door at Christmas dawn. Just behind him on the side, mother Sarah in her cream sweater sets her ceramic mug gently onto a small hall table. Ahead in the upper-center frame is the wooden front door with a glowing golden frosted glass panel and bright warm light seam; visible through the frosted glass is the tall, quiet, soft dark silhouette of his dad waiting patiently outside in the blue snow with his hands down at his sides. Eli's small hand begins to rise toward the brass doorknob. Warm golden hallway light behind, clean quiet shadowed wooden floor in the lower third of the frame."
+    },
+    "s07_knob_in": {
+      "seed": 611,
+      "size": [576, 1024],
+      "refs": ["eli_ref"],
+      "text": "Intimate tight close-up inside a warm wooden American hallway at Christmas dawn. A small 8-year-old child's hand with red pajama sleeve and white cuff gripping and turning a warm gleaming brass doorknob on a painted wooden front door. Warm golden indoor key light from the right, crisp brass highlight on the knob, soft shadow of the small hand across the door panel, frosted glass edge glowing faintly at top."
+    },
+    "s07_knob_out": {
+      "seed": 612,
+      "size": [576, 1024],
+      "refs": ["mark_ref"],
+      "text": "Intimate close-up outside in the snow at Christmas dawn of this exact bearded man with thick wavy dark hair, full curly dark beard flecked with snow, yellow-tinted glasses, dark green winter coat, and dark gloves. He lifts his head with glistening emotional eyes, holding himself still and restrained as the front door begins to crack open just off camera to the right. Cold blue dawn light on the left side of his face, while the first bright beam of warm golden indoor light from the opening door crosses his right cheek and glasses rim."
+    },
+    "s08_door_opens": {
+      "seed": 613,
+      "size": [576, 1024],
+      "refs": ["mark_ref", "eli_ref", "sarah_ref"],
+      "text": "Wide vertical shot from inside a warm American hallway looking straight at the wide-open front door at snowy Christmas dawn. Cold blue winter light and drifting snowflakes flood into the warm doorway. Framed in the open doorway stands this exact bearded dad Mark (wavy dark hair, full curly beard with snow flecks, yellow-tinted glasses slightly fogged, dark green winter coat with snow on shoulders) with BOTH dark-gloved hands empty and free at his sides — he is NOT holding any tray — smiling gently with wet eyes, his face split half cold blue dawn on left and half warm golden hall light on right. Outside on the porch ledge beside the doorway sits the wooden tray with two steaming pancake plates. In lower foreground looking up in wonder: 8-year-old Eli in red pajamas from three-quarter back view. Behind Eli on the right: Sarah in her cream sweater, loose brown bun, one hand rising softly to her mouth, shoulders dropping."
+    },
+    "s09_bare_feet": {
+      "seed": 614,
+      "size": [576, 1024],
+      "refs": ["mark_ref", "eli_ref"],
+      "text": "Deeply emotional vertical medium shot on a snowy wooden front porch just outside an open glowing doorway at Christmas dawn. This exact bearded dad Mark (dark green winter coat, wavy dark hair, curly beard, yellow-tinted glasses, wearing dark winter gloves on both hands) drops to one knee in the snow and catches this exact 8-year-old boy Eli (messy dark hair, red Christmas pajamas with white cuffs) in a tight joyful embrace with both gloved hands, lifting Eli's bare pink feet off the cold snowy porch boards onto his coat. Untouched on the wide porch ledge to the side rests the wooden tray with two steaming pancake plates. Mother Sarah watches softly from the warm doorway threshold. Warm golden light from the open doorway on the right floods fully across both Mark's and Eli's emotional smiling faces."
+    },
+    "s10_hug_sarah": {
+      "seed": 615,
+      "size": [576, 1024],
+      "refs": ["mark_ref", "eli_ref", "sarah_ref"],
+      "text": "Tender peak emotional vertical shot on the snowy wooden porch outside the warm glowing Christmas doorway. In the lower foreground, bearded dad Mark in his dark green winter coat and dark gloves kneels holding 8-year-old Eli (red pajamas) in a long warm hug, Eli's small hand resting tenderly on his dad's back. Standing over them in the warm doorway light, this exact mother Sarah (loose brown bun, cream knitted sweater, jeans, socks on the threshold) lifts the wooden tray with two steaming pancake plates off the porch ledge with both hands, looking down at Mark and Eli with a gentle real smile and warm softening eyes. Warm golden doorway light illuminates all three faces, golden steam curling from the plates, soft Christmas tree bokeh glowing behind Sarah."
+    },
+    "s11_threshold": {
+      "seed": 616,
+      "size": [576, 1024],
+      "refs": ["mark_ref", "eli_ref", "sarah_ref"],
+      "text": "Warm vertical interior shot inside the wooden American hallway. Moving from left to right toward the warm glowing kitchen, this exact bearded dad Mark (dark green winter coat damp with melting snow, dark gloves still on, yellow glasses) carries 8-year-old Eli (red pajamas) in his arms, Eli's arms wrapped around Mark's neck. Behind them on the left, mother Sarah in her cream sweater gently pulls the wooden front door almost closed with her free hand (her ceramic mug and the wooden pancake tray resting on the small hall table beside her), narrowing the cold blue snow light to a thin vertical sliver as warm golden indoor light fills the home."
+    },
+    "s12_kitchen": {
+      "seed": 617,
+      "size": [576, 1024],
+      "refs": ["s03_mem1", "mark_ref"],
+      "text": "Exact same American kitchen table composition and camera angle as the kitchen reference, now healed and filled with warm golden Christmas morning light. On the left side of the table sits 8-year-old Eli in red pajamas grinning with a drop of syrup on his chin. On the right side of the table — sitting in the wooden chair that was empty in the memories — sits this exact bearded dad Mark (thick wavy dark hair, full curly beard with no snow, clear yellow-tinted glasses, wearing his cream rolled-sleeve shirt with black smartwatch on left wrist, his dark green winter coat and dark gloves draped over the back of his chair), smiling warmly with happy tired eyes. Mother Sarah in her cream sweater leans in setting a third pancake plate beside the two plates, with three steaming hot chocolate mugs and a small gingerbread house at the center. Warm golden light fills Mark's chair, glowing Christmas tree bokeh behind."
+    },
+    "s13_photo": {
+      "seed": 718,
+      "size": [576, 1024],
+      "refs": ["mark_ref", "eli_ref"],
+      "text": "Tight candid close-up Christmas morning family photograph of ONLY TWO PEOPLE sitting side by side at a warm wooden kitchen table: on the right is this exact bearded dad Mark (thick wavy dark hair, full curly dark beard, clear yellow-tinted glasses, cream rolled-sleeve shirt) smiling with a joyful surprised grin with his arm around his son; on the left is this exact 8-year-old boy Eli (messy dark brown hair, red Christmas pajamas with white cuffs) giving a big happy grin and thumbs-up with a dab of syrup on his chin. Foreground table edge shows steaming pancake plates and mugs. Warm glowing Christmas tree bokeh lights fill the background. Only one dad and one boy in the frame."
+    },
+    "s14_ending": {
+      "seed": 719,
+      "size": [576, 1024],
+      "text": "Peaceful empty exterior vertical shot of a small-town Ohio two-story wooden house front porch at brighter pale gold-blue Christmas morning dawn. Nobody is outside — the snowy porch and yard are completely empty with NO people outdoors. The painted wooden front door is warmly closed, the wide snowy porch ledge beside it is completely empty with no tray, and in the foreground snow remain two boot prints and one knee print leading to the step. Soft chimney smoke curls into the pale winter sky as light snow eases. Beside the closed door, a large warm golden living room window glows brightly showing small cozy silhouettes of a dad, mom, and young boy sitting together at the breakfast table inside."
+    }
+  }
+}

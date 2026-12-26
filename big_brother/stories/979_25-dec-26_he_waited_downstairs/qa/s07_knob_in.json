@@ -1,0 +1,16 @@
+{
+  "key": "s07_knob_in",
+  "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+  "model": "mlx-community/flux2-klein-4b-4bit",
+  "mflux": "0.25.0",
+  "width": 576,
+  "height": 1024,
+  "steps": 4,
+  "prompt": "Intimate tight close-up inside a warm wooden American hallway at Christmas dawn. A small 8-year-old child's hand with red pajama sleeve and white cuff gripping and turning a warm gleaming brass doorknob on a painted wooden front door. Warm golden indoor key light from the right, crisp brass highlight on the knob, soft shadow of the small hand across the door panel, frosted glass edge glowing faintly at top. Vertical 9:16 single hand-drawn 2D animated feature film frame, mature American independent drama, study 981 illustrated animation style. Fine expressive tapered dark ink contours and broad shaped cel shadows on characters, painterly gouache backgrounds, rich contrast between cold blue snowy Christmas dawn (#2A3F6F) outdoors and warm golden practical light (#F4B400) indoors, atmospheric depth, fine matte paper tooth. Cinematic, understated, emotionally honest, small-town Ohio USA winter morning. No lettering, no text, no watermarks, no borders.",
+  "seed": 611,
+  "refs": [
+    "eli_ref"
+  ],
+  "seconds": 59.15,
+  "peak_mlx_gb": 6.1
+}
