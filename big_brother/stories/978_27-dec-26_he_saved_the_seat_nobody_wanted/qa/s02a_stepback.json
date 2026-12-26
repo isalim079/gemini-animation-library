@@ -1,0 +1,16 @@
+{
+  "key": "s02a_stepback",
+  "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+  "model": "mlx-community/flux2-klein-4b-4bit",
+  "mflux": "0.25.0",
+  "width": 576,
+  "height": 1024,
+  "steps": 4,
+  "prompt": "Medium vertical shot of this exact 9-year-old new boy in profile positioned on the left third of the frame in a sunlit American school cafeteria. Wearing his muted sage-olive crewneck sweatshirt, he brings his right hand back underneath his beige plastic school lunch tray holding it close with both hands, shoulders drawn slightly inward, a clear soft shadow of the tray falling across his sweatshirt. He takes one hesitant step back toward the open cafeteria aisle while glancing right along a packed lunch table of seated kids. Warm golden midday window light from upper-left. Vertical 9:16 single hand-drawn 2D animated feature film frame, mature American independent drama, study 981 illustrated animation style. Expressive tapered dark ink contours and broad shaped cel shadows on characters, painterly gouache school cafeteria backgrounds, warm golden midday window sunlight from upper-left (#F7D99C) balanced with soft cool-slate indoor shadow fill (#6A7F94), crisp short contact shadows under hands, props and chair legs, fine matte paper texture. Emotionally honest, quiet, human. No lettering, no text, no watermarks, no borders.",
+  "seed": 614,
+  "refs": [
+    "newboy_ref"
+  ],
+  "seconds": 59.39,
+  "peak_mlx_gb": 6.02
+}

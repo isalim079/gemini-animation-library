@@ -1,0 +1,17 @@
+{
+  "key": "s04b_box_table",
+  "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+  "model": "mlx-community/flux2-klein-4b-4bit",
+  "mflux": "0.25.0",
+  "width": 576,
+  "height": 1024,
+  "steps": 4,
+  "prompt": "Medium vertical shot right at the sunlit school cafeteria lunch table. Standing beside the empty saved chair on the left, this exact 36-year-old mother (warm brown hair in low ponytail, wearing ONLY her light sky-blue collared uniform shirt with NO apron) leans forward holding a closed white cardboard bakery box with both hands and gently sets it down onto the beige lunch table surface. Seated on the right side of the table, this exact 9-year-old boy Ben (messy warm brown hair, teal-blue long-sleeve shirt) looks up beaming with a burst of relief, waving happily, his dark navy backpack resting on the floor under his chair. Warm golden window light from upper-left. Vertical 9:16 single hand-drawn 2D animated feature film frame, mature American independent drama, study 981 illustrated animation style. Expressive tapered dark ink contours and broad shaped cel shadows on characters, painterly gouache school cafeteria backgrounds, warm golden midday window sunlight from upper-left (#F7D99C) balanced with soft cool-slate indoor shadow fill (#6A7F94), crisp short contact shadows under hands, props and chair legs, fine matte paper texture. Emotionally honest, quiet, human. No lettering, no text, no watermarks, no borders.",
+  "seed": 719,
+  "refs": [
+    "mom_ref",
+    "ben_ref"
+  ],
+  "seconds": 105.31,
+  "peak_mlx_gb": 6.1
+}

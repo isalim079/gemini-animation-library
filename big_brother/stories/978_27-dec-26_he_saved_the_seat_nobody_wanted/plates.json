@@ -1,0 +1,123 @@
+{
+  "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+  "style": "Vertical 9:16 single hand-drawn 2D animated feature film frame, mature American independent drama, study 981 illustrated animation style. Expressive tapered dark ink contours and broad shaped cel shadows on characters, painterly gouache school cafeteria backgrounds, warm golden midday window sunlight from upper-left (#F7D99C) balanced with soft cool-slate indoor shadow fill (#6A7F94), crisp short contact shadows under hands, props and chair legs, fine matte paper texture. Emotionally honest, quiet, human. No lettering, no text, no watermarks, no borders.",
+  "shots": {
+    "ben_ref": {
+      "seed": 411,
+      "size": [576, 1024],
+      "text": "Character portrait of a 9-year-old American boy named Ben in a sunlit school cafeteria. Messy warm brown hair, friendly bright brown eyes, gentle open expression, wearing a teal-blue long-sleeve raglan sweatshirt. Three-quarter shoulders-up portrait in warm golden window light from upper-left with soft cafeteria tables blurred behind him. Expressive tapered dark ink lines, shaped cel shadows, painterly gouache background."
+    },
+    "newboy_ref": {
+      "seed": 412,
+      "size": [576, 1024],
+      "text": "Character portrait of a shy 9-year-old American boy, the new kid at school, in a sunlit cafeteria. Neat dark brown hair, quiet kind hazel-brown eyes, reserved polite expression, wearing a muted sage-olive crewneck sweatshirt. Three-quarter shoulders-up portrait in warm golden window light from upper-left with soft cafeteria background blurred behind him. Expressive tapered dark ink lines, shaped cel shadows, painterly gouache background."
+    },
+    "mom_ref": {
+      "seed": 413,
+      "size": [576, 1024],
+      "text": "Character portrait of a 36-year-old American mother working in a school cafeteria. Warm brown hair tied back in a neat low ponytail, kind slightly tired hazel eyes, gentle warm smile, wearing a light sky-blue collared uniform shirt with a dark charcoal cafeteria apron over it. Three-quarter shoulders-up portrait in warm sunlit cafeteria light from upper-left. Expressive tapered dark ink lines, shaped cel shadows, painterly gouache background."
+    },
+    "s01a_approach": {
+      "seed": 611,
+      "size": [576, 1024],
+      "refs": ["ben_ref", "newboy_ref"],
+      "text": "Chair-height insert vertical shot in a sunlit American school cafeteria. Left side: a beige plastic school lunch tray with lunch and metal cutlery rests balanced on a 9-year-old boy's left forearm in a sage-olive sleeve, while his free right hand reaches forward toward the wooden-and-metal back rail of an empty cafeteria chair at center. Right side: another boy's arm in a teal-blue sleeve swings a dark navy canvas backpack by its top fabric loop just above the empty chair seat. Warm golden midday window light from upper-left, clear shadows across the chair seat, bustling cafeteria softly blurred in background."
+    },
+    "s01b_land": {
+      "seed": 612,
+      "size": [576, 1024],
+      "refs": ["s01a_approach"],
+      "text": "Exact same chair-height insert vertical shot in the sunlit American school cafeteria, a split second later. The dark navy canvas backpack has landed heavily onto the cafeteria chair seat, its base slightly compressed against the seat and its dark shadow closed solidly across the seat surface, with the top strap loop settling beside the boy's teal-sleeved hand. On the left, the other boy's reaching right hand (sage-olive sleeve) has stopped abruptly mid-air just two inches short of the chair back rail, his lunch tray resting on his left forearm. Warm window light from upper-left."
+    },
+    "s01c_hand": {
+      "seed": 713,
+      "size": [576, 1024],
+      "refs": ["newboy_ref"],
+      "text": "Extreme close-up insert in a sunlit American school cafeteria. Filling the center of frame: a 9-year-old boy's open right hand extending from a muted sage-olive sleeve, fingers slightly curled and halted mid-air two inches away from touching the curved wooden top rail of a school cafeteria chair. Softly out of focus beyond the chair rail: a dark navy backpack resting solidly on the chair seat. Warm golden window sunlight from upper-left."
+    },
+    "s02a_stepback": {
+      "seed": 614,
+      "size": [576, 1024],
+      "refs": ["newboy_ref"],
+      "text": "Medium vertical shot of this exact 9-year-old new boy in profile positioned on the left third of the frame in a sunlit American school cafeteria. Wearing his muted sage-olive crewneck sweatshirt, he brings his right hand back underneath his beige plastic school lunch tray holding it close with both hands, shoulders drawn slightly inward, a clear soft shadow of the tray falling across his sweatshirt. He takes one hesitant step back toward the open cafeteria aisle while glancing right along a packed lunch table of seated kids. Warm golden midday window light from upper-left."
+    },
+    "s02b_water": {
+      "seed": 615,
+      "size": [576, 1024],
+      "refs": ["newboy_ref", "s02a_stepback"],
+      "text": "Medium vertical shot of this exact 9-year-old new boy positioned on the left side of the frame, stopped quietly beside a brushed stainless-steel cafeteria water station with paper cups. Wearing his muted sage-olive sweatshirt, he holds his beige school lunch tray against his chest with both hands, the tray casting a soft shadow across his shirt, his head tilted slightly down and eyes dropping quietly to hide his hurt. Packed sunlit cafeteria tables and students softly blurred in the warm background on the right. Window light from upper-left."
+    },
+    "s03a_leanin": {
+      "seed": 616,
+      "size": [576, 1024],
+      "refs": ["bb_ref", "ben_ref"],
+      "text": "Over-the-shoulder vertical shot in a sunlit American school cafeteria. Foreground left edge: the near left shoulder and profile-three-quarter head of this exact bearded supervisor Big Brother (thick wavy dark hair, full curly dark beard, translucent yellow-tinted squared glasses catching a crisp rim of golden window light, cream rolled-sleeve shirt, black smartwatch clearly visible on his left wrist resting near his knee as he bends slightly at the knees from the open aisle with a warm curious expression). Midground right: this exact 9-year-old boy Ben (messy warm brown hair, teal-blue long-sleeve shirt) sitting at the lunch table beside a chair holding his dark navy backpack, looking past Big Brother's shoulder toward the distant serving counter. The noisy cafeteria recedes softly into warm sunlit depth."
+    },
+    "s03b_ben_gaze": {
+      "seed": 617,
+      "size": [576, 1024],
+      "refs": ["ben_ref", "bb_ref", "s03a_leanin"],
+      "text": "Closer over-the-shoulder vertical shot in the sunlit school cafeteria. Foreground left edge: Big Brother's cream rolled-sleeve shoulder and dark wavy hair softly framing the left border. Center-right: this exact 9-year-old boy Ben (messy warm brown hair, teal-blue long-sleeve shirt) sitting at the cafeteria table, eyes bright and hopeful as he gazes past Big Brother's shoulder toward the serving line in the distance. Warm golden window light from upper-left, receding sunlit cafeteria tables softly out of focus."
+    },
+    "s04a_apron": {
+      "seed": 618,
+      "size": [576, 1024],
+      "refs": ["mom_ref", "ben_ref"],
+      "text": "Reverse medium two-plane vertical shot in a sunlit school cafeteria. Background upper-center at the tiled cafeteria serving counter: this exact 36-year-old mother (warm brown hair in low ponytail, light sky-blue collared uniform shirt) unties her dark charcoal apron and hangs it on a wall hook while reaching with both hands for a closed white cardboard bakery box on the counter. Foreground lower-right at the lunch table: Ben's hands (teal-blue sleeves) let the dark navy backpack's top strap loop slide free of his fingers as he lowers the backpack down onto the tiled floor beneath his own chair, where the bag's dark shadow settles under the chair. Warm window light from upper-left."
+    },
+    "s04b_box_table": {
+      "seed": 719,
+      "size": [576, 1024],
+      "refs": ["mom_ref", "ben_ref"],
+      "text": "Medium vertical shot right at the sunlit school cafeteria lunch table. Standing beside the empty saved chair on the left, this exact 36-year-old mother (warm brown hair in low ponytail, wearing ONLY her light sky-blue collared uniform shirt with NO apron) leans forward holding a closed white cardboard bakery box with both hands and gently sets it down onto the beige lunch table surface. Seated on the right side of the table, this exact 9-year-old boy Ben (messy warm brown hair, teal-blue long-sleeve shirt) looks up beaming with a burst of relief, waving happily, his dark navy backpack resting on the floor under his chair. Warm golden window light from upper-left."
+    },
+    "s05a_box_open": {
+      "seed": 620,
+      "size": [576, 1024],
+      "refs": ["mom_ref", "ben_ref"],
+      "text": "Medium two-shot angling down toward the sunlit cafeteria table. This exact mother (low brown ponytail, sky-blue collared shirt, warm loving smile) sits in the saved chair beside this exact 9-year-old boy Ben (teal-blue shirt, happy grin) and lifts open the hinged cardboard lid of the white bakery box on the table. Clearly visible inside the open box is a single birthday cupcake in a white paper liner with creamy white icing and one distinct pink-coral frosting rose placed cleanly near one outer edge of the cupcake top so a single wedge can carry it. Warm golden window light from upper-left casting a soft lid shadow near the box."
+    },
+    "s05b_eyeline": {
+      "seed": 721,
+      "size": [576, 1024],
+      "refs": ["s05a_box_open"],
+      "text": "Exact same cafeteria table seating arrangement as the reference: mother in her light sky-blue shirt on the left, open white bakery box with the single pink-rose cupcake on the table, and 9-year-old Ben in his teal-blue shirt on the right. Closer shot on Ben: his happy smile pauses and turns thoughtful as he turns his head and eyes to look far off-frame right across the cafeteria aisle, noticing someone alone. Warm golden window light from upper-left."
+    },
+    "s05c_boy_aisle": {
+      "seed": 622,
+      "size": [576, 1024],
+      "refs": ["newboy_ref", "s02b_water"],
+      "text": "Medium-wide vertical eyeline shot looking across the sunlit school cafeteria aisle. Standing alone beside the stainless-steel water station on the far side of the aisle, this exact 9-year-old new boy (neat dark hair, muted sage-olive crewneck sweatshirt) is still patiently holding his beige plastic lunch tray with both hands, looking quietly down at his tray. Warm golden window sunlight across the tiled aisle floor."
+    },
+    "s06a_wave_lift": {
+      "seed": 723,
+      "size": [576, 1024],
+      "refs": ["bb_ref", "ben_ref", "mom_ref"],
+      "text": "Wide vertical shot in the sunlit American school cafeteria keeping the central tiled aisle clearly readable. Right side at the lunch table: 9-year-old boy Ben (teal-blue shirt) leans out waving warmly across the aisle while his 36-year-old mother (tall adult woman, brown ponytail, light sky-blue collared shirt) smiles beside the open white cupcake box. Left side beside a neat stack of spare wooden-and-metal four-legged school chairs along the wall: this exact bearded supervisor Big Brother (wavy dark hair, curly dark beard, yellow-tinted glasses, cream rolled-sleeve shirt, dark trousers, black smartwatch on left wrist) bends at the knees to lift one complete four-legged wooden-and-metal school chair off the stack, one hand wrapped over the chair's top back rail and his other hand supporting underneath the wooden seat. Warm golden window light from upper-left."
+    },
+    "s06b_place_chair": {
+      "seed": 724,
+      "size": [576, 1024],
+      "refs": ["bb_ref", "newboy_ref", "ben_ref"],
+      "text": "Wide-medium vertical shot at the near end of the sunlit school cafeteria lunch table, aisle clearly readable. On the left, this exact bearded supervisor Big Brother (cream rolled-sleeve shirt, yellow-tinted glasses, dark trousers, black smartwatch on left wrist) bends down gently setting a complete four-legged wooden-and-metal school cafeteria chair onto the tiled floor at the near end of the table, all four metal chair legs planted firmly on the floor casting four crisp short shadows before his hands release. On the center-right, this exact 9-year-old new boy (neat dark hair, sage-olive sweatshirt) steps up to the table setting his beige lunch tray down onto the tabletop while Ben (teal-blue shirt) smiles warmly from his seat. Warm golden window light from upper-left."
+    },
+    "s06c_sit": {
+      "seed": 625,
+      "size": [576, 1024],
+      "refs": ["newboy_ref", "ben_ref", "mom_ref"],
+      "text": "Medium vertical shot at the sunlit cafeteria lunch table. The new boy (neat dark hair, muted sage-olive sweatshirt) sits down gratefully in the third chair at the near end of the table with his beige school lunch tray now resting safely on the table in front of him. Beside him at the table, Ben (teal-blue shirt) grins warmly and Mom (sky-blue shirt) reaches toward the open cupcake box. Warm golden window light from upper-left."
+    },
+    "s07a_cut_push": {
+      "seed": 626,
+      "size": [576, 1024],
+      "refs": ["mom_ref", "ben_ref", "newboy_ref"],
+      "text": "Warm overhead-angle table insert vertical shot in the sunlit school cafeteria, with the curved top back edge of the third wooden-and-metal chair framing the lower foreground. On a small white plate in the center of the beige table, the cupcake's white paper liner is peeled open flat and Mom's hand (sky-blue sleeve) holds a stainless table knife having just sliced the birthday cupcake into three neat wedges. Ben's hand (teal-blue sleeve) gently pushes the wedge topped with the pink-coral frosting rose across the plate toward the new boy's beige lunch tray at the near edge. Warm golden window light from upper-left, crisp short shadows on the plate."
+    },
+    "s07b_smile": {
+      "seed": 627,
+      "size": [576, 1024],
+      "refs": ["newboy_ref", "s07a_cut_push"],
+      "text": "Intimate warm close-up vertical reaction shot of this exact 9-year-old new boy (neat dark brown hair, muted sage-olive crewneck sweatshirt) sitting at the sunlit cafeteria table, with the dark curved back edge of the third chair softly visible in the lower foreground and the edge of his lunch tray easing closer at the bottom. He looks up toward Ben with a genuine, quiet, radiant smile and warm bright eyes, sunlit golden cafeteria window light illuminating his face from upper-left, soft warm cafeteria glow behind him. No text, no logo."
+    }
+  }
+}

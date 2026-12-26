@@ -1,0 +1,86 @@
+{
+  "title": "He Saved the Seat Nobody Wanted",
+  "version": "v2_directors_master",
+  "fps": 30,
+  "duration_sec": 36,
+  "frames": 1080,
+  "face_cut_frame": 903,
+  "mix_lufs": -14.0,
+  "mix_sample_peak_dbfs": -3.5,
+  "bgm": "peaceful_bgm.wav (original C-major acoustic felt piano, warm strings, opening pizzicato)",
+  "voices": 12,
+  "foley_events": [
+    {
+      "name": "bag_land_fabric_thump",
+      "sec": 1.0,
+      "frame": 30,
+      "source": "981/assets/audio/cloth.mp3"
+    },
+    {
+      "name": "bag_land_seat_weight",
+      "sec": 1.0,
+      "frame": 30,
+      "source": "981/assets/audio/tap.mp3"
+    },
+    {
+      "name": "cutlery_rattle",
+      "sec": 4.55,
+      "frame": 136,
+      "source": "skills/sfx_library/foley/spoon_bowl.mp3"
+    },
+    {
+      "name": "apron_rustle",
+      "sec": 13.35,
+      "frame": 400,
+      "source": "skills/sfx_library/foley/fabric_rustle.mp3"
+    },
+    {
+      "name": "bag_floor_settle",
+      "sec": 14.1,
+      "frame": 423,
+      "source": "981/assets/audio/cloth.mp3"
+    },
+    {
+      "name": "bakery_box_table_tap",
+      "sec": 17.5,
+      "frame": 525,
+      "source": "981/assets/audio/tap.mp3"
+    },
+    {
+      "name": "cardboard_box_hinge",
+      "sec": 18.1,
+      "frame": 543,
+      "source": "skills/sfx_library/foley/paper_rustle.mp3"
+    },
+    {
+      "name": "chair_lift_handle",
+      "sec": 24.9,
+      "frame": 747,
+      "source": "981/assets/audio/pick.ogg"
+    },
+    {
+      "name": "chair_feet_touch",
+      "sec": 26.5,
+      "frame": 795,
+      "source": "981/assets/audio/tap.mp3"
+    },
+    {
+      "name": "tray_lands_table",
+      "sec": 27.7,
+      "frame": 831,
+      "source": "981/assets/audio/tap.mp3"
+    },
+    {
+      "name": "paper_liner_open",
+      "sec": 29.25,
+      "frame": 878,
+      "source": "skills/sfx_library/foley/paper_rustle.mp3"
+    },
+    {
+      "name": "plate_slide",
+      "sec": 30.8,
+      "frame": 924,
+      "source": "skills/sfx_library/foley/spoon_bowl.mp3"
+    }
+  ]
+}

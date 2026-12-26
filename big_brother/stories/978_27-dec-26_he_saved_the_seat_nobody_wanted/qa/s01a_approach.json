@@ -1,0 +1,17 @@
+{
+  "key": "s01a_approach",
+  "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+  "model": "mlx-community/flux2-klein-4b-4bit",
+  "mflux": "0.25.0",
+  "width": 576,
+  "height": 1024,
+  "steps": 4,
+  "prompt": "Chair-height insert vertical shot in a sunlit American school cafeteria. Left side: a beige plastic school lunch tray with lunch and metal cutlery rests balanced on a 9-year-old boy's left forearm in a sage-olive sleeve, while his free right hand reaches forward toward the wooden-and-metal back rail of an empty cafeteria chair at center. Right side: another boy's arm in a teal-blue sleeve swings a dark navy canvas backpack by its top fabric loop just above the empty chair seat. Warm golden midday window light from upper-left, clear shadows across the chair seat, bustling cafeteria softly blurred in background. Vertical 9:16 single hand-drawn 2D animated feature film frame, mature American independent drama, study 981 illustrated animation style. Expressive tapered dark ink contours and broad shaped cel shadows on characters, painterly gouache school cafeteria backgrounds, warm golden midday window sunlight from upper-left (#F7D99C) balanced with soft cool-slate indoor shadow fill (#6A7F94), crisp short contact shadows under hands, props and chair legs, fine matte paper texture. Emotionally honest, quiet, human. No lettering, no text, no watermarks, no borders.",
+  "seed": 611,
+  "refs": [
+    "ben_ref",
+    "newboy_ref"
+  ],
+  "seconds": 93.69,
+  "peak_mlx_gb": 5.79
+}

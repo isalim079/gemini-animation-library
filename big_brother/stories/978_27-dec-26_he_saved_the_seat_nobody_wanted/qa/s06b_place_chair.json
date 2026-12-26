@@ -1,0 +1,18 @@
+{
+  "key": "s06b_place_chair",
+  "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+  "model": "mlx-community/flux2-klein-4b-4bit",
+  "mflux": "0.25.0",
+  "width": 576,
+  "height": 1024,
+  "steps": 4,
+  "prompt": "Wide-medium vertical shot at the near end of the sunlit school cafeteria lunch table, aisle clearly readable. On the left, this exact bearded supervisor Big Brother (cream rolled-sleeve shirt, yellow-tinted glasses, dark trousers, black smartwatch on left wrist) bends down gently setting a complete four-legged wooden-and-metal school cafeteria chair onto the tiled floor at the near end of the table, all four metal chair legs planted firmly on the floor casting four crisp short shadows before his hands release. On the center-right, this exact 9-year-old new boy (neat dark hair, sage-olive sweatshirt) steps up to the table setting his beige lunch tray down onto the tabletop while Ben (teal-blue shirt) smiles warmly from his seat. Warm golden window light from upper-left. Vertical 9:16 single hand-drawn 2D animated feature film frame, mature American independent drama, study 981 illustrated animation style. Expressive tapered dark ink contours and broad shaped cel shadows on characters, painterly gouache school cafeteria backgrounds, warm golden midday window sunlight from upper-left (#F7D99C) balanced with soft cool-slate indoor shadow fill (#6A7F94), crisp short contact shadows under hands, props and chair legs, fine matte paper texture. Emotionally honest, quiet, human. No lettering, no text, no watermarks, no borders.",
+  "seed": 724,
+  "refs": [
+    "bb_ref",
+    "newboy_ref",
+    "ben_ref"
+  ],
+  "seconds": 93.65,
+  "peak_mlx_gb": 6.15
+}

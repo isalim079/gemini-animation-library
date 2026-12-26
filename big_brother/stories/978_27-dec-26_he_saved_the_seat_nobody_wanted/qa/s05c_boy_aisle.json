@@ -1,0 +1,17 @@
+{
+  "key": "s05c_boy_aisle",
+  "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+  "model": "mlx-community/flux2-klein-4b-4bit",
+  "mflux": "0.25.0",
+  "width": 576,
+  "height": 1024,
+  "steps": 4,
+  "prompt": "Medium-wide vertical eyeline shot looking across the sunlit school cafeteria aisle. Standing alone beside the stainless-steel water station on the far side of the aisle, this exact 9-year-old new boy (neat dark hair, muted sage-olive crewneck sweatshirt) is still patiently holding his beige plastic lunch tray with both hands, looking quietly down at his tray. Warm golden window sunlight across the tiled aisle floor. Vertical 9:16 single hand-drawn 2D animated feature film frame, mature American independent drama, study 981 illustrated animation style. Expressive tapered dark ink contours and broad shaped cel shadows on characters, painterly gouache school cafeteria backgrounds, warm golden midday window sunlight from upper-left (#F7D99C) balanced with soft cool-slate indoor shadow fill (#6A7F94), crisp short contact shadows under hands, props and chair legs, fine matte paper texture. Emotionally honest, quiet, human. No lettering, no text, no watermarks, no borders.",
+  "seed": 622,
+  "refs": [
+    "newboy_ref",
+    "s02b_water"
+  ],
+  "seconds": 86.77,
+  "peak_mlx_gb": 7.01
+}

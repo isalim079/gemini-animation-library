@@ -1,0 +1,17 @@
+{
+  "key": "s07b_smile",
+  "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+  "model": "mlx-community/flux2-klein-4b-4bit",
+  "mflux": "0.25.0",
+  "width": 576,
+  "height": 1024,
+  "steps": 4,
+  "prompt": "Intimate warm close-up vertical reaction shot of this exact 9-year-old new boy (neat dark brown hair, muted sage-olive crewneck sweatshirt) sitting at the sunlit cafeteria table, with the dark curved back edge of the third chair softly visible in the lower foreground and the edge of his lunch tray easing closer at the bottom. He looks up toward Ben with a genuine, quiet, radiant smile and warm bright eyes, sunlit golden cafeteria window light illuminating his face from upper-left, soft warm cafeteria glow behind him. No text, no logo. Vertical 9:16 single hand-drawn 2D animated feature film frame, mature American independent drama, study 981 illustrated animation style. Expressive tapered dark ink contours and broad shaped cel shadows on characters, painterly gouache school cafeteria backgrounds, warm golden midday window sunlight from upper-left (#F7D99C) balanced with soft cool-slate indoor shadow fill (#6A7F94), crisp short contact shadows under hands, props and chair legs, fine matte paper texture. Emotionally honest, quiet, human. No lettering, no text, no watermarks, no borders.",
+  "seed": 627,
+  "refs": [
+    "newboy_ref",
+    "s07a_cut_push"
+  ],
+  "seconds": 98.76,
+  "peak_mlx_gb": 7.38
+}

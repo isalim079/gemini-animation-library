@@ -1,0 +1,17 @@
+{
+  "key": "s02b_water",
+  "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+  "model": "mlx-community/flux2-klein-4b-4bit",
+  "mflux": "0.25.0",
+  "width": 576,
+  "height": 1024,
+  "steps": 4,
+  "prompt": "Medium vertical shot of this exact 9-year-old new boy positioned on the left side of the frame, stopped quietly beside a brushed stainless-steel cafeteria water station with paper cups. Wearing his muted sage-olive sweatshirt, he holds his beige school lunch tray against his chest with both hands, the tray casting a soft shadow across his shirt, his head tilted slightly down and eyes dropping quietly to hide his hurt. Packed sunlit cafeteria tables and students softly blurred in the warm background on the right. Window light from upper-left. Vertical 9:16 single hand-drawn 2D animated feature film frame, mature American independent drama, study 981 illustrated animation style. Expressive tapered dark ink contours and broad shaped cel shadows on characters, painterly gouache school cafeteria backgrounds, warm golden midday window sunlight from upper-left (#F7D99C) balanced with soft cool-slate indoor shadow fill (#6A7F94), crisp short contact shadows under hands, props and chair legs, fine matte paper texture. Emotionally honest, quiet, human. No lettering, no text, no watermarks, no borders.",
+  "seed": 615,
+  "refs": [
+    "newboy_ref",
+    "s02a_stepback"
+  ],
+  "seconds": 86.99,
+  "peak_mlx_gb": 6.1
+}

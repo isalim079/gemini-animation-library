@@ -1,0 +1,42 @@
+[
+  {
+    "id": "L01",
+    "speaker": "zico",
+    "tts": "Which glass has more?",
+    "caption": "Which glass has more?",
+    "keyword": "more?",
+    "target_start": 0.25,
+    "target_end": 1.95,
+    "instruct": "A relatable, playful 22-year-old male game-show host with a bright clear midrange voice, curious inviting rising question on more, natural energetic conversational pace."
+  },
+  {
+    "id": "L02",
+    "speaker": "leo",
+    "tts": "Tall one. Easy.",
+    "caption": "Tall one. Easy.",
+    "keyword": "Tall",
+    "target_start": 2.55,
+    "target_end": 3.75,
+    "instruct": "A confident, slightly overconfident 22-year-old young male contestant with a slightly deeper friendly voice, quick smug grin in the delivery, brisk decisive tone."
+  },
+  {
+    "id": "L03",
+    "speaker": "zico",
+    "tts": "Same water. Tall tricked you.",
+    "caption": "Same water. Tall tricked you.",
+    "keyword": "Same",
+    "target_start": 11.05,
+    "target_end": 12.60,
+    "instruct": "A playful, confident 22-year-old male host with a bright clear midrange voice, cheerful reveal on Same water, teasing warm smile on Tall tricked you."
+  },
+  {
+    "id": "L04",
+    "speaker": "leo",
+    "tts": "Again?",
+    "caption": "Again?",
+    "keyword": "Again?",
+    "target_start": 12.75,
+    "target_end": 13.45,
+    "instruct": "A surprised, curious 22-year-old young male with a slightly deeper friendly voice, sudden wide-eyed eager upward question, playful and amazed."
+  }
+]

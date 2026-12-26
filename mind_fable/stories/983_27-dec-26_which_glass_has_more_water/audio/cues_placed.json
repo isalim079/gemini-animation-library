@@ -1,0 +1,71 @@
+{
+  "duration": 15.0,
+  "cues": [
+    {
+      "name": "glass_tap_1",
+      "t": 0.18,
+      "frame": 11,
+      "source": "skills/sfx_library/foley/spoon_bowl.mp3"
+    },
+    {
+      "name": "glass_tap_2",
+      "t": 0.52,
+      "frame": 31,
+      "source": "skills/sfx_library/foley/spoon_bowl.mp3"
+    },
+    {
+      "name": "leo_point_pop",
+      "t": 2.6,
+      "frame": 156,
+      "source": "skills/sfx_library/ui/phone_click.mp3"
+    },
+    {
+      "name": "countdown_tick_3",
+      "t": 4.0,
+      "frame": 240,
+      "source": "skills/sfx_library/foley/clock_tick.mp3"
+    },
+    {
+      "name": "countdown_tick_2",
+      "t": 5.0,
+      "frame": 300,
+      "source": "skills/sfx_library/foley/clock_tick.mp3"
+    },
+    {
+      "name": "countdown_tick_1",
+      "t": 6.0,
+      "frame": 360,
+      "source": "skills/sfx_library/foley/clock_tick.mp3"
+    },
+    {
+      "name": "water_pour_tall",
+      "t": 7.52,
+      "frame": 451,
+      "source": "procedural_liquid_resonance"
+    },
+    {
+      "name": "water_pour_short",
+      "t": 9.12,
+      "frame": 547,
+      "source": "procedural_liquid_resonance"
+    },
+    {
+      "name": "equal_chime_1",
+      "t": 9.0,
+      "frame": 540,
+      "source": "skills/sfx_library/ui/soft_chime.mp3"
+    },
+    {
+      "name": "equal_chime_2",
+      "t": 10.65,
+      "frame": 639,
+      "source": "skills/sfx_library/ui/soft_chime.mp3"
+    },
+    {
+      "name": "leo_reaction_boing",
+      "t": 12.55,
+      "frame": 753,
+      "source": "procedural_light_boing"
+    }
+  ]
+}

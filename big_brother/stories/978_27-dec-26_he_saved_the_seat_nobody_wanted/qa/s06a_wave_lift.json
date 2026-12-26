@@ -1,0 +1,18 @@
+{
+  "key": "s06a_wave_lift",
+  "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+  "model": "mlx-community/flux2-klein-4b-4bit",
+  "mflux": "0.25.0",
+  "width": 576,
+  "height": 1024,
+  "steps": 4,
+  "prompt": "Wide vertical shot in the sunlit American school cafeteria keeping the central tiled aisle clearly readable. Right side at the lunch table: 9-year-old boy Ben (teal-blue shirt) leans out waving warmly across the aisle while his 36-year-old mother (tall adult woman, brown ponytail, light sky-blue collared shirt) smiles beside the open white cupcake box. Left side beside a neat stack of spare wooden-and-metal four-legged school chairs along the wall: this exact bearded supervisor Big Brother (wavy dark hair, curly dark beard, yellow-tinted glasses, cream rolled-sleeve shirt, dark trousers, black smartwatch on left wrist) bends at the knees to lift one complete four-legged wooden-and-metal school chair off the stack, one hand wrapped over the chair's top back rail and his other hand supporting underneath the wooden seat. Warm golden window light from upper-left. Vertical 9:16 single hand-drawn 2D animated feature film frame, mature American independent drama, study 981 illustrated animation style. Expressive tapered dark ink contours and broad shaped cel shadows on characters, painterly gouache school cafeteria backgrounds, warm golden midday window sunlight from upper-left (#F7D99C) balanced with soft cool-slate indoor shadow fill (#6A7F94), crisp short contact shadows under hands, props and chair legs, fine matte paper texture. Emotionally honest, quiet, human. No lettering, no text, no watermarks, no borders.",
+  "seed": 723,
+  "refs": [
+    "bb_ref",
+    "ben_ref",
+    "mom_ref"
+  ],
+  "seconds": 100.66,
+  "peak_mlx_gb": 6.15
+}

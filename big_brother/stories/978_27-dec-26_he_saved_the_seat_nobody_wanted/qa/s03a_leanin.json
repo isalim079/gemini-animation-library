@@ -1,0 +1,17 @@
+{
+  "key": "s03a_leanin",
+  "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+  "model": "mlx-community/flux2-klein-4b-4bit",
+  "mflux": "0.25.0",
+  "width": 576,
+  "height": 1024,
+  "steps": 4,
+  "prompt": "Over-the-shoulder vertical shot in a sunlit American school cafeteria. Foreground left edge: the near left shoulder and profile-three-quarter head of this exact bearded supervisor Big Brother (thick wavy dark hair, full curly dark beard, translucent yellow-tinted squared glasses catching a crisp rim of golden window light, cream rolled-sleeve shirt, black smartwatch clearly visible on his left wrist resting near his knee as he bends slightly at the knees from the open aisle with a warm curious expression). Midground right: this exact 9-year-old boy Ben (messy warm brown hair, teal-blue long-sleeve shirt) sitting at the lunch table beside a chair holding his dark navy backpack, looking past Big Brother's shoulder toward the distant serving counter. The noisy cafeteria recedes softly into warm sunlit depth. Vertical 9:16 single hand-drawn 2D animated feature film frame, mature American independent drama, study 981 illustrated animation style. Expressive tapered dark ink contours and broad shaped cel shadows on characters, painterly gouache school cafeteria backgrounds, warm golden midday window sunlight from upper-left (#F7D99C) balanced with soft cool-slate indoor shadow fill (#6A7F94), crisp short contact shadows under hands, props and chair legs, fine matte paper texture. Emotionally honest, quiet, human. No lettering, no text, no watermarks, no borders.",
+  "seed": 616,
+  "refs": [
+    "bb_ref",
+    "ben_ref"
+  ],
+  "seconds": 63.14,
+  "peak_mlx_gb": 6.1
+}

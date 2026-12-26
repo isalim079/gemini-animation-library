@@ -1,0 +1,18 @@
+{
+  "key": "s07a_cut_push",
+  "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+  "model": "mlx-community/flux2-klein-4b-4bit",
+  "mflux": "0.25.0",
+  "width": 576,
+  "height": 1024,
+  "steps": 4,
+  "prompt": "Warm overhead-angle table insert vertical shot in the sunlit school cafeteria, with the curved top back edge of the third wooden-and-metal chair framing the lower foreground. On a small white plate in the center of the beige table, the cupcake's white paper liner is peeled open flat and Mom's hand (sky-blue sleeve) holds a stainless table knife having just sliced the birthday cupcake into three neat wedges. Ben's hand (teal-blue sleeve) gently pushes the wedge topped with the pink-coral frosting rose across the plate toward the new boy's beige lunch tray at the near edge. Warm golden window light from upper-left, crisp short shadows on the plate. Vertical 9:16 single hand-drawn 2D animated feature film frame, mature American independent drama, study 981 illustrated animation style. Expressive tapered dark ink contours and broad shaped cel shadows on characters, painterly gouache school cafeteria backgrounds, warm golden midday window sunlight from upper-left (#F7D99C) balanced with soft cool-slate indoor shadow fill (#6A7F94), crisp short contact shadows under hands, props and chair legs, fine matte paper texture. Emotionally honest, quiet, human. No lettering, no text, no watermarks, no borders.",
+  "seed": 626,
+  "refs": [
+    "mom_ref",
+    "ben_ref",
+    "newboy_ref"
+  ],
+  "seconds": 131.77,
+  "peak_mlx_gb": 7.38
+}

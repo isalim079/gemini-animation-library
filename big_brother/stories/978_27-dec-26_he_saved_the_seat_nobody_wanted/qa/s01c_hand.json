@@ -1,0 +1,16 @@
+{
+  "key": "s01c_hand",
+  "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+  "model": "mlx-community/flux2-klein-4b-4bit",
+  "mflux": "0.25.0",
+  "width": 576,
+  "height": 1024,
+  "steps": 4,
+  "prompt": "Extreme close-up insert in a sunlit American school cafeteria. Filling the center of frame: a 9-year-old boy's open right hand extending from a muted sage-olive sleeve, fingers slightly curled and halted mid-air two inches away from touching the curved wooden top rail of a school cafeteria chair. Softly out of focus beyond the chair rail: a dark navy backpack resting solidly on the chair seat. Warm golden window sunlight from upper-left. Vertical 9:16 single hand-drawn 2D animated feature film frame, mature American independent drama, study 981 illustrated animation style. Expressive tapered dark ink contours and broad shaped cel shadows on characters, painterly gouache school cafeteria backgrounds, warm golden midday window sunlight from upper-left (#F7D99C) balanced with soft cool-slate indoor shadow fill (#6A7F94), crisp short contact shadows under hands, props and chair legs, fine matte paper texture. Emotionally honest, quiet, human. No lettering, no text, no watermarks, no borders.",
+  "seed": 713,
+  "refs": [
+    "newboy_ref"
+  ],
+  "seconds": 67.37,
+  "peak_mlx_gb": 5.49
+}

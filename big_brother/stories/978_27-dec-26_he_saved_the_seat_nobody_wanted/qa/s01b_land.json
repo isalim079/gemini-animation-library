@@ -1,0 +1,16 @@
+{
+  "key": "s01b_land",
+  "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+  "model": "mlx-community/flux2-klein-4b-4bit",
+  "mflux": "0.25.0",
+  "width": 576,
+  "height": 1024,
+  "steps": 4,
+  "prompt": "Exact same chair-height insert vertical shot in the sunlit American school cafeteria, a split second later. The dark navy canvas backpack has landed heavily onto the cafeteria chair seat, its base slightly compressed against the seat and its dark shadow closed solidly across the seat surface, with the top strap loop settling beside the boy's teal-sleeved hand. On the left, the other boy's reaching right hand (sage-olive sleeve) has stopped abruptly mid-air just two inches short of the chair back rail, his lunch tray resting on his left forearm. Warm window light from upper-left. Vertical 9:16 single hand-drawn 2D animated feature film frame, mature American independent drama, study 981 illustrated animation style. Expressive tapered dark ink contours and broad shaped cel shadows on characters, painterly gouache school cafeteria backgrounds, warm golden midday window sunlight from upper-left (#F7D99C) balanced with soft cool-slate indoor shadow fill (#6A7F94), crisp short contact shadows under hands, props and chair legs, fine matte paper texture. Emotionally honest, quiet, human. No lettering, no text, no watermarks, no borders.",
+  "seed": 612,
+  "refs": [
+    "s01a_approach"
+  ],
+  "seconds": 57.97,
+  "peak_mlx_gb": 5.79
+}

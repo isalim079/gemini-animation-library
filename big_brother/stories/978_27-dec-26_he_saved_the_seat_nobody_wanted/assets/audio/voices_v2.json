@@ -1,0 +1,415 @@
+{
+  "N01_v2": {
+    "id": "N01_v2",
+    "speaker": "Narrator",
+    "text": "Ben was saving the last seat.",
+    "heard": "Ben was saving the last seat.",
+    "dur": 1.518,
+    "words": [
+      [
+        "Ben",
+        0.0,
+        0.16
+      ],
+      [
+        "was",
+        0.16,
+        0.34
+      ],
+      [
+        "saving",
+        0.34,
+        0.58
+      ],
+      [
+        "the",
+        0.58,
+        0.82
+      ],
+      [
+        "last",
+        0.82,
+        1.0
+      ],
+      [
+        "seat.",
+        1.0,
+        1.28
+      ]
+    ]
+  },
+  "N02_v2": {
+    "id": "N02_v2",
+    "speaker": "Narrator",
+    "text": "It was his first week. He still had no friends.",
+    "heard": "It was his first week, he still had no friends.",
+    "dur": 2.795,
+    "words": [
+      [
+        "It",
+        0.0,
+        0.1
+      ],
+      [
+        "was",
+        0.1,
+        0.22
+      ],
+      [
+        "his",
+        0.22,
+        0.34
+      ],
+      [
+        "first",
+        0.34,
+        0.6
+      ],
+      [
+        "week.",
+        0.6,
+        0.88
+      ],
+      [
+        "He",
+        1.34,
+        1.54
+      ],
+      [
+        "still",
+        1.54,
+        1.76
+      ],
+      [
+        "had",
+        1.76,
+        1.94
+      ],
+      [
+        "no",
+        1.94,
+        2.12
+      ],
+      [
+        "friends.",
+        2.12,
+        2.4
+      ]
+    ]
+  },
+  "N03_v2": {
+    "id": "N03_v2",
+    "speaker": "Narrator",
+    "text": "But Big Brother had noticed.",
+    "heard": "But Big Brother had noticed.",
+    "dur": 1.356,
+    "words": [
+      [
+        "But",
+        0.0,
+        0.12
+      ],
+      [
+        "Big",
+        0.12,
+        0.24
+      ],
+      [
+        "Brother",
+        0.24,
+        0.56
+      ],
+      [
+        "had",
+        0.56,
+        0.76
+      ],
+      [
+        "noticed.",
+        0.76,
+        1.06
+      ]
+    ]
+  },
+  "N04": {
+    "id": "N04",
+    "speaker": "Narrator",
+    "text": "They used all ten minutes.",
+    "heard": "They used all 10 minutes.",
+    "dur": 1.403,
+    "words": [
+      [
+        "They",
+        0.0,
+        0.1
+      ],
+      [
+        "used",
+        0.1,
+        0.26
+      ],
+      [
+        "all",
+        0.26,
+        0.56
+      ],
+      [
+        "ten",
+        0.56,
+        0.82
+      ],
+      [
+        "minutes.",
+        0.82,
+        1.06
+      ]
+    ]
+  },
+  "B01_v2": {
+    "id": "B01_v2",
+    "speaker": "Ben",
+    "text": "Sorry. That's taken.",
+    "heard": "Sorry, that's taken.",
+    "dur": 1.939,
+    "words": [
+      [
+        "Sorry.",
+        0.0,
+        0.22
+      ],
+      [
+        "That's",
+        0.72,
+        1.42
+      ],
+      [
+        "taken.",
+        1.42,
+        1.56
+      ]
+    ]
+  },
+  "NB01_v2": {
+    "id": "NB01_v2",
+    "speaker": "New boy",
+    "text": "Oh... okay.",
+    "heard": "Oh, okay.",
+    "dur": 1.749,
+    "words": [
+      [
+        "Oh...",
+        0.0,
+        0.3
+      ],
+      [
+        "okay.",
+        0.7,
+        1.4
+      ]
+    ]
+  },
+  "BB01_v2": {
+    "id": "BB01_v2",
+    "speaker": "Big Brother",
+    "text": "Ben, who are we saving that seat for?",
+    "heard": "Ben, who are we saving that seat for?",
+    "dur": 2.48,
+    "words": [
+      [
+        "Ben,",
+        0.0,
+        0.2
+      ],
+      [
+        "who",
+        0.5,
+        0.74
+      ],
+      [
+        "are",
+        0.74,
+        0.84
+      ],
+      [
+        "we",
+        0.84,
+        0.96
+      ],
+      [
+        "saving",
+        0.96,
+        1.24
+      ],
+      [
+        "that",
+        1.24,
+        1.58
+      ],
+      [
+        "seat",
+        1.58,
+        1.88
+      ],
+      [
+        "for?",
+        1.88,
+        2.22
+      ]
+    ]
+  },
+  "B02": {
+    "id": "B02",
+    "speaker": "Ben",
+    "text": "Mom! You got your break?",
+    "heard": "Mom, you got your break?",
+    "dur": 2.16,
+    "words": [
+      [
+        "Mom!",
+        0.0,
+        0.26
+      ],
+      [
+        "You",
+        0.82,
+        1.18
+      ],
+      [
+        "got",
+        1.18,
+        1.32
+      ],
+      [
+        "your",
+        1.32,
+        1.52
+      ],
+      [
+        "break?",
+        1.52,
+        1.86
+      ]
+    ]
+  },
+  "M01": {
+    "id": "M01",
+    "speaker": "Mom",
+    "text": "Ten whole minutes. Happy birthday, kiddo.",
+    "heard": "10 whole minutes. Happy birthday, kiddo.",
+    "dur": 4.234,
+    "words": [
+      [
+        "Ten",
+        0.0,
+        0.3
+      ],
+      [
+        "whole",
+        0.3,
+        0.62
+      ],
+      [
+        "minutes.",
+        0.62,
+        1.06
+      ],
+      [
+        "Happy",
+        2.18,
+        2.9
+      ],
+      [
+        "birthday,",
+        2.9,
+        3.24
+      ],
+      [
+        "kiddo.",
+        3.7,
+        4.06
+      ]
+    ]
+  },
+  "B03_v2": {
+    "id": "B03_v2",
+    "speaker": "Ben",
+    "text": "Hey! Come sit with us!",
+    "heard": "Hey, come sit with us!",
+    "dur": 1.36,
+    "words": [
+      [
+        "Hey!",
+        0.0,
+        0.14
+      ],
+      [
+        "Come",
+        0.28,
+        0.42
+      ],
+      [
+        "sit",
+        0.42,
+        0.68
+      ],
+      [
+        "with",
+        0.68,
+        0.86
+      ],
+      [
+        "us!",
+        0.86,
+        1.08
+      ]
+    ]
+  },
+  "NB02": {
+    "id": "NB02",
+    "speaker": "New boy",
+    "text": "You sure?",
+    "heard": "You sure?",
+    "dur": 0.808,
+    "words": [
+      [
+        "You",
+        0.0,
+        0.16
+      ],
+      [
+        "sure?",
+        0.16,
+        0.36
+      ]
+    ]
+  },
+  "B04": {
+    "id": "B04",
+    "speaker": "Ben",
+    "text": "You get the flower.",
+    "heard": "You get the flower.",
+    "dur": 0.968,
+    "words": [
+      [
+        "You",
+        0.0,
+        0.12
+      ],
+      [
+        "get",
+        0.12,
+        0.26
+      ],
+      [
+        "the",
+        0.26,
+        0.4
+      ],
+      [
+        "flower.",
+        0.4,
+        0.64
+      ]
+    ]
+  }
+}

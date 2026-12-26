@@ -1,0 +1,18 @@
+{
+  "key": "s03b_ben_gaze",
+  "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+  "model": "mlx-community/flux2-klein-4b-4bit",
+  "mflux": "0.25.0",
+  "width": 576,
+  "height": 1024,
+  "steps": 4,
+  "prompt": "Closer over-the-shoulder vertical shot in the sunlit school cafeteria. Foreground left edge: Big Brother's cream rolled-sleeve shoulder and dark wavy hair softly framing the left border. Center-right: this exact 9-year-old boy Ben (messy warm brown hair, teal-blue long-sleeve shirt) sitting at the cafeteria table, eyes bright and hopeful as he gazes past Big Brother's shoulder toward the serving line in the distance. Warm golden window light from upper-left, receding sunlit cafeteria tables softly out of focus. Vertical 9:16 single hand-drawn 2D animated feature film frame, mature American independent drama, study 981 illustrated animation style. Expressive tapered dark ink contours and broad shaped cel shadows on characters, painterly gouache school cafeteria backgrounds, warm golden midday window sunlight from upper-left (#F7D99C) balanced with soft cool-slate indoor shadow fill (#6A7F94), crisp short contact shadows under hands, props and chair legs, fine matte paper texture. Emotionally honest, quiet, human. No lettering, no text, no watermarks, no borders.",
+  "seed": 617,
+  "refs": [
+    "ben_ref",
+    "bb_ref",
+    "s03a_leanin"
+  ],
+  "seconds": 94.57,
+  "peak_mlx_gb": 6.15
+}

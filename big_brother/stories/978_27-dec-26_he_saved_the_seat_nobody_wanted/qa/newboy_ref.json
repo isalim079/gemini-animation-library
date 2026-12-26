@@ -1,0 +1,14 @@
+{
+  "key": "newboy_ref",
+  "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+  "model": "mlx-community/flux2-klein-4b-4bit",
+  "mflux": "0.25.0",
+  "width": 576,
+  "height": 1024,
+  "steps": 4,
+  "prompt": "Character portrait of a shy 9-year-old American boy, the new kid at school, in a sunlit cafeteria. Neat dark brown hair, quiet kind hazel-brown eyes, reserved polite expression, wearing a muted sage-olive crewneck sweatshirt. Three-quarter shoulders-up portrait in warm golden window light from upper-left with soft cafeteria background blurred behind him. Expressive tapered dark ink lines, shaped cel shadows, painterly gouache background. Vertical 9:16 single hand-drawn 2D animated feature film frame, mature American independent drama, study 981 illustrated animation style. Expressive tapered dark ink contours and broad shaped cel shadows on characters, painterly gouache school cafeteria backgrounds, warm golden midday window sunlight from upper-left (#F7D99C) balanced with soft cool-slate indoor shadow fill (#6A7F94), crisp short contact shadows under hands, props and chair legs, fine matte paper texture. Emotionally honest, quiet, human. No lettering, no text, no watermarks, no borders.",
+  "seed": 412,
+  "refs": [],
+  "seconds": 29.57,
+  "peak_mlx_gb": 5.03
+}

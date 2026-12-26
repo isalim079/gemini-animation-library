@@ -1,0 +1,1057 @@
+{
+  "title": "He Saved the Seat Nobody Wanted",
+  "version": "v2_directors_master",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "frames": 1080,
+  "duration_sec": 36,
+  "face_cut_frame": 903,
+  "shots": [
+    {
+      "name": "s01_bag",
+      "in_frame": 0,
+      "out_frame": 120,
+      "in_sec": 0.0,
+      "out_sec": 4.0,
+      "action": "Shot 01 \u2014 The Last Seat: Chair-height insert; new boy approaches empty chair, Ben swings backpack onto seat (frame 30), reaching hand stops short.",
+      "light": "Warm sunlit cafeteria daylight from upper-left; bag shadow closes on seat."
+    },
+    {
+      "name": "s02_retreat",
+      "in_frame": 120,
+      "out_frame": 240,
+      "in_sec": 4.0,
+      "out_sec": 8.0,
+      "action": "Shot 02 \u2014 The New Kid: Medium profile left; new boy withdraws hand, steps to water station, lowers eyes.",
+      "light": "Window key upper-left; busy sunlit cafeteria behind."
+    },
+    {
+      "name": "s03_question",
+      "in_frame": 240,
+      "out_frame": 390,
+      "in_sec": 8.0,
+      "out_sec": 13.0,
+      "action": "Shot 03 \u2014 Big Brother Notices: OTS Big Brother (school buddy) leaning in; Ben looks toward serving counter.",
+      "light": "Warm sunlit cafeteria receding; rim of window light across Big Brother's glasses."
+    },
+    {
+      "name": "s04_break",
+      "in_frame": 390,
+      "out_frame": 540,
+      "in_sec": 13.0,
+      "out_sec": 18.0,
+      "action": "Shot 04 \u2014 The Surprise: Reverse medium; Mom unties apron at counter, picks up bakery box; Ben moves backpack under chair and greets her.",
+      "light": "Window key upper-left; warm reveal."
+    },
+    {
+      "name": "s05_minutes",
+      "in_frame": 540,
+      "out_frame": 690,
+      "in_sec": 18.0,
+      "out_sec": 23.0,
+      "action": "Shot 05 \u2014 Ten Little Minutes: Mom opens bakery box to single frosting-rose cupcake; Ben notices new boy standing alone across aisle.",
+      "light": "Moving lid shadow sweeps over icing; warm sunlit cafeteria."
+    },
+    {
+      "name": "s06_chair",
+      "in_frame": 690,
+      "out_frame": 870,
+      "in_sec": 23.0,
+      "out_sec": 29.0,
+      "action": "Shot 06 \u2014 One More Chair: Wide readable aisle; Ben waves boy over, Big Brother brings spare chair from wall stack (four contact shadows), boy sits.",
+      "light": "Consistent upper-left daylight; four chair-leg contact shadows."
+    },
+    {
+      "name": "s07_flower",
+      "in_frame": 870,
+      "out_frame": 1080,
+      "in_sec": 29.0,
+      "out_sec": 36.0,
+      "action": "Shot 07 \u2014 You Get the Flower: Mom cuts cupcake into 3 pieces, Ben slides frosting-rose piece to new boy; cut to boy's face on 'You sure?' (frame 903); hold warm smile through frame 1079; soft fade, no logo.",
+      "light": "Warm golden window light on new boy's smile; third chair in foreground."
+    }
+  ],
+  "voices": [
+    {
+      "id": "N01_v2",
+      "speaker": "Narrator",
+      "text": "Ben was saving the last seat.",
+      "heard": "Ben was saving the last seat.",
+      "start_sec": 0.2,
+      "in_frame": 6,
+      "dur": 1.518,
+      "stem": "Narration",
+      "words": [
+        [
+          "Ben",
+          0.2,
+          0.36,
+          false
+        ],
+        [
+          "was",
+          0.36,
+          0.54,
+          false
+        ],
+        [
+          "saving",
+          0.54,
+          0.78,
+          false
+        ],
+        [
+          "the",
+          0.78,
+          1.02,
+          false
+        ],
+        [
+          "last",
+          1.02,
+          1.2,
+          true
+        ],
+        [
+          "seat.",
+          1.2,
+          1.48,
+          true
+        ]
+      ]
+    },
+    {
+      "id": "B01_v2",
+      "speaker": "Ben",
+      "text": "Sorry. That's taken.",
+      "heard": "Sorry, that's taken.",
+      "start_sec": 2.1,
+      "in_frame": 63,
+      "dur": 1.939,
+      "stem": "Dialogue",
+      "words": [
+        [
+          "Sorry.",
+          2.1,
+          2.32,
+          false
+        ],
+        [
+          "That's",
+          2.82,
+          3.52,
+          false
+        ],
+        [
+          "taken.",
+          3.52,
+          3.66,
+          true
+        ]
+      ]
+    },
+    {
+      "id": "N02_v2",
+      "speaker": "Narrator",
+      "text": "It was his first week. He still had no friends.",
+      "heard": "It was his first week, he still had no friends.",
+      "start_sec": 4.1,
+      "in_frame": 123,
+      "dur": 2.795,
+      "stem": "Narration",
+      "words": [
+        [
+          "It",
+          4.1,
+          4.2,
+          false
+        ],
+        [
+          "was",
+          4.2,
+          4.32,
+          false
+        ],
+        [
+          "his",
+          4.32,
+          4.44,
+          false
+        ],
+        [
+          "first",
+          4.44,
+          4.7,
+          true
+        ],
+        [
+          "week.",
+          4.7,
+          4.98,
+          false
+        ],
+        [
+          "He",
+          5.44,
+          5.64,
+          false
+        ],
+        [
+          "still",
+          5.64,
+          5.86,
+          false
+        ],
+        [
+          "had",
+          5.86,
+          6.04,
+          false
+        ],
+        [
+          "no",
+          6.04,
+          6.22,
+          true
+        ],
+        [
+          "friends.",
+          6.22,
+          6.5,
+          true
+        ]
+      ]
+    },
+    {
+      "id": "NB01_v2",
+      "speaker": "New boy",
+      "text": "Oh... okay.",
+      "heard": "Oh, okay.",
+      "start_sec": 6.85,
+      "in_frame": 206,
+      "dur": 1.749,
+      "stem": "Dialogue",
+      "words": [
+        [
+          "Oh...",
+          6.85,
+          7.15,
+          false
+        ],
+        [
+          "okay.",
+          7.55,
+          8.25,
+          true
+        ]
+      ]
+    },
+    {
+      "id": "N03_v2",
+      "speaker": "Narrator",
+      "text": "But Big Brother had noticed.",
+      "heard": "But Big Brother had noticed.",
+      "start_sec": 8.65,
+      "in_frame": 260,
+      "dur": 1.356,
+      "stem": "Narration",
+      "words": [
+        [
+          "But",
+          8.65,
+          8.77,
+          false
+        ],
+        [
+          "Big",
+          8.77,
+          8.89,
+          false
+        ],
+        [
+          "Brother",
+          8.89,
+          9.21,
+          false
+        ],
+        [
+          "had",
+          9.21,
+          9.41,
+          false
+        ],
+        [
+          "noticed.",
+          9.41,
+          9.71,
+          true
+        ]
+      ]
+    },
+    {
+      "id": "BB01_v2",
+      "speaker": "Big Brother",
+      "text": "Ben, who are we saving that seat for?",
+      "heard": "Ben, who are we saving that seat for?",
+      "start_sec": 10.25,
+      "in_frame": 308,
+      "dur": 2.48,
+      "stem": "Dialogue",
+      "words": [
+        [
+          "Ben,",
+          10.25,
+          10.45,
+          false
+        ],
+        [
+          "who",
+          10.75,
+          10.99,
+          false
+        ],
+        [
+          "are",
+          10.99,
+          11.09,
+          false
+        ],
+        [
+          "we",
+          11.09,
+          11.21,
+          false
+        ],
+        [
+          "saving",
+          11.21,
+          11.49,
+          true
+        ],
+        [
+          "that",
+          11.49,
+          11.83,
+          false
+        ],
+        [
+          "seat",
+          11.83,
+          12.13,
+          true
+        ],
+        [
+          "for?",
+          12.13,
+          12.47,
+          true
+        ]
+      ]
+    },
+    {
+      "id": "B02",
+      "speaker": "Ben",
+      "text": "Mom! You got your break?",
+      "heard": "Mom, you got your break?",
+      "start_sec": 14.0,
+      "in_frame": 420,
+      "dur": 2.16,
+      "stem": "Dialogue",
+      "words": [
+        [
+          "Mom!",
+          14.0,
+          14.26,
+          true
+        ],
+        [
+          "You",
+          14.82,
+          15.18,
+          false
+        ],
+        [
+          "got",
+          15.18,
+          15.32,
+          false
+        ],
+        [
+          "your",
+          15.32,
+          15.52,
+          false
+        ],
+        [
+          "break?",
+          15.52,
+          15.86,
+          true
+        ]
+      ]
+    },
+    {
+      "id": "M01",
+      "speaker": "Mom",
+      "text": "Ten whole minutes. Happy birthday, kiddo.",
+      "heard": "10 whole minutes. Happy birthday, kiddo.",
+      "start_sec": 18.4,
+      "in_frame": 552,
+      "dur": 4.234,
+      "stem": "Dialogue",
+      "words": [
+        [
+          "Ten",
+          18.4,
+          18.7,
+          true
+        ],
+        [
+          "whole",
+          18.7,
+          19.02,
+          false
+        ],
+        [
+          "minutes.",
+          19.02,
+          19.46,
+          false
+        ],
+        [
+          "Happy",
+          20.58,
+          21.3,
+          false
+        ],
+        [
+          "birthday,",
+          21.3,
+          21.64,
+          true
+        ],
+        [
+          "kiddo.",
+          22.1,
+          22.46,
+          true
+        ]
+      ]
+    },
+    {
+      "id": "B03_v2",
+      "speaker": "Ben",
+      "text": "Hey! Come sit with us!",
+      "heard": "Hey, come sit with us!",
+      "start_sec": 23.65,
+      "in_frame": 710,
+      "dur": 1.36,
+      "stem": "Dialogue",
+      "words": [
+        [
+          "Hey!",
+          23.65,
+          23.79,
+          false
+        ],
+        [
+          "Come",
+          23.93,
+          24.07,
+          false
+        ],
+        [
+          "sit",
+          24.07,
+          24.33,
+          true
+        ],
+        [
+          "with",
+          24.33,
+          24.51,
+          true
+        ],
+        [
+          "us!",
+          24.51,
+          24.73,
+          true
+        ]
+      ]
+    },
+    {
+      "id": "NB02",
+      "speaker": "New boy",
+      "text": "You sure?",
+      "heard": "You sure?",
+      "start_sec": 30.1,
+      "in_frame": 903,
+      "dur": 0.808,
+      "stem": "Dialogue",
+      "words": [
+        [
+          "You",
+          30.1,
+          30.26,
+          false
+        ],
+        [
+          "sure?",
+          30.26,
+          30.46,
+          true
+        ]
+      ]
+    },
+    {
+      "id": "B04",
+      "speaker": "Ben",
+      "text": "You get the flower.",
+      "heard": "You get the flower.",
+      "start_sec": 31.55,
+      "in_frame": 946,
+      "dur": 0.968,
+      "stem": "Dialogue",
+      "words": [
+        [
+          "You",
+          31.55,
+          31.67,
+          false
+        ],
+        [
+          "get",
+          31.67,
+          31.81,
+          false
+        ],
+        [
+          "the",
+          31.81,
+          31.95,
+          false
+        ],
+        [
+          "flower.",
+          31.95,
+          32.19,
+          true
+        ]
+      ]
+    },
+    {
+      "id": "N04",
+      "speaker": "Narrator",
+      "text": "They used all ten minutes.",
+      "heard": "They used all 10 minutes.",
+      "start_sec": 33.55,
+      "in_frame": 1006,
+      "dur": 1.403,
+      "stem": "Narration",
+      "words": [
+        [
+          "They",
+          33.55,
+          33.65,
+          false
+        ],
+        [
+          "used",
+          33.65,
+          33.81,
+          false
+        ],
+        [
+          "all",
+          33.81,
+          34.11,
+          true
+        ],
+        [
+          "ten",
+          34.11,
+          34.37,
+          true
+        ],
+        [
+          "minutes.",
+          34.37,
+          34.61,
+          true
+        ]
+      ]
+    }
+  ],
+  "captions": [
+    [
+      [
+        "Ben",
+        0.2,
+        0.36,
+        false
+      ],
+      [
+        "was",
+        0.36,
+        0.54,
+        false
+      ],
+      [
+        "saving",
+        0.54,
+        0.78,
+        false
+      ],
+      [
+        "the",
+        0.78,
+        1.02,
+        false
+      ],
+      [
+        "last",
+        1.02,
+        1.2,
+        true
+      ],
+      [
+        "seat.",
+        1.2,
+        1.48,
+        true
+      ]
+    ],
+    [
+      [
+        "Sorry.",
+        2.1,
+        2.32,
+        false
+      ],
+      [
+        "That's",
+        2.82,
+        3.52,
+        false
+      ],
+      [
+        "taken.",
+        3.52,
+        3.66,
+        true
+      ]
+    ],
+    [
+      [
+        "It",
+        4.1,
+        4.2,
+        false
+      ],
+      [
+        "was",
+        4.2,
+        4.32,
+        false
+      ],
+      [
+        "his",
+        4.32,
+        4.44,
+        false
+      ],
+      [
+        "first",
+        4.44,
+        4.7,
+        true
+      ],
+      [
+        "week.",
+        4.7,
+        4.98,
+        false
+      ]
+    ],
+    [
+      [
+        "He",
+        5.44,
+        5.64,
+        false
+      ],
+      [
+        "still",
+        5.64,
+        5.86,
+        false
+      ],
+      [
+        "had",
+        5.86,
+        6.04,
+        false
+      ],
+      [
+        "no",
+        6.04,
+        6.22,
+        true
+      ],
+      [
+        "friends.",
+        6.22,
+        6.5,
+        true
+      ]
+    ],
+    [
+      [
+        "Oh...",
+        6.85,
+        7.15,
+        false
+      ],
+      [
+        "okay.",
+        7.55,
+        8.25,
+        true
+      ]
+    ],
+    [
+      [
+        "But",
+        8.65,
+        8.77,
+        false
+      ],
+      [
+        "Big",
+        8.77,
+        8.89,
+        false
+      ],
+      [
+        "Brother",
+        8.89,
+        9.21,
+        false
+      ],
+      [
+        "had",
+        9.21,
+        9.41,
+        false
+      ],
+      [
+        "noticed.",
+        9.41,
+        9.71,
+        true
+      ]
+    ],
+    [
+      [
+        "Ben,",
+        10.25,
+        10.45,
+        false
+      ],
+      [
+        "who",
+        10.75,
+        10.99,
+        false
+      ],
+      [
+        "are",
+        10.99,
+        11.09,
+        false
+      ],
+      [
+        "we",
+        11.09,
+        11.21,
+        false
+      ],
+      [
+        "saving",
+        11.21,
+        11.49,
+        true
+      ],
+      [
+        "that",
+        11.49,
+        11.83,
+        false
+      ],
+      [
+        "seat",
+        11.83,
+        12.13,
+        true
+      ],
+      [
+        "for?",
+        12.13,
+        12.47,
+        true
+      ]
+    ],
+    [
+      [
+        "Mom!",
+        14.0,
+        14.26,
+        true
+      ],
+      [
+        "You",
+        14.82,
+        15.18,
+        false
+      ],
+      [
+        "got",
+        15.18,
+        15.32,
+        false
+      ],
+      [
+        "your",
+        15.32,
+        15.52,
+        false
+      ],
+      [
+        "break?",
+        15.52,
+        15.86,
+        true
+      ]
+    ],
+    [
+      [
+        "Ten",
+        18.4,
+        18.7,
+        true
+      ],
+      [
+        "whole",
+        18.7,
+        19.02,
+        false
+      ],
+      [
+        "minutes.",
+        19.02,
+        19.46,
+        false
+      ]
+    ],
+    [
+      [
+        "Happy",
+        20.58,
+        21.3,
+        false
+      ],
+      [
+        "birthday,",
+        21.3,
+        21.64,
+        true
+      ],
+      [
+        "kiddo.",
+        22.1,
+        22.46,
+        true
+      ]
+    ],
+    [
+      [
+        "Hey!",
+        23.65,
+        23.79,
+        false
+      ],
+      [
+        "Come",
+        23.93,
+        24.07,
+        false
+      ],
+      [
+        "sit",
+        24.07,
+        24.33,
+        true
+      ],
+      [
+        "with",
+        24.33,
+        24.51,
+        true
+      ],
+      [
+        "us!",
+        24.51,
+        24.73,
+        true
+      ]
+    ],
+    [
+      [
+        "You",
+        30.1,
+        30.26,
+        false
+      ],
+      [
+        "sure?",
+        30.26,
+        30.46,
+        true
+      ]
+    ],
+    [
+      [
+        "You",
+        31.55,
+        31.67,
+        false
+      ],
+      [
+        "get",
+        31.67,
+        31.81,
+        false
+      ],
+      [
+        "the",
+        31.81,
+        31.95,
+        false
+      ],
+      [
+        "flower.",
+        31.95,
+        32.19,
+        true
+      ]
+    ],
+    [
+      [
+        "They",
+        33.55,
+        33.65,
+        false
+      ],
+      [
+        "used",
+        33.65,
+        33.81,
+        false
+      ],
+      [
+        "all",
+        33.81,
+        34.11,
+        true
+      ],
+      [
+        "ten",
+        34.11,
+        34.37,
+        true
+      ],
+      [
+        "minutes.",
+        34.37,
+        34.61,
+        true
+      ]
+    ]
+  ],
+  "events": [
+    {
+      "name": "bag_land_fabric_thump",
+      "sec": 1.0,
+      "frame": 30,
+      "source": "981/assets/audio/cloth.mp3"
+    },
+    {
+      "name": "bag_land_seat_weight",
+      "sec": 1.0,
+      "frame": 30,
+      "source": "981/assets/audio/tap.mp3"
+    },
+    {
+      "name": "cutlery_rattle",
+      "sec": 4.55,
+      "frame": 136,
+      "source": "skills/sfx_library/foley/spoon_bowl.mp3"
+    },
+    {
+      "name": "apron_rustle",
+      "sec": 13.35,
+      "frame": 400,
+      "source": "skills/sfx_library/foley/fabric_rustle.mp3"
+    },
+    {
+      "name": "bag_floor_settle",
+      "sec": 14.1,
+      "frame": 423,
+      "source": "981/assets/audio/cloth.mp3"
+    },
+    {
+      "name": "bakery_box_table_tap",
+      "sec": 17.5,
+      "frame": 525,
+      "source": "981/assets/audio/tap.mp3"
+    },
+    {
+      "name": "cardboard_box_hinge",
+      "sec": 18.1,
+      "frame": 543,
+      "source": "skills/sfx_library/foley/paper_rustle.mp3"
+    },
+    {
+      "name": "chair_lift_handle",
+      "sec": 24.9,
+      "frame": 747,
+      "source": "981/assets/audio/pick.ogg"
+    },
+    {
+      "name": "chair_feet_touch",
+      "sec": 26.5,
+      "frame": 795,
+      "source": "981/assets/audio/tap.mp3"
+    },
+    {
+      "name": "tray_lands_table",
+      "sec": 27.7,
+      "frame": 831,
+      "source": "981/assets/audio/tap.mp3"
+    },
+    {
+      "name": "paper_liner_open",
+      "sec": 29.25,
+      "frame": 878,
+      "source": "skills/sfx_library/foley/paper_rustle.mp3"
+    },
+    {
+      "name": "plate_slide",
+      "sec": 30.8,
+      "frame": 924,
+      "source": "skills/sfx_library/foley/spoon_bowl.mp3"
+    }
+  ]
+}
