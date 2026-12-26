@@ -1,0 +1,18 @@
+{
+  "key": "s06d_gathering",
+  "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+  "model": "mlx-community/flux2-klein-4b-4bit",
+  "mflux": "0.25.0",
+  "width": 576,
+  "height": 1024,
+  "steps": 4,
+  "prompt": "Rich warm golden-hour vertical shot of a cozy neighborhood garden gathering in front of Wade's house, whose windows now glow with warm golden interior light and soft string lights overhead. Seated comfortably at a wooden garden table surrounded by laughing, talking neighbors and Roman's mother, this exact 75-year-old man Wade (silver-gray hair, round glasses, olive-brown cardigan) laughs warmly with relaxed joy while this exact 4-year-old boy Roman (mustard-yellow and red jacket) sits right beside him holding Wade's hand. Vibrant warm sunset colors. Vertical 9:16 single hand-drawn 2D animated feature film frame, mature American independent drama, study 981 illustrated animation style. Expressive tapered dark ink contours and broad shaped cel shadows on characters, painterly gouache suburban neighborhood and home interior backgrounds, motivated natural daylight or sunset light, crisp short contact shadows, fine matte paper texture. Emotionally honest, quiet, human, heartwarming. No lettering, no text, no watermarks, no borders.",
+  "seed": 621,
+  "refs": [
+    "wade_ref",
+    "roman_ref",
+    "mom_ref"
+  ],
+  "seconds": 122.08,
+  "peak_mlx_gb": 7.32
+}

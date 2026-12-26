@@ -1,0 +1,17 @@
+{
+  "key": "s02b_roman_wave",
+  "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+  "model": "mlx-community/flux2-klein-4b-4bit",
+  "mflux": "0.25.0",
+  "width": 576,
+  "height": 1024,
+  "steps": 4,
+  "prompt": "Medium close-up vertical shot from across the suburban street looking straight at this exact 4-year-old boy Roman (round expressive face, bright brown eyes, messy chestnut hair, mustard-yellow and red jacket, tiny navy backpack) standing on the sunlit sidewalk beside his mother. Roman looks directly forward toward the camera with pure innocent delight and raises his tiny right hand high, waving cheerfully directly at the viewer. Warm morning sunlight illuminating his cheerful face. Vertical 9:16 single hand-drawn 2D animated feature film frame, mature American independent drama, study 981 illustrated animation style. Expressive tapered dark ink contours and broad shaped cel shadows on characters, painterly gouache suburban neighborhood and home interior backgrounds, motivated natural daylight or sunset light, crisp short contact shadows, fine matte paper texture. Emotionally honest, quiet, human, heartwarming. No lettering, no text, no watermarks, no borders.",
+  "seed": 605,
+  "refs": [
+    "roman_ref",
+    "mom_ref"
+  ],
+  "seconds": 95.78,
+  "peak_mlx_gb": 6.1
+}

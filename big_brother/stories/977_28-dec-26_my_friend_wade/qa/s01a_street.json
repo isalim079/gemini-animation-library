@@ -1,0 +1,17 @@
+{
+  "key": "s01a_street",
+  "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+  "model": "mlx-community/flux2-klein-4b-4bit",
+  "mflux": "0.25.0",
+  "width": 576,
+  "height": 1024,
+  "steps": 4,
+  "prompt": "Wide establishing vertical shot of a peaceful tree-lined American suburban neighborhood at warm golden sunrise. Soft yellow morning sunlight streams across green front lawns, cozy houses, and a wide sidewalk while small birds fly across the pale morning blue sky. In the foreground on the sidewalk, this exact 4-year-old boy Roman (messy chestnut hair, mustard-yellow and red jacket, tiny navy backpack) walks energetically holding the hand of this exact 32-year-old mother (brown hair, denim jacket over cream sweater). A few neighbors walk peacefully in the distance. Painterly gouache neighborhood, expressive tapered dark ink lines, warm morning palette. Vertical 9:16 single hand-drawn 2D animated feature film frame, mature American independent drama, study 981 illustrated animation style. Expressive tapered dark ink contours and broad shaped cel shadows on characters, painterly gouache suburban neighborhood and home interior backgrounds, motivated natural daylight or sunset light, crisp short contact shadows, fine matte paper texture. Emotionally honest, quiet, human, heartwarming. No lettering, no text, no watermarks, no borders.",
+  "seed": 601,
+  "refs": [
+    "roman_ref",
+    "mom_ref"
+  ],
+  "seconds": 96.35,
+  "peak_mlx_gb": 5.79
+}

@@ -1,0 +1,16 @@
+{
+  "key": "s07b_wade_friends",
+  "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+  "model": "mlx-community/flux2-klein-4b-4bit",
+  "mflux": "0.25.0",
+  "width": 576,
+  "height": 1024,
+  "steps": 4,
+  "prompt": "Uplifting golden-sunset vertical medium shot outside Wade's warm glowing suburban house under soft glowing string lights. Standing happily in his front yard facing the camera, this exact 75-year-old man Wade (silver-gray hair, thin round glasses, olive-brown knit cardigan over cream shirt) is surrounded by three smiling adult neighbors (an older woman in a warm terracotta sweater, a smiling man in a plaid shirt, and a young woman in a soft yellow cardigan). All of them raise their hands waving warmly toward the camera with joyful smiles; Wade's eyes shine warmly as he raises his right hand in a gentle farewell wave. No children in frame. Rich amber sunset light, glowing warm house windows behind them. Vertical 9:16 single hand-drawn 2D animated feature film frame, mature American independent drama, study 981 illustrated animation style. Expressive tapered dark ink contours and broad shaped cel shadows on characters, painterly gouache suburban neighborhood and home interior backgrounds, motivated natural daylight or sunset light, crisp short contact shadows, fine matte paper texture. Emotionally honest, quiet, human, heartwarming. No lettering, no text, no watermarks, no borders.",
+  "seed": 723,
+  "refs": [
+    "wade_ref"
+  ],
+  "seconds": 58.84,
+  "peak_mlx_gb": 5.59
+}

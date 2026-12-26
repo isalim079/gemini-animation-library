@@ -1,0 +1,17 @@
+{
+  "key": "s04b_umbrella_pass",
+  "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+  "model": "mlx-community/flux2-klein-4b-4bit",
+  "mflux": "0.25.0",
+  "width": 576,
+  "height": 1024,
+  "steps": 4,
+  "prompt": "Over-the-shoulder vertical shot looking past this exact 75-year-old man Wade (silver-gray hair, olive-brown cardigan) leaning closer to the rain-streaked living room window glass. Outside on the wet glistening sidewalk across the quiet rainy street, a solitary tall adult stranger walks quickly past underneath a dark navy umbrella, completely ignoring the house\u2014not Roman. Cool overcast blue-gray rain lighting. Vertical 9:16 single hand-drawn 2D animated feature film frame, mature American independent drama, study 981 illustrated animation style. Expressive tapered dark ink contours and broad shaped cel shadows on characters, painterly gouache suburban neighborhood and home interior backgrounds, motivated natural daylight or sunset light, crisp short contact shadows, fine matte paper texture. Emotionally honest, quiet, human, heartwarming. No lettering, no text, no watermarks, no borders.",
+  "seed": 612,
+  "refs": [
+    "wade_ref",
+    "s04a_rain_window"
+  ],
+  "seconds": 97.1,
+  "peak_mlx_gb": 6.1
+}

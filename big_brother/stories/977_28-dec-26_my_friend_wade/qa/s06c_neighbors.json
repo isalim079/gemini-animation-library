@@ -1,0 +1,16 @@
+{
+  "key": "s06c_neighbors",
+  "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+  "model": "mlx-community/flux2-klein-4b-4bit",
+  "mflux": "0.25.0",
+  "width": 576,
+  "height": 1024,
+  "steps": 4,
+  "prompt": "Heartwarming sunlit vertical montage shot by Wade's front garden gate. A smiling neighbor woman hands this exact 75-year-old man Wade (silver-gray hair, thin round glasses, olive-brown cardigan, beaming warm smile) a woven wooden basket filled with fresh colorful garden vegetables (tomatoes, leafy greens, carrots). In the sunlit background on the sidewalk, two neighborhood children happily wave as they pass by Wade's house. Warm golden afternoon light. Vertical 9:16 single hand-drawn 2D animated feature film frame, mature American independent drama, study 981 illustrated animation style. Expressive tapered dark ink contours and broad shaped cel shadows on characters, painterly gouache suburban neighborhood and home interior backgrounds, motivated natural daylight or sunset light, crisp short contact shadows, fine matte paper texture. Emotionally honest, quiet, human, heartwarming. No lettering, no text, no watermarks, no borders.",
+  "seed": 620,
+  "refs": [
+    "wade_ref"
+  ],
+  "seconds": 56.23,
+  "peak_mlx_gb": 7.32
+}

@@ -1,0 +1,165 @@
+{
+  "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+  "style": "Vertical 9:16 single hand-drawn 2D animated feature film frame, mature American independent drama, study 981 illustrated animation style. Expressive tapered dark ink contours and broad shaped cel shadows on characters, painterly gouache suburban neighborhood and home interior backgrounds, motivated natural daylight or sunset light, crisp short contact shadows, fine matte paper texture. Emotionally honest, quiet, human, heartwarming. No lettering, no text, no watermarks, no borders.",
+  "shots": {
+    "roman_ref": {
+      "seed": 501,
+      "size": [576, 1024],
+      "text": "Character portrait of a cheerful 4-year-old American boy named Roman on a sunlit suburban sidewalk. Round expressive toddler face, bright curious brown eyes, rosy cheeks, messy warm chestnut-brown hair, innocent happy smile, wearing a colorful mustard-yellow and warm red zip-up toddler jacket with a tiny navy-blue backpack strapped on his shoulders. Three-quarter shoulders-up portrait in warm golden morning sunrise light from upper-left with leafy green suburban trees blurred behind him. Expressive tapered dark ink lines, shaped cel shadows, painterly gouache background."
+    },
+    "wade_ref": {
+      "seed": 502,
+      "size": [576, 1024],
+      "text": "Character portrait of a gentle 75-year-old American man named Wade sitting indoors beside a window. Soft neatly combed silver-gray hair, gently wrinkled kind face, warm slightly tired hazel-gray eyes behind thin round wire-rimmed glasses, quiet reserved expression, wearing a cozy muted olive-brown knit cardigan sweater over a pale cream collared shirt. Three-quarter shoulders-up portrait in soft natural window light from left with a quiet wooden-trimmed room softly blurred behind him. Expressive tapered dark ink lines, shaped cel shadows, painterly gouache background."
+    },
+    "mom_ref": {
+      "seed": 503,
+      "size": [576, 1024],
+      "text": "Character portrait of a warm, caring 32-year-old American mother walking in a sunny suburban neighborhood. Shoulder-length wavy warm brown hair, kind observant brown eyes, gentle affectionate smile, wearing a casual faded denim jacket over a soft cream knit sweater. Three-quarter shoulders-up portrait in warm golden morning sunlight from upper-left with sunlit suburban houses and trees softly blurred behind her. Expressive tapered dark ink lines, shaped cel shadows, painterly gouache background."
+    },
+    "s01a_street": {
+      "seed": 601,
+      "size": [576, 1024],
+      "refs": ["roman_ref", "mom_ref"],
+      "text": "Wide establishing vertical shot of a peaceful tree-lined American suburban neighborhood at warm golden sunrise. Soft yellow morning sunlight streams across green front lawns, cozy houses, and a wide sidewalk while small birds fly across the pale morning blue sky. In the foreground on the sidewalk, this exact 4-year-old boy Roman (messy chestnut hair, mustard-yellow and red jacket, tiny navy backpack) walks energetically holding the hand of this exact 32-year-old mother (brown hair, denim jacket over cream sweater). A few neighbors walk peacefully in the distance. Painterly gouache neighborhood, expressive tapered dark ink lines, warm morning palette."
+    },
+    "s01b_woman": {
+      "seed": 702,
+      "size": [576, 1024],
+      "refs": ["roman_ref"],
+      "text": "Medium vertical shot on a sunlit suburban sidewalk in early morning. In the foreground left, this exact 4-year-old boy Roman (messy chestnut hair, mustard-yellow and red jacket, tiny navy backpack) stops and waves his right hand high and enthusiastically with a big joyful smile. Across a low wooden front garden fence on the right, a cheerful older neighbor woman wearing a wide-brimmed straw sunhat and a floral gardening apron over a mint-green blouse holds a green watering can over bright blooming flowers and laughs warmly while waving back at Roman. Warm golden morning sunlight, soft green and blue palette."
+    },
+    "s01c_dog_mom": {
+      "seed": 603,
+      "size": [576, 1024],
+      "refs": ["roman_ref", "mom_ref"],
+      "text": "Warm medium two-shot vertical frame on the sunlit morning sidewalk. This exact 4-year-old boy Roman (mustard-yellow and red jacket, tiny navy backpack) turns his beaming happy face up toward his mother after waving to a smiling neighbor man walking a golden dog passing in the soft background. This exact 32-year-old mother (denim jacket over cream sweater) bends slightly toward Roman with a soft affectionate laugh, looking down at him fondly. Golden morning sunlight through green leaves."
+    },
+    "s02a_wade_window": {
+      "seed": 604,
+      "size": [576, 1024],
+      "refs": ["wade_ref"],
+      "text": "Quiet interior vertical shot inside an old slightly weathered suburban house. Muted beige, slate-gray, and desaturated cool blue interior shadows. Sitting alone in a wooden armchair beside a large paned living room window on the left is this exact 75-year-old man Wade (silver-gray hair, thin round glasses, muted olive-brown knit cardigan over cream shirt). A ceramic teacup rests on a small wooden side table beside him. Through the window glass, warm sunlit people walk past across the street talking together without looking toward his house. Wade looks quietly down toward his teacup, solitary and unseen."
+    },
+    "s02b_roman_wave": {
+      "seed": 605,
+      "size": [576, 1024],
+      "refs": ["roman_ref", "mom_ref"],
+      "text": "Medium close-up vertical shot from across the suburban street looking straight at this exact 4-year-old boy Roman (round expressive face, bright brown eyes, messy chestnut hair, mustard-yellow and red jacket, tiny navy backpack) standing on the sunlit sidewalk beside his mother. Roman looks directly forward toward the camera with pure innocent delight and raises his tiny right hand high, waving cheerfully directly at the viewer. Warm morning sunlight illuminating his cheerful face."
+    },
+    "s02c_wade_confused": {
+      "seed": 606,
+      "size": [576, 1024],
+      "refs": ["wade_ref", "s02a_wade_window"],
+      "text": "Medium close-up vertical shot inside Wade's dim muted living room beside the window. This exact 75-year-old man Wade (silver-gray hair, thin round glasses, olive-brown knit cardigan) looks surprised and puzzled, turning his head to glance back over his shoulder into the empty, quiet, dimly lit room behind him to check if someone else is there. Soft cool window light from the left, teacup on the small table, muted beige and slate-blue room behind him."
+    },
+    "s02d_wade_waveback": {
+      "seed": 607,
+      "size": [576, 1024],
+      "refs": ["wade_ref", "s02a_wade_window"],
+      "text": "Intimate medium close-up vertical shot of this exact 75-year-old man Wade (silver-gray hair, thin round glasses, olive-brown knit cardigan) sitting beside his paned window looking back out toward the street. He slowly raises his weathered right hand near the window glass in a gentle hesitant wave, and the very first tiny, genuine, surprised smile softens his tired eyes and lips. Soft morning light from the window warms one side of his face against the dim quiet room."
+    },
+    "s03a_morning_both": {
+      "seed": 608,
+      "size": [576, 1024],
+      "refs": ["roman_ref", "s02b_roman_wave"],
+      "text": "Bright sunlit morning vertical shot across the suburban street matching the previous sidewalk framing. This exact 4-year-old boy Roman (mustard-yellow and red jacket, tiny navy backpack, messy chestnut hair) stands happily on the sidewalk waving enthusiastically with BOTH little hands raised high in the air, beaming with joy toward Wade's window. Roman's mother smiles softly beside him in her denim jacket. Crisp golden morning sunlight."
+    },
+    "s03b_wade_waiting": {
+      "seed": 609,
+      "size": [576, 1024],
+      "refs": ["wade_ref", "s02d_wade_waveback"],
+      "text": "Consistent window-side vertical composition inside Wade's home, warmer morning light now entering the room. This exact 75-year-old man Wade (silver-gray hair, thin round glasses, olive-brown knit cardigan) is already seated eagerly in his chair turned toward the window, his eyes bright and cheerful as he immediately raises his hand and waves warmly toward the sunlit street with a genuine relaxed smile. Teacup steaming gently on the side table."
+    },
+    "s03c_curtains_watch": {
+      "seed": 610,
+      "size": [576, 1024],
+      "refs": ["wade_ref", "s03b_wade_waiting"],
+      "text": "Medium vertical shot beside the same living room window in early morning light. This exact 75-year-old man Wade (silver-gray hair, thin round glasses, olive-brown knit cardigan) stands holding back the soft beige window curtain with one hand while glancing down at a classic leather wristwatch on his other wrist, looking out expectantly toward the sunlit street as his face begins to brighten. Warm golden sunlight spilling past the open curtain."
+    },
+    "s04a_rain_window": {
+      "seed": 611,
+      "size": [576, 1024],
+      "refs": ["wade_ref", "s02a_wade_window"],
+      "text": "Melancholic cool blue-gray rainy morning vertical shot inside Wade's quiet living room beside the exact same paned window. Raindrops streak down the outer window glass and overcast cool gray daylight fills the room. This exact 75-year-old man Wade (silver-gray hair, thin round glasses, olive-brown cardigan) sits in his chair holding a warm ceramic teacup with both hands, gazing steadily out at the empty, rain-wet suburban street where nobody is walking. Desaturated cool slate-blue and gray palette."
+    },
+    "s04b_umbrella_pass": {
+      "seed": 612,
+      "size": [576, 1024],
+      "refs": ["wade_ref", "s04a_rain_window"],
+      "text": "Over-the-shoulder vertical shot looking past this exact 75-year-old man Wade (silver-gray hair, olive-brown cardigan) leaning closer to the rain-streaked living room window glass. Outside on the wet glistening sidewalk across the quiet rainy street, a solitary tall adult stranger walks quickly past underneath a dark navy umbrella, completely ignoring the house—not Roman. Cool overcast blue-gray rain lighting."
+    },
+    "s04c_wade_quiet": {
+      "seed": 613,
+      "size": [576, 1024],
+      "refs": ["wade_ref", "s04a_rain_window"],
+      "text": "Quiet intimate medium close-up vertical shot inside Wade's dim rainy room. This exact 75-year-old man Wade (silver-gray hair, thin round glasses, olive-brown cardigan) sits motionless beside the rain-streaked window, eyes quietly lowered in gentle, understated disappointment—no tears, just quiet solitude. His ceramic teacup sits untouched on the wooden side table beside him. Cool muted slate-blue rain light from the window, heavy stillness."
+    },
+    "s05a_sun_returns": {
+      "seed": 614,
+      "size": [576, 1024],
+      "refs": ["roman_ref", "mom_ref"],
+      "text": "Radiant sunny morning vertical shot after the rain, fresh green leaves sparkling in golden sunlight. Across the sunlit suburban sidewalk, this exact 4-year-old boy Roman (mustard-yellow and red jacket, tiny navy backpack, bright joyful smile) runs excitedly toward the curb holding up a white sheet of handmade crayon drawing paper in one hand and pointing proudly at it with his other hand while waving. His mother walks closely behind him smiling warmly in her denim jacket."
+    },
+    "s05b_front_gate": {
+      "seed": 615,
+      "size": [576, 1024],
+      "refs": ["wade_ref", "roman_ref", "mom_ref"],
+      "text": "Warm sunlit medium vertical shot at Wade's weathered wooden front garden gate. On the right, this exact 75-year-old man Wade (silver-gray hair, thin round glasses, olive-brown cardigan) stands outside his front door at the gate looking deeply surprised and touched. On the left, this exact 4-year-old boy Roman (mustard-yellow and red jacket, tiny navy backpack) stretches both little arms forward happily handing a white handmade crayon drawing paper to Wade, while Roman's smiling mother stands gently right behind Roman keeping him safe. Warm golden morning sunlight."
+    },
+    "s05c_drawing_cu": {
+      "seed": 616,
+      "size": [576, 1024],
+      "refs": ["wade_ref"],
+      "text": "Warm close-up vertical insert of a child's handmade crayon drawing on slightly crinkled white drawing paper held gently on both edges by an old man's weathered hands (olive-brown cardigan cuffs visible at the edges). In the lower two-thirds of the white paper, simple charming childlike crayon stick figures show a tiny boy and a taller old man with round glasses holding hands together on green crayon grass beneath a big bright yellow crayon sun. The upper third of the white paper is left completely blank and clean with NO words, NO letters, and NO text. Soft warm morning sunlight and natural paper texture."
+    },
+    "s05d_wade_kneels": {
+      "seed": 617,
+      "size": [576, 1024],
+      "refs": ["wade_ref", "roman_ref", "s05b_front_gate"],
+      "text": "Deeply tender close-up two-shot vertical frame at Wade's sunlit wooden front gate. This exact 75-year-old man Wade (silver-gray hair, thin round glasses, olive-brown knit cardigan) has gently knelt down to eye level with this exact 4-year-old boy Roman (mustard-yellow and red jacket), holding Roman's paper drawing carefully near his chest. Wade's eyes glisten softly with warm emotion and a genuine, deeply moved smile as he looks at Roman, who grins back innocently and proudly. Warm golden sunlight."
+    },
+    "s06a_framed": {
+      "seed": 618,
+      "size": [576, 1024],
+      "refs": ["wade_ref", "s02a_wade_window"],
+      "text": "Warm sunlit interior vertical shot right beside Wade's living room window. Now bathed in bright golden morning sunlight, this exact 75-year-old man Wade (silver-gray hair, thin round glasses, olive-brown cardigan) smiles gently as his hands hang Roman's crayon stick-figure drawing neatly mounted inside a warm wooden picture frame on the wall right next to his window. The once-dim room feels warm, bright, and alive."
+    },
+    "s06b_steps_out": {
+      "seed": 619,
+      "size": [576, 1024],
+      "refs": ["wade_ref", "roman_ref", "mom_ref"],
+      "text": "Warm sunlit wide-medium vertical shot outside Wade's cozy suburban house. Instead of sitting inside, this exact 75-year-old man Wade (silver-gray hair, thin round glasses, olive-brown cardigan, relaxed happy posture) steps outside onto his sunny front porch and garden path smiling warmly. On the sidewalk, Roman (mustard-yellow and red jacket) and his mother wave excitedly, and a friendly passing neighbor pauses to smile and say hello to Wade. Bright morning sunlight, welcoming green yard."
+    },
+    "s06c_neighbors": {
+      "seed": 620,
+      "size": [576, 1024],
+      "refs": ["wade_ref"],
+      "text": "Heartwarming sunlit vertical montage shot by Wade's front garden gate. A smiling neighbor woman hands this exact 75-year-old man Wade (silver-gray hair, thin round glasses, olive-brown cardigan, beaming warm smile) a woven wooden basket filled with fresh colorful garden vegetables (tomatoes, leafy greens, carrots). In the sunlit background on the sidewalk, two neighborhood children happily wave as they pass by Wade's house. Warm golden afternoon light."
+    },
+    "s06d_gathering": {
+      "seed": 621,
+      "size": [576, 1024],
+      "refs": ["wade_ref", "roman_ref", "mom_ref"],
+      "text": "Rich warm golden-hour vertical shot of a cozy neighborhood garden gathering in front of Wade's house, whose windows now glow with warm golden interior light and soft string lights overhead. Seated comfortably at a wooden garden table surrounded by laughing, talking neighbors and Roman's mother, this exact 75-year-old man Wade (silver-gray hair, round glasses, olive-brown cardigan) laughs warmly with relaxed joy while this exact 4-year-old boy Roman (mustard-yellow and red jacket) sits right beside him holding Wade's hand. Vibrant warm sunset colors."
+    },
+    "s07a_sunset_wave": {
+      "seed": 622,
+      "size": [576, 1024],
+      "refs": ["roman_ref", "mom_ref"],
+      "text": "Golden evening sunset vertical medium shot on the peaceful suburban sidewalk bathed in rich amber and orange sunset glow. Walking home beside his smiling mother (denim jacket over cream sweater), this exact 4-year-old boy Roman (mustard-yellow and red jacket, tiny navy backpack) turns his head and body back toward Wade's house, laughing brightly as he raises his hand high for one last joyful wave. Long warm sunset shadows and glowing evening sky."
+    },
+    "s07b_wade_friends": {
+      "seed": 723,
+      "size": [576, 1024],
+      "refs": ["wade_ref"],
+      "text": "Uplifting golden-sunset vertical medium shot outside Wade's warm glowing suburban house under soft glowing string lights. Standing happily in his front yard facing the camera, this exact 75-year-old man Wade (silver-gray hair, thin round glasses, olive-brown knit cardigan over cream shirt) is surrounded by three smiling adult neighbors (an older woman in a warm terracotta sweater, a smiling man in a plaid shirt, and a young woman in a soft yellow cardigan). All of them raise their hands waving warmly toward the camera with joyful smiles; Wade's eyes shine warmly as he raises his right hand in a gentle farewell wave. No children in frame. Rich amber sunset light, glowing warm house windows behind them."
+    },
+    "s07c_neighborhood_pull": {
+      "seed": 624,
+      "size": [576, 1024],
+      "refs": ["s01a_street", "s07b_wade_friends"],
+      "text": "Breathtaking high elevated wide vertical shot pulling upward over the peaceful tree-lined American suburban neighborhood at rich golden-amber sunset. Warm golden lights glow inside the cozy house windows along both sides of the street, neighbors gather warmly on front yards, and long golden sunbeams wash across the trees and rooftops toward a luminous warm sunset sky. Painterly gouache, serene, uplifting, no text, no logos."
+    }
+  }
+}

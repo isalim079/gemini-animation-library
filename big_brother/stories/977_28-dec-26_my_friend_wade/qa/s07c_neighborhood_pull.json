@@ -1,0 +1,17 @@
+{
+  "key": "s07c_neighborhood_pull",
+  "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+  "model": "mlx-community/flux2-klein-4b-4bit",
+  "mflux": "0.25.0",
+  "width": 576,
+  "height": 1024,
+  "steps": 4,
+  "prompt": "Breathtaking high elevated wide vertical shot pulling upward over the peaceful tree-lined American suburban neighborhood at rich golden-amber sunset. Warm golden lights glow inside the cozy house windows along both sides of the street, neighbors gather warmly on front yards, and long golden sunbeams wash across the trees and rooftops toward a luminous warm sunset sky. Painterly gouache, serene, uplifting, no text, no logos. Vertical 9:16 single hand-drawn 2D animated feature film frame, mature American independent drama, study 981 illustrated animation style. Expressive tapered dark ink contours and broad shaped cel shadows on characters, painterly gouache suburban neighborhood and home interior backgrounds, motivated natural daylight or sunset light, crisp short contact shadows, fine matte paper texture. Emotionally honest, quiet, human, heartwarming. No lettering, no text, no watermarks, no borders.",
+  "seed": 624,
+  "refs": [
+    "s01a_street",
+    "s07b_wade_friends"
+  ],
+  "seconds": 91.87,
+  "peak_mlx_gb": 7.32
+}

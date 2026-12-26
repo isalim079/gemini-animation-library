@@ -1,0 +1,18 @@
+{
+  "key": "s05b_front_gate",
+  "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+  "model": "mlx-community/flux2-klein-4b-4bit",
+  "mflux": "0.25.0",
+  "width": 576,
+  "height": 1024,
+  "steps": 4,
+  "prompt": "Warm sunlit medium vertical shot at Wade's weathered wooden front garden gate. On the right, this exact 75-year-old man Wade (silver-gray hair, thin round glasses, olive-brown cardigan) stands outside his front door at the gate looking deeply surprised and touched. On the left, this exact 4-year-old boy Roman (mustard-yellow and red jacket, tiny navy backpack) stretches both little arms forward happily handing a white handmade crayon drawing paper to Wade, while Roman's smiling mother stands gently right behind Roman keeping him safe. Warm golden morning sunlight. Vertical 9:16 single hand-drawn 2D animated feature film frame, mature American independent drama, study 981 illustrated animation style. Expressive tapered dark ink contours and broad shaped cel shadows on characters, painterly gouache suburban neighborhood and home interior backgrounds, motivated natural daylight or sunset light, crisp short contact shadows, fine matte paper texture. Emotionally honest, quiet, human, heartwarming. No lettering, no text, no watermarks, no borders.",
+  "seed": 615,
+  "refs": [
+    "wade_ref",
+    "roman_ref",
+    "mom_ref"
+  ],
+  "seconds": 132.72,
+  "peak_mlx_gb": 7.32
+}

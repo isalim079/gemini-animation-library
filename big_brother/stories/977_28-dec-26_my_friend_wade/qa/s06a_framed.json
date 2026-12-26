@@ -1,0 +1,17 @@
+{
+  "key": "s06a_framed",
+  "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+  "model": "mlx-community/flux2-klein-4b-4bit",
+  "mflux": "0.25.0",
+  "width": 576,
+  "height": 1024,
+  "steps": 4,
+  "prompt": "Warm sunlit interior vertical shot right beside Wade's living room window. Now bathed in bright golden morning sunlight, this exact 75-year-old man Wade (silver-gray hair, thin round glasses, olive-brown cardigan) smiles gently as his hands hang Roman's crayon stick-figure drawing neatly mounted inside a warm wooden picture frame on the wall right next to his window. The once-dim room feels warm, bright, and alive. Vertical 9:16 single hand-drawn 2D animated feature film frame, mature American independent drama, study 981 illustrated animation style. Expressive tapered dark ink contours and broad shaped cel shadows on characters, painterly gouache suburban neighborhood and home interior backgrounds, motivated natural daylight or sunset light, crisp short contact shadows, fine matte paper texture. Emotionally honest, quiet, human, heartwarming. No lettering, no text, no watermarks, no borders.",
+  "seed": 618,
+  "refs": [
+    "wade_ref",
+    "s02a_wade_window"
+  ],
+  "seconds": 85.42,
+  "peak_mlx_gb": 7.32
+}

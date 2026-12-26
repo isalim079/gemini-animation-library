@@ -1,0 +1,17 @@
+{
+  "key": "s04a_rain_window",
+  "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+  "model": "mlx-community/flux2-klein-4b-4bit",
+  "mflux": "0.25.0",
+  "width": 576,
+  "height": 1024,
+  "steps": 4,
+  "prompt": "Melancholic cool blue-gray rainy morning vertical shot inside Wade's quiet living room beside the exact same paned window. Raindrops streak down the outer window glass and overcast cool gray daylight fills the room. This exact 75-year-old man Wade (silver-gray hair, thin round glasses, olive-brown cardigan) sits in his chair holding a warm ceramic teacup with both hands, gazing steadily out at the empty, rain-wet suburban street where nobody is walking. Desaturated cool slate-blue and gray palette. Vertical 9:16 single hand-drawn 2D animated feature film frame, mature American independent drama, study 981 illustrated animation style. Expressive tapered dark ink contours and broad shaped cel shadows on characters, painterly gouache suburban neighborhood and home interior backgrounds, motivated natural daylight or sunset light, crisp short contact shadows, fine matte paper texture. Emotionally honest, quiet, human, heartwarming. No lettering, no text, no watermarks, no borders.",
+  "seed": 611,
+  "refs": [
+    "wade_ref",
+    "s02a_wade_window"
+  ],
+  "seconds": 93.65,
+  "peak_mlx_gb": 6.1
+}

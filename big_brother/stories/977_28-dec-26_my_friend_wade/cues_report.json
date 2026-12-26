@@ -1,0 +1,78 @@
+{
+  "title": "The Little Boy Who Changed an Old Man's Life",
+  "fps": 30,
+  "duration_sec": 165,
+  "frames": 4950,
+  "mix_lufs": -14.0,
+  "mix_sample_peak_dbfs": -2.42,
+  "bgm": "wade_bgm.wav (original G-major / E-minor felt piano, acoustic guitar, warm strings)",
+  "voices": 30,
+  "foley_events": [
+    {
+      "name": "wade_teacup_sip",
+      "sec": 23.0,
+      "frame": 690,
+      "source": "skills/sfx_library/foley/spoon_bowl.mp3"
+    },
+    {
+      "name": "wade_turn_cloth",
+      "sec": 32.5,
+      "frame": 975,
+      "source": "981/assets/audio/cloth.mp3"
+    },
+    {
+      "name": "curtain_open_s3",
+      "sec": 57.2,
+      "frame": 1716,
+      "source": "skills/sfx_library/foley/fabric_rustle.mp3"
+    },
+    {
+      "name": "rainy_room_clock_tick",
+      "sec": 68.0,
+      "frame": 2040,
+      "source": "skills/sfx_library/foley/clock_tick.mp3"
+    },
+    {
+      "name": "teacup_set_down",
+      "sec": 81.5,
+      "frame": 2445,
+      "source": "981/assets/audio/tap.mp3"
+    },
+    {
+      "name": "curtain_open_s5",
+      "sec": 88.3,
+      "frame": 2649,
+      "source": "skills/sfx_library/foley/fabric_rustle.mp3"
+    },
+    {
+      "name": "drawing_hand_over_paper",
+      "sec": 96.0,
+      "frame": 2880,
+      "source": "skills/sfx_library/foley/paper_rustle.mp3"
+    },
+    {
+      "name": "drawing_closeup_paper",
+      "sec": 100.2,
+      "frame": 3006,
+      "source": "skills/sfx_library/foley/paper_rustle.mp3"
+    },
+    {
+      "name": "wade_kneel_cloth",
+      "sec": 107.0,
+      "frame": 3210,
+      "source": "981/assets/audio/cloth.mp3"
+    },
+    {
+      "name": "frame_hang_tap",
+      "sec": 117.0,
+      "frame": 3510,
+      "source": "981/assets/audio/tap.mp3"
+    },
+    {
+      "name": "front_door_open",
+      "sec": 122.2,
+      "frame": 3666,
+      "source": "skills/sfx_library/foley/door_creak.mp3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "key": "s03c_curtains_watch",
+  "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+  "model": "mlx-community/flux2-klein-4b-4bit",
+  "mflux": "0.25.0",
+  "width": 576,
+  "height": 1024,
+  "steps": 4,
+  "prompt": "Medium vertical shot beside the same living room window in early morning light. This exact 75-year-old man Wade (silver-gray hair, thin round glasses, olive-brown knit cardigan) stands holding back the soft beige window curtain with one hand while glancing down at a classic leather wristwatch on his other wrist, looking out expectantly toward the sunlit street as his face begins to brighten. Warm golden sunlight spilling past the open curtain. Vertical 9:16 single hand-drawn 2D animated feature film frame, mature American independent drama, study 981 illustrated animation style. Expressive tapered dark ink contours and broad shaped cel shadows on characters, painterly gouache suburban neighborhood and home interior backgrounds, motivated natural daylight or sunset light, crisp short contact shadows, fine matte paper texture. Emotionally honest, quiet, human, heartwarming. No lettering, no text, no watermarks, no borders.",
+  "seed": 610,
+  "refs": [
+    "wade_ref",
+    "s03b_wade_waiting"
+  ],
+  "seconds": 92.71,
+  "peak_mlx_gb": 6.1
+}

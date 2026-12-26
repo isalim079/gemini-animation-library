@@ -1,0 +1,14 @@
+{
+  "key": "wade_ref",
+  "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+  "model": "mlx-community/flux2-klein-4b-4bit",
+  "mflux": "0.25.0",
+  "width": 576,
+  "height": 1024,
+  "steps": 4,
+  "prompt": "Character portrait of a gentle 75-year-old American man named Wade sitting indoors beside a window. Soft neatly combed silver-gray hair, gently wrinkled kind face, warm slightly tired hazel-gray eyes behind thin round wire-rimmed glasses, quiet reserved expression, wearing a cozy muted olive-brown knit cardigan sweater over a pale cream collared shirt. Three-quarter shoulders-up portrait in soft natural window light from left with a quiet wooden-trimmed room softly blurred behind him. Expressive tapered dark ink lines, shaped cel shadows, painterly gouache background. Vertical 9:16 single hand-drawn 2D animated feature film frame, mature American independent drama, study 981 illustrated animation style. Expressive tapered dark ink contours and broad shaped cel shadows on characters, painterly gouache suburban neighborhood and home interior backgrounds, motivated natural daylight or sunset light, crisp short contact shadows, fine matte paper texture. Emotionally honest, quiet, human, heartwarming. No lettering, no text, no watermarks, no borders.",
+  "seed": 502,
+  "refs": [],
+  "seconds": 30.95,
+  "peak_mlx_gb": 5.03
+}

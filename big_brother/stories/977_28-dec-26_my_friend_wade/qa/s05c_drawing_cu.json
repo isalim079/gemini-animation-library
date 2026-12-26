@@ -1,0 +1,16 @@
+{
+  "key": "s05c_drawing_cu",
+  "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+  "model": "mlx-community/flux2-klein-4b-4bit",
+  "mflux": "0.25.0",
+  "width": 576,
+  "height": 1024,
+  "steps": 4,
+  "prompt": "Warm close-up vertical insert of a child's handmade crayon drawing on slightly crinkled white drawing paper held gently on both edges by an old man's weathered hands (olive-brown cardigan cuffs visible at the edges). In the lower two-thirds of the white paper, simple charming childlike crayon stick figures show a tiny boy and a taller old man with round glasses holding hands together on green crayon grass beneath a big bright yellow crayon sun. The upper third of the white paper is left completely blank and clean with NO words, NO letters, and NO text. Soft warm morning sunlight and natural paper texture. Vertical 9:16 single hand-drawn 2D animated feature film frame, mature American independent drama, study 981 illustrated animation style. Expressive tapered dark ink contours and broad shaped cel shadows on characters, painterly gouache suburban neighborhood and home interior backgrounds, motivated natural daylight or sunset light, crisp short contact shadows, fine matte paper texture. Emotionally honest, quiet, human, heartwarming. No lettering, no text, no watermarks, no borders.",
+  "seed": 616,
+  "refs": [
+    "wade_ref"
+  ],
+  "seconds": 57.27,
+  "peak_mlx_gb": 7.32
+}
